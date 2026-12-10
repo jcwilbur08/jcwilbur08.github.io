@@ -1,0 +1,588 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>AVGO Post-Earnings Full Update — December 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light dark;
+  --paper:#eef3f4; --surface:#ffffff; --ink:#12242a; --muted:#4d6268; --faint:#7b8d92;
+  --line:#d9e2e4; --navy:#0b2634; --blue:#0c4a6e; --teal:#087f7a; --aqua:#72e7d4;
+  --lime:#b9e769; --gold:#b97e1e; --red:#b23a42; --soft-teal:#e8f6f3; --soft-blue:#e9f2f7;
+  --soft-gold:#fbf3e3; --soft-red:#fbecec; --shadow:0 18px 50px rgba(13,42,50,.10);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#091418; --surface:#102126; --ink:#eef7f5; --muted:#b6c8c9; --faint:#8ea1a3;
+    --line:#2a3f44; --navy:#061b27; --teal:#2bb3a7; --gold:#e7b458; --red:#e08a90;
+    --soft-teal:#112f2f; --soft-blue:#102b38; --soft-gold:#342b1c; --soft-red:#381e22;
+    --shadow:0 18px 50px rgba(0,0,0,.28);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#091418; --surface:#102126; --ink:#eef7f5; --muted:#b6c8c9; --faint:#8ea1a3;
+  --line:#2a3f44; --navy:#061b27; --teal:#2bb3a7; --gold:#e7b458; --red:#e08a90;
+  --soft-teal:#112f2f; --soft-blue:#102b38; --soft-gold:#342b1c; --soft-red:#381e22;
+  --shadow:0 18px 50px rgba(0,0,0,.28);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;font-size:16px;line-height:1.62;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:inherit}
+button{min-height:40px;font:inherit;cursor:pointer}
+.report{width:min(1120px,100%);margin:0 auto;background:var(--surface);box-shadow:var(--shadow)}
+.cover{min-height:680px;padding:64px 72px 52px;display:flex;flex-direction:column;justify-content:space-between;color:#f7fffd;position:relative;overflow:hidden;background:linear-gradient(138deg,#071f2c 0%,#0b4560 46%,#087c78 100%)}
+.cover:after{content:"";position:absolute;width:560px;height:560px;right:-220px;bottom:-270px;border:1px solid rgba(255,255,255,.18);border-radius:50%;box-shadow:0 0 0 68px rgba(255,255,255,.05),0 0 0 138px rgba(255,255,255,.035);pointer-events:none}
+.cover-top,.cover-main,.cover-foot{position:relative;z-index:1}
+.cover-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-size:.84rem;font-weight:700;letter-spacing:.06em}
+.cover-top .type{padding:8px 12px;border:1px solid rgba(255,255,255,.42);border-radius:999px}
+.cover-main{max-width:840px;margin:56px 0}
+.company{font-size:clamp(3.4rem,9vw,7.4rem);font-weight:800;line-height:.88;letter-spacing:-.06em;margin:0 0 10px}
+.company-sub{font-size:1.05rem;font-weight:700;letter-spacing:.04em;color:#a9e6da;margin:0 0 30px}
+.cover h1{font-family:"Libre Baskerville",serif;font-size:clamp(1.9rem,4.4vw,3.9rem);line-height:1.12;letter-spacing:-.03em;margin:0 0 24px;max-width:780px}
+.dek{font-size:clamp(1rem,1.6vw,1.2rem);max-width:720px;color:#d8f2ee;margin:0}
+.cover-foot{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;align-items:end;border-top:1px solid rgba(255,255,255,.22);padding-top:22px}
+.cover-meta strong{display:block;font-size:1.05rem}
+.cover-meta span{display:block;color:#c9e7e3;font-size:.86rem}
+.rating-strip{display:grid;grid-template-columns:1.35fr repeat(4,1fr);background:#071c25;color:#fff}
+.rating-cell{padding:22px 24px;border-right:1px solid rgba(255,255,255,.12)}
+.rating-cell:last-child{border:0}
+.rating-cell span{display:block;color:#95bfc3;font-size:.69rem;text-transform:uppercase;letter-spacing:.1em;font-weight:700;margin-bottom:5px}
+.rating-cell strong{font-size:1.18rem;letter-spacing:-.02em}
+.rating-cell small{display:block;color:#95bfc3;font-size:.78rem;margin-top:3px}
+.rating-cell.primary{background:var(--lime);color:#10231d}
+.rating-cell.primary span,.rating-cell.primary small{color:#31513e}
+.rating-cell.primary strong{font-size:1.45rem}
+.toolbar{display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap;padding:16px 72px;background:var(--surface);border-bottom:1px solid var(--line)}
+.tool-btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;background:var(--ink);color:var(--surface);padding:10px 16px;border-radius:8px;font-size:.86rem;font-weight:700;border:1px solid var(--ink);min-height:42px}
+.tool-btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.page{padding:58px 72px}
+.page + .page{border-top:1px solid var(--line)}
+.section-kicker{display:flex;align-items:center;gap:12px;color:var(--teal);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px}
+.section-kicker:before{content:"";width:36px;height:3px;background:var(--teal);flex:none}
+h2{font-family:"Libre Baskerville",serif;font-size:clamp(1.85rem,3.8vw,3rem);line-height:1.16;letter-spacing:-.03em;margin:0 0 22px}
+h3{font-size:1.12rem;line-height:1.3;margin:30px 0 10px;letter-spacing:-.01em}
+p{margin:0 0 16px}
+.lead{font-family:"Libre Baskerville",serif;font-size:1.22rem;line-height:1.65;max-width:880px}
+.muted{color:var(--muted)}
+.toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;counter-reset:toc}
+.toc a{counter-increment:toc;display:flex;align-items:baseline;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:600;min-height:44px}
+.toc a:before{content:counter(toc,decimal-leading-zero);color:var(--teal);font-size:.75rem;font-weight:800;letter-spacing:.08em}
+.thesis-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:start;margin-top:32px}
+.callout{padding:26px 28px;background:var(--soft-teal);border-radius:4px}
+.callout.gold{background:var(--soft-gold)}
+.callout.red{background:var(--soft-red)}
+.callout h3{margin:0 0 10px}
+.callout p:last-child{margin:0}
+.verdict{background:var(--navy);color:#ecf8f5;padding:30px;border-radius:4px}
+.verdict h3{margin:0 0 10px;color:#8fe0d4}
+.verdict p{color:#d2e5e5}
+.verdict p:last-child{margin:0}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:30px 0}
+.metric{background:var(--soft-blue);padding:20px 18px;min-height:124px;border-radius:4px}
+.metric .label{display:block;color:var(--muted);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px}
+.metric strong{display:block;font-family:"Libre Baskerville",serif;font-size:1.7rem;line-height:1.12}
+.metric small{display:block;color:var(--muted);margin-top:7px;line-height:1.4}
+.two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px}
+.three-col{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.pillar{padding:20px 0;border-top:3px solid var(--ink)}
+.pillar h3{margin:0 0 8px}
+.pillar p{color:var(--muted);margin:0}
+table.data{width:100%;border-collapse:collapse;margin:22px 0 10px;font-size:.93rem}
+table.data th{text-align:left;color:var(--muted);font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;padding:10px 10px;border-bottom:2px solid var(--ink);vertical-align:bottom}
+table.data td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:break-word}
+table.data td.num,table.data th.num{text-align:right;font-variant-numeric:tabular-nums}
+table.data td.num{font-weight:700}
+.beat{color:var(--teal);font-weight:800}
+.warn{color:var(--red);font-weight:800}
+.table-note{font-size:.85rem;color:var(--muted);margin:6px 0 18px}
+.chart{margin:28px 0;padding:24px;background:var(--soft-blue);border-radius:4px}
+.chart-title{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.chart-title h3{margin:0}
+.chart-title p{font-size:.82rem;color:var(--muted);margin:0}
+.bars{display:grid;gap:15px}
+.bar-row{display:grid;grid-template-columns:150px 1fr 92px;align-items:center;gap:14px}
+.bar-label{font-size:.86rem;font-weight:700}
+.bar-track{height:16px;background:color-mix(in srgb,var(--line) 75%,transparent);position:relative;border-radius:2px}
+.bar-fill{height:100%;background:var(--teal);border-radius:2px}
+.bar-fill.gold{background:var(--gold)}
+.bar-fill.red{background:var(--red)}
+.bar-fill.navy{background:var(--blue)}
+.bar-value{text-align:right;font-weight:800;font-size:.9rem;font-variant-numeric:tabular-nums}
+.watchlist{list-style:none;padding:0;margin:24px 0 0}
+.watchlist li{display:grid;grid-template-columns:42px 1fr;gap:16px;padding:17px 0;border-bottom:1px solid var(--line)}
+.watchlist .n{width:32px;height:32px;display:grid;place-items:center;background:var(--ink);color:var(--surface);font-weight:800;font-size:.78rem;border-radius:3px}
+.watchlist strong{display:block}
+.watchlist span{color:var(--muted)}
+.timeline{display:grid;grid-template-columns:170px 1fr;gap:0 26px;margin-top:26px}
+.timeline .date{font-weight:800;padding:15px 0;border-bottom:1px solid var(--line)}
+.timeline .event{padding:15px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+.timeline .event strong{color:var(--ink)}
+ul.tight{margin:0 0 16px;padding-left:20px}
+ul.tight li{margin-bottom:8px}
+.sources{font-size:.92rem;color:var(--muted)}
+.sources li{margin-bottom:12px;overflow-wrap:break-word}
+.sources a{color:var(--teal);font-weight:600}
+.foot{padding:28px 72px 40px;border-top:1px solid var(--line);color:var(--faint);font-size:.85rem}
+@media (max-width:820px){
+  .cover{min-height:0;padding:44px 24px 36px}
+  .cover-main{margin:40px 0}
+  .rating-strip{grid-template-columns:1fr 1fr}
+  .rating-cell{padding:18px 20px;border-bottom:1px solid rgba(255,255,255,.12)}
+  .rating-cell.primary{grid-column:1/-1}
+  .toolbar{padding:14px 24px;justify-content:flex-start}
+  .page{padding:42px 24px}
+  .toc{grid-template-columns:1fr}
+  .thesis-grid,.two-col,.three-col{grid-template-columns:1fr}
+  .metrics{grid-template-columns:1fr 1fr}
+  .bar-row{grid-template-columns:104px 1fr 74px;gap:10px}
+  .timeline{grid-template-columns:1fr}
+  .timeline .date{padding-bottom:0;border-bottom:0}
+  .timeline .event{padding-top:4px}
+  table.data{font-size:.82rem;table-layout:fixed}
+  table.data th,table.data td{padding:10px 5px;overflow-wrap:anywhere;hyphens:auto}
+  .foot{padding:24px}
+}
+@media (max-width:440px){
+  .metrics{grid-template-columns:1fr 1fr}
+  .metric strong{font-size:1.35rem}
+  .bar-row{grid-template-columns:88px 1fr 64px}
+}
+@media print{
+  body{background:#fff}
+  .toolbar{display:none}
+  .report{box-shadow:none;width:100%}
+  .page{padding:36px 40px;break-inside:avoid-page}
+  .cover{min-height:0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main class="report">
+
+<header class="cover">
+  <div class="cover-top">
+    <span>POST-EARNINGS FULL UPDATE</span>
+    <span class="type">FQ4 FY2026 · Reported 9 December 2026</span>
+  </div>
+  <div class="cover-main">
+    <p class="company">AVGO</p>
+    <p class="company-sub">BROADCOM INC. · NASDAQ: AVGO</p>
+    <h1>A clean beat, a longer AI runway — and a contingent claim that now has a number.</h1>
+    <p class="dek">Revenue, AI semiconductor revenue and EPS all beat guidance and every named consensus bar; the January-quarter guide beat again and the FY2027 AI outlook was raised to $125 billion. Against that, residual-value guarantee exposure is now guided to roughly $50 billion by the end of fiscal 2027. The earnings case strengthened. The risk case got bigger. Both belong in the rating.</p>
+  </div>
+  <div class="cover-foot">
+    <div class="cover-meta"><strong>9 December 2026</strong><span>Quarter ended 1 November 2026 · Call 5:00pm ET</span></div>
+    <div class="cover-meta"><strong>117 shares held</strong><span>Cost $43,750.40 · Average $373.93</span></div>
+    <div class="cover-meta"><strong>$316.37 close</strong><span>+$4.33 (+1.39%) on the day, before the print</span></div>
+  </div>
+</header>
+
+<section class="rating-strip" aria-label="Rating summary">
+  <div class="rating-cell primary"><span>Rating — maintained</span><strong>Strong Buy</strong><small>Unchanged from 16 October 2026</small></div>
+  <div class="rating-cell"><span>Conviction</span><strong>8 / 10</strong><small>Held, not raised — see financing</small></div>
+  <div class="rating-cell"><span>Price target</span><strong>$535</strong><small>17.7× FY28E EPS of $30.15</small></div>
+  <div class="rating-cell"><span>Upside</span><strong>+69.1%</strong><small>From the $316.37 close</small></div>
+  <div class="rating-cell"><span>Action</span><strong>Deploy $3,000</strong><small>Held bucket into AVGO — 9 shares</small></div>
+</section>
+
+<div class="toolbar">
+  <button class="tool-btn ghost" id="themeToggle" type="button" aria-label="Toggle dark or light theme">Dark / light</button>
+  <a class="tool-btn" href="data:application/octet-stream;base64,JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvRm9udCAvU3VidHlwZSAvVHlwZTEgL0Jhc2VGb250IC9IZWx2ZXRpY2EgPj4KZW5kb2JqCjIgMCBvYmoKPDwgL1R5cGUgL0ZvbnQgL1N1YnR5cGUgL1R5cGUxIC9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgPj4KZW5kb2JqCjMgMCBvYmoKPDwgL0xlbmd0aCAzODI4ID4+CnN0cmVhbQpCVAovRjIgMjAgVGYgNTYgNzQyIFRkIChBVkdPIC0gQnJvYWRjb20gSW5jLiBcKE5BU0RBUTogQVZHT1wpKSBUaiAtNTYgLTc0MiBUZAovRjIgMTMgVGYgNTYgNjk0IFRkIChQb3N0LUVhcm5pbmdzIEZ1bGwgVXBkYXRlIC0gRlE0IEZZMjAyNiAtIDkgRGVjZW1iZXIgMjAyNikgVGogLTU2IC02OTQgVGQKL0YxIDEwLjUgVGYgNTYgNjY5IFRkIChSYXRpbmc6IFN0cm9uZyBCdXksIGNvbnZpY3Rpb24gOC8xMCwgcHJpY2UgdGFyZ2V0ICQ1MzUgLSBNQUlOVEFJTkVELiBVcHNpZGUgKzY5LjElIGZyb20gdGhlIDkpIFRqIC01NiAtNjY5IFRkCi9GMSAxMC41IFRmIDU2IDY1NCBUZCAoRGVjZW1iZXIgY2xvc2Ugb2YgJDMxNi4zNy4gJDUzNSBpcyAxNy43eCBGWTI4RSBFUFMgb2YgJDMwLjE1LiBBY3Rpb246IGRlcGxveSB0aGUgJDMsMDAwKSBUaiAtNTYgLTY1NCBUZAovRjEgMTAuNSBUZiA1NiA2MzkgVGQgKEFTTUwvQVZHTyBoZWxkIGJ1Y2tldCBpbnRvIEFWR08gXCg5IHNoYXJlc1wpLiBQb3NpdGlvbiBiZWZvcmUgZGVwbG95bWVudDogMTE3IHNoYXJlcywgY29zdCkgVGogLTU2IC02MzkgVGQKL0YxIDEwLjUgVGYgNTYgNjI0IFRkICgkNDMsNzUwLjQwIFwoYXZlcmFnZSAkMzczLjkzXCksIG1hcmtldCB2YWx1ZSAkMzcsMDE1LjI5IGF0IHRoZSBjbG9zZSwgdW5yZWFsaXNlZCBQJkwgLSQ2LDczNS4xMSkgVGogLTU2IC02MjQgVGQKL0YxIDEwLjUgVGYgNTYgNjA5IFRkIChcKC0xNS4zOSVcKS4gQWZ0ZXItaG91cnMgcHJpbnQgJDMyOS44OCBcKCs0LjI3JVwpIGF0IDY6MjJwbSBFVC4pIFRqIC01NiAtNjA5IFRkCi9GMiAxMyBUZiA1NiA1NzMgVGQgKEV4ZWN1dGl2ZSB2ZXJkaWN0KSBUaiAtNTYgLTU3MyBUZAovRjEgMTAuNSBUZiA1NiA1NDggVGQgKEEgY2xlYW4gYmVhdCwgYSBsb25nZXIgQUkgcnVud2F5IC0gYW5kIGEgY29udGluZ2VudCBjbGFpbSB0aGF0IG5vdyBoYXMgYSBudW1iZXIuIFJldmVudWUsIEFJKSBUaiAtNTYgLTU0OCBUZAovRjEgMTAuNSBUZiA1NiA1MzMgVGQgKHNlbWljb25kdWN0b3IgcmV2ZW51ZSBhbmQgRVBTIGJlYXQgZ3VpZGFuY2UgYW5kIGV2ZXJ5IG5hbWVkIGNvbnNlbnN1cyBiYXI7IHRoZSBKYW51YXJ5LXF1YXJ0ZXIpIFRqIC01NiAtNTMzIFRkCi9GMSAxMC41IFRmIDU2IDUxOCBUZCAoZ3VpZGUgYmVhdCBhZ2FpbiBhbmQgRlkyMDI3IEFJIHJldmVudWUgd2FzIHJhaXNlZCB0byAkMTI1IGJpbGxpb24uIEFnYWluc3QgdGhhdCwgcmVzaWR1YWwtdmFsdWUpIFRqIC01NiAtNTE4IFRkCi9GMSAxMC41IFRmIDU2IDUwMyBUZCAoZ3VhcmFudGVlIGV4cG9zdXJlIGlzIGd1aWRlZCB0byByb3VnaGx5ICQ1MCBiaWxsaW9uIGJ5IHRoZSBlbmQgb2YgZmlzY2FsIDIwMjcuIFRoZSBlYXJuaW5ncyBjYXNlKSBUaiAtNTYgLTUwMyBUZAovRjEgMTAuNSBUZiA1NiA0ODggVGQgKHN0cmVuZ3RoZW5lZDsgdGhlIHJpc2sgY2FzZSBnb3QgYmlnZ2VyLiBDb252aWN0aW9uIHN0YXlzIGF0IDgvMTAgYW5kIHRoZSB0YXJnZXQgaXMgbWFpbnRhaW5lZCwpIFRqIC01NiAtNDg4IFRkCi9GMSAxMC41IFRmIDU2IDQ3MyBUZCAobm90IHJhaXNlZDogRlkyMDI4IEFJIHJldmVudWUgd2FzIGhlbGQgYXQgJDIzMCBiaWxsaW9uLCBtYW5hZ2VtZW50IGRlY2xpbmVkIHRvIHNheSB3aGV0aGVyIGl0KSBUaiAtNTYgLTQ3MyBUZAovRjEgMTAuNSBUZiA1NiA0NTggVGQgKGhhZCBtb3ZlZCB1cCwgYW5kIGdyb3NzIG1hcmdpbiBpcyBjb21wcmVzc2luZyBcKDcyLjYlIHRvd2FyZCBhYm91dCA3MSUgZ3VpZGVkXCkuKSBUaiAtNTYgLTQ1OCBUZAovRjIgMTMgVGYgNTYgNDIyIFRkIChUaGUgcHJpbnQpIFRqIC01NiAtNDIyIFRkCi9GMSAxMC41IFRmIDU2IDM5NyBUZCAoLSAgUmV2ZW51ZSAkMzUuNDQyQiBcKCs5NyVcKSB2cyBndWlkZSB+JDM0LjhCOyBGYWN0U2V0ICQzNC44OUIsIExTRUcgJDM0Ljg4QiwgUyZQICQzNC44OUIgLSBiZWF0KSBUaiAtNTYgLTM5NyBUZAovRjEgMTAuNSBUZiA1NiAzODIgVGQgKCAgICBndWlkZSBieSAxLjglLCBGYWN0U2V0L0xTRUcgYnkgYWJvdXQgMS42JS4pIFRqIC01NiAtMzgyIFRkCi9GMSAxMC41IFRmIDU2IDM1OSBUZCAoLSAgQUkgc2VtaWNvbmR1Y3RvciByZXZlbnVlICQyMi4zQiBcKCsyNDUlXCkgdnMgZ3VpZGUgfiQyMS43QiBhbmQgU3RyZWV0QWNjb3VudCAkMjEuM0IgLSBiZWF0IGJ5KSBUaiAtNTYgLTM1OSBUZAovRjEgMTAuNSBUZiA1NiAzNDQgVGQgKCAgICAyLjglIGFuZCA0LjclLiBBSSB3YXMgNjIuOSUgb2YgcmV2ZW51ZTsgWFBVIHJldmVudWUgJDE2LjczQiBcKCsyNzAlXCksIGFib3V0IDc1JSBvZiBBSSByZXZlbnVlKSBUaiAtNTYgLTM0NCBUZAovRjEgMTAuNSBUZiA1NiAzMjkgVGQgKCAgICBhbmQgNDcuMiUgb2YgdG90YWwuKSBUaiAtNTYgLTMyOSBUZAovRjEgMTAuNSBUZiA1NiAzMDYgVGQgKC0gIE5vbi1HQUFQIEVQUyAkMy45MSBcKCsxMDElXCkgdnMgRmFjdFNldCAkMy44MyBhbmQgTFNFRyAkMy44MS4gR0FBUCBFUFMgJDMuMjIgXCgrODUlXCkuKSBUaiAtNTYgLTMwNiBUZAovRjEgMTAuNSBUZiA1NiAyODMgVGQgKC0gIE5vbi1HQUFQIGdyb3NzIG1hcmdpbiA3Mi42JSBcKGd1aWRlIH43MyVcKTsgb3BlcmF0aW5nIG1hcmdpbiA2Ni40JSBcKGd1aWRlIH42NiVcKS4gR3Jvc3MgbWFyZ2luKSBUaiAtNTYgLTI4MyBUZAovRjEgMTAuNSBUZiA1NiAyNjggVGQgKCAgICBwYXRoIDc3LjklIC0+IDc1LjAlIC0+IDcyLjYlIC0+IH43MSUgZ3VpZGVkOyBvcGVyYXRpbmcgbWFyZ2luIGhlbGQgbmVhciA2NiUuKSBUaiAtNTYgLTI2OCBUZAovRjEgMTAuNSBUZiA1NiAyNDUgVGQgKC0gIFNlbWljb25kdWN0b3IgU29sdXRpb25zICQyNi41MzRCIFwoKzE0MCUsIDc1JSBvZiByZXZlbnVlXCk7IGluZnJhc3RydWN0dXJlIHNvZnR3YXJlICQ4LjkwOEIpIFRqIC01NiAtMjQ1IFRkCi9GMSAxMC41IFRmIDU2IDIzMCBUZCAoICAgIFwoKzI4JSwgZ3VpZGUgfiQ4LjdCXCkuIEZDRiAkMTMuMzQ0QiBcKDM4JSBvZiByZXZlbnVlXCk7IGNhc2ggJDI4LjYyNEIuKSBUaiAtNTYgLTIzMCBUZAovRjEgMTAuNSBUZiA1NiAyMDcgVGQgKC0gIEZZMjAyNjogcmV2ZW51ZSAkMTA2LjUzMUIgXCgrNjclXCk7IG5vbi1HQUFQIEVQUyAkMTEuNzIgXCgrNzIlXCk7IEZDRiAkNDUuMjgxQiBcKCs2OCVcKTsgQUkpIFRqIC01NiAtMjA3IFRkCi9GMSAxMC41IFRmIDU2IDE5MiBUZCAoICAgIHJldmVudWUgJDU4QiBcKCsxODglXCkuIFJlY2VpdmFibGVzICQxOS45MTBCIFwoKzE3OSUgWW9ZXCksIGludmVudG9yeSAkNS43MzNCIFwoKzE1MyVcKTsgbmV0IGRlYnQpIFRqIC01NiAtMTkyIFRkCi9GMSAxMC41IFRmIDU2IDE3NyBUZCAoICAgICQyOC41OTlCLikgVGogLTU2IC0xNzcgVGQKL0YxIDEwLjUgVGYgNTYgMTU0IFRkICgtICBEaXZpZGVuZCArMTElIHRvICQwLjcyL3F1YXJ0ZXIgXCgkMi44OCBhbm51YWxpc2VkLCAxNnRoIGNvbnNlY3V0aXZlIGluY3JlYXNlXCk7IGJ1eWJhY2sgdXAgdG8pIFRqIC01NiAtMTU0IFRkCi9GMSAxMC41IFRmIDU2IDEzOSBUZCAoICAgICQyMEIgdGhyb3VnaCAzMSBEZWMgMjAyNzsgYWJvdXQgJDM0QiB0b3RhbCBGWTI3IHJldHVybiBleHBlY3RlZC4gVGhlIGRpdmlkZW5kIGlzIG5vIGxvbmdlcikgVGogLTU2IC0xMzkgVGQKL0YxIDEwLjUgVGYgNTYgMTI0IFRkICggICAgbWVjaGFuaWNhbGx5IDUwJSBvZiB0cmFpbGluZyBGQ0YuKSBUaiAtNTYgLTEyNCBUZAovRjIgMTMgVGYgNTYgODkgVGQgKEd1aWRhbmNlKSBUaiAtNTYgLTg5IFRkCi9GMSA4IFRmIDU2IDM2IFRkIChBVkdPIHBvc3QtZWFybmluZ3MgZnVsbCB1cGRhdGUgLSA5IERlY2VtYmVyIDIwMjYgLSBwYWdlIDEgb2YgNCkgVGoKRVQKZW5kc3RyZWFtCmVuZG9iago0IDAgb2JqCjw8IC9MZW5ndGggNDQ3MyA+PgpzdHJlYW0KQlQKL0YxIDEwLjUgVGYgNTYgNzQyIFRkICgtICBRMSBGWTI3IHJldmVudWUgfiQzOC43QiBcKCsxMDAlXCkgdnMgTFNFRyAkMzcuMjFCIGFuZCBTJlAvVGhlU3RyZWV0ICQzNi45OEIgLSBiZWF0IGJ5KSBUaiAtNTYgLTc0MiBUZAovRjEgMTAuNSBUZiA1NiA3MjcgVGQgKCAgICA0LjAlLzQuNyUuIEFJIHJldmVudWUgJDI2LjBCIFwoKzIwOSVcKTsgc2VtaWNvbmR1Y3RvcnMgfiQzMC4xQjsgbm9uLUFJIH4kNC4xQiBmbGF0OyBzb2Z0d2FyZSkgVGogLTU2IC03MjcgVGQKL0YxIDEwLjUgVGYgNTYgNzEyIFRkICggICAgfiQ4LjZCIFwoKzI3JVwpOyBvcGVyYXRpbmcgbWFyZ2luIH42NiU7IGdyb3NzIG1hcmdpbiB+NzElOyB0YXggMTYlOyBzaGFyZSBjb3VudCB+NC45M0I7IGNhcGV4KSBUaiAtNTYgLTcxMiBUZAovRjEgMTAuNSBUZiA1NiA2OTcgVGQgKCAgICAkMS40Qi4pIFRqIC01NiAtNjk3IFRkCi9GMSAxMC41IFRmIDU2IDY3NCBUZCAoLSAgRlkyMDI3IEFJIHJldmVudWUgcmFpc2VkIHRvICQxMjVCIGZyb20gJDExNUIgXCgrOC43JVwpLiBGWTIwMjggQUkgcmV2ZW51ZSBoZWxkIGF0ICQyMzBCLCBub3QpIFRqIC01NiAtNjc0IFRkCi9GMSAxMC41IFRmIDU2IDY1OSBUZCAoICAgIHJhaXNlZC4gRlkyOCBFUFMgYWJvdmUgJDMwIHJlYWZmaXJtZWQgaW4gc3Vic3RhbmNlIFwoU3RyZWV0ICQzMC4xNVwpLikgVGogLTU2IC02NTkgVGQKL0YxIDEwLjUgVGYgNTYgNjM2IFRkIChBSSB3b3VsZCBiZSBhYm91dCA3MS41JSBvZiBpbXBsaWVkIEZZMjcgcmV2ZW51ZSBhbmQgYWJvdXQgODIlIG9mIGltcGxpZWQgRlkyOCByZXZlbnVlIFwoZGVzaykgVGogLTU2IC02MzYgVGQKL0YxIDEwLjUgVGYgNTYgNjIxIFRkIChjYWxjdWxhdGlvbnMgZnJvbSBjb25zZW5zdXMgZ3Jvd3RoIG9mIDY0JS82MSVcKS4gQnJvYWRjb20gaXMgYmVjb21pbmcgYSBjdXN0b20tQUktc2lsaWNvbiBjb21wYW55KSBUaiAtNTYgLTYyMSBUZAovRjEgMTAuNSBUZiA1NiA2MDYgVGQgKHdpdGggYSBzb2Z0d2FyZSBhbm51aXR5IGF0dGFjaGVkLikgVGogLTU2IC02MDYgVGQKL0YyIDEzIFRmIDU2IDU3MCBUZCAoVGhlIGNhbGwpIFRqIC01NiAtNTcwIFRkCi9GMSAxMC41IFRmIDU2IDU0NSBUZCAoRml2ZSBVUyBmcm9udGllciBtb2RlbCBidWlsZGVycyBkcml2ZSBtb3JlIHRoYW4gODAlIG9mIEFJIHdvcmtsb2FkczsgQnJvYWRjb20gaXMgZW5nYWdlZCB3aXRoKSBUaiAtNTYgLTU0NSBUZAovRjEgMTAuNSBUZiA1NiA1MzAgVGQgKGFsbCBmaXZlLiBIaWdoLXZvbHVtZSBYUFVzOiAyMDI0OiAxIHRvIDEgY3VzdG9tZXI7IDIwMjU6IDIvMjsgMjAyNjogMy8zOyAyMDI3OiA0IFhQVXMgdG8gNCkgVGogLTU2IC01MzAgVGQKL0YxIDEwLjUgVGYgNTYgNTE1IFRkIChjdXN0b21lcnMgZXhwZWN0ZWQ7IDIwMjg6IGF0IGxlYXN0IDUgbmV4dC1nZW5lcmF0aW9uIFhQVXMgdG8gNCBjdXN0b21lcnM7IHJvYWRtYXAgd29yayB3aXRoIGFsbCkgVGogLTU2IC01MTUgVGQKL0YxIDEwLjUgVGYgNTYgNTAwIFRkIChmaXZlIGZvciAyMDI5Ky4gWFBVIHJldmVudWUgZ3JldyA1eCBGWTIwMjQtRlkyMDI2LiBUb21haGF3ayA2IHNoaXBwaW5nIGluIHZvbHVtZSwgZmFzdGVzdCByYW1wKSBUaiAtNTYgLTUwMCBUZAovRjEgMTAuNSBUZiA1NiA0ODUgVGQgKGluIHRoZSBmYW1pbHkncyBoaXN0b3J5OyBUb21haGF3ayA3IGluIDIwMjc7IFRvbWFoYXdrIFVsdHJhIHNjYWxlLXVwIGRlcGxveXMgbW9yZSBpbiAyMDI3LCkgVGogLTU2IC00ODUgVGQKL0YxIDEwLjUgVGYgNTYgNDcwIFRkIChkZWZpbml0ZWx5IDIwMjggLSBmdXJ0aGVyIGNvbnRlbnQgcGVyIHJhY2sgbm90IHlldCBpbiB0aGUgbnVtYmVycy4gRm9yIDIwMjgsIHJvdWdobHkgNDAgbGFuZC0pIFRqIC01NiAtNDcwIFRkCi9GMSAxMC41IFRmIDU2IDQ1NSBUZCAocG93ZXItc2hlbGwgc2l0ZXMsIGFib3V0IDYwJSBqdWRnZWQgbGlrZWx5IHRvIGRlcGxveTsgdGhlICQyMzBCIGlzIGEgaGFpcmN1dCwgbm90IGEgc3RyZXRjaCkgVGogLTU2IC00NTUgVGQKL0YxIDEwLjUgVGYgNTYgNDQwIFRkICh0YXJnZXQuKSBUaiAtNTYgLTQ0MCBUZAovRjIgMTMgVGYgNTYgNDA0IFRkIChWZW5kb3IgZmluYW5jaW5nIC0gdGhlIGxlYWQgcmlzaykgVGogLTU2IC00MDQgVGQKL0YxIDEwLjUgVGYgNTYgMzc5IFRkIChSZXNpZHVhbC12YWx1ZSBndWFyYW50ZWVzIHRvIHR3byBjdXN0b21lcnM6IGV4cG9zdXJlICQxLjVCIGF0IDEgTm92IDIwMjYsIGV4cGVjdGVkIGFib3V0ICQ1MEIgYXQpIFRqIC01NiAtMzc5IFRkCi9GMSAxMC41IFRmIDU2IDM2NCBUZCAoZW5kIG9mIGZpc2NhbCAyMDI3LCBkZWNsaW5pbmcgb3ZlciBmaXZlLXllYXIgbGVhc2UgdGVybXMsIHBsdXMgbGltaXRlZCBkaXJlY3QgbG9hbnMgYW5kIGxlYXNpbmcuKSBUaiAtNTYgLTM2NCBUZAovRjEgMTAuNSBUZiA1NiAzNDkgVGQgKEFudGhyb3BpYyB3YXMgbmFtZWQgYXMgb25lIG9mIHRoZSB0d287IHRoZSBzZWNvbmQgY3VzdG9tZXIgd2FzIG5vdCBuYW1lZCBvbiB0aGUgY2FsbCBhbmQgcHJlc3MpIFRqIC01NiAtMzQ5IFRkCi9GMSAxMC41IFRmIDU2IDMzNCBUZCAoYXNzdW1wdGlvbnMgYWJvdXQgaXRzIGlkZW50aXR5IGFyZSBub3QgZXN0YWJsaXNoZWQgZmFjdC4gTWFuYWdlbWVudCBmcmFtZXMgdGhlIGV4cG9zdXJlIGFzKSBUaiAtNTYgLTMzNCBUZAovRjEgMTAuNSBUZiA1NiAzMTkgVGQgKHB1cmVseSBjb250aW5nZW50LCB3aXRoIG11bHRpcGxlIGxheWVycyBvZiBwcm90ZWN0aW9uLCB0cmlnZ2VyZWQgb25seSBpbiB1bmxpa2VseSBjaXJjdW1zdGFuY2VzKSBUaiAtNTYgLTMxOSBUZAovRjEgMTAuNSBUZiA1NiAzMDQgVGQgKHdpdGggYW55IHN0ZXAtaW4gZXhwZWN0ZWQgdG8gYmUgZGUgbWluaW1pcywgYW5kIHN0YXRlcyBCcm9hZGNvbSBpcyBuZWl0aGVyIGxlbmRlciBub3IgYm9ycm93ZXIuKSBUaiAtNTYgLTMwNCBUZAovRjEgMTAuNSBUZiA1NiAyODkgVGQgKEV2ZW4gc28sICQ1MEIgaXMgYWJvdXQgMS43NXggY2FzaCwgMS4xMHggRlkyNiBGQ0YgYW5kIDAuODZ4IEZZMjYgbm9uLUdBQVAgbmV0IGluY29tZS4gVGhpcyBpcykgVGogLTU2IC0yODkgVGQKL0YxIDEwLjUgVGYgNTYgMjc0IFRkICh0aGUgc2luZ2xlIGxhcmdlc3QgaWRlbnRpZmlhYmxlIHJpc2sgdG8gdGhlIHRoZXNpcyBhbmQgdGhlIHJlYXNvbiBjb252aWN0aW9uIGlzIG5vdCByYWlzZWQuKSBUaiAtNTYgLTI3NCBUZAovRjEgMTAuNSBUZiA1NiAyNTAgVGQgKFVOVkVSSUZJRUQ6IHdoZXRoZXIgdGhlIH4kNTBCIGlzIGluY3JlbWVudGFsIHRvIG9yIGluY2x1c2l2ZSBvZiB0aGUgfiQ0M0IgQW50aHJvcGljIG1heGltdW0pIFRqIC01NiAtMjUwIFRkCi9GMSAxMC41IFRmIDU2IDIzNSBUZCAobGlhYmlsaXR5IFwoT2N0b2JlciBmaWxpbmcsIDcyLjUlIHRocmVzaG9sZFwpIGFuZCB0aGUgfiQyOUIgZWFybGllciByZXBvcnRlZCBiYWNrc3RvcCBcKDg1JSkgVGogLTU2IC0yMzUgVGQKL0YxIDEwLjUgVGYgNTYgMjIwIFRkICh0aHJlc2hvbGRcKSBpcyBub3QgZXN0YWJsaXNoZWQuIERvIG5vdCBhZGQgdGhlbSB0b2dldGhlciBhbmQgZG8gbm90IG5ldCB0aGVtLiBSZWRidXJuIGRvd25ncmFkZWQpIFRqIC01NiAtMjIwIFRkCi9GMSAxMC41IFRmIDU2IDIwNSBUZCAodG8gTmV1dHJhbCBvbiAxMyBOb3YgXCgkMzk4LCBmcm9tICQ1OTVcKSBleHBsaWNpdGx5IG9uIHRoaXMgZXhwb3N1cmUuKSBUaiAtNTYgLTIwNSBUZAovRjIgMTMgVGYgNTYgMTY5IFRkIChWTXdhcmUgLyBpbmZyYXN0cnVjdHVyZSBzb2Z0d2FyZSkgVGogLTU2IC0xNjkgVGQKL0YxIDEwLjUgVGYgNTYgMTQ0IFRkIChRNCBzb2Z0d2FyZSByZXZlbnVlICQ4LjkwOEIgXCgrMjglXCksIGFib3ZlIHRoZSB+JDguN0IgZ3VpZGU7IEZZMjYgYWJvdXQgJDMxLjZCIFwoKzE3JVwpOyBRMSBndWlkZSkgVGogLTU2IC0xNDQgVGQKL0YxIDEwLjUgVGYgNTYgMTI5IFRkICh+JDguNkIgXCgrMjclXCkuIFNlZ21lbnQgZ3Jvc3MgbWFyZ2luIDk0JSwgb3BlcmF0aW5nIG1hcmdpbiA4MyUuIEFSUiBncmV3IGRvdWJsZS1kaWdpdCB5ZWFyIG92ZXIpIFRqIC01NiAtMTI5IFRkCi9GMSAxMC41IFRmIDU2IDExNCBUZCAoeWVhciB3aXRoIG5vIG51bWJlciBnaXZlbiBcKFEzIHdhcyAxNSU7IG5vIFE0IHJhdGUgaXMgY2l0ZWRcKS4gTm8gdXBkYXRlIG9uIHRoZSBJbnNpZ2h0KSBUaiAtNTYgLTExNCBUZAovRjEgMTAuNSBUZiA1NiA5OSBUZCAoRW50ZXJwcmlzZXMgZGVhdXRob3Jpc2F0aW9uLCB0aGUgU01CIHZTcGhlcmUgU3RhbmRhcmQgcmVmcmVzaCwgb3IgdGhlIENoaW5hIFNBU0FDIHN3aXRjaCByZXZpZXcpIFRqIC01NiAtOTkgVGQKL0YxIDEwLjUgVGYgNTYgODQgVGQgKC0gYWxsIGNhcnJpZWQgZm9yd2FyZCB1bnJlc29sdmVkLikgVGogLTU2IC04NCBUZAovRjEgOCBUZiA1NiAzNiBUZCAoQVZHTyBwb3N0LWVhcm5pbmdzIGZ1bGwgdXBkYXRlIC0gOSBEZWNlbWJlciAyMDI2IC0gcGFnZSAyIG9mIDQpIFRqCkVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PCAvTGVuZ3RoIDQxMzcgPj4Kc3RyZWFtCkJUCi9GMiAxMyBUZiA1NiA3MzAgVGQgKFZhbHVhdGlvbiBhbmQgdGhlIFN0cmVldCkgVGogLTU2IC03MzAgVGQKL0YxIDEwLjUgVGYgNTYgNzA1IFRkIChBdCAkMzE2LjM3OiBtYXJrZXQgY2FwIH4kMS41MVQsIEVWIH4kMS41NFQsIHRyYWlsaW5nIFAvRSAyNy4weCwgRlkyN0UgUC9FIDE2LjR4IFwoJDE5LjI4XCksIEZZMjhFKSBUaiAtNTYgLTcwNSBUZAovRjEgMTAuNSBUZiA1NiA2OTAgVGQgKFAvRSAxMC41eCBcKCQzMC4xNVwpLCBFVi9GQ0YgMzQuMHgsIGRpdmlkZW5kIHlpZWxkIDAuOTElLiBUaGUgc3RvY2sgaXMgMzQuMyUgYmVsb3cgaXRzICQ0ODEuNTcpIFRqIC01NiAtNjkwIFRkCi9GMSAxMC41IFRmIDU2IDY3NSBUZCAocmVjb3JkIGNsb3NlIC0gYSBtdWx0aXBsZSBkZS1yYXRpbmcsIG5vdCBhbiBlc3RpbWF0ZSBjdXQuIFByZS1wcmludCBjb25zZW5zdXMgXCg1MCBhbmFseXN0c1wpOikgVGogLTU2IC02NzUgVGQKL0YxIDEwLjUgVGYgNTYgNjYwIFRkIChTdHJvbmcgQnV5LCBhdmVyYWdlIHRhcmdldCAkNTE2LjYyLCBtZWRpYW4gJDUxNSwgbG93ICQzOTguNDcsIGhpZ2ggJDY2MDsgMzkgU3Ryb25nIEJ1eSAvIDggQnV5IC8pIFRqIC01NiAtNjYwIFRkCi9GMSAxMC41IFRmIDU2IDY0NSBUZCAoMyBIb2xkLiBKUE1vcmdhbiBPdmVyd2VpZ2h0ICQ1ODA7IENhbnRvciAkNTI1OyBHb2xkbWFuICQ0NjA7IEJvZkEgJDQ2MCBcKGN1dCBvbiBtdWx0aXBsZSwgbm90IHRoZSkgVGogLTU2IC02NDUgVGQKL0YxIDEwLjUgVGYgNTYgNjMwIFRkIChidXNpbmVzc1wpOyBNaXp1aG8gJDQ3NTsgU3VzcXVlaGFubmEgJDQ5MDsgU3RvbmVYICQ0MjU7IFJlZGJ1cm4gTmV1dHJhbCAkMzk4LiBNb3JuaW5nc3RhciBGVikgVGogLTU2IC02MzAgVGQKL0YxIDEwLjUgVGYgNTYgNjE1IFRkICgkNjUwLCBmaXZlIHN0YXJzLCB3aWRlIG1vYXQsIGhpZ2ggdW5jZXJ0YWludHkgXCgzIERlYywgcHJlLXByaW50XCkuIE5vIHBvc3QtcHJpbnQgcmV2aXNpb25zIGhhZCkgVGogLTU2IC02MTUgVGQKL0YxIDEwLjUgVGYgNTYgNjAwIFRkIChhcHBlYXJlZCBvbiB0aGUgZXZlbmluZyBvZiA5IERlY2VtYmVyLikgVGogLTU2IC02MDAgVGQKL0YyIDEzIFRmIDU2IDU2NCBUZCAoUmF0aW5nIGFuZCBkZXBsb3ltZW50IGRlY2lzaW9uKSBUaiAtNTYgLTU2NCBUZAovRjEgMTAuNSBUZiA1NiA1MzkgVGQgKFN0cm9uZyBCdXkgOC8xMCwgJDUzNSBtYWludGFpbmVkLiBEZXBsb3kgdGhlICQzLDAwMCBoZWxkIGJ1Y2tldCBpbnRvIEFWR086IEFTTUwgaXMgY2xvc2VkIHRvKSBUaiAtNTYgLTUzOSBUZAovRjEgMTAuNSBUZiA1NiA1MjQgVGQgKGZ1cnRoZXIgYWRkcyBcKEJ1eSA2LzEwLCAkMiwwNTAsIDggc2hhcmVzXCksIHNvIEFWR08gaXMgdGhlIG9wZW4gbGVnLiBOaW5lIHNoYXJlcyBhdCAkMzE2LjM3IGNvc3QpIFRqIC01NiAtNTI0IFRkCi9GMSAxMC41IFRmIDU2IDUwOSBUZCAoJDIsODQ3LjMzLCByZXNpZHVhbCAkMTUyLjY3OyBwcm8gZm9ybWEgMTI2IHNoYXJlcywgY29zdCAkNDYsNTk3LjczLCBhdmVyYWdlICQzNjkuODIsIG1hcmtldCkgVGogLTU2IC01MDkgVGQKL0YxIDEwLjUgVGYgNTYgNDk0IFRkICh2YWx1ZSAkMzksODYyLjYyLCB3ZWlnaHQgYWJvdXQgMi4zNSUuIE5vIGdhdGUgdG8gaW5zdGFsbCBcKHRoZSA8PSQzNDAgZ2F0ZSB3YXMgd2l0aGRyYXduIGFzIHN0YWxlKSBUaiAtNTYgLTQ5NCBUZAovRjEgMTAuNSBUZiA1NiA0NzkgVGQgKG9uIDI3IE5vdlwpLiBUaGUgZmluYW5jaW5nIGRpc2Nsb3N1cmUgaXMgdGhlIG5hbWVkIHdhdGNoIGl0ZW0gYnV0IGRvZXMgbm90IGJsb2NrIGRlcGxveW1lbnQ7KSBUaiAtNTYgLTQ3OSBUZAovRjEgMTAuNSBUZiA1NiA0NjQgVGQgKGhvbGRpbmcgZm9yIGNsYXJpZmljYXRpb24gZnJvbSB0aGUgMTAtSywgdGhlIDEwIERlYyBCYXJjbGF5cyBjb25mZXJlbmNlIGFuZCBwb3N0LXByaW50IG5vdGVzIGlzKSBUaiAtNTYgLTQ2NCBUZAovRjEgMTAuNSBUZiA1NiA0NDkgVGQgKHRoZSBsZWdpdGltYXRlIGFsdGVybmF0aXZlLikgVGogLTU2IC00NDkgVGQKL0YxIDEwLjUgVGYgNTYgNDI1IFRkIChXaGF0IHdvdWxkIGNoYW5nZSB0aGUgY2FsbDogYW4gRlkyOCBBSSByYWlzZSBcKHRhcmdldCB0b3dhcmQgJDU4MFwpOyBhIGZpbmFuY2luZyBkaXNjbG9zdXJlIG9yKSBUaiAtNTYgLTQyNSBUZAovRjEgMTAuNSBUZiA1NiA0MTAgVGQgKGN1c3RvbWVyIGV2ZW50IG1ha2luZyB0aGUgZXhwb3N1cmUgbG9vayBsZXNzIGNvbnRpbmdlbnQgXChjb252aWN0aW9uIGRvd25cKTsgYSBRMSBtaXNzIG9yIEZZMjcgQUkpIFRqIC01NiAtNDEwIFRkCi9GMSAxMC41IFRmIDU2IDM5NSBUZCAoY3V0IFwocmUtdW5kZXJ3cml0ZVwpLikgVGogLTU2IC0zOTUgVGQKL0YyIDEzIFRmIDU2IDM1OSBUZCAoUmlza3MgYW5kIHdhdGNoIGl0ZW1zKSBUaiAtNTYgLTM1OSBUZAovRjEgMTAuNSBUZiA1NiAzMzQgVGQgKC0gIFZlbmRvciBmaW5hbmNpbmcgXCh+JDUwQiBieSBlbmQtRlkyNywgdHdvIGN1c3RvbWVyc1wpOyBjdXN0b21lciBjb25jZW50cmF0aW9uIFwoZml2ZSBsYWJzLCA+ODAlKSBUaiAtNTYgLTMzNCBUZAovRjEgMTAuNSBUZiA1NiAzMTkgVGQgKCAgICBvZiBBSSB3b3JrbG9hZHNcKTsgZ3Jvc3MtbWFyZ2luIGNvbXByZXNzaW9uOyBGWTI4IGRlcGxveW1lbnQgcmlzayBcKH40MCBzaXRlcywgfjYwJSB0bykgVGogLTU2IC0zMTkgVGQKL0YxIDEwLjUgVGYgNTYgMzA0IFRkICggICAgZGVwbG95XCk7IEFJIGRlbWFuZCBkdXJhYmlsaXR5IGF0IHRoZSBsYWJzOyBDaGluYSBTQVNBQyByZXZpZXc7IGNvbXBldGl0aW9uIFwoTWFydmVsbCwpIFRqIC01NiAtMzA0IFRkCi9GMSAxMC41IFRmIDU2IDI4OSBUZCAoICAgIE1lZGlhVGVrLCBpbi1ob3VzZSBzaWxpY29uLCBHb29nbGUgZGl2ZXJzaWZpY2F0aW9uXCk7IHdvcmtpbmcgY2FwaXRhbCBcKHJlY2VpdmFibGVzICsxNzklLCkgVGogLTU2IC0yODkgVGQKL0YxIDEwLjUgVGYgNTYgMjc0IFRkICggICAgaW52ZW50b3J5ICsxNTMlXCk7IG11bHRpcGxlIHJpc2suKSBUaiAtNTYgLTI3NCBUZAovRjIgMTMgVGYgNTYgMjM5IFRkIChDYXRhbHlzdHMgYW5kIG9wZW4gcXVlc3Rpb25zKSBUaiAtNTYgLTIzOSBUZAovRjEgMTAuNSBUZiA1NiAyMTQgVGQgKC0gIDEwIERlYyAyMDI2OiBCYXJjbGF5cyBHbG9iYWwgVGVjaG5vbG9neSBDb25mZXJlbmNlOyBwb3N0LXByaW50IGFuYWx5c3QgcmV2aXNpb25zIGV4cGVjdGVkLikgVGogLTU2IC0yMTQgVGQKL0YxIDEwLjUgVGYgNTYgMTk5IFRkICggICAgMTAtSzogUlBPIGFzIG9mIDEgTm92IFwobGFzdCAkMTc5LjJCIGF0IDIgQXVnXCkgYW5kIGZpbGVkIGZpbmFuY2luZyBkaXNjbG9zdXJlLiBEaXZpZGVuZCkgVGogLTU2IC0xOTkgVGQKL0YxIDEwLjUgVGYgNTYgMTg0IFRkICggICAgcmVjb3JkIDIxIERlYywgcGF5YWJsZSAzMSBEZWMgMjAyNi4gUTEgRlkyNyBlYXJuaW5ncyAzIE1hciAyMDI3IGFmdGVyIHRoZSBjbG9zZS4pIFRqIC01NiAtMTg0IFRkCi9GMSAxMC41IFRmIDU2IDE2MSBUZCAoLSAgT3BlbjogUlBPIGZpZ3VyZTsgb3ZlcmxhcCBvZiB0aGUgJDUwQi8kNDNCLyQyOUIgZmluYW5jaW5nIGZpZ3VyZXM7IHNlY29uZCBjdXN0b21lciBpZGVudGl0eTspIFRqIC01NiAtMTYxIFRkCi9GMSAxMC41IFRmIDU2IDE0NiBUZCAoICAgIFExIEFJIGNvbnNlbnN1cyBiYXI7IG5ldHdvcmtpbmcgc3BsaXQgb2YgQUkgcmV2ZW51ZTsgcG9zdC1wcmludCB0YXJnZXRzIGFuZCBNb3JuaW5nc3RhcikgVGogLTU2IC0xNDYgVGQKL0YxIDEwLjUgVGYgNTYgMTMxIFRkICggICAgdXBkYXRlOyBkb2xsYXIgRlkyNy9GWTI4IHJldmVudWUgY29uc2Vuc3VzOyBRNCBBUlIgZ3Jvd3RoIHJhdGUuKSBUaiAtNTYgLTEzMSBUZAovRjIgMTMgVGYgNTYgOTYgVGQgKFNvdXJjZXMgYW5kIG1ldGhvZG9sb2d5KSBUaiAtNTYgLTk2IFRkCi9GMSAxMC41IFRmIDU2IDcxIFRkIChCcm9hZGNvbSBRNC9GWTIwMjYgZWFybmluZ3MgcmVsZWFzZSB2aWEgUFIgTmV3c3dpcmUsIDkgRGVjIDIwMjYgXChFeC05OS4xIHRvIEZvcm0gOC1LXCk7IFE0IDIwMjYpIFRqIC01NiAtNzEgVGQKL0YxIDggVGYgNTYgMzYgVGQgKEFWR08gcG9zdC1lYXJuaW5ncyBmdWxsIHVwZGF0ZSAtIDkgRGVjZW1iZXIgMjAyNiAtIHBhZ2UgMyBvZiA0KSBUagpFVAplbmRzdHJlYW0KZW5kb2JqCjYgMCBvYmoKPDwgL0xlbmd0aCA5NDkgPj4Kc3RyZWFtCkJUCi9GMSAxMC41IFRmIDU2IDc0MiBUZCAoZWFybmluZ3MgY2FsbCB0cmFuc2NyaXB0IHZpYSBTdG9ja0FuYWx5c2lzLCA5IERlYyAyMDI2OyBGaW5uaHViIGFuZCBTdG9ja0FuYWx5c2lzIHF1b3RlL2ZvcmVjYXN0KSBUaiAtNTYgLTc0MiBUZAovRjEgMTAuNSBUZiA1NiA3MjcgVGQgKGRhdGEsIDkgRGVjIDIwMjY7IFRoZVN0cmVldCwgQmFycm9uJ3MsIFJldXRlcnMsIFRpa3IgYW5kIFRpcFJhbmtzIGNvdmVyYWdlLCA5IERlYyAyMDI2OykgVGogLTU2IC03MjcgVGQKL0YxIDEwLjUgVGYgNTYgNzEyIFRkIChNb3JuaW5nc3RhciwgMyBEZWMgMjAyNjsgY29tcGFueSBmaWxpbmdzIFNlcC1PY3QgMjAyNjsgZGVzayByZWNvcmRzIFwoMTYgT2N0IHJhdGluZywgMjcgTm92KSBUaiAtNTYgLTcxMiBUZAovRjEgMTAuNSBUZiA1NiA2OTcgVGQgKGFsbG9jYXRpb24gZWRpdGlvbiwgaG9sZGluZ3MgYXQgNCBEZWMgMjAyNiwgc3RhbmRpbmcgQVNNTCBsaW5lXCkuIENvbnNlbnN1cyBiYXJzIGFyZSBrZXB0KSBUaiAtNTYgLTY5NyBUZAovRjEgMTAuNSBUZiA1NiA2ODIgVGQgKHNlcGFyYXRlIGJ5IHByb3ZpZGVyIGFuZCBuZXZlciBhdmVyYWdlZC4gTWFyZ2lucywgbWl4IHNoYXJlcywgbmV0IGRlYnQsIHBvc2l0aW9uIHZhbHVlcyBhbmQpIFRqIC01NiAtNjgyIFRkCi9GMSAxMC41IFRmIDU2IDY2NyBUZCAobXVsdGlwbGVzIGFyZSBkZXNrIGNhbGN1bGF0aW9ucyBmcm9tIHRoZSByZXBvcnRlZCBpbnB1dHMgc3RhdGVkLiBGdWxsIHJlcG9ydDogQVZHTyBQb3N0LUVhcm5pbmdzKSBUaiAtNTYgLTY2NyBUZAovRjEgMTAuNSBUZiA1NiA2NTIgVGQgKEZ1bGwgVXBkYXRlIC0gRGVjZW1iZXIgMjAyNi4pIFRqIC01NiAtNjUyIFRkCi9GMSA4IFRmIDU2IDM2IFRkIChBVkdPIHBvc3QtZWFybmluZ3MgZnVsbCB1cGRhdGUgLSA5IERlY2VtYmVyIDIwMjYgLSBwYWdlIDQgb2YgNCkgVGoKRVQKZW5kc3RyZWFtCmVuZG9iago3IDAgb2JqCjw8IC9UeXBlIC9QYWdlIC9QYXJlbnQgMTEgMCBSIC9NZWRpYUJveCBbMCAwIDYxMiA3OTJdIC9Db250ZW50cyAzIDAgUiAvUmVzb3VyY2VzIDw8IC9Gb250IDw8IC9GMSAxIDAgUiAvRjIgMiAwIFIgPj4gPj4gPj4KZW5kb2JqCjggMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAxMSAwIFIgL01lZGlhQm94IFswIDAgNjEyIDc5Ml0gL0NvbnRlbnRzIDQgMCBSIC9SZXNvdXJjZXMgPDwgL0ZvbnQgPDwgL0YxIDEgMCBSIC9GMiAyIDAgUiA+PiA+PiA+PgplbmRvYmoKOSAwIG9iago8PCAvVHlwZSAvUGFnZSAvUGFyZW50IDExIDAgUiAvTWVkaWFCb3ggWzAgMCA2MTIgNzkyXSAvQ29udGVudHMgNSAwIFIgL1Jlc291cmNlcyA8PCAvRm9udCA8PCAvRjEgMSAwIFIgL0YyIDIgMCBSID4+ID4+ID4+CmVuZG9iagoxMCAwIG9iago8PCAvVHlwZSAvUGFnZSAvUGFyZW50IDExIDAgUiAvTWVkaWFCb3ggWzAgMCA2MTIgNzkyXSAvQ29udGVudHMgNiAwIFIgL1Jlc291cmNlcyA8PCAvRm9udCA8PCAvRjEgMSAwIFIgL0YyIDIgMCBSID4+ID4+ID4+CmVuZG9iagoxMSAwIG9iago8PCAvVHlwZSAvUGFnZXMgL0tpZHMgWzcgMCBSIDggMCBSIDkgMCBSIDEwIDAgUl0gL0NvdW50IDQgPj4KZW5kb2JqCjEyIDAgb2JqCjw8IC9UeXBlIC9DYXRhbG9nIC9QYWdlcyAxMSAwIFIgPj4KZW5kb2JqCnhyZWYKMCAxMwowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA3OSAwMDAwMCBuIAowMDAwMDAwMTU0IDAwMDAwIG4gCjAwMDAwMDQwMzQgMDAwMDAgbiAKMDAwMDAwODU1OSAwMDAwMCBuIAowMDAwMDEyNzQ4IDAwMDAwIG4gCjAwMDAwMTM3NDggMDAwMDAgbiAKMDAwMDAxMzg4NSAwMDAwMCBuIAowMDAwMDE0MDIyIDAwMDAwIG4gCjAwMDAwMTQxNTkgMDAwMDAgbiAKMDAwMDAxNDI5NyAwMDAwMCBuIAowMDAwMDE0Mzc0IDAwMDAwIG4gCnRyYWlsZXIKPDwgL1NpemUgMTMgL1Jvb3QgMTIgMCBSID4+CnN0YXJ0eHJlZgoxNDQyNQolJUVPRgo=" download>Download PDF</a>
+</div>
+
+<section class="page" id="map">
+  <div class="section-kicker">Contents</div>
+  <h2>Report map</h2>
+  <nav class="toc" aria-label="Report contents">
+    <a href="#verdict">Executive verdict</a>
+    <a href="#print">The print, against every bar</a>
+    <a href="#guidance">Guidance: Q1 beats, FY27 raised, FY28 held</a>
+    <a href="#call">The call: the XPU flywheel</a>
+    <a href="#financing">Vendor financing — the lead risk</a>
+    <a href="#software">VMware and infrastructure software</a>
+    <a href="#valuation">Valuation and the Street</a>
+    <a href="#decision">Rating and deployment decision</a>
+    <a href="#risks">Risks and watch items</a>
+    <a href="#calendar">Catalysts, calendar and open questions</a>
+    <a href="#appendix">Appendix — sources and methodology</a>
+  </nav>
+</section>
+
+<section class="page" id="verdict">
+  <div class="section-kicker">Executive verdict</div>
+  <h2>The thesis got stronger and riskier in the same print. The rating holds; the bucket deploys.</h2>
+  <p class="lead">Broadcom beat on every line that matters, guided the January quarter above consensus, and raised FY2027 AI semiconductor revenue from $115 billion to $125 billion. It also put a number on its vendor-financing exposure for the first time: about $1.5 billion at 1 November 2026, expected to reach roughly $50 billion by the end of fiscal 2027, across two customers. That disclosure — not the earnings — is why conviction stays at 8/10 rather than rising, and why the $535 target is maintained rather than raised.</p>
+  <div class="metrics">
+    <div class="metric"><span class="label">FQ4 revenue</span><strong>$35.442B</strong><small>+97% year over year; beat the ~$34.8B guide</small></div>
+    <div class="metric"><span class="label">AI semiconductor revenue</span><strong>$22.3B</strong><small>+245%; 62.9% of total revenue</small></div>
+    <div class="metric"><span class="label">Non-GAAP EPS</span><strong>$3.91</strong><small>+101%; GAAP EPS $3.22, +85%</small></div>
+    <div class="metric"><span class="label">After-hours</span><strong>$329.88</strong><small>+4.27% at 6:22pm ET, 9 December</small></div>
+  </div>
+  <div class="thesis-grid">
+    <div>
+      <h3>What the print settled</h3>
+      <p>The $535 target rests on the FY2028 framework the company laid out in September: $230 billion of AI semiconductor revenue and EPS above $30. This print de-risked the path to that anchor without changing it. FY2027 AI revenue was raised by $10 billion, the Q1 FY2027 revenue guide of roughly $38.7 billion came in about 4% above the named consensus bars, the dividend rose 11% to $0.72 a quarter, and a buyback of up to $20 billion through 31 December 2027 was authorised. Nothing in the earnings evidence argues for cutting the target.</p>
+      <p>Nothing argues for raising it, either. FY2028 AI revenue was held at $230 billion, not raised, and when asked directly whether the FY2028 figures had moved up, Hock Tan declined to answer. Gross margin is compressing on mix — 72.6% in the quarter, guided to about 71% in Q1 — which is the wrong direction for a multiple re-rating. A move toward $580, roughly 19× FY28E EPS, needs an FY2028 raise or a clearing of the financing overhang. Neither happened on 9 December.</p>
+      <h3>Where the position stands</h3>
+      <p>The holding is 117 shares at a cost of $43,750.40, an average of $373.93. At the 9 December close of $316.37 the position was worth $37,015.29, an unrealised loss of $6,735.11, or 15.39%, and roughly 2.2% of the portfolio. At the after-hours print of $329.88 the loss narrowed to about $5,154, or 11.78%. The stock closed 34.3% below its record close of $481.57 on 2 June 2026 — a multiple de-rating, not an estimate cut: the FY27 EPS estimate had slipped only to $19.28 from $19.40 a month earlier.</p>
+    </div>
+    <aside class="verdict">
+      <h3>Desk decision</h3>
+      <p><strong>Strong Buy, 8/10, $535 — maintained.</strong> Conviction of 8 and upside of 69.1% clear the Strong Buy bar (conviction 8–10 and at least 15% upside) with wide margin.</p>
+      <p><strong>Deploy the $3,000 ASML/AVGO held bucket into AVGO.</strong> ASML is closed to further adds, so AVGO is the open leg. Nine shares at the $316.37 close cost $2,847.33, leaving a $152.67 residual; pro forma the holding is 126 shares at a cost of $46,597.73, an average of $369.82.</p>
+      <p>The financing disclosure is the named watch item. It does not block deployment — but holding for clarification from the 10-K, the 10 December Barclays conference and post-print analyst notes is a legitimate alternative, stated plainly in the decision section.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="page" id="print">
+  <div class="section-kicker">The print</div>
+  <h2>A clean beat on revenue, AI revenue and EPS — against guidance and against each named bar.</h2>
+  <p class="lead">Consensus is shown provider by provider and never averaged: FactSet, LSEG, S&amp;P Global and StreetAccount carried different bars into the print, and Broadcom cleared all of them.</p>
+  <table class="data">
+    <thead><tr><th>Line</th><th class="num">Actual</th><th>Company guide (2 Sep)</th><th>Consensus bar</th><th>Verdict</th></tr></thead>
+    <tbody>
+      <tr><td>Revenue</td><td class="num">$35.442B<br><span class="muted">+97%</span></td><td>~$34.8B (+93%)</td><td>FactSet $34.89B<br>LSEG $34.88B<br>S&amp;P $34.89B</td><td><span class="beat">Beat</span> guide by $0.64B (+1.8%); beat FactSet/LSEG by about 1.6%</td></tr>
+      <tr><td>AI semiconductor revenue</td><td class="num">$22.3B<br><span class="muted">+245%</span></td><td>~$21.7B (+236%)</td><td>StreetAccount $21.3B</td><td><span class="beat">Beat</span> guide by $0.6B (+2.8%); beat StreetAccount by 4.7%</td></tr>
+      <tr><td>Non-GAAP EPS</td><td class="num">$3.91<br><span class="muted">+101%</span></td><td>Implied ~$3.80 at a 66% operating margin</td><td>FactSet $3.83<br>LSEG $3.81</td><td><span class="beat">Beat</span> FactSet by 2.1%, LSEG by 2.6%</td></tr>
+      <tr><td>GAAP EPS</td><td class="num">$3.22<br><span class="muted">+85%</span></td><td>—</td><td>—</td><td>—</td></tr>
+      <tr><td>Non-GAAP gross margin</td><td class="num">72.6%</td><td>~73%</td><td>—</td><td>On path; 40bp below “about 73%”</td></tr>
+      <tr><td>Non-GAAP operating margin</td><td class="num">66.4%</td><td>~66%</td><td>—</td><td>In line to a slight beat; +20bp year over year</td></tr>
+      <tr><td>Semiconductor Solutions</td><td class="num">$26.534B<br><span class="muted">+140%</span></td><td>—</td><td>—</td><td>75% of revenue</td></tr>
+      <tr><td>Infrastructure software</td><td class="num">$8.908B<br><span class="muted">+28%</span></td><td>~$8.7B</td><td>—</td><td><span class="beat">Beat</span> guide; 25% of revenue</td></tr>
+      <tr><td>Free cash flow</td><td class="num">$13.344B</td><td>—</td><td>—</td><td>38% of revenue; operating cash flow $14.289B, capex $0.945B</td></tr>
+      <tr><td>Cash</td><td class="num">$28.624B</td><td>—</td><td>—</td><td>Up from $24.0B at the end of Q3</td></tr>
+    </tbody>
+  </table>
+  <p class="table-note">Margins are desk calculations from the release reconciliation: gross profit of $25,722 million and operating income of $23,551 million on revenue of $35,442 million.</p>
+
+  <h3>The full year</h3>
+  <p>Fiscal 2026 revenue was $106.531 billion, up 67%. Semiconductor Solutions contributed $74.897 billion, up 103% and 70% of the total; infrastructure software contributed $31.634 billion, up 17% and 30% of the total. GAAP EPS was $9.31, up 95%; non-GAAP EPS was $11.72, up 72%. Non-GAAP operating income was $71.400 billion, 67.0% of revenue. Operating cash flow was $47.239 billion and free cash flow $45.281 billion, up 68% and 42.5% of revenue. AI semiconductor revenue for the year was $58 billion, up 188% — the four reported quarters, $8.4 billion, $10.8 billion, $16.7 billion and $22.3 billion, sum to $58.2 billion and round to the company's figure.</p>
+
+  <h3>What the beat is made of</h3>
+  <p>AI was 62.9% of fourth-quarter revenue. Within it, custom accelerator (XPU) revenue was $16.73 billion, up 270% year over year — about 75% of AI revenue and 47.2% of total revenue, up from a 41.2% share of total revenue in Q3. The custom-silicon mix deepened again. Non-AI semiconductor revenue was about $4.23 billion by desk calculation — the company rounds it to $4.3 billion — up 3% sequentially but down roughly 7% to 8% year over year. Server Storage and Enterprise Networking grew year over year; Wireless and Broadband declined.</p>
+
+  <div class="chart">
+    <div class="chart-title"><h3>Gross margin compresses; operating margin holds</h3><p>Non-GAAP, desk calculations from the release reconciliation</p></div>
+    <div class="bars">
+      <div class="bar-row"><span class="bar-label">Gross margin Q4 FY25</span><div class="bar-track"><div class="bar-fill navy" style="width:100%"></div></div><span class="bar-value">77.9%</span></div>
+      <div class="bar-row"><span class="bar-label">Gross margin Q3 FY26</span><div class="bar-track"><div class="bar-fill navy" style="width:96%"></div></div><span class="bar-value">75.0%</span></div>
+      <div class="bar-row"><span class="bar-label">Gross margin Q4 FY26</span><div class="bar-track"><div class="bar-fill gold" style="width:93%"></div></div><span class="bar-value">72.6%</span></div>
+      <div class="bar-row"><span class="bar-label">Gross margin Q1 FY27 guide</span><div class="bar-track"><div class="bar-fill red" style="width:91%"></div></div><span class="bar-value">~71%</span></div>
+      <div class="bar-row"><span class="bar-label">Operating margin Q4 FY26</span><div class="bar-track"><div class="bar-fill" style="width:85%"></div></div><span class="bar-value">66.4%</span></div>
+    </div>
+  </div>
+  <p>The compression is arriving on schedule and it is a mix story: memory-heavy XPUs carry lower gross margin than software and legacy silicon. Gross margin has fallen about 530bp in a year, from 77.9% to 72.6%, through 75.0% in Q3. Operating margin has held roughly flat — 66.2% a year ago, 67.9% in Q3, 66.4% now — because operating leverage and disciplined spending absorbed the mix shift. By segment, Semiconductor Solutions ran at about 65% gross margin and 61% operating margin, up 210bp year over year; infrastructure software ran at 94% gross and 83% operating. Software remains the margin anchor.</p>
+
+  <h3>The balance sheet is absorbing the ramp</h3>
+  <p>Working capital is where the AI build-out shows up. Receivables were $19.910 billion against $7.145 billion a year ago, up 179%; inventory was $5.733 billion against $2.270 billion, up 153%; other current assets were $12.781 billion against $5.980 billion; total current assets were $67.048 billion against $31.573 billion. Accounts payable rose to $6.243 billion from $1.560 billion. Inventory rose $1.2 billion sequentially in support of AI demand, at 57 days against 59 in Q3.</p>
+  <p>Total debt was $57.223 billion long-term with nothing short-term, against $61.984 billion plus $3.152 billion a year ago. Net debt was $28.599 billion against cash of $28.624 billion. Remaining principal fixed-rate debt is $58.8 billion at a weighted-average coupon of 4% with 7.3 years to maturity. Across fiscal 2026 the company paid $12.390 billion of dividends, repurchased $8.450 billion under the buyback programme plus $1.843 billion for tax withholding, made $12.780 billion of debt payments against $4.474 billion of borrowings, and increased cash by $12.446 billion.</p>
+  <div class="callout">
+    <h3>Capital return changed shape</h3>
+    <p>The dividend rises 11% to $0.72 a quarter — $2.88 annualised, intended to be maintained through FY2027 subject to quarterly board approval, and the 16th consecutive annual increase since dividends began in fiscal 2011. Alongside it sits a buyback of up to $20 billion through 31 December 2027. Expected FY2027 return is roughly $14 billion of dividends within about $34 billion total to shareholders. Pressed on the old formula of roughly 50% of trailing free cash flow, the CFO was explicit that the dividend is now set annually with the board and the rest of the return comes through buybacks: the payout is no longer mechanically 50% of trailing FCF, and the mix has shifted toward repurchases.</p>
+  </div>
+</section>
+
+<section class="page" id="guidance">
+  <div class="section-kicker">Guidance</div>
+  <h2>Q1 beats the bars, FY27 AI is raised by $10 billion, and FY28 is held — deliberately.</h2>
+  <table class="data">
+    <thead><tr><th>Guide</th><th class="num">Figure</th><th>Consensus bar</th><th>Verdict</th></tr></thead>
+    <tbody>
+      <tr><td>Q1 FY27 revenue</td><td class="num">~$38.7B<br><span class="muted">+100% YoY</span></td><td>LSEG $37.21B<br>S&amp;P / TheStreet $36.98B</td><td><span class="beat">Beat</span> LSEG by 4.0%, S&amp;P by 4.7%</td></tr>
+      <tr><td>Q1 FY27 AI semiconductor revenue</td><td class="num">$26.0B<br><span class="muted">+209% YoY</span></td><td>No named-provider bar available at print time</td><td>+16.6% sequentially from Q4's $22.3B</td></tr>
+      <tr><td>Q1 FY27 semiconductor revenue</td><td class="num">~$30.1B<br><span class="muted">+140% YoY</span></td><td>—</td><td>AI $26.0B plus non-AI ~$4.1B</td></tr>
+      <tr><td>Q1 FY27 non-AI semiconductor</td><td class="num">~$4.1B</td><td>—</td><td>Flat year over year</td></tr>
+      <tr><td>Q1 FY27 infrastructure software</td><td class="num">~$8.6B<br><span class="muted">+27% YoY</span></td><td>—</td><td>Seasonally below Q4's $8.908B</td></tr>
+      <tr><td>Q1 FY27 non-GAAP operating margin</td><td class="num">~66%</td><td>—</td><td>Flat year over year and sequentially</td></tr>
+      <tr><td>Q1 FY27 consolidated gross margin</td><td class="num">~71%</td><td>—</td><td>Further compression from 72.6%</td></tr>
+      <tr><td>Q1 FY27 non-GAAP tax rate</td><td class="num">16%</td><td>—</td><td>Same rate guided for FY27</td></tr>
+      <tr><td>Q1 FY27 diluted share count</td><td class="num">~4.93B</td><td>—</td><td>Excluding buybacks</td></tr>
+      <tr><td>Q1 FY27 capex</td><td class="num">$1.4B</td><td>—</td><td>Semiconductor capacity investment</td></tr>
+      <tr><td><strong>FY2027 AI semiconductor revenue</strong></td><td class="num"><strong>$125B</strong></td><td>Previously guided $115B</td><td><span class="beat">Raised</span> by $10B (+8.7%) — first raise since September</td></tr>
+      <tr><td><strong>FY2028 AI semiconductor revenue</strong></td><td class="num"><strong>$230B</strong></td><td>Previously guided $230B</td><td><span class="warn">Held, not raised</span></td></tr>
+      <tr><td>FY2028 EPS</td><td class="num">&gt;$30</td><td>Street estimate $30.15</td><td>Reaffirmed in substance on the call</td></tr>
+    </tbody>
+  </table>
+  <p class="table-note">The Q1 segment guides sum exactly: AI $26.0 billion (67.2% of the total) plus non-AI semiconductor of about $4.1 billion gives semiconductor revenue of about $30.1 billion; plus software of about $8.6 billion gives the $38.7 billion total.</p>
+
+  <div class="chart">
+    <div class="chart-title"><h3>AI semiconductor revenue: the trajectory being underwritten</h3><p>FY26 actual; FY27 and FY28 company outlook</p></div>
+    <div class="bars">
+      <div class="bar-row"><span class="bar-label">FY2026 actual</span><div class="bar-track"><div class="bar-fill navy" style="width:25%"></div></div><span class="bar-value">$58B</span></div>
+      <div class="bar-row"><span class="bar-label">FY2027 outlook</span><div class="bar-track"><div class="bar-fill" style="width:54%"></div></div><span class="bar-value">$125B</span></div>
+      <div class="bar-row"><span class="bar-label">FY2028 outlook</span><div class="bar-track"><div class="bar-fill gold" style="width:100%"></div></div><span class="bar-value">$230B</span></div>
+    </div>
+  </div>
+  <p>FY2027 AI revenue of $125 billion against $58 billion in FY2026 is growth of 115%. Set against consensus expectations of roughly 64% total sales growth in FY2027 and 61% in FY2028 — implying revenue of about $174.7 billion and about $281 billion respectively by desk calculation from those growth rates — AI would be about 71.5% of FY2027 revenue and, at $230 billion, about 82% of FY2028 revenue. That is the concentration being underwritten, and it should be named as such: Broadcom is becoming a custom-AI-silicon company with a software annuity attached.</p>
+  <div class="callout gold">
+    <h3>Read the FY28 hold correctly</h3>
+    <p>Asked whether confidence in momentum into 2028 meant the $230 billion figure had moved up, Tan refused to answer — “I'm not answering that question… You're really nitpicking.” Read plainly, FY2028 was held, not raised, and management would not elaborate. This report does not present FY2028 as raised, and the target does not assume it.</p>
+  </div>
+</section>
+
+<section class="page" id="call">
+  <div class="section-kicker">The call</div>
+  <h2>Five frontier labs, one XPU flywheel — and networking content still to come.</h2>
+  <p class="lead">“The fundamentals of our AI business continue to be very strong.” Tan's framing was that XPU demand is accelerating, and that acceleration pulls AI networking with it.</p>
+  <p>Five frontier model builders, all in the United States, drive more than 80% of AI workloads, and Broadcom is engaged with all five. Each is on a multi-year journey from merchant GPUs to its own XPUs, with a new generation each year. XPU revenue grew fivefold from fiscal 2024 to fiscal 2026, and among the five frontier customers XPUs are, in Tan's words, rapidly gaining share from merchant GPUs. Each successive generation is more complex with higher average selling prices — “an accelerating revenue trajectory.” Supply prepayments for wafers and memory are expected across 2027–2028, largely offset by deposits from customers.</p>
+  <table class="data">
+    <thead><tr><th>Year</th><th>High-volume XPUs</th><th>Customers</th><th>Note</th></tr></thead>
+    <tbody>
+      <tr><td>2024</td><td>1 XPU</td><td>1</td><td>—</td></tr>
+      <tr><td>2025</td><td>2 XPUs</td><td>2</td><td>—</td></tr>
+      <tr><td>2026</td><td>3 XPUs</td><td>3</td><td>—</td></tr>
+      <tr><td>2027</td><td>4 different XPUs expected</td><td>4</td><td>Builds “all well underway” and ready on land, power and shell</td></tr>
+      <tr><td>2028</td><td>At least 5 next-generation XPUs</td><td>4</td><td>“More than enough” land-power-shell sites identified</td></tr>
+      <tr><td>2029+</td><td>Roadmap work under way</td><td>All five</td><td>Engaged with all five frontier builders</td></tr>
+    </tbody>
+  </table>
+  <h3>Networking: the second leg</h3>
+  <p>Ethernet was described as the de facto standard for AI compute clusters across scale-across, scale-out and scale-up. Tomahawk 6, the 100-terabit switch described as the only one in its class, is shipping in volume and ramping faster than any prior Tomahawk generation; Tomahawk 7, at 200 terabits on a 2nm process with 400G lanes, was taped out last quarter and launches late next year, expected to scale even faster. Scale-up networking inside the rack is early-stage and still mostly copper; the lossless, super-low-latency Tomahawk Ultra line deploys more in 2027 and definitely in 2028. The content arithmetic matters: one Tomahawk 6 supports 15–20 GPUs or XPUs in scale-out, while one Tomahawk Ultra supports 5–10 XPUs in scale-up — a further content-per-rack uplift not yet in the numbers. “Demand for AI compute among our frontier model customers continues to exceed our ability to supply.”</p>
+  <h3>Q&amp;A: the exchanges that matter</h3>
+  <div class="two-col">
+    <div>
+      <h3>Will all five build their own chip?</h3>
+      <p>Yes, on Tan's account: a model builder eventually wants its own accelerator, to control its destiny and to optimise for the workload — training versus inference, mixture-of-experts sparse cores, KV-cache SRAM. He expects customers eventually to build more than one XPU per generation, separate designs for training and inference and even for decode versus reasoning. “The trend to XPU is actually going to accelerate and proliferate rather than stop.”</p>
+      <h3>How firm is 2028?</h3>
+      <p>The 2027 land-power-shell sites are “very much locked in.” For 2028 there are roughly 40 sites, of which Tan judges about 60% will be deployed. Financing and permitting were described as careful and judicious, sites as real with mutual two-way commitments, and the $230 billion as a haircut to a level management judges realistic and achievable — not a stretch target. That framing cuts both ways: it supports credibility, and it confirms the outlook is a judgement about deployment, not contracted revenue.</p>
+    </div>
+    <div>
+      <h3>Will gross margin keep falling?</h3>
+      <p>“Don't assume the gross margin will be static. It won't be.” The offset is rising ASPs as XPUs get more complex — multi-die packages, compute per device rising from 10,000 to 20,000 to 30,000 TFLOPS in two years. “We do not deliver our technology for free.” Only Q1 gross margin is guided because it will change in subsequent quarters. On operating margin, management pointed to a history of operating leverage with fairly stable operating expenditure and said it plans to continue: “We feel good about maintaining operating margin.” Q1 operating expenditure is implied down about 10% sequentially.</p>
+      <h3>Comfort with $230 billion and $30 of EPS?</h3>
+      <p>“The momentum is strong, as I said, and we look good.” On the two financed labs, Tan said the company has been “thoughtful, careful, and prudent” before stepping up to backstop part of their compute demand, named Anthropic as one of the two, and expects the labs to grow bigger and become independent of the support. On open-weight versus closed models, his answer was that the best model wins and he is not worried about distillation.</p>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="financing">
+  <div class="section-kicker">Lead risk</div>
+  <h2>Vendor financing: a contingent exposure guided to roughly $50 billion within a year.</h2>
+  <p class="lead">This is the offset to an otherwise clean beat-and-raise, it is the most plausible reason the after-hours reaction was a measured 4.27% rather than something larger, and it is carried here at full weight. It is now the single largest identifiable risk to the AVGO thesis.</p>
+  <div class="metrics">
+    <div class="metric"><span class="label">Exposure, 1 Nov 2026</span><strong>$1.5B</strong><small>Residual-value guarantees, two agreements signed</small></div>
+    <div class="metric"><span class="label">Expected, end of FY27</span><strong>~$50B</strong><small>Roughly 33× in one year, as capacity deploys</small></div>
+    <div class="metric"><span class="label">Customers</span><strong>Two</strong><small>Anthropic named; the second not named on the call</small></div>
+    <div class="metric"><span class="label">Structure</span><strong>Contingent</strong><small>Declines over five-year lease terms</small></div>
+  </div>
+  <h3>What is now on the record</h3>
+  <p>In a focused and prudent manner, on the CFO's account, Broadcom has extended vendor financing to two customers in the form of residual-value guarantees, plus limited direct loans and leasing arrangements. Two agreements with residual-value guarantees have been signed. The guarantees take effect as compute capacity is deployed and decline over the underlying five-year lease term; as new guarantees are added, existing ones are already declining. Exposure was $1.5 billion at 1 November 2026 and is expected to be approximately $50 billion at the end of fiscal 2027.</p>
+  <p>Tan named Anthropic as one of the two customers, noting its IPO progress as a positive. The second customer was not named on the call. Press coverage widely assumes an identity; that assumption is not established fact and is not presented as such here.</p>
+  <p>The company's framing was explicit and should be quoted rather than paraphrased away: Broadcom is “neither a lender nor a borrower in these transactions”; the exposure is “purely contingent,” with multiple layers of protection ahead of any trigger, including the customer's financial standing and the value of the underlying assets given the fungibility of the technology; the support would be triggered “only in unlikely circumstances,” with the expected requirement to step in “de minimis.”</p>
+  <h3>Scale, in terms the balance sheet understands</h3>
+  <div class="chart">
+    <div class="chart-title"><h3>Expected exposure against cash and cash generation</h3><p>Desk calculations from reported figures</p></div>
+    <div class="bars">
+      <div class="bar-row"><span class="bar-label">Cash, 1 Nov 2026</span><div class="bar-track"><div class="bar-fill navy" style="width:57%"></div></div><span class="bar-value">$28.6B</span></div>
+      <div class="bar-row"><span class="bar-label">FY26 free cash flow</span><div class="bar-track"><div class="bar-fill" style="width:91%"></div></div><span class="bar-value">$45.3B</span></div>
+      <div class="bar-row"><span class="bar-label">Exposure, end FY27E</span><div class="bar-track"><div class="bar-fill red" style="width:100%"></div></div><span class="bar-value">~$50B</span></div>
+      <div class="bar-row"><span class="bar-label">FY26 non-GAAP net income</span><div class="bar-track"><div class="bar-fill gold" style="width:100%"></div></div><span class="bar-value">$57.9B</span></div>
+    </div>
+  </div>
+  <p>The exposure is contingent, not funded, and the company has been clear that it is not a lender. But $50 billion is about 1.75× the company's cash of $28.6 billion, about 1.10× fiscal 2026 free cash flow of $45.3 billion, and about 0.86× fiscal 2026 non-GAAP net income of $57.9 billion. A low-probability trigger is not a no-probability trigger, and the concentration is the point: two counterparties, both frontier labs whose own revenue durability was the subject of questioning on the call. This is why conviction is held at 8/10 on a print whose earnings evidence, taken alone, strengthened.</p>
+  <h3>Filed context that predates the print</h3>
+  <p>The exposure did not appear from nowhere. An October 2026 filing described residual-value support on a $63 billion Anthropic rack financing — a vehicle involving Bank of America, Blackstone, Citi and Morgan Stanley to buy Broadcom XPU accelerators and networking and lease them to Anthropic — with maximum potential liability of about $43 billion once racks are deployed, at a 72.5% threshold, and a draw characterised by the company as low-probability. An earlier financing backstop of about $29 billion, at an 85% threshold, has also been reported. Separately, more than $50 billion of financing has been reported as being arranged for another lab's chips. Redburn downgraded the stock to Neutral on 13 November, cutting its target from $595 to $398, explicitly on this exposure — the only sell-side downgrade in the window.</p>
+  <div class="callout red">
+    <h3>Unverified — do not add these numbers together</h3>
+    <p>Whether the roughly $50 billion expected exposure at the end of fiscal 2027 is <strong>incremental to, or inclusive of</strong>, the roughly $43 billion Anthropic maximum liability and the roughly $29 billion earlier backstop is <strong>not established</strong>. The peak timings differ and the company has said the maximums may not peak simultaneously. This report neither sums them nor nets them. Also not established: the identity of the second customer, the lease terms, and what the claimed fungibility of the technology would actually recover in a default. The 10-K disclosure, in filed form, is the next hard evidence.</p>
+  </div>
+</section>
+
+<section class="page" id="software">
+  <div class="section-kicker">Infrastructure software</div>
+  <h2>VMware keeps compounding at software margins while the hardware mix dilutes the blend.</h2>
+  <p class="lead">Software revenue was $8.908 billion in the quarter, up 28% year over year and above the roughly $8.7 billion guide, following $8.75 billion, up 29%, in Q3. For fiscal 2026 software revenue was about $31.6 billion, up 17%. The Q1 FY2027 guide is about $8.6 billion, up 27%.</p>
+  <div class="metrics">
+    <div class="metric"><span class="label">Q4 software revenue</span><strong>$8.908B</strong><small>+28% year over year; guide was ~$8.7B</small></div>
+    <div class="metric"><span class="label">Segment gross margin</span><strong>94%</strong><small>The margin anchor of the group</small></div>
+    <div class="metric"><span class="label">Segment operating margin</span><strong>83%</strong><small>Against 61% in semiconductors</small></div>
+    <div class="metric"><span class="label">Q1 FY27 guide</span><strong>~$8.6B</strong><small>+27% year over year</small></div>
+  </div>
+  <p>Annual recurring revenue “continued to grow double-digit percent year-over-year,” with no number given. The prior quarter's ARR growth was 15%; no Q4 rate was quantified on the call, and none is cited here. VMware Cloud Foundation was positioned as the software fabric for distributed private AI: large enterprises are, in Tan's words, very seriously trying to run frontier models on-premises, where VMware virtualises GPUs as well as CPUs — still early stage.</p>
+  <div class="callout gold">
+    <h3>Three open items carried forward unresolved</h3>
+    <p>The call gave no update on the Insight Enterprises deauthorisation, the SMB vSphere Standard refresh promised for VMware Explore Frankfurt in October, or the China SASAC switch review. All three remain open from the September review. They are carried forward as unresolved, not as resolved by silence.</p>
+  </div>
+</section>
+
+<section class="page" id="valuation">
+  <div class="section-kicker">Valuation and the Street</div>
+  <h2>At $316 the market is pricing the financing question, not an earnings miss.</h2>
+  <p class="lead">The shares closed 9 December at $316.37, up 1.39% on the day, and traded at $329.88 after hours. The 52-week range runs from $278.00 on 25 November 2026 to $495.00 on 3 June 2026, with a record close of $481.57 on 2 June. Performance into the print was weak: −7.46% over five days, −4.7% over a month, −8.59% year to date and −23.39% over one year.</p>
+  <table class="data">
+    <thead><tr><th>Multiple at the $316.37 close</th><th class="num">Figure</th><th>Basis</th></tr></thead>
+    <tbody>
+      <tr><td>Market capitalisation</td><td class="num">~$1.51T</td><td>4.77 billion shares</td></tr>
+      <tr><td>Enterprise value</td><td class="num">~$1.54T</td><td>Market cap plus net debt of $28.6B</td></tr>
+      <tr><td>Trailing P/E</td><td class="num">27.0×</td><td>FY26 non-GAAP EPS of $11.72</td></tr>
+      <tr><td>Forward P/E, FY27E</td><td class="num">16.4×</td><td>FY27E EPS of $19.28</td></tr>
+      <tr><td>Forward P/E, FY28E</td><td class="num">10.5×</td><td>FY28E EPS of $30.15</td></tr>
+      <tr><td>EV / free cash flow, FY26</td><td class="num">34.0×</td><td>FY26 FCF of $45.281B</td></tr>
+      <tr><td>EV / free cash flow, FY27E</td><td class="num">~21×</td><td>Rough desk estimate: FY26 FCF margin applied to consensus FY27 revenue</td></tr>
+      <tr><td>Price / free cash flow, FY26</td><td class="num">33.4×</td><td>FY26 FCF of $45.281B</td></tr>
+      <tr><td>Dividend yield</td><td class="num">0.91%</td><td>New annualised dividend of $2.88</td></tr>
+    </tbody>
+  </table>
+  <p class="table-note">Desk calculations at the 9 December close unless the basis column says otherwise. A separately published forward P/E display read 18.25× on a different estimate basis; the desk figures above use the named FY27E and FY28E EPS estimates shown.</p>
+  <p>Against peers on forward earnings, Broadcom at 16.4× FY27E is the cheapest of the custom-silicon and AI group — NVIDIA around 16.8×, Marvell around 41.7×, AMD in a 35–45× range on pre-print figures that should be re-verified before any peer-based decision — and about 10.5× FY28E. The de-rating has been a multiple event, not an estimate event.</p>
+
+  <h3>The Street, before post-print revisions</h3>
+  <p>Pre-print consensus across 50 analysts was Strong Buy, with an average target of $516.62, 63.3% above the close; a median of $515; a low of $398.47 and a high of $660. The rating split was 39 Strong Buy, 8 Buy, 3 Hold and no Sells. No post-print revisions had appeared as of the evening of 9 December.</p>
+  <table class="data">
+    <thead><tr><th>Recent action (all pre-print)</th><th class="num">Target</th><th>Note</th></tr></thead>
+    <tbody>
+      <tr><td>JPMorgan — Overweight, reiterated 7 Dec</td><td class="num">$580</td><td>About 19× FY28E EPS of $30.15</td></tr>
+      <tr><td>Cantor — Buy, 5 Dec</td><td class="num">$525</td><td>—</td></tr>
+      <tr><td>Goldman Sachs — Buy, cut 4 Dec</td><td class="num">$460</td><td>From $540</td></tr>
+      <tr><td>Bank of America — Buy, cut 2 Dec</td><td class="num">$460</td><td>From $530; cut on multiple, not the business — BofA expects FY27 AI above $120B and FY28 above $230B</td></tr>
+      <tr><td>Mizuho — Outperform, cut 2 Dec</td><td class="num">$475</td><td>From $530</td></tr>
+      <tr><td>Susquehanna — Buy, reiterated 9 Dec</td><td class="num">$490</td><td>Pre-print</td></tr>
+      <tr><td>StoneX — Buy, cut 9 Dec</td><td class="num">$425</td><td>From $545, pre-print</td></tr>
+      <tr><td>Redburn — Neutral, downgraded 13 Nov</td><td class="num">$398</td><td>From $595; explicitly on the financing exposure</td></tr>
+    </tbody>
+  </table>
+  <p>Morningstar's fair value estimate, maintained on 3 December before the print, is $650 with a five-star rating, a wide moat and high uncertainty; its model implies FY27 adjusted EPS of about $19.12 and AI semiconductor revenue growth of 78% annualised through fiscal 2030. No post-print Morningstar update had appeared as of the evening of 9 December.</p>
+  <div class="callout">
+    <h3>Target arithmetic</h3>
+    <p><strong>$535 is 17.7× FY28E EPS of $30.15</strong> — a full turn below JPMorgan's roughly 19× for its $580 target, above the Street average of $516.62, and well below Morningstar's $650 fair value. It prices the FY2028 framework as guided, with no credit for an FY2028 raise that management declined to confirm, and no penalty beyond the multiple for a financing exposure whose trigger management calls de minimis. Both of those judgements are revisitable; neither is hidden.</p>
+  </div>
+</section>
+
+<section class="page" id="decision">
+  <div class="section-kicker">Rating and deployment</div>
+  <h2>Maintain Strong Buy at 8/10 and $535. Deploy the $3,000 bucket into AVGO.</h2>
+  <div class="three-col">
+    <div class="pillar"><h3>Why not cut</h3><p>The print confirmed the framework the target rests on: FY27 AI raised to $125 billion, Q1 guided above the bars, dividend up 11%, $20 billion buyback authorised. The path to FY2028 was de-risked; the anchor did not move. There is no earnings reason to cut $535.</p></div>
+    <div class="pillar"><h3>Why not raise</h3><p>FY2028 AI revenue was held at $230 billion and Tan would not say whether it had moved up. Gross margin is compressing, 72.6% toward about 71% guided. Raising toward $580 now would be multiple expansion without an FY2028 raise.</p></div>
+    <div class="pillar"><h3>Why conviction stays at 8</h3><p>Earnings evidence strengthened, which argues for holding conviction. The financing exposure is now quantified at roughly $50 billion by end-FY27 across two customers — larger than the market feared — which argues against raising it. Eight is the honest middle.</p></div>
+  </div>
+
+  <h3>Deployment: the $3,000 ASML/AVGO held bucket</h3>
+  <p>The bucket's deployment decision was explicitly conditioned on this print, and the print delivered: beats on revenue, AI revenue and EPS, a Q1 guidance beat, a raised FY27 AI outlook, an 11% dividend increase and a $20 billion buyback. ASML is the closed leg of the bucket — rated Buy at 6/10 with a $2,050 target, 8 shares held and no further adds — so AVGO is the open leg, and deploying into AVGO is the only deployment consistent with the standing ASML line.</p>
+  <table class="data">
+    <thead><tr><th>Sizing</th><th class="num">At $316.37 close</th><th class="num">At $329.88 after-hours</th></tr></thead>
+    <tbody>
+      <tr><td>Shares bought with the $3,000 bucket</td><td class="num">9 shares</td><td class="num">9 shares</td></tr>
+      <tr><td>Cost</td><td class="num">$2,847.33</td><td class="num">$2,968.92</td></tr>
+      <tr><td>Residual left in bucket / cash</td><td class="num">$152.67</td><td class="num">$31.08</td></tr>
+      <tr><td>Note</td><td colspan="2">10 shares at the close would cost $3,163.70 — $163.70 over the bucket.</td></tr>
+    </tbody>
+  </table>
+  <table class="data">
+    <thead><tr><th>Position</th><th class="num">Before</th><th class="num">Pro forma (9 shares at the close)</th></tr></thead>
+    <tbody>
+      <tr><td>Shares</td><td class="num">117</td><td class="num">126</td></tr>
+      <tr><td>Cost</td><td class="num">$43,750.40</td><td class="num">$46,597.73</td></tr>
+      <tr><td>Average cost</td><td class="num">$373.93</td><td class="num">$369.82</td></tr>
+      <tr><td>Market value at $316.37</td><td class="num">$37,015.29</td><td class="num">$39,862.62</td></tr>
+      <tr><td>Unrealised P&amp;L at the close</td><td class="num">−$6,735.11 (−15.39%)</td><td class="num">−$6,735.11 on the enlarged cost base</td></tr>
+      <tr><td>Portfolio weight</td><td class="num">~2.2%</td><td class="num">~2.35% (approximate; the portfolio has moved since 4 December)</td></tr>
+    </tbody>
+  </table>
+  <p>There is no gate to install. The previously recommended add gate at or below $340 toward a roughly 3% weight was withdrawn as stale on 27 November, and the price sits below it in any case. This is a bucket deployment at the current level, not a gate trigger, and no new gate is proposed: if the financing question deteriorates, the correct response is to re-underwrite, not to average down on a gate.</p>
+  <div class="callout gold">
+    <h3>The legitimate alternative, stated plainly</h3>
+    <p>The financing disclosure does not block deployment in the desk's judgement: the exposure is contingent, management frames any payout as de minimis with multiple layers of protection, and the earnings evidence is strong. The condition that held the bucket — the 9 December print — has been met with a beat-and-raise. Holding the $3,000 for clarification from the 10-K, the 10 December Barclays conference and post-print analyst notes is nonetheless a legitimate alternative. It trades a known entry level for information about the one number in this report that is still unreconciled.</p>
+  </div>
+  <h3>What would change the call</h3>
+  <ul class="tight">
+    <li><strong>An FY2028 AI raise</strong> above $230 billion, or confirmation that the FY2028 figures have moved up — target toward $580.</li>
+    <li><strong>A second financing disclosure, or a customer event</strong> that makes the roughly $50 billion exposure look less contingent — conviction down, target under review.</li>
+    <li><strong>A Q1 FY2027 miss, or a cut to the FY2027 AI outlook</strong> — full re-underwrite.</li>
+  </ul>
+</section>
+
+<section class="page" id="risks">
+  <div class="section-kicker">Risks and watch items</div>
+  <h2>Nine ways this can go wrong, in the order they should be watched.</h2>
+  <ol class="watchlist">
+    <li><span class="n">1</span><div><strong>Vendor financing and residual-value exposure</strong><span>Roughly $50 billion expected by the end of fiscal 2027 across two customers, against cash of $28.6 billion. Watch the 10-K disclosure, the 10 December Barclays conference, post-print analyst notes and any funding news from the financed labs. Whether the $50 billion overlaps the earlier $43 billion and $29 billion figures remains unverified.</span></div></li>
+    <li><span class="n">2</span><div><strong>Customer concentration</strong><span>Five frontier labs drive more than 80% of AI workloads; two are the financing counterparties, and Anthropic is expected to be the largest XPU customer in 2027–2028. One customer's deployment delay or funding problem moves the numbers.</span></div></li>
+    <li><span class="n">3</span><div><strong>Gross-margin compression</strong><span>77.9% to 75.0% to 72.6%, with about 71% guided for Q1. Operating margin has held near 66% on leverage, but management concedes gross margin will not be static and the offset depends on rising XPU prices. If memory stays tight and prices stop rising, operating margin is the next line to give.</span></div></li>
+    <li><span class="n">4</span><div><strong>Deployment risk in the FY2028 outlook</strong><span>Roughly 40 land-power-shell sites, about 60% judged likely to deploy. Permitting, financing or power delays — or a wider data-centre moratorium wave — would haircut the $230 billion.</span></div></li>
+    <li><span class="n">5</span><div><strong>AI demand durability</strong><span>The thesis rides on frontier-lab capital expenditure. Token pricing and revenue volatility at the labs is the swing factor: if lab revenue growth slows, the build-out slows with it.</span></div></li>
+    <li><span class="n">6</span><div><strong>China</strong><span>The SASAC switch review drew no update on the call. Broadcom switches are reportedly in up to 90% of state-owned-enterprise data centres; a scale-back would hit the non-AI networking line.</span></div></li>
+    <li><span class="n">7</span><div><strong>Competition</strong><span>Marvell's Google deal, MediaTek's Google training-chip win, in-house silicon at the labs, and Google diversifying suppliers — including a declining Broadcom share in TPU v8 and weaker TPU v7 deployments noted by Bank of America. Management's answer is that each generation's complexity raises prices and deepens the moat. That claim is the one to test each quarter.</span></div></li>
+    <li><span class="n">8</span><div><strong>Working capital</strong><span>Receivables up 179% year over year and inventory up 153%. Watch receivable days and whether customer deposits keep offsetting supply prepayments for wafers and memory.</span></div></li>
+    <li><span class="n">9</span><div><strong>Multiple risk</strong><span>The stock is 34% below its record close on a multiple de-rating, not an estimate cut. That is opportunity if the thesis holds, and risk if the market is correctly pricing the financing and concentration questions.</span></div></li>
+  </ol>
+</section>
+
+<section class="page" id="calendar">
+  <div class="section-kicker">Catalysts and calendar</div>
+  <h2>The next evidence arrives within days, then in the 10-K.</h2>
+  <div class="timeline">
+    <div class="date">Thu 10 Dec 2026</div><div class="event"><strong>Barclays 24th Annual Global Technology Conference</strong> — Broadcom presenting. First chance for management to be pressed on the financing disclosure in public.</div>
+    <div class="date">Thu 10 Dec 2026</div><div class="event"><strong>Post-print analyst revisions</strong> expected in the morning — the first read on whether the Street raises targets toward $580 or holds them. None had appeared as of the evening of 9 December.</div>
+    <div class="date">10-K filing</div><div class="event"><strong>Filed disclosure</strong> — the remaining-performance-obligation figure as of 1 November (last disclosed at $179.2 billion as of 2 August 2026; no new figure was given on the call) and the financing arrangements in filed form.</div>
+    <div class="date">21 Dec 2026</div><div class="event"><strong>Dividend record date</strong> — $0.72 a quarter, payable 31 December 2026. The ex-dividend date had not been declared; the usual pattern implies roughly 19–21 December, unconfirmed.</div>
+    <div class="date">Wed 3 Mar 2027</div><div class="event"><strong>Q1 FY2027 earnings</strong> after the close, call at 2:00pm PT — against guidance of about $38.7 billion of revenue, $26.0 billion of AI revenue and about 71% gross margin.</div>
+    <div class="date">Ongoing</div><div class="event"><strong>Anthropic IPO progress</strong> — cited by management as a positive for the financing question.</div>
+  </div>
+
+  <h3>Open questions — not presented as fact anywhere in this report</h3>
+  <ul class="tight">
+    <li>The full remaining-performance-obligation / backlog figure as of 1 November 2026; the 10-K will carry it.</li>
+    <li>Whether the roughly $50 billion end-FY27 financing exposure is incremental to or inclusive of the roughly $43 billion Anthropic maximum liability and the roughly $29 billion earlier backstop.</li>
+    <li>The identity of the second financing customer, not named on the call.</li>
+    <li>A named-provider consensus bar for Q1 FY2027 AI revenue; none was available at print time.</li>
+    <li>The networking split within Q4 AI revenue, not disclosed; networking was about 40% of AI revenue as of Q2.</li>
+    <li>Post-print analyst target changes and any post-print Morningstar fair-value update; neither had appeared as of about 6:25pm ET on 9 December.</li>
+    <li>FY27 and FY28 total-revenue consensus in dollar terms; the roughly $174.7 billion and $281 billion figures here are desk calculations from published growth expectations of 64% and 61%.</li>
+    <li>The precise Q4 non-AI semiconductor decline: about 7% to 8% year over year, the range being a rounding artefact between the desk calculation and the company's rounded $4.3 billion.</li>
+    <li>Q4 VMware ARR growth, described only as double-digit; and the three unresolved software items — Insight Enterprises, the SMB vSphere refresh and the China SASAC review.</li>
+  </ul>
+</section>
+
+<section class="page" id="appendix">
+  <div class="section-kicker">Appendix</div>
+  <h2>Sources and methodology</h2>
+  <p class="muted">All references for this report live in this appendix. Figures described in the body as desk calculations were computed by the desk from the reported inputs shown alongside them; consensus bars are kept separate by provider and are never averaged.</p>
+  <ol class="sources">
+    <li>Broadcom Inc., “Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend,” PR Newswire, 9 December 2026, filed as Exhibit 99.1 to Form 8-K — primary source for all reported figures. <a href="https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html">prnewswire.com</a></li>
+    <li>Broadcom Inc. Q4 2026 earnings call transcript, StockAnalysis, 9 December 2026 (call 5:00pm ET) — prepared remarks and Q&amp;A, including the vendor-financing disclosure, segment guides and margin commentary. <a href="https://stockanalysis.com/stocks/avgo/transcripts/742996-q4-2026/">stockanalysis.com</a></li>
+    <li>Finnhub quote data, 9 December 2026 — close of $316.37 (+1.39%), previous close $312.04, intraday range $306.69–$318.05, 52-week low of $278.00 on 25 November 2026, five-day and year-to-date performance.</li>
+    <li>StockAnalysis AVGO quote and forecast pages, 9 December 2026 — after-hours print of $329.88 (+4.27%) at 6:22pm ET; S&amp;P Global consensus (Strong Buy, average target $516.62, 50 analysts); recent analyst actions.</li>
+    <li>TheStreet live coverage, 9 December 2026 — S&amp;P consensus bars, the FY27 AI outlook raise to $125 billion, the $50 billion financing disclosure, XPU revenue of $16.73 billion.</li>
+    <li>Barron's, “Broadcom Scores Big on Both AI Chips and Software,” 9 December 2026 — headline beats and expected FY27/FY28 sales growth of 64% and 61%.</li>
+    <li>Reuters coverage via StockAnalysis, 9 December 2026 — Q1 forecast above estimates; custom-chip demand from Alphabet's Google and other cloud firms.</li>
+    <li>Tikr, “84% Upside for Broadcom? JPMorgan Thinks So,” 9 December 2026 — JPMorgan Overweight target of $580, FY28E EPS of $30.15, FY27E EPS of $19.28, Mizuho and Goldman targets.</li>
+    <li>TipRanks coverage, 9 December 2026 — StoneX and Susquehanna actions; TipRanks-universe consensus.</li>
+    <li>Morningstar, maintained 3 December 2026 — fair value estimate $650, five stars, wide moat, high uncertainty, and the model assumptions summarised in the valuation section.</li>
+    <li>Company filings and prior-call record, September–October 2026 — the October 2026 residual-value support filing (about $43 billion maximum liability at a 72.5% threshold), the earlier reported backstop of about $29 billion at an 85% threshold, and the September framework of $115 billion FY27 AI revenue, $230 billion FY28 AI revenue and FY28 EPS above $30.</li>
+    <li>Desk records — the 16 October 2026 rating (Strong Buy, 8/10, $535), the 27 November 2026 capital-allocation edition (held bucket and withdrawn add gate), the September 2026 AVGO research dossier, holdings as of 4 December 2026 (117 shares, cost $43,750.40), and the standing ASML line (Buy, 6/10, $2,050, 8 shares, no further adds).</li>
+  </ol>
+  <h3>Methodology notes</h3>
+  <ul class="tight muted">
+    <li>Non-GAAP gross and operating margins are calculated from the release reconciliation. AI share of revenue, XPU share, non-AI semiconductor revenue, net debt, position values and all valuation multiples are desk calculations from the reported inputs stated in the body.</li>
+    <li>FY27 and FY28 total-revenue figures of about $174.7 billion and $281 billion are derived from published consensus growth rates, because dollar consensus for those years was not published at print time; the FY27E free-cash-flow multiple built on them is labelled a rough estimate.</li>
+    <li>Peer forward multiples are pre-print figures carried from the September review and flagged for re-verification; no conclusion in this report depends on them.</li>
+    <li>Rating scale: Strong Buy requires conviction of 8–10 and at least 15% upside to target; Buy, conviction 6–7 and at least 10% upside; Hold, conviction 4–5 or high conviction with thin upside; Reduce, conviction 3; Sell, conviction 1–2.</li>
+    <li>This report is an internal desk update prepared on the evening of 9 December 2026 from the print, the call and the sources above. Post-print analyst revisions, the 10-K and the 10 December conference presentation had not yet appeared and may change the open items listed in the calendar section.</li>
+  </ul>
+</section>
+
+<footer class="foot">AVGO post-earnings full update · FQ4 FY2026 · 9 December 2026 · Strong Buy, 8/10, $535 maintained.</footer>
+</main>
+<script>
+(function(){
+  var btn=document.getElementById('themeToggle');
+  btn.addEventListener('click',function(){
+    var root=document.documentElement;
+    var dark=root.getAttribute('data-theme')==='dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    root.setAttribute('data-theme', dark ? 'light' : 'dark');
+  });
+})();
+</script>
+</body>
+</html>
