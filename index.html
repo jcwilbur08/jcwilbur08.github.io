@@ -1331,7 +1331,7 @@ body[data-theme="dark"] .data-freshness-footer span:not(:last-child)::after{colo
 <div class="portfolio-review-checkpoint" data-review-date="2026-10-16"><details><summary style="font-weight:700;cursor:pointer">Portfolio review — Oct. 16, 2026 (Working research checkpoint, not CIO status)</summary><p><strong>Working:</strong> Regulated utility rate base, durable regulated demand and dividend income.</p><p><strong>Weakening:</strong> Capital intensity, storm costs, rate-case execution and interest-rate sensitivity.</p><p><strong>Next checkpoint:</strong> Next regulatory filings: allowed ROE, power demand, capex funding and dividend coverage.</p><p><strong>Draft thesis-break test:</strong> Repeated material adverse rate decisions or funded capex shortfall that threatens dividend safety.</p><p><small>Source: retirement-portfolio-63.xlsx and the approved portfolio-wide report. Existing conviction, rating, target and status are unchanged.</small></p><a href="Complete_Portfolio_Investment_Thesis_Review_2026-10-16.html" target="_blank" rel="noopener">Full portfolio report ↗</a></details></div>
 </div>
 
-      <!-- DELL research overlay dated November 12, 2026; CIO status intentionally UNRATED. -->
+      <div class="thesis-card" data-status="UNRATED" data-type="equity" data-dell-research="2026-12-11"><div class="thesis-header"><div class="thesis-ticker">DELL</div><span>UNRATED · CIO unchanged</span><div class="thesis-name">Dell Technologies — December 11 Fundamental Re-underwrite</div></div><div class="thesis-body"><p>December 11, 2026 approved research: HOLD, 6/10 (analyst only; CIO rating unchanged). Base equity DCF $300; weighted $286; bear/base/bull $105/$300/$524. Conditional Add $275-290 only with customer funding and collection proof; deeper conditional zone $240-265. Full Q3 call and December 8 10-Q reviewed. Nscale Monarch financing pause raises customer-level risk; ~$2.54B historic initial-term DFS rent relates to Texas/North Carolina, not verified current exposure or loss. Conventional nine-month FCF $7.578B vs adjusted $15.602B. Canonical v71 verified: 57 shares, 1.1268% export weight, $19,104.91 cost.</p><div class="portfolio-review-checkpoint" data-review-date="2026-12-11"><p>Immediate: quantify Nscale exposure/collections; Q4 $56.25B revenue/$8.40 adjusted EPS; monitor lower-tier credit mix and cash conversion. Draft breaks: systemic payment failures/cancellations, persistent funding support, lost supplier access or sustained after-funding cash returns below hurdle. Proposed CIO Checkpoint only.</p><p><a href="Dell_Technologies_DELL_Fundamental_Reunderwrite_2026-12-11.html" target="_blank" rel="noopener">Full HTML report</a> · <a href="Dell_Technologies_DELL_Fundamental_Reunderwrite_2026-12-11.pdf" target="_blank" rel="noopener">PDF report</a></p></div><details><summary>Prior underwriting archive</summary><p><a href="Dell_Technologies_DELL_Q3_FY2027_Earnings_Call_2026-11-24.html">November 24 report</a></p>      <!-- DELL research overlay dated November 12, 2026; CIO status intentionally UNRATED. -->
       <div class="thesis-card" data-status="UNRATED" data-type="equity" data-dell-research="2026-11-24">
         <div class="thesis-header">
           <div class="thesis-ticker">DELL</div>
@@ -1358,6 +1358,8 @@ body[data-theme="dark"] .data-freshness-footer span:not(:last-child)::after{colo
           </div>
         </div>
       </div>
+
+</details></div></div>
 
       <div class="thesis-card" data-status="HOLD" data-type="equity">
         <div class="thesis-header">
@@ -3655,6 +3657,7 @@ renderResearchSummary();
 
 // ---- REPORT LIBRARY (real files, linked into /reports on this repo) ----
 const reports = [
+  {date:'2026-12-11', title:'Dell Technologies (DELL) — Fundamental Re-underwrite', type:'research', file:'Dell_Technologies_DELL_Fundamental_Reunderwrite_2026-12-11.html', pdf:'Dell_Technologies_DELL_Fundamental_Reunderwrite_2026-12-11.pdf', ticker:'DELL', assetType:'equity', key:'DELL'},
   {date:'2026-11-20', title:'Market Selloff & Capital Allocation — Portfolio Update', type:'portfolio', file:'Market_Selloff_Capital_Allocation_Portfolio_Update_2026-11-20.html', pdf:'Market_Selloff_Capital_Allocation_Portfolio_Update_2026-11-20.pdf', key:'doc-market-selloff-capital-allocation'},
   {date:'2026-11-18', title:'UnitedHealth Group (UNH) — Regulatory Selloff Re-underwrite', type:'research', file:'reports/UnitedHealth_Group_UNH_Regulatory_Selloff_Reunderwrite_2026-11-18.html', pdf:'reports/UnitedHealth_Group_UNH_Regulatory_Selloff_Reunderwrite_2026-11-18.pdf', ticker:'UNH', assetType:'equity', key:'UNH'},
   {date:'2026-11-17', title:'NVIDIA Corporation (NVDA) — Post-Earnings Re-underwrite', type:'research', file:'reports/NVIDIA_Corporation_NVDA_Post_Earnings_Reunderwrite_2026-11-17.html', pdf:'reports/NVIDIA_Corporation_NVDA_Post_Earnings_Reunderwrite_2026-11-17.pdf', ticker:'NVDA', assetType:'equity', key:'NVDA'},
@@ -3662,7 +3665,7 @@ const reports = [
   {date:'2026-11-17', title:'Taiwan Semiconductor Manufacturing Company (TSM) — Full Fundamental Re-underwrite', type:'research', file:'Taiwan_Semiconductor_Manufacturing_Company_TSM_Full_Fundamen_2026-11-17.html', pdf:'Taiwan_Semiconductor_Manufacturing_Company_TSM_Full_Fundamen_2026-11-17.pdf', ticker:'TSM', assetType:'equity', key:'TSM'},
   {date:'2026-11-17', title:'The Walt Disney Company (DIS) — Q4 FY2026 Post-Earnings Re-underwrite', type:'research', file:'The_Walt_Disney_Company_DIS_Q4_FY2026_Post_Earnings_Re_underwrite_2026-11-17.html', pdf:'The_Walt_Disney_Company_DIS_Q4_FY2026_Post_Earnings_Re_underwrite_2026-11-17.pdf', ticker:'DIS', assetType:'equity', key:'DIS'},
   {date:'2026-11-13', title:'UnitedHealth Group (UNH) — Investment Thesis Refresh', type:'research', file:'UnitedHealth_Group_UNH_Investment_Thesis_Refresh_2026-11-13.html', pdf:'UnitedHealth_Group_UNH_Investment_Thesis_Refresh_2026-11-13.pdf', ticker:'UNH', assetType:'equity', key:'UNH'},
-  {date:'2026-11-24', title:'Dell Technologies (DELL) — Q3 FY2027 Earnings-Call Re-underwrite', type:'research', file:'Dell_Technologies_DELL_Q3_FY2027_Earnings_Call_2026-11-24.html', pdf:'Dell_Technologies_DELL_Q3_FY2027_Earnings_Call_2026-11-24.pdf', ticker:'DELL', assetType:'equity', key:'DELL'},
+  {date:'2026-11-24', title:'Dell Technologies (DELL) — Q3 FY2027 Earnings-Call Re-underwrite', type:'research', file:'Dell_Technologies_DELL_Q3_FY2027_Earnings_Call_2026-11-24.html', pdf:'Dell_Technologies_DELL_Q3_FY2027_Earnings_Call_2026-11-24.pdf', ticker:'DELL', assetType:'equity', key:'DELL', archived:true},
   {date:'2026-11-12', title:'Dell Technologies (DELL) — Fundamental Re-underwriting', type:'research', file:'Dell_Technologies_DELL_Fundamental_Re_underwriting_2026-11-12.html', pdf:'Dell_Technologies_DELL_Fundamental_Re_underwriting_2026-11-12.pdf', ticker:'DELL', assetType:'equity', key:'DELL', archived:true},
 
   {date:'2026-11-12', title:'NVIDIA Corporation (NVDA) — Refresh / Re-underwrite', type:'research', file:'NVIDIA_Corporation_NVDA_Refresh_Re_underwrite_2026-11-12.html', ticker:'NVDA', assetType:'equity', key:'NVDA', archived:true},
@@ -4167,3 +4170,4 @@ fetchLiveQuotes();
 </script>
 </body>
 </html>
+
