@@ -276,6 +276,7 @@ input[type=number]{width:100%;padding:8px 12px;border:1px solid #ddd;border-radi
 .type-research{background:#f3e8ff;color:#7c3aed;}
 .type-portfolio{background:#fef3c7;color:#b45309;}
 .type-market{background:#ccfbf1;color:#0f766e;}
+.type-podcast{background:#fce7f3;color:#be185d;}
 .archived-badge{display:inline-block;margin:8px 0 0 6px;font-size:calc(13px * var(--text-scale,1));font-weight:700;padding:2px 8px;border-radius:4px;background:#e5e7eb;color:#4b5563;}
 .report-card .superseded{margin-top:8px;font-size:calc(13px * var(--text-scale,1));color:#888;line-height:1.35;}
 
@@ -2083,6 +2084,7 @@ body[data-theme="dark"] .data-freshness-footer span:not(:last-child)::after{colo
       <button class="pill-btn" onclick="filterReports('research',this)">Research</button>
       <button class="pill-btn" onclick="filterReports('portfolio',this)">Portfolio</button>
       <button class="pill-btn" onclick="filterReports('market',this)">Market</button>
+      <button class="pill-btn" onclick="filterReports('podcast',this)">Podcasts</button>
       <button class="pill-btn" onclick="filterReports('archived',this)">Archived</button>
       <input type="text" class="search-input" id="reports-search" placeholder="Search reports…" oninput="renderReports()" style="max-width:240px;margin-left:auto;">
     </div>
@@ -3657,6 +3659,7 @@ renderResearchSummary();
 
 // ---- REPORT LIBRARY (real files, linked into /reports on this repo) ----
 const reports = [
+  {date:'2026-12-12', title:'Portfolio Weekly — The Week in Review and the Week Ahead (Dec 7–18)', type:'podcast', file:'Portfolio_Weekly_2026-12-12.html', pdf:'Portfolio_Weekly_2026-12-12.pdf', audio:'Portfolio_Weekly_2026-12-12.mp3'},
   {date:'2026-12-12', title:'Equity Universe — Capital Allocation Review', type:'portfolio', file:'Equity_Universe_Capital_Allocation_2026-12-12.html', pdf:'Equity_Universe_Capital_Allocation_2026-12-12.pdf', key:'doc-equity-universe-capital-allocation'},
   {date:'2026-12-12', title:'ASML Holding N.V. (ASML) — Fundamental Research Update', type:'research', file:'ASML_Holding_N_V_ASML_Fundamental_Research_Update_2026-12-12.html', pdf:'ASML_Holding_N_V_ASML_Fundamental_Research_Update_2026-12-12.pdf', ticker:'ASML', assetType:'equity', key:'ASML'},
   {date:'2026-12-11', title:'Alphabet Inc. (GOOG) — Fundamental Re-underwrite', type:'research', file:'Alphabet_Inc_GOOG_Fundamental_Re_underwrite_2026-12-11.html', pdf:'Alphabet_Inc_GOOG_Fundamental_Re_underwrite_2026-12-11.pdf', ticker:'GOOG', assetType:'equity', key:'GOOG'},
@@ -3857,7 +3860,7 @@ function fmtReportDate(d){
   return parts[0];
 }
 
-const typeLabel = {daily:'Daily', weekly:'Weekly', research:'Research', portfolio:'Portfolio', market:'Market'};
+const typeLabel = {daily:'Daily', weekly:'Weekly', research:'Research', portfolio:'Portfolio', market:'Market', podcast:'Podcast'};
 const grid = document.getElementById('report-grid');
 function updateReportsTitle(){
   const activeCount = reports.filter(r=>!r.archived).length;
@@ -3892,7 +3895,7 @@ function renderReports(){
   filtered.forEach(r=>{
     const ext = r.file.split('.').pop().toUpperCase();
     const tickerBadge = r.ticker ? `<span class="report-ticker-badge" onclick="jumpToResearch('${r.ticker}', event)">${r.ticker} →</span>` : '';
-    const pdfChip = r.pdf ? `<span class="report-pdf-chip" onclick="openReportPdf('${r.pdf}', event)">PDF ↓</span>` : '';
+    const pdfChip = (r.pdf ? `<span class="report-pdf-chip" onclick="openReportPdf('${r.pdf}', event)">PDF ↓</span>` : '') + (r.audio ? `<span class="report-pdf-chip" onclick="openReportPdf('${r.audio}', event)">▶ Listen</span>` : '');
     grid.innerHTML += `<a class="report-card" href="${r.file}" target="_blank" rel="noopener">
       <div class="fmt">${ext}</div>
       <div class="date">${fmtReportDate(r.date)}</div>
