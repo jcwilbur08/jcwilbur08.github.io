@@ -1,44 +1,52 @@
 {
- "episodes": [
-  {
-   "title": "The Daily Close: Thursday, December 10, 2026",
-   "date": "2026-12-10",
-   "duration": "11:41",
-   "hosts": "Muse & Alex",
-   "file": "podcasts/portfolio-intelligence-daily-2026-12-10.mp3",
-   "summary": "A washout day: the S&P fell 2.9% as Nscale paused its Anthropic data center, Nvidia's Huang admitted chips were diverted to China, and the Adobe close-lock held the $2,000 sleeve."
-  },
-  {
-   "date": "2026-12-09",
-   "duration": "11:27",
-   "file": "podcasts/portfolio-intelligence-daily-2026-12-09.mp3",
-   "hosts": "Muse & Alex",
-   "summary": "The biggest day of the month delivered: the Fed hiked 25bp but tightened through the dots, Broadcom beat and raised while flagging a $50B financing exposure, Adobe's guide missed, and Nvidia's 10-Q landed on time.",
-   "title": "The Daily Close: Wednesday, December 9, 2026"
-  },
-  {
-   "date": "2026-12-08",
-   "duration": "11:21",
-   "file": "podcasts/portfolio-intelligence-daily-2026-12-08.mp3",
-   "hosts": "Muse & Alex",
-   "summary": "A narrow software-led bounce ahead of the Fed — Microsoft up 4% while Nvidia fell a fifth straight session and Uber was downgraded — with the Fed, Broadcom, Adobe, and Nvidia's 10-Q all landing Wednesday.",
-   "title": "The Daily Close: Tuesday, December 8, 2026"
-  },
-  {
-   "date": "2026-12-07",
-   "duration": "9:09",
-   "file": "podcasts/portfolio-intelligence-daily-2026-12-07.mp3",
-   "hosts": "Muse & Alex",
-   "summary": "The AI complex led a second straight down day; the portfolio fell just 0.16% while Meta jumped nearly 4% — and Wednesday brings the Fed, Broadcom, Adobe, and Nvidia’s 10-Q.",
-   "title": "The Daily Close: Monday, December 7, 2026"
-  },
-  {
-   "date": "2026-12-06",
-   "duration": "17:56",
-   "file": "podcasts/portfolio-intelligence-2026-12-07.mp3",
-   "hosts": "Muse & Alex",
-   "summary": "The Fed meets, Broadcom reports, TSMC publishes November sales, CPI lands, and Nvidia's late 10-Q.",
-   "title": "The Week Ahead: December 7–11, 2026"
-  }
- ]
+  "episodes": [
+    {
+      "title": "The Daily Close: Friday, December 11, 2026",
+      "date": "2026-12-11",
+      "duration": "11:43",
+      "hosts": "Muse & Alex",
+      "file": "podcasts/portfolio-intelligence-daily-2026-12-11.mp3",
+      "summary": "A partial bounce after Thursday's washout: Broadcom's cash-flow win, Nvidia testing the reassess line, Dell's disintermediation question, and oil's 6% slide."
+    },
+    {
+      "title": "The Daily Close: Thursday, December 10, 2026",
+      "date": "2026-12-10",
+      "duration": "11:41",
+      "hosts": "Muse & Alex",
+      "file": "podcasts/portfolio-intelligence-daily-2026-12-10.mp3",
+      "summary": "A washout day: the S&P fell 2.9% as Nscale paused its Anthropic data center, Nvidia's Huang admitted chips were diverted to China, and the Adobe close-lock held the $2,000 sleeve."
+    },
+    {
+      "date": "2026-12-09",
+      "duration": "11:27",
+      "file": "podcasts/portfolio-intelligence-daily-2026-12-09.mp3",
+      "hosts": "Muse & Alex",
+      "summary": "The biggest day of the month delivered: the Fed hiked 25bp but tightened through the dots, Broadcom beat and raised while flagging a $50B financing exposure, Adobe's guide missed, and Nvidia's 10-Q landed on time.",
+      "title": "The Daily Close: Wednesday, December 9, 2026"
+    },
+    {
+      "date": "2026-12-08",
+      "duration": "11:21",
+      "file": "podcasts/portfolio-intelligence-daily-2026-12-08.mp3",
+      "hosts": "Muse & Alex",
+      "summary": "A narrow software-led bounce ahead of the Fed \u2014 Microsoft up 4% while Nvidia fell a fifth straight session and Uber was downgraded \u2014 with the Fed, Broadcom, Adobe, and Nvidia's 10-Q all landing Wednesday.",
+      "title": "The Daily Close: Tuesday, December 8, 2026"
+    },
+    {
+      "date": "2026-12-07",
+      "duration": "9:09",
+      "file": "podcasts/portfolio-intelligence-daily-2026-12-07.mp3",
+      "hosts": "Muse & Alex",
+      "summary": "The AI complex led a second straight down day; the portfolio fell just 0.16% while Meta jumped nearly 4% \u2014 and Wednesday brings the Fed, Broadcom, Adobe, and Nvidia\u2019s 10-Q.",
+      "title": "The Daily Close: Monday, December 7, 2026"
+    },
+    {
+      "date": "2026-12-06",
+      "duration": "17:56",
+      "file": "podcasts/portfolio-intelligence-2026-12-07.mp3",
+      "hosts": "Muse & Alex",
+      "summary": "The Fed meets, Broadcom reports, TSMC publishes November sales, CPI lands, and Nvidia's late 10-Q.",
+      "title": "The Week Ahead: December 7\u201311, 2026"
+    }
+  ]
 }
