@@ -143,6 +143,9 @@ def main() -> None:
     changed = []
     for p in sorted(ROOT.rglob("*.html")):
         rel = p.relative_to(ROOT)
+        # Preserve the owner-approved HTML for this edition byte for byte.
+        if rel.as_posix() == "Anthropic_PBC_ANT_Full_Fundamental_Reunderwrite_2026-12-12.html":
+            continue
         if rel.name in SKIP_FILES:
             continue
         if any(part.startswith(".") for part in rel.parts):
