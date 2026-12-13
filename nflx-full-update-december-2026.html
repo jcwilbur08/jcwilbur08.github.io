@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark"><link rel="icon" href="data:,">
+<title>NFLX Full Update — December 2026 · Entry 185</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,650;8..60,800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eceae8;--paper:#fdfcfb;--ink:#1c1917;--muted:#6b625c;--line:#ddd6d1;--accent:#b20710;--accent2:#7a3b2e;--amber:#9a6206;--green:#0b6e4f;--soft:#f6ecea;--soft2:#f1eeec;--callout:#faf3f1}
+@media(prefers-color-scheme:dark){:root{--bg:#100d0d;--paper:#1a1616;--ink:#f0e9e7;--muted:#b3a49e;--line:#372d2b;--accent:#ff5a52;--accent2:#e0a08a;--amber:#e0aa4e;--green:#3ecf9a;--soft:#2a1d1c;--soft2:#221c1b;--callout:#241b1a}}
+html[data-theme="light"]{--bg:#eceae8;--paper:#fdfcfb;--ink:#1c1917;--muted:#6b625c;--line:#ddd6d1;--accent:#b20710;--accent2:#7a3b2e;--amber:#9a6206;--green:#0b6e4f;--soft:#f6ecea;--soft2:#f1eeec;--callout:#faf3f1}
+html[data-theme="dark"]{--bg:#100d0d;--paper:#1a1616;--ink:#f0e9e7;--muted:#b3a49e;--line:#372d2b;--accent:#ff5a52;--accent2:#e0a08a;--amber:#e0aa4e;--green:#3ecf9a;--soft:#2a1d1c;--soft2:#221c1b;--callout:#241b1a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,sans-serif;line-height:1.62;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button{min-height:2.25rem;font:inherit;cursor:pointer}
+.report{max-width:980px;margin:0 auto;background:var(--paper);box-shadow:0 0 60px rgba(0,0,0,.16)}
+.cover{background:linear-gradient(150deg,#0d0d0d 0%,#2b0a0c 48%,#831010 100%);color:#fdf3f2;padding:44px 54px 40px;min-height:78vh;display:flex;flex-direction:column}
+.cover-top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#f0c9c6;font-weight:600}
+.cover-main{margin:auto 0;padding:56px 0 40px}
+.company{font-family:"IBM Plex Mono",monospace;font-size:1rem;letter-spacing:.34em;color:#ff8a80;font-weight:600}
+.cover h1{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(2.3rem,6vw,4.3rem);line-height:1.04;margin:.35em 0 .4em;font-weight:800;max-width:15ch}
+.dek{font-size:clamp(1.02rem,2.4vw,1.25rem);line-height:1.55;color:#f6dedb;max-width:64ch;margin:0}
+.cover-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.25);padding-top:22px}
+.cover-meta strong{display:block;font-size:1.05rem}.cover-meta span{color:#f0c9c6;font-size:.92rem}
+.entry-stamp{font-family:"IBM Plex Mono",monospace;border:1.5px solid #ff8a80;border-radius:10px;padding:10px 16px;text-align:center}
+.entry-stamp b{display:block;font-size:1.35rem;line-height:1.1}.entry-stamp span{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:#f0c9c6}
+.rating-strip{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:3px solid var(--accent)}
+.rating-cell{padding:24px 22px;border-right:1px solid var(--line)}.rating-cell:last-child{border-right:0}
+.rating-cell .lab{font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.rating-cell .big{font-family:"Source Serif 4",serif;font-size:2.1rem;font-weight:800;line-height:1.15;margin:4px 0 2px}
+.rating-cell .sub{font-size:.9rem;color:var(--muted)}.buy{color:var(--accent)}
+.conviction{display:flex;gap:3px;margin-top:8px}.conviction i{width:16px;height:7px;border-radius:3px;background:var(--line)}.conviction i.on{background:var(--accent)}
+.toolbar{display:flex;gap:10px;justify-content:flex-end;padding:16px 54px 0;flex-wrap:wrap}
+.toolbar button{background:var(--soft);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-weight:600;font-size:.9rem}
+.toolbar button:hover{border-color:var(--accent)}
+.page{padding:34px 54px 10px}
+h2{font-family:"Source Serif 4",serif;font-size:clamp(1.55rem,3.6vw,2.15rem);line-height:1.18;margin:1.5em 0 .5em;font-weight:800}
+h2 .no{color:var(--accent);font-family:"IBM Plex Mono",monospace;font-size:.55em;vertical-align:.55em;margin-right:.6em}
+h3{font-size:1.08rem;margin:1.5em 0 .4em}p{margin:.65em 0;max-width:74ch}
+.lede{font-size:1.13rem;line-height:1.6}.muted{color:var(--muted)}.small{font-size:.88rem}
+.toc{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:26px 30px;margin:26px 0 8px}
+.toc h2{margin:0 0 14px;font-size:1.4rem}.toc ol{margin:0;padding:0;list-style:none;columns:2;column-gap:44px}
+.toc li{break-inside:avoid;margin:0 0 9px}.toc a{color:var(--ink);text-decoration:none;display:flex;gap:12px;padding:4px 0;min-height:32px;align-items:baseline}
+.toc a:hover{color:var(--accent)}.toc .n{font-family:"IBM Plex Mono",monospace;color:var(--accent);font-size:.85rem;font-weight:600;min-width:2ch}
+.callout{background:var(--callout);border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin:22px 0}
+.callout .lab{font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--accent);margin-bottom:6px}
+.callout p{margin:.35em 0}.callout.warn .lab{color:var(--amber)}
+.verdict{background:linear-gradient(140deg,var(--soft),var(--soft2));border:1.5px solid var(--accent);border-radius:16px;padding:26px 28px;margin:26px 0}
+.verdict .lab{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--accent)}.verdict p{font-size:1.06rem}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}
+.metric{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.metric .v{font-family:"Source Serif 4",serif;font-size:1.65rem;font-weight:800;line-height:1.1}
+.metric .l{font-size:.82rem;color:var(--muted);margin-top:4px;line-height:1.4}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.95rem}
+caption{text-align:left;font-weight:700;padding:0 0 10px;font-size:1rem}
+th{text-align:left;font-size:.74rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);border-bottom:2px solid var(--accent);padding:8px 10px 8px 0}
+td{padding:10px 10px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td.num,th.num{text-align:right;font-family:"IBM Plex Mono",monospace;font-size:.92rem}
+tr.total td{font-weight:700;border-top:2px solid var(--line)}
+.pos{color:var(--green);font-weight:600}.neg{color:var(--accent);font-weight:600}
+.chart{background:var(--callout);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin:24px 0}
+.chart h3{margin:0 0 4px}.chart .cap{font-size:.86rem;color:var(--muted);margin:0 0 14px}
+.bar-row{display:grid;grid-template-columns:170px 1fr 92px;gap:14px;align-items:center;margin:10px 0;font-size:.92rem}
+.bar-track{background:var(--line);border-radius:6px;height:18px;overflow:hidden}
+.bar-fill{height:100%;background:linear-gradient(90deg,#831010,var(--accent));border-radius:6px}
+.bar-fill.alt{background:linear-gradient(90deg,#5c4a42,#a08a7d)}
+.bar-row .val{text-align:right;font-family:"IBM Plex Mono",monospace;font-size:.9rem}
+ul.tight li{margin-bottom:8px;max-width:74ch}
+blockquote{margin:22px 0;padding:4px 0 4px 22px;border-left:3px solid var(--accent);font-family:"Source Serif 4",serif;font-size:1.18rem;line-height:1.5}
+blockquote cite{display:block;font-family:"IBM Plex Sans",sans-serif;font-size:.86rem;color:var(--muted);margin-top:8px;font-style:normal}
+.appendix{background:var(--soft2);margin-top:44px;padding:36px 54px 44px}.appendix h2{margin-top:.4em}
+.source-list{padding-left:1.3em}.source-list li{margin-bottom:9px;font-size:.92rem;overflow-wrap:anywhere}
+.source-list a{color:var(--accent2);text-decoration:none}.source-list a:hover{text-decoration:underline}
+footer{padding:26px 54px 40px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:.88rem}
+@media(max-width:760px){
+.cover{padding:32px 24px;min-height:64vh}.page,.appendix{padding-left:22px;padding-right:22px}
+.toolbar{padding:14px 22px 0;justify-content:flex-start}
+.rating-strip{grid-template-columns:1fr 1fr}.rating-cell{border-bottom:1px solid var(--line)}
+.metrics{grid-template-columns:1fr 1fr}.toc ol{columns:1}
+.bar-row{grid-template-columns:104px 1fr 76px;gap:9px}
+table,table tbody,table tr,table td{display:block}table thead{display:none}
+table tr{padding:10px 0;border-bottom:1px solid var(--line)}
+table td{display:flex;justify-content:space-between;gap:24px;padding:4px 0;border:0;text-align:right}
+table td::before{content:attr(data-label);color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;font-weight:700;text-align:left;padding-top:3px}
+table td:first-child{font-weight:600}table td:first-child::before{content:""}
+footer{padding-left:22px;padding-right:22px}
+}
+@media print{body{background:#fff}.report{box-shadow:none;max-width:none}.toolbar{display:none}
+.cover{min-height:96vh;page-break-after:always;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+h2{page-break-after:avoid}.callout,.verdict,.metric,.chart{break-inside:avoid}
+.appendix{page-break-before:always;background:#fff}a{color:#111;text-decoration:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
+<body><main class="report">
+
+<section class="cover">
+<div class="cover-top"><span>Full update · Institutional research</span><span>Saturday, December 12, 2026</span></div>
+<div class="cover-main">
+<div class="company">NETFLIX · NASDAQ: NFLX</div>
+<h1>The problems are known. The price finally pays for them.</h1>
+<p class="dek">Netflix is down roughly a third in 2026 on decelerating growth, a slower advertising ramp and contested engagement — while guiding to a 31.5% operating margin, about $12 billion of free cash flow and the largest buyback quarter in its history. At 16.5× 2027 earnings, the desk upgrades the stock. Conviction stops at 6: January has to prove engagement and 2027 growth, not merely assert them.</p>
+</div>
+<div class="cover-foot">
+<div class="cover-meta"><strong>Netflix, Inc.</strong><span>Streaming · Advertising · Live events — post 10-for-1 split</span></div>
+<div class="entry-stamp"><b>185</b><span>Research entry</span></div>
+</div>
+</section>
+
+<section class="rating-strip" aria-label="Desk rating summary">
+<div class="rating-cell"><div class="lab">Desk rating — NFLX</div><div class="big buy">Buy</div><div class="sub">Conviction <strong>6/10</strong> · upgraded from Hold 5/10</div><div class="conviction" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></div></div>
+<div class="rating-cell"><div class="lab">12-month target</div><div class="big">$80</div><div class="sub">Raised from $72 · 21.3× 2027E EPS of $3.76</div></div>
+<div class="rating-cell"><div class="lab">Reference close · Dec 11</div><div class="big">$61.89</div><div class="sub">Implied upside <strong class="pos">+29.3%</strong> to target</div></div>
+<div class="rating-cell"><div class="lab">Position held</div><div class="big">500 sh</div><div class="sub">Avg cost $9.43 · +556% · ≈1.9% weight</div></div>
+</section>
+
+<div class="toolbar">
+<button type="button" id="themeBtn" aria-label="Toggle dark or light theme">Dark / light</button>
+<button type="button" id="pdfBtn">Download PDF</button>
+</div>
+
+<div class="page">
+<nav class="toc" aria-label="Report map"><h2>Report map</h2><ol>
+<li><a href="#verdict"><span class="n">—</span>Executive verdict: an upgrade on price, not on narrative</a></li>
+<li><a href="#q3"><span class="n">1</span>The October print: profit beat, revenue in line</a></li>
+<li><a href="#guidance"><span class="n">2</span>Guidance: growth decelerates, margin does not</a></li>
+<li><a href="#ads"><span class="n">3</span>Advertising: growing over 80%, still behind plan</a></li>
+<li><a href="#pricing"><span class="n">4</span>Pricing, churn and the end of paid-sharing tailwind</a></li>
+<li><a href="#content"><span class="n">5</span>Content, live events and the reported World Cup win</a></li>
+<li><a href="#warner"><span class="n">6</span>Warner Bros.: the deal Netflix was paid not to do</a></li>
+<li><a href="#competition"><span class="n">7</span>Competition: YouTube is the engagement benchmark</a></li>
+<li><a href="#financials"><span class="n">8</span>Cash, balance sheet and the buyback machine</a></li>
+<li><a href="#tape"><span class="n">9</span>The tape since October and what the Street did</a></li>
+<li><a href="#valuation"><span class="n">10</span>Valuation: what $80 assumes, what $61.89 discounts</a></li>
+<li><a href="#position"><span class="n">11</span>The position: a large gain at a material weight</a></li>
+<li><a href="#checkpoints"><span class="n">12</span>January checkpoints: the numbers that settle it</a></li>
+<li><a href="#appendix"><span class="n">A</span>Appendix — sources &amp; open questions</a></li>
+</ol></nav>
+
+<section id="verdict">
+<h2>Executive verdict: an upgrade on price, not on narrative</h2>
+<p class="lede"><strong>Buy, conviction 6/10, 12-month target $80 — upgraded from Hold 5/10 and $72.</strong> At Friday's $61.89 close the target implies +29.3% upside. The upgrade is not a claim that the bear case was wrong. Engagement growth is thin, the advertising rollout missed its own plan, US content leadership changed in October, and revenue growth has decelerated every quarter of 2026. The claim is narrower and, in the desk's view, sufficient: at 16.5× 2027 estimated earnings and roughly 13.7–13.9× 2028 earnings, after a fall of roughly a third this year, the valuation now compensates for problems that are already known, quantified and largely in the price.</p>
+<p>Three facts carry the upgrade. First, profitability is not the debate: Netflix guides to about $51.1 billion of 2026 revenue, up 13%, at a 31.5% operating margin, with operating income growing over 20%. Second, cash conversion is real even after stripping out the one-off: guided free cash flow of about $12.0 billion includes the $2.8 billion Warner Bros. termination fee, which leaves about $9.2 billion excluding it on calculated arithmetic — still a business funding roughly $20 billion of implied cash content spend and retiring stock at pace. Third, capital return has become a genuine per-share engine: $4.80 billion of buybacks in the third quarter alone, the largest quarter in company history, with $22.3 billion of authorisation remaining and the diluted share count down 3.3% year on year.</p>
+<p>Why conviction is 6 and not 7 is equally specific. Piper Sandler downgraded the stock to Neutral with a $70 target on December 11, citing Top-10 viewing hours down 23% quarter to date — a fifth straight quarterly decline on that measure — and Bernstein cut its target to $75 the same day while keeping an Outperform rating. YouTube holds roughly double Netflix's share of US television viewing. The advertising business, for all its growth, was guided down from about $3.0 billion to about $2.7 billion for 2026 because product capabilities rolled out more slowly than planned. And the reported — not confirmed — win of US rights to the 2030 and 2034 men's FIFA World Cups, at a reported $3.5–4.0 billion, raises a capital-commitment question that cannot be underwritten until Netflix or FIFA confirms price, scope and payment schedule.</p>
+<div class="verdict"><div class="lab">Desk verdict</div>
+<p>Own it, and the rating now says so. The $80 target is 21.3× 2027 estimated EPS of $3.76, in line with Morningstar's $80 fair value and below Street average targets, which sit at $83.81 on one provider's count of 52 analysts and $87.71 on another's — providers kept separate throughout this report, never averaged. No price gate is installed on NFLX and none is proposed: at about 1.9% of the portfolio, with an unrealised gain of about 556%, any add is a sizing decision for the CIO, not a trigger waiting to fire. The January print — 2027 revenue and margin guidance, the first advertising guide for 2027, and second-half engagement — is where conviction either earns a 7 or the upgrade gets revisited.</p></div>
+<div class="metrics">
+<div class="metric"><div class="v">$51.1B</div><div class="l">Guided 2026 revenue, +13% — company guidance</div></div>
+<div class="metric"><div class="v">31.5%</div><div class="l">Guided 2026 operating margin, vs 29.5% in 2025</div></div>
+<div class="metric"><div class="v">~$12.0B</div><div class="l">Guided 2026 free cash flow, incl. $2.8B termination fee</div></div>
+<div class="metric"><div class="v">16.5×</div><div class="l">Price / 2027E EPS at $61.89 — calculated</div></div>
+</div>
+</section>
+
+<section id="q3">
+<h2><span class="no">01</span>The October print: profit beat, revenue in line</h2>
+<p>Netflix reported the third quarter on October 20, 2026. The desk's prior record of that print verifies against the primary shareholder letter, with one nuance that matters: revenue was in line, not a beat. The beat was profit, and part of it was expense timing rather than a new run rate.</p>
+<table><caption>Q3 2026 reported results (quarter ended September 30, 2026)</caption>
+<thead><tr><th>Metric</th><th class="num">Q3 2026</th><th class="num">Q3 2025</th><th class="num">Change</th></tr></thead><tbody>
+<tr><td>Revenue</td><td class="num" data-label="Q3 2026">$12,874m</td><td class="num" data-label="Q3 2025">$11,510m</td><td class="num" data-label="Change">+11.8%</td></tr>
+<tr><td>Operating income</td><td class="num" data-label="Q3 2026">$4,459m</td><td class="num" data-label="Q3 2025">$3,248m</td><td class="num" data-label="Change">+37%</td></tr>
+<tr><td>Operating margin</td><td class="num" data-label="Q3 2026">34.6%</td><td class="num" data-label="Q3 2025">28.2%</td><td class="num" data-label="Change">+640bp</td></tr>
+<tr><td>Net income</td><td class="num" data-label="Q3 2026">$3,664m</td><td class="num" data-label="Q3 2025">$2,547m</td><td class="num" data-label="Change">+44%</td></tr>
+<tr><td>Diluted EPS</td><td class="num" data-label="Q3 2026">$0.87</td><td class="num" data-label="Q3 2025">$0.59</td><td class="num" data-label="Change">+49%</td></tr>
+<tr><td>Free cash flow</td><td class="num" data-label="Q3 2026">$2,884m</td><td class="num" data-label="Q3 2025">$2,660m</td><td class="num" data-label="Change">+$224m</td></tr>
+<tr><td>Diluted shares</td><td class="num" data-label="Q3 2026">4,195m</td><td class="num" data-label="Q3 2025">4,340m</td><td class="num" data-label="Change">−3.3%</td></tr>
+</tbody></table>
+<p class="small muted">All figures reported. Free cash flow is company-defined: operating cash flow less capital expenditure. EPS growth as stated in the letter; 47–48% on rounded inputs.</p>
+<p>Diluted EPS of $0.87 beat the $0.82 consensus bar carried by both FactSet-compiled and Zacks reporting. Revenue of $12.874 billion essentially matched consensus around $12.87–12.88 billion and Netflix's own $12.86 billion forecast. Operating margin of 34.6% beat the company's own 33.2% forecast, in the letter's words, “primarily due to the timing of expenses” — costs pushed into the fourth quarter, which is one reason fourth-quarter margin guidance looks soft.</p>
+<div class="callout warn"><div class="lab">Margin comparison — read with care</div>
+<p>The 640-basis-point year-on-year margin expansion overstates underlying progress. Q3 2025 absorbed a charge of about $619 million for a Brazilian non-income tax dispute covering 2022 through Q3 2025, which cut that quarter's margin by more than five points; without it, Q3 2025 margin would have been about 33.6%. Like-for-like expansion is therefore about one point, calculated — still expansion, but not the headline number.</p></div>
+<div class="chart"><h3>Revenue by region, Q3 2026</h3><p class="cap">Reported. Growth decelerated versus Q2 in every region except UCAN.</p>
+<div class="bar-row"><span>UCAN · +11%</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="val">$5,628m</span></div>
+<div class="bar-row"><span>EMEA · +11%</span><div class="bar-track"><div class="bar-fill" style="width:73%"></div></div><span class="val">$4,107m</span></div>
+<div class="bar-row"><span>LATAM · +17%</span><div class="bar-track"><div class="bar-fill" style="width:28%"></div></div><span class="val">$1,603m</span></div>
+<div class="bar-row"><span>APAC · +12%</span><div class="bar-track"><div class="bar-fill" style="width:27%"></div></div><span class="val">$1,537m</span></div>
+</div>
+<p>Regionally, UCAN grew 11%, EMEA 11% (9% FX-neutral), LATAM 17% (12% FX-neutral) and APAC 12% (15% FX-neutral). The deceleration from Q2 — when EMEA grew 14%, LATAM 21% and APAC 16% — is the growth story in miniature: still double-digit everywhere, slower almost everywhere.</p>
+<p>What Netflix no longer tells us matters as much. The company stopped reporting quarterly paid memberships and average revenue per member from Q1 2025, announcing memberships only at milestones; the last was crossing 325 million paid memberships in Q4 2025, with an audience described as approaching one billion people. No Q3 membership, net-adds or ARM figure was disclosed, and any per-member arithmetic from the outside is a calculated bound, not reported ARM. Engagement disclosure is thinner too: churn improved year on year globally and in the US and beat forecast, retention was described as healthy in every region, India view hours rose 24%, and non-English viewing now exceeds a third of the total — but no global Q3 view-hours number was given. First-half 2026 view hours were over 97 billion, up 2% year on year. That 2% is the single most contested number in the stock.</p>
+<p>October also brought organisational change: about 1,000 jobs cut, roughly 6% of staff, mainly in product, technology, legal and HR; chief content officer Bela Bajaria departed after a decade, replaced by former Fox and Disney executive Peter Rice; film chief Dan Lin also left. Management framed the moves as redirecting investment to high-impact areas and did not quantify savings. Bears read it as an admission on US content execution; bulls read it as cost discipline arriving before the margin guide needed it. Either way, the fourth-quarter guide carries about 120 basis points of layoff costs.</p>
+</section>
+
+<section id="guidance">
+<h2><span class="no">02</span>Guidance: growth decelerates, margin does not</h2>
+<p>The selloff after the print was a guidance story. Fourth-quarter revenue is guided to $13.442 billion, up 11.5% year on year, with operating income of $3.50 billion at a 26.0% margin and diluted EPS of $0.67 — soft against then-consensus of about $13.52 billion and $0.73. Full-year 2026 revenue guidance settled at about $51.1 billion, up 13%, marginally below the midpoint of the prior $51.0–51.4 billion range; operating margin guidance held at 31.5%, where it has sat all year; free-cash-flow guidance was cut to about $12.0 billion from about $12.5 billion, primarily for the expected closing of a real-estate transaction in Q4. Subscription revenue outperformed plan; advertising was the shortfall.</p>
+<table><caption>Trajectory, 2024–2026E</caption>
+<thead><tr><th>Metric</th><th class="num">2024</th><th class="num">2025</th><th class="num">2026E</th></tr></thead><tbody>
+<tr><td>Revenue</td><td class="num" data-label="2024">$39.001B</td><td class="num" data-label="2025">$45.183B</td><td class="num" data-label="2026E">~$51.1B guided</td></tr>
+<tr><td>Revenue growth</td><td class="num" data-label="2024">+15.6%</td><td class="num" data-label="2025">+15.9%</td><td class="num" data-label="2026E">+13% guided</td></tr>
+<tr><td>Operating income</td><td class="num" data-label="2024">$10.418B</td><td class="num" data-label="2025">$13.327B</td><td class="num" data-label="2026E">~$16.1B implied</td></tr>
+<tr><td>Operating margin</td><td class="num" data-label="2024">26.7%</td><td class="num" data-label="2025">29.5%</td><td class="num" data-label="2026E">31.5% guided</td></tr>
+<tr><td>Diluted EPS</td><td class="num" data-label="2024">$1.98</td><td class="num" data-label="2025">$2.53</td><td class="num" data-label="2026E">$3.56–3.58 est.</td></tr>
+<tr><td>Free cash flow</td><td class="num" data-label="2024">$6.92B</td><td class="num" data-label="2025">$9.46B</td><td class="num" data-label="2026E">~$12.0B guided</td></tr>
+</tbody></table>
+<p class="small muted">2024–2025 reported; 2026 revenue, margin and FCF are company guidance; 2026 operating income is calculated from guided margin; 2026 EPS is consensus by provider and includes the $2.8 billion termination fee. All per-share figures split-adjusted.</p>
+<p>The shape of 2026 is now clear: revenue growth stepping down from 17.6% in Q4 2025 toward a guided 11.5% in Q4 2026, while margin expands and operating income grows over 20%. That is a maturing compounder's profile, and the market has spent the year deciding what multiple it deserves. The desk's answer, at this price, is in section 10. What January must supply is the 2027 version of this table from management's own mouth: consensus currently sits near $56.5 billion of revenue, up about 10.6–10.8%, at a margin around 33.3% on one provider's compilation. Whether management commits to double-digit growth is the first checkpoint.</p>
+</section>
+
+<section id="ads">
+<h2><span class="no">03</span>Advertising: growing over 80%, still behind plan</h2>
+<p>Advertising is simultaneously the fastest-growing line in the business and the clearest execution miss of 2026. Ad revenue exceeded $1.5 billion in 2025, up more than two-and-a-half times on 2024. For 2026 it is guided to about $2.7 billion — still growth of over 80%, as co-CEO Greg Peters put it on the Q3 call, but cut from about $3.0 billion because, in the letter's words, of a “slightly slower than expected rollout of some ad product capabilities.” Peters called the business “a bit behind” an aggressive target. At about 5.3% of guided 2026 revenue, calculated, ads remain small enough that the miss is a credibility question more than a financial one — which is precisely why it moved the stock.</p>
+<div class="chart"><h3>Ad revenue: reported, guided, forecast</h3><p class="cap">2025 reported as over $1.5B; 2026 company guidance after the October cut; 2027 is one firm's forecast, not guidance.</p>
+<div class="bar-row"><span>2025 reported</span><div class="bar-track"><div class="bar-fill alt" style="width:38%"></div></div><span class="val">&gt;$1.5B</span></div>
+<div class="bar-row"><span>2026 guided</span><div class="bar-track"><div class="bar-fill" style="width:68%"></div></div><span class="val">~$2.7B</span></div>
+<div class="bar-row"><span>2027 forecast</span><div class="bar-track"><div class="bar-fill alt" style="width:100%"></div></div><span class="val">$4.0B</span></div>
+</div>
+<p>Reach is not the constraint. The ads plan passed 250 million global monthly active viewers at the May 2026 upfront, with over 80% of ads-plan members watching weekly, more than 60% of new sign-ups in ads markets choosing the ads plan, and over 4,000 advertisers. Definitions have changed along the way — 94 million monthly active users in May 2025, 190 million monthly active viewers that November — so the series cannot be spliced naively. The monetisation gap is the point: about $2.7 billion over more than 250 million viewers is roughly $11 per viewer per year, calculated. Bulls see a long runway of fill-rate and pricing improvement; bears ask why, three years in, the number is still $11.</p>
+<p>The infrastructure is being built out in earnest. The in-house Netflix Ads Suite is live across the 12 ads countries; programmatic access was extended in 2026 through the major demand-side platforms, pause ads and live inventory became programmatically buyable in the summer, measurement inside buying tools is expanding, and the company received its first MRC accreditation for US in-stream impression reporting. US upfront commitments for 2026–27 nearly doubled year on year, and sponsorships for the 2027 Women's World Cup reportedly sold out. The ads tier launches in 15 new countries in 2027, starting in March with nine EMEA markets plus Colombia, Peru and New Zealand.</p>
+<p>Two caveats belong on the record. Netflix does not disclose ad margins, and ads-plan average revenue per member still trails the standard ad-free plan, though management says the gap is narrowing and presents it as unrealised upside. And measurement remains, by trade reporting and management's own priorities, a work in progress against the standards advertisers get from Meta and Google. For 2027, MoffettNathanson forecasts $4.0 billion of ad revenue — opinion, published after the cut — worth roughly 250 basis points of topline growth. Netflix has given no 2027 ad guidance. That guide, against the $4.0 billion marker, is the second January checkpoint.</p>
+</section>
+
+<section id="pricing">
+<h2><span class="no">04</span>Pricing, churn and the end of paid-sharing tailwind</h2>
+<p>Pricing power is the quiet pillar of the bull case, and 2026 tested it directly. On March 26 Netflix raised US prices for the second time in just over a year: Standard with Ads from $7.99 to $8.99, Standard from $17.99 to $19.99, Premium from $24.99 to $26.99, with extra-member slots rising too. The UK followed in September — ads plan £5.99 to £7.99, Standard £12.99 to £13.99, Premium £18.99 to £20.99 — with increases also reported in Mexico, Spain, Canada and Germany during the year. India, notably, has not moved since December 2021.</p>
+<p>The response, per management, was “consistent with prior adjustments and our expectations,” and Q3 churn improved year on year both globally and in the US. Third-party estimates put Netflix monthly churn around 2%, against roughly 6–8% for many rivals — secondary data, not company disclosure, but directionally consistent with the retention story. The sector backdrop is rotation: Deloitte's 2026 survey found 41% of US consumers had cancelled a paid streaming service in the prior six months, with 22% later returning. Netflix's churn advantage inside that behaviour is the moat in operational form.</p>
+<p>Paid sharing, by contrast, is now steady state. Household enforcement with paid extra-member slots is the permanent architecture; management no longer quantifies an incremental tailwind, and the 2023–24 conversion wave is in the base. Remaining benefit comes through extra-member price rises and ads-plan conversion, not a disclosed new cohort. That matters for underwriting: the member-growth engine of the last three years is spent, and growth from here is price, ads, international depth and engagement. The $11 gap between the $8.99 ads plan and $19.99 Standard frames the next pricing question — whether January signals a 2027 increase, and on which tier.</p>
+</section>
+
+<section id="content">
+<h2><span class="no">05</span>Content, live events and the reported World Cup win</h2>
+<p>Netflix does not publish a single content-spend target. Guidance implies cash content spend of about $20 billion in 2026 — amortisation up roughly 10% year on year, cash at about 1.1× amortisation — a derived estimate, against reported 2025 cash spend of $17.1 billion. Nine-month additions to content assets were $14.934 billion against amortisation of $12.765 billion, and content assets stood at $34.605 billion net at September 30, with $25.223 billion of streaming content obligations. Those obligations, not the $15.3 billion of gross debt, are the larger fixed commitment on the balance sheet.</p>
+<p>The Q3 slate delivered volume: <em>The Last House</em> at 91 million views on a first-91-days basis, <em>Facing El Chapo</em> at 58 million, and a strong India slate. The Q4 slate leans on prestige and franchise — a Fincher/Pitt/Tarantino film, <em>East of Eden</em>, <em>The Diplomat</em>, <em>Lupin</em>, <em>Emily in Paris</em> — alongside a visible strategy shift toward licensing: a TF1 partnership in France, a new Disney licensing deal, and third-party content sitting next to originals rather than beneath them. Under a new content chief, whether that licensing tilt deepens is a January question.</p>
+<p>Live is small in hours and large in effect: just over 5% of 2026 content spend, about 1% of view hours, yet credited with six of the ten best new-member sign-up days in five years. WWE Raw runs weekly; 2026 added MLB events and a World Baseball Classic in Japan that set records; the NFL Melbourne game drew a reported 18.5 million US average audience, and the inaugural Thanksgiving Eve game on November 25 drew 16.5 million — its smallest NFL audience yet, against 27.5 million for Christmas 2025, though Nielsen methodology changed on August 31, 2026 and cross-year comparisons are not like-for-like. Anthony Joshua beat Tyson Fury on Netflix in Cardiff on December 11 before 74,075 people; viewership had not been disclosed as of December 12. Christmas Day brings a doubleheader, and a Week 18 game follows on January 9.</p>
+<div class="callout warn"><div class="lab">Reported, not confirmed — FIFA World Cup rights</div>
+<p>On December 11, Bloomberg, AP and Variety reported that Netflix won US rights to the 2030 and 2034 men's FIFA World Cups for $3.5–4.0 billion — roughly $700 million above the next bidder, with Fox and Univision and Amazon also reported to have bid — and that all matches would sit on all tiers including the ads plan. Fox Sports confirmed FIFA told it on December 11 that it would not retain the rights. <strong>Netflix and FIFA had not officially announced the deal as of December 12 and did not comment.</strong> Price, territorial scope — US only in most reports, US and Canada in some — and payment schedule are unconfirmed until a company or FIFA announcement or a filing. The stock rose 3.2% on the day despite a downgrade that morning. The desk treats this as a reported strategic shift toward marquee live rights with a material capital commitment attached, not as a done deal to be modelled. Netflix already holds confirmed US and Canada rights to the 2027 and 2031 Women's World Cups.</p></div>
+<p>Games and AI are options, not lines in the model. Cloud gaming monthly active players are up elevenfold since the October 2025 expansion, a kids' app launched in April, and management sizes the games market at about $150 billion excluding China and Russia — its own estimate — with no games revenue disclosed and investment described as small against content spend. Generative AI workflows touched about 300 titles in 2026, mainly in post-production and effects, with management saying savings will likely be reinvested in content rather than dropped to margin. Video podcasts and vertical video are the defensive flank against short-form attention. None of this is in the $80 target; all of it is in the option value the multiple quietly carries.</p>
+</section>
+
+<section id="warner">
+<h2><span class="no">06</span>Warner Bros.: the deal Netflix was paid not to do</h2>
+<p>The Warner Bros. Discovery saga is settled history, and it ended well for Netflix shareholders — a fact the 2026 share price has not fully credited. On December 5, 2025 Netflix agreed to acquire Warner Bros., HBO and HBO Max for $27.75 a share, an $82.7 billion enterprise value, later amended to all cash, with bridge commitments raised to $42.2 billion and buybacks paused to preserve cash. On February 26, 2026, after the WBD board deemed Paramount Skydance's revised $31 a share cash offer for all of WBD a superior proposal, Netflix declined to match.</p>
+<blockquote>“At the price required to match Paramount Skydance's latest offer, the deal is no longer financially attractive… this transaction was always a 'nice to have' at the right price, not a 'must have' at any price.”<cite>Netflix co-CEOs, February 2026, on declining to match</cite></blockquote>
+<p>Paramount paid the $2.8 billion termination fee owed to Netflix on WBD's behalf. The fee landed in Q1 2026 other income, which is why Q1 net income was $5.283 billion and EPS $1.23, against $3.4–3.7 billion in Q2 and Q3 — and why 2026 consensus EPS growth into 2027 looks artificially flat. The combined Paramount/WBD company closed on October 6, 2026 as Skydance, with about $87 billion of debt on one rating-agency estimate, over $6 billion of cost savings targeted, and layoffs signalled for early 2027. Netflix shares jumped about 10% after hours on the walk-away. There has been no confirmed Netflix involvement since February; any talk of a return for Warner assets is rumour, with nothing in filings or company statements to support it.</p>
+<p>The underwriting point is capital allocation discipline demonstrated under pressure. Netflix was prepared to fund an $82.7 billion acquisition, refused to chase it $3.25 a share higher, collected $2.8 billion for its trouble, resumed buybacks at record pace within two quarters, and now faces a rival that owns HBO but carries the debt Netflix declined. If the reported World Cup rights are confirmed, the contrast is instructive: selective, rights-based live spending measured in single-digit billions, against a studio acquisition that would have consumed the balance sheet. Discipline is not a growth strategy, but at 16.5× earnings it is worth paying something for.</p>
+</section>
+
+<section id="competition">
+<h2><span class="no">07</span>Competition: YouTube is the engagement benchmark</h2>
+<div class="chart"><h3>US TV share, Nielsen Gauge — August 2026</h3><p class="cap">TV sets only, not mobile. Nielsen methodology changed in September 2026; later readings are not spliced onto this series.</p>
+<div class="bar-row"><span>YouTube</span><div class="bar-track"><div class="bar-fill alt" style="width:100%"></div></div><span class="val">15.8%</span></div>
+<div class="bar-row"><span>Netflix</span><div class="bar-track"><div class="bar-fill" style="width:49%"></div></div><span class="val">7.7%</span></div>
+</div>
+<p>YouTube is the competitor that matters, and the gap is structural. In August 2026 it held a record 15.8% of US television viewing against Netflix's 7.7%, with streaming overall at 49.6%. A later Nielsen chart, on changed methodology, showed YouTube at 14.2% and Netflix around 7.8% — the levels moved with the ruler, the two-to-one relationship did not. YouTube's advertising revenue was $11.21 billion in Q3 2026 alone, up 9% — roughly four times Netflix's guided full-year ad revenue. That is the scale against which Netflix's $11 per viewer per year must be judged: the headroom is real, and so is the incumbent.</p>
+<p>Disney is the closest like-for-like rival and is becoming harder to read: it stopped reporting subscriptions after 196 million combined Disney+/Hulu at September 2025, reported entertainment streaming operating income of $2.568 billion for fiscal 2026 at an 11.5% margin — roughly doubling — and will stop disclosing even that from fiscal Q1 2027, while guiding content spend up about 9% to $26 billion. Disney also licenses titles to Netflix. Amazon discloses neither Prime Video subscribers nor financials; its ad tier reaches over 315 million monthly users on trade reporting, management calls the business profitable with revenue in the tens of billions, and it was a reported losing bidder for the World Cup rights. Apple TV has no ad tier, raised price to $14.99 in August, and is estimated by third parties at about 45 million subscribers with losses over $1 billion a year — estimates Apple does not confirm. Skydance combines Paramount+, HBO Max, CBS and CNN under heavy debt. TikTok's US joint venture closed in January 2026 with over 200 million claimed US users, and every streamer, Netflix included, is answering with vertical video, creators and podcasts.</p>
+<p>The desk's read: Netflix's competitive position is best-in-class among paid streamers — churn, pricing, global depth, non-English catalogue — and second in the broader contest for television attention, where YouTube's free, creator-fed model sets the engagement ceiling. Both can be true, and the multiple should reflect both. At the April high it reflected only the first; at $61.89 it arguably reflects only the second.</p>
+</section>
+
+<section id="financials">
+<h2><span class="no">08</span>Cash, balance sheet and the buyback machine</h2>
+<p>Free-cash-flow conversion tells the maturity story with one distortion to strip out. FCF was 66% of operating income in 2024 and 71% in 2025; guided 2026 conversion is about 75% including the termination fee and about 57% excluding it, calculated — the gap being cash content spend at 1.1× amortisation plus the fourth-quarter real-estate closing. Nine-month 2026 free cash flow was $9.503 billion. Even on the ex-fee basis, this is a business generating roughly $9 billion of cash after funding the largest content budget in streaming.</p>
+<table><caption>Balance sheet and capital return, September 30, 2026</caption>
+<thead><tr><th>Item</th><th class="num">Figure</th><th>Note</th></tr></thead><tbody>
+<tr><td>Cash</td><td class="num" data-label="Figure">$8.194B</td><td data-label="Note">Plus $0.029B short-term investments</td></tr>
+<tr><td>Gross debt</td><td class="num" data-label="Figure">$15.3B</td><td data-label="Note">Par $15.337B; $3.0B revolver undrawn to Apr 2029</td></tr>
+<tr><td>Net debt</td><td class="num" data-label="Figure">~$7.1B</td><td data-label="Note">Calculated, par basis</td></tr>
+<tr><td>Content obligations</td><td class="num" data-label="Figure">$25.223B</td><td data-label="Note">The larger fixed commitment</td></tr>
+<tr><td>Q3 buybacks</td><td class="num" data-label="Figure">$4.797B</td><td data-label="Note">63.9m shares; largest quarter ever</td></tr>
+<tr><td>9M buybacks</td><td class="num" data-label="Figure">$10.782B</td><td data-label="Note">Exceeding 9M free cash flow</td></tr>
+<tr><td>Authorisation remaining</td><td class="num" data-label="Figure">$22.3B</td><td data-label="Note">No expiry</td></tr>
+</tbody></table>
+<p class="small muted">Reported, except net debt calculated. Maturities are spread: about $1.0B in November 2026 pre-funded by a Q3 bond issue, roughly €1.476B in May 2027, then 2028–2030 tranches and long tails.</p>
+<p>Buybacks paused during the Warner process — about $1.3 billion in Q1 — then ran at $4.714 billion in Q2 and $4.797 billion in Q3. Nine-month repurchases exceeded nine-month free cash flow, funded from the termination fee and the balance sheet, which is exactly what a windfall should fund. There is no dividend, none has ever been paid, and the annual report says none is expected in the foreseeable future; the stated order is reinvest, protect liquidity, then buy back stock. At the current pace the share count falls roughly 3–5% a year, which converts mid-single-digit net-income growth into double-digit EPS growth once the termination-fee comparison washes out. The 10-for-1 split, effected after the close on November 14, 2025, is cosmetic; every price and per-share figure in this report is post-split.</p>
+</section>
+
+<section id="tape">
+<h2><span class="no">09</span>The tape since October and what the Street did</h2>
+<p>The stock closed at $68.69 on October 20 before the print, fell about 5.8% after hours and about 5.3% the next session on the soft guide and ad cut, then slid through November to a 52-week intraday low of $56.56 on November 20 amid a broad technology selloff, recovered to $61.58 by month-end, dipped to $58.98 on December 7, and rose 3.17% to $61.89 on December 11 on the reported World Cup win. The 52-week high was $108.95 on April 16. Year-to-date return is about −34% on one provider's basis and about −36% on another's; the desk quotes roughly a third and leaves the providers unreconciled rather than inventing precision. Earnings forecasts barely moved from May to November while the multiple compressed — the decline is a re-rating, not an estimate collapse.</p>
+<table><caption>Named analyst actions, November–December 2026</caption>
+<thead><tr><th>Date</th><th>Firm · analyst</th><th>Action</th><th class="num">Target</th></tr></thead><tbody>
+<tr><td>Nov 20</td><td data-label="Firm">Bernstein · Laurent Yoon</td><td data-label="Action">Reiterated Outperform</td><td class="num" data-label="Target">—</td></tr>
+<tr><td>Nov 23</td><td data-label="Firm">Evercore ISI · Mark Mahaney</td><td data-label="Action">Reiterated Outperform</td><td class="num" data-label="Target">$90</td></tr>
+<tr><td>Nov 25</td><td data-label="Firm">Needham · Laura Martin</td><td data-label="Action">Maintained Hold</td><td class="num" data-label="Target">None</td></tr>
+<tr><td>Dec 4</td><td data-label="Firm">Bank of America · Jessica Reif Ehrlich</td><td data-label="Action">Maintained Buy</td><td class="num" data-label="Target">$90</td></tr>
+<tr><td>Dec 8</td><td data-label="Firm">Stifel · Cory Carpenter</td><td data-label="Action">Initiated Hold</td><td class="num" data-label="Target">$65</td></tr>
+<tr><td>Dec 8</td><td data-label="Firm">UBS · John Hodulik</td><td data-label="Action">Maintained Buy</td><td class="num" data-label="Target">$100</td></tr>
+<tr><td>Dec 11</td><td data-label="Firm">Piper Sandler · Thomas Champion</td><td data-label="Action">Downgraded to Neutral</td><td class="num" data-label="Target">$70</td></tr>
+<tr><td>Dec 11</td><td data-label="Firm">Bernstein · Laurent Yoon</td><td data-label="Action">Outperform, target cut</td><td class="num" data-label="Target">$75</td></tr>
+<tr><td>Dec 11–12</td><td data-label="Firm">BMO · Brian Pitz</td><td data-label="Action">Reiterated Outperform</td><td class="num" data-label="Target">$125</td></tr>
+</tbody></table>
+<p class="small muted">Targets are the firms' opinions, not the desk's. Bernstein's note is dated December 10 in some reporting and December 11 in others. October's post-print cuts included BofA $105 to $90, Citi $100 to $85, Morgan Stanley $80 to $77 and UBS $115 to $100.</p>
+<p>The two December notes that matter frame the debate cleanly. Stifel initiated at Hold, $65, arguing the stock “needs stronger engagement to support a re-rating,” with short-form competition a structural headwind, valuing Netflix at 20× its 2027 free-cash-flow estimate. Piper downgraded on the viewing data — Top-10 hours down 23% quarter to date, partly offset by Nielsen Top-10 share recovering to about 45% — and forecasts revenue growth of 10.5% in 2027 and 9.5% in 2028. Bernstein, cutting to $75 while staying Outperform, called scale the unmatched advantage and the stock cheap, but warned the bar remains high without a catalyst. BMO, at the other extreme, held $125 and read the reported World Cup win as a customer- and advertiser-acquisition event. The desk sits between Bernstein and the Street average: cheap, catalyst-dependent, engagement-contingent. That is a 6.</p>
+</section>
+
+<section id="valuation">
+<h2><span class="no">10</span>Valuation: what $80 assumes, what $61.89 discounts</h2>
+<table><caption>Street ratings and targets by provider — kept separate</caption>
+<thead><tr><th>Provider</th><th class="num">Count</th><th>Distribution</th><th class="num">Avg target</th><th class="num">Range</th></tr></thead><tbody>
+<tr><td>S&amp;P Global</td><td class="num" data-label="Count">52</td><td data-label="Distribution">26 Strong Buy / 6 Buy / 18 Hold / 2 Strong Sell</td><td class="num" data-label="Avg">$83.81</td><td class="num" data-label="Range">$57–$126</td></tr>
+<tr><td>MarketBeat</td><td class="num" data-label="Count">51</td><td data-label="Distribution">2 Strong Buy / 31 Buy / 16 Hold / 2 Sell</td><td class="num" data-label="Avg">$87.71</td><td class="num" data-label="Range">$57–$125</td></tr>
+</tbody></table>
+<p class="small muted">As of December 11, 2026. Median target on the S&amp;P Global count is $81.50. Provider universes and normalisation differ; the desk does not average them.</p>
+<table><caption>Consensus estimates by provider</caption>
+<thead><tr><th>Provider</th><th class="num">2026E rev / EPS</th><th class="num">2027E rev / EPS</th><th class="num">2028E rev / EPS</th></tr></thead><tbody>
+<tr><td>S&amp;P Global</td><td class="num" data-label="2026E">$51.13B / $3.56</td><td class="num" data-label="2027E">$56.54B / $3.76</td><td class="num" data-label="2028E">Not shown</td></tr>
+<tr><td>TIKR normalised</td><td class="num" data-label="2026E">$51.1B / $3.56</td><td class="num" data-label="2027E">$56.6B / $3.77</td><td class="num" data-label="2028E">$62.1B / $4.50</td></tr>
+<tr><td>Tenet compilation</td><td class="num" data-label="2026E">$51.1B / $3.58</td><td class="num" data-label="2027E">$56.5B / $3.76</td><td class="num" data-label="2028E">$62.0B / $4.46</td></tr>
+</tbody></table>
+<p class="small muted">Estimated. 2026 EPS includes the $2.8B termination fee, so 2027 EPS growth of about 5% understates operating growth; one provider expects 2027 operating income up 17% to $18.9B at a 33.3% margin.</p>
+<p>At $61.89 the multiples, calculated from those estimates, are 17.4× 2026 earnings, 16.5× 2027 and 13.7–13.9× 2028. Market capitalisation is about $254 billion; enterprise value about $261 billion adding roughly $7.1 billion of net debt. On a definition of EBITDA as operating income plus depreciation excluding content amortisation, EV/EBITDA is about 15.8× 2026 and 13.5× 2027 — providers who add back content amortisation will show far lower multiples and are not comparable. Free-cash-flow yield is about 4.7% on guided 2026 FCF including the fee, about 3.6% excluding it.</p>
+<p>The $80 target is 21.3× 2027 estimated EPS of $3.76. It sits in line with Morningstar's $80 fair value — four stars, narrow moat, high uncertainty, data as of November 24 — and below both Street averages above. Morningstar's own framing has the $80 level at 22× earnings and 16.5× EV/EBITDA on its 2027 projections, with roughly 10% revenue CAGR to 2030 and free cash flow rising toward almost $20 billion by then; its text references a 2025 margin basis that does not match the reported 29.5%, so the desk uses its fair value as a cross-check, not its margin language. Against peers, forward multiples are provider-dependent to a degree that is itself the finding: on a like-for-like single-provider basis Netflix at 16.5× 2027 earnings sits between Disney below it and Alphabet and Amazon above it. The desk does not mix providers in one comparison table.</p>
+<div class="callout"><div class="lab">What the price discounts</div>
+<p>At $61.89 the market pays a mid-teens multiple for a business guiding to 31.5% margins, double-digit revenue growth, roughly $9 billion of ex-fee free cash flow and a 3–5% annual share-count reduction. That pricing is consistent with growth fading to high single digits and engagement eroding — the Piper and Stifel path. It is not consistent with management merely delivering consensus. The upgrade is the desk judging the second path more likely than the price implies, while refusing — at 6/10 — to call it proven.</p></div>
+</section>
+
+<section id="position">
+<h2><span class="no">11</span>The position: a large gain at a material weight</h2>
+<p>The portfolio holds 500 shares at a cost of $4,715, an average of $9.43 a share post-split. Marked to the December 11 close, the position is worth $30,945, an unrealised gain of about 556%, at roughly 1.9% of the portfolio. Position figures are from the December 10 export marked to the reference close. No gate is installed on NFLX and none is proposed in this report.</p>
+<p>That framing matters for how the upgrade should be read. This is not a starter position looking for an entry; it is a material, deeply profitable holding whose question is whether 1.9% is the right weight for a Buy at 6/10 with 29.3% upside to target. The desk's rating answers the direction; sizing against the reserve, other held names and the tax cost of trimming a 556% gain — should the CIO ever consider it — is a portfolio decision this report deliberately does not pre-empt. Nothing here is an executed trade or an instruction to trade. What the report does say plainly: at $61.89, the case for holding has strengthened, and the case for the old Hold — that the price already paid for the growth — no longer holds.</p>
+</section>
+
+<section id="checkpoints">
+<h2><span class="no">12</span>January checkpoints: the numbers that settle it</h2>
+<p>Q4 and full-year 2026 results are expected on Tuesday, January 19, 2027 after the close — calendar-estimated, not company-confirmed. Q4 consensus EPS sits at $0.67–0.68 by provider against company guidance of $0.67, on revenue of about $13.44 billion. The print itself matters less than the 2027 guide that comes with it.</p>
+<ul class="tight">
+<li><strong>2027 revenue guidance</strong> against consensus near $56.5 billion, up about 10.6–10.8%. Does management commit to double-digit growth, or guide to the high single digits the price discounts?</li>
+<li><strong>2027 margin guidance</strong> against 33.3% on one provider's consensus and 31.5% guided for 2026 — and content-spend growth against revenue growth underneath it.</li>
+<li><strong>2027 advertising guidance</strong>, the first the company will have given, against MoffettNathanson's $4.0 billion forecast, plus confirmation of the March 2027 country launches.</li>
+<li><strong>Engagement:</strong> second-half 2026 view hours in the annual engagement report expected after the print — disclosure now annual rather than biannual — churn commentary, and any membership milestone.</li>
+<li><strong>Q4 actuals</strong> against $13.442 billion revenue, 26.0% margin and $0.67 EPS guidance; full-year free cash flow against about $12.0 billion; buyback pace.</li>
+<li><strong>World Cup confirmation</strong> — official announcement or its absence, price, scope and payment schedule — plus Christmas NFL audiences and any disclosed Fury–Joshua viewership.</li>
+<li><strong>2027 pricing signals</strong> and the new content chief's slate and licensing strategy, including any theatrical-window commentary.</li>
+</ul>
+<p>The bull case, as its named advocates argue it: unmatched scale and retention, pricing power proven again in March, advertising still growing over 80% with 15 countries to launch and upfront commitments nearly doubled, live events as an acquisition engine, margins expanding toward 33%, and buybacks compounding per-share value. The bear case, as its advocates argue it: view hours up only 2%, Top-10 hours falling for five straight quarters, YouTube and short-form taking the attention, ads execution slipping, disclosure shrinking exactly where proof is needed, and sports-rights inflation against richer rivals. January will not settle all of that. It will settle whether 2027 growth is double-digit by management's own guide — and that, at this price, is most of the argument.</p>
+<div class="verdict"><div class="lab">Bottom line</div>
+<p><strong>Buy, conviction 6/10, target $80.</strong> Upgraded because the price fell to meet the problems, not because the problems went away. Hold the position with conviction; let January's guidance, advertising guide and engagement data decide whether 6 becomes 7.</p></div>
+</section>
+</div>
+
+<section class="appendix" id="appendix">
+<h2><span class="no">A</span>Appendix — sources &amp; open questions</h2>
+<p>All references for this report live in this appendix. Figures in the body are distinguished as reported, company guidance, calculated, estimated by a named provider, or opinion. Consensus providers are kept separate and are never averaged together.</p>
+<h3>Data-source note</h3>
+<p>Financial Datasets could not be pulled for this report because the account has no credits. Figures here are verified against primary filings, company releases and live market data as usual. This is stated as a matter of record on inputs, not as a caveat on the analysis.</p>
+<h3>Primary and company sources</h3>
+<ul class="source-list">
+<li>Netflix Q3 2026 shareholder letter, October 20, 2026 — <a href="https://ir.netflix.net/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf">ir.netflix.net</a></li>
+<li>Netflix Q1 2026 shareholder letter, April 16, 2026 — <a href="https://s22.q4cdn.com/959853165/files/doc_financials/2026/q1/FINAL-Q1-26-Shareholder-Letter.pdf">s22.q4cdn.com</a></li>
+<li>Netflix–Warner Bros. acquisition release, December 5, 2025 — <a href="https://s201.q4cdn.com/336605034/files/doc_news/2025/Dec/Netflix-to-Acquire-Warner-Bros-Final-Press-Release.pdf">s201.q4cdn.com</a></li>
+<li>SEC filing, 10-for-1 split announcement, October 30, 2025 — <a href="https://www.sec.gov/Archives/edgar/data/1065280/000106528025000407/nflx-20251030.htm">sec.gov</a></li>
+<li>SEC filing, split effected, November 14, 2025 — <a href="https://www.sec.gov/Archives/edgar/data/1065280/000106528025000450/nflx-20251114.htm">sec.gov</a></li>
+</ul>
+<h3>Market, consensus and analyst sources</h3>
+<ul class="source-list">
+<li>S&amp;P Global consensus and targets via StockAnalysis, verified live December 12, 2026; data as of December 11 — <a href="https://stockanalysis.com/stocks/nflx/forecast/">stockanalysis.com</a></li>
+<li>MarketBeat forecast and peer comparisons, read December 12, 2026 — <a href="https://www.marketbeat.com/stocks/NASDAQ/NFLX/forecast/">marketbeat.com</a></li>
+<li>Morningstar fair value $80, four stars, data as of November 24, 2026 — <a href="https://www.morningstar.com/stocks/this-stock-rarely-trades-such-an-attractive-price">morningstar.com</a></li>
+<li>TIKR consensus compilation, early December 2026 — <a href="https://www.tikr.com/blog/netflixs-forward-p-e-is-16x-48-below-its-5-year-average-of-32x-is-the-discount-earned">tikr.com</a></li>
+<li>Finnhub price history — <a href="https://finnhub.io/?q=%22NFLX%22">finnhub.io</a></li>
+<li>Zacks earnings calendar — <a href="https://www.zacks.com/stock/research/NFLX/earnings-calendar?icid=quote-price_consensus_chart-quote_nav_tracking-zcom-left_subnav_quote_navbar-earnings_dates_announcements">zacks.com</a></li>
+<li>Piper Sandler downgrade reporting, December 11, 2026 — <a href="https://www.barrons.com/articles/netflix-stock-downgrade-tyson-fury-anthony-joshua-fight-319ed53e">barrons.com</a></li>
+<li>Stifel initiation reporting, December 8, 2026 — <a href="https://www.investors.com/news/technology/netflix-stock-downgraded-viewer-engagement-wanes/">investors.com</a></li>
+<li>BMO reiteration after World Cup reports — <a href="https://gazewire.com/economy/capital-markets/bmo-keeps-netflix-at-outperform-and-125-target-after-world-cup-rights-win">gazewire.com</a></li>
+</ul>
+<h3>News and industry sources</h3>
+<ul class="source-list">
+<li>World Cup rights reporting, December 11, 2026 — <a href="https://www.cnn.com/2026/12/11/media/netflix-world-cup-fox-tv-us-rights?cid=external-feeds_iluminar_meta">cnn.com</a> and <a href="https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76">marketwatch.com</a></li>
+<li>Warner Bros. deal timeline — <a href="https://techcrunch.com/2026/10/11/warner-bros-netflix-paramount-acquisition-timeline-wbd/">techcrunch.com</a></li>
+<li>Termination fee payment — <a href="https://www.thewrap.com/industry-news/deals-ma/paramount-pays-netflix-warner-bros-breakup-fee/">thewrap.com</a></li>
+<li>Skydance close — <a href="https://www.cined.com/paramount-and-warner-bros-merger-closes-as-skydance-layoffs-signaled-30-theatrical-releases-a-year-promised/">cined.com</a></li>
+<li>US price increases, March 26, 2026 — <a href="https://techcrunch.com/2026/03/26/netflix-confirms-its-raising-prices-again/">techcrunch.com</a> and <a href="https://www.thestreet.com/entertainment/netflix-raises-prices-for-u-s-subscribers-again">thestreet.com</a></li>
+<li>October layoffs — <a href="https://www.adweek.com/convergent-tv/netflix-confirms-its-laying-off-6-of-staff/">adweek.com</a> and <a href="https://www.whro.org/2026-10-21/netflix-holds-quarterly-earnings-call-following-leadership-shakeup-and-layoffs">whro.org</a></li>
+<li>Nielsen Gauge reporting — <a href="https://kliegpost.com/article/youtube-beats-disney-amazon-peacock-paramount-combined-tv-viewing-nielsen">kliegpost.com</a></li>
+<li>NFL audiences — <a href="https://ppc.land/netflix-and-amazon-nfl-games-drew-a-third-of-cbss-thanksgiving-audience/">ppc.land</a></li>
+<li>Joshua–Fury result, December 11, 2026 — <a href="https://mmajunkie.usatoday.com/story/sports/boxing/2026/12/11/anthony-joshua-wins-majority-decision-tyson-fury-lackluster-fight/93201157007/">mmajunkie.usatoday.com</a></li>
+<li>Advertising shortfall commentary — <a href="https://www.themeasure.net/slower-advertising-growth-adds-to-netflixs-earnings-issues/">themeasure.net</a></li>
+<li>Dividend policy summary — <a href="https://www.fool.com/investing/2026/11/11/will-netflix-ever-pay-a-dividend/">fool.com</a></li>
+</ul>
+<h3>Open questions — what could not be verified</h3>
+<ul class="tight">
+<li>The men's World Cup deal: price within the reported $3.5–4.0 billion range, territorial scope, payment schedule and official confirmation — reported only as of December 12, 2026.</li>
+<li>The Q4/FY2026 print date: January 19, 2027 is calendar-estimated; company confirmation was not found in primary sources.</li>
+<li>Ad margins, ads-plan member count as distinct from viewers, plan mix, any remaining paid-sharing tailwind, and games revenue — not disclosed by Netflix.</li>
+<li>Exact Q3 consensus revenue by provider, available only through secondary compilations; reasoning behind several November–December reiterations beyond rating and target.</li>
+<li>Peer EV/EBITDA on a consistent definition; provider forward-P/E definitions differ materially, which is why peers are described rather than tabulated across providers.</li>
+<li>Year-to-date return and Nielsen share figures conflict across sources and methodologies; each is quoted with its basis in the body and none is spliced.</li>
+</ul>
+<p class="small muted">Desk rating, target and conviction are the desk's opinion. Position figures are from export 71 (December 10 closes) marked to the December 11 reference close of $61.89. Nothing in this report is an executed trade or an instruction to trade.</p>
+</section>
+
+<footer>
+<span>NFLX Full Update — December 2026 · Research entry 185</span>
+<span>Reference close: NFLX $61.89 (Dec 11, 2026) · Buy 6/10 · Target $80</span>
+</footer>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script>
+(function(){
+var root=document.documentElement;
+document.getElementById('themeBtn').addEventListener('click',function(){
+var cur=root.getAttribute('data-theme');
+if(!cur){cur=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}
+root.setAttribute('data-theme',cur==='dark'?'light':'dark');});
+function clean(s){return s.replace(/\s+/g,' ').trim().replace(/[—–]/g,'-').replace(/≥/g,'>=').replace(/≈/g,'~').replace(/[·•]/g,'-').replace(/−/g,'-').replace(/×/g,'x').replace(/[“”]/g,'"').replace(/[‘’]/g,"'");}
+document.getElementById('pdfBtn').addEventListener('click',function(){
+var btn=this;
+if(!window.jspdf){btn.textContent='PDF library loading - try again';return;}
+btn.textContent='Building PDF...';
+try{
+var doc=new window.jspdf.jsPDF({unit:'pt',format:'a4'});
+var W=595,H=842,M=54,y=M;
+function line(txt,size,bold,gap){doc.setFont('helvetica',bold?'bold':'normal');doc.setFontSize(size);
+var lines=doc.splitTextToSize(clean(txt),W-2*M);
+for(var i=0;i<lines.length;i++){if(y>H-M){doc.addPage();y=M;}doc.text(lines[i],M,y);y+=size*1.35;}
+y+=(gap||6);}
+line('NETFLIX (NASDAQ: NFLX) - FULL UPDATE',11,true,4);
+line('The problems are known. The price finally pays for them.',24,true,10);
+line('Saturday, December 12, 2026 - Research entry 185',12,false,4);
+line('Desk rating: Buy, conviction 6/10, upgraded from Hold 5/10. 12-month target $80, raised from $72. Reference close $61.89 (Dec 11, 2026), implied upside +29.3%. Position: 500 shares, average cost $9.43, about +556%, about 1.9% weight. No gate installed, none proposed.',11,false,14);
+var nodes=document.querySelectorAll('.page section h2,.page section h3,.page section p,.page section li,.page section caption,.page section blockquote,.appendix h2,.appendix h3,.appendix p,.appendix li');
+nodes.forEach(function(n){if(n.closest('.toc'))return;var t=n.innerText;if(!t||!t.trim())return;
+if(n.tagName==='H2'){y+=10;line(t,16,true,6);}
+else if(n.tagName==='H3'||n.tagName==='CAPTION'){y+=6;line(t,12,true,4);}
+else if(n.tagName==='LI'){line('- '+t,10.5,false,3);}
+else{line(t,10.5,false,6);}});
+line('NFLX Full Update - December 2026 - Research entry 185 - Reference close $61.89 (Dec 11, 2026)',9,false,0);
+doc.save('nflx-full-update-december-2026-entry-185.pdf');
+btn.textContent='Download PDF';
+}catch(e){btn.textContent='PDF failed - try again';}});
+})();
+</script>
+</body></html>

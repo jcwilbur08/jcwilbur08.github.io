@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>GEV Full Update — December 2026 · Entry 184</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,650;8..60,800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef1ee;--paper:#fdfdfb;--ink:#16211c;--muted:#5b6a62;--line:#d8ded9;--accent:#0b6e4f;--accent2:#0e4d64;--amber:#9a6206;--red:#a33327;--soft:#e8f0ea;--soft2:#eef3f6;--callout:#f4f7f2}
+@media(prefers-color-scheme:dark){:root{--bg:#0c1210;--paper:#141b18;--ink:#e8eee9;--muted:#9fb0a5;--line:#2a352f;--accent:#3ecf9a;--accent2:#6fc3d8;--amber:#e0aa4e;--red:#e07a6a;--soft:#1a2620;--soft2:#18242a;--callout:#18211c}}
+html[data-theme="light"]{--bg:#eef1ee;--paper:#fdfdfb;--ink:#16211c;--muted:#5b6a62;--line:#d8ded9;--accent:#0b6e4f;--accent2:#0e4d64;--amber:#9a6206;--red:#a33327;--soft:#e8f0ea;--soft2:#eef3f6;--callout:#f4f7f2}
+html[data-theme="dark"]{--bg:#0c1210;--paper:#141b18;--ink:#e8eee9;--muted:#9fb0a5;--line:#2a352f;--accent:#3ecf9a;--accent2:#6fc3d8;--amber:#e0aa4e;--red:#e07a6a;--soft:#1a2620;--soft2:#18242a;--callout:#18211c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,sans-serif;line-height:1.62;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button{min-height:2.25rem;font:inherit;cursor:pointer}
+.report{max-width:980px;margin:0 auto;background:var(--paper);box-shadow:0 0 60px rgba(0,0,0,.14)}
+/* Cover */
+.cover{background:linear-gradient(150deg,#06231b 0%,#0b4a38 46%,#0e4d64 100%);color:#f2f7f3;padding:44px 54px 40px;min-height:78vh;display:flex;flex-direction:column}
+.cover-top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#bfe3d2;font-weight:600}
+.cover-main{margin:auto 0;padding:56px 0 40px}
+.company{font-family:"IBM Plex Mono",monospace;font-size:1rem;letter-spacing:.34em;color:#8fd8b8;font-weight:600}
+.cover h1{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(2.3rem,6vw,4.3rem);line-height:1.04;margin:.35em 0 .4em;font-weight:800;max-width:14ch}
+.dek{font-size:clamp(1.02rem,2.4vw,1.25rem);line-height:1.55;color:#dcefe4;max-width:62ch;margin:0}
+.cover-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.25);padding-top:22px}
+.cover-meta strong{display:block;font-size:1.05rem}.cover-meta span{color:#bfe3d2;font-size:.92rem}
+.entry-stamp{font-family:"IBM Plex Mono",monospace;border:1.5px solid #8fd8b8;border-radius:10px;padding:10px 16px;text-align:center}
+.entry-stamp b{display:block;font-size:1.35rem;line-height:1.1}.entry-stamp span{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:#bfe3d2}
+/* Rating strip */
+.rating-strip{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:3px solid var(--accent)}
+.rating-cell{padding:24px 22px;border-right:1px solid var(--line)}
+.rating-cell:last-child{border-right:0}
+.rating-cell .lab{font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.rating-cell .big{font-family:"Source Serif 4",serif;font-size:2.1rem;font-weight:800;line-height:1.15;margin:4px 0 2px}
+.rating-cell .sub{font-size:.9rem;color:var(--muted)}
+.buy{color:var(--accent)}
+.conviction{display:flex;gap:3px;margin-top:8px}
+.conviction i{width:16px;height:7px;border-radius:3px;background:var(--line)}
+.conviction i.on{background:var(--accent)}
+/* Toolbar */
+.toolbar{display:flex;gap:10px;justify-content:flex-end;padding:16px 54px 0;flex-wrap:wrap}
+.toolbar button{background:var(--soft);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-weight:600;font-size:.9rem}
+.toolbar button:hover{border-color:var(--accent)}
+.page{padding:34px 54px 10px}
+h2{font-family:"Source Serif 4",serif;font-size:clamp(1.55rem,3.6vw,2.15rem);line-height:1.18;margin:1.5em 0 .5em;font-weight:800}
+h2 .no{color:var(--accent);font-family:"IBM Plex Mono",monospace;font-size:.55em;vertical-align:.55em;margin-right:.6em;letter-spacing:.05em}
+h3{font-size:1.08rem;margin:1.5em 0 .4em}
+p{margin:.65em 0;max-width:74ch}
+.lede{font-size:1.13rem;line-height:1.6}
+.muted{color:var(--muted)} .small{font-size:.88rem}
+strong.num,.mono{font-family:"IBM Plex Mono",monospace;font-size:.96em}
+/* TOC */
+.toc{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:26px 30px;margin:26px 0 8px}
+.toc h2{margin:0 0 14px;font-size:1.4rem}
+.toc ol{margin:0;padding:0;list-style:none;columns:2;column-gap:44px}
+.toc li{break-inside:avoid;margin:0 0 9px}
+.toc a{color:var(--ink);text-decoration:none;display:flex;gap:12px;padding:4px 0;min-height:32px;align-items:baseline}
+.toc a:hover{color:var(--accent)}
+.toc .n{font-family:"IBM Plex Mono",monospace;color:var(--accent);font-size:.85rem;font-weight:600;min-width:2ch}
+/* Callouts / verdict */
+.callout{background:var(--callout);border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin:22px 0}
+.callout .lab{font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--accent);margin-bottom:6px}
+.callout p{margin:.35em 0}
+.callout.warn .lab{color:var(--amber)}
+.verdict{background:linear-gradient(140deg,var(--soft),var(--soft2));border:1.5px solid var(--accent);border-radius:16px;padding:26px 28px;margin:26px 0}
+.verdict .lab{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--accent)}
+.verdict p{font-size:1.06rem}
+/* Metrics */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}
+.metric{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.metric .v{font-family:"Source Serif 4",serif;font-size:1.65rem;font-weight:800;line-height:1.1}
+.metric .l{font-size:.82rem;color:var(--muted);margin-top:4px;line-height:1.4}
+/* Tables */
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.95rem}
+caption{text-align:left;font-weight:700;padding:0 0 10px;font-size:1rem}
+th{text-align:left;font-size:.74rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);border-bottom:2px solid var(--accent);padding:8px 10px 8px 0}
+td{padding:10px 10px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td.num,th.num{text-align:right;font-family:"IBM Plex Mono",monospace;font-size:.92rem}
+tr.total td{font-weight:700;border-top:2px solid var(--line)}
+.pos{color:var(--accent);font-weight:600}.neg{color:var(--red);font-weight:600}
+/* Charts */
+.chart{background:var(--callout);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin:24px 0}
+.chart h3{margin:0 0 4px}.chart .cap{font-size:.86rem;color:var(--muted);margin:0 0 14px}
+.chart svg{width:100%;height:auto;display:block}
+.bar-row{display:grid;grid-template-columns:150px 1fr 92px;gap:14px;align-items:center;margin:10px 0;font-size:.92rem}
+.bar-track{background:var(--line);border-radius:6px;height:18px;overflow:hidden}
+.bar-fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:6px}
+.bar-row .val{text-align:right;font-family:"IBM Plex Mono",monospace;font-size:.9rem}
+ul.tight li{margin-bottom:8px;max-width:74ch}
+blockquote{margin:22px 0;padding:4px 0 4px 22px;border-left:3px solid var(--accent);font-family:"Source Serif 4",serif;font-size:1.18rem;line-height:1.5}
+blockquote cite{display:block;font-family:"IBM Plex Sans",sans-serif;font-size:.86rem;color:var(--muted);margin-top:8px;font-style:normal}
+.rank{display:grid;grid-template-columns:56px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line)}
+.rank .r{font-family:"Source Serif 4",serif;font-size:2.2rem;font-weight:800;color:var(--accent);line-height:1}
+.rank h3{margin:0 0 4px}.rank p{margin:.3em 0}
+.appendix{background:var(--soft2);margin-top:44px;padding:36px 54px 44px}
+.appendix h2{margin-top:.4em}
+.source-list{padding-left:1.3em}.source-list li{margin-bottom:9px;font-size:.92rem;overflow-wrap:anywhere}
+.source-list a{color:var(--accent2);text-decoration:none}.source-list a:hover{text-decoration:underline}
+footer{padding:26px 54px 40px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:.88rem}
+@media(max-width:760px){
+ .cover{padding:32px 24px;min-height:64vh}.page,.appendix{padding-left:22px;padding-right:22px}
+ .toolbar{padding:14px 22px 0;justify-content:flex-start}
+ .rating-strip{grid-template-columns:1fr 1fr}.rating-cell{border-bottom:1px solid var(--line)}
+ .metrics{grid-template-columns:1fr 1fr}.toc ol{columns:1}
+ .bar-row{grid-template-columns:104px 1fr 76px;gap:9px}
+ table,table tbody,table tr,table td{display:block}table thead{display:none}
+ table tr{padding:10px 0;border-bottom:1px solid var(--line)}
+ table td{display:flex;justify-content:space-between;gap:24px;padding:4px 0;border:0;text-align:right}
+ table td::before{content:attr(data-label);color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;font-weight:700;text-align:left;padding-top:3px}
+ table td:first-child{font-weight:600}table td:first-child::before{content:""}
+ footer{padding-left:22px;padding-right:22px}
+}
+@media print{
+ body{background:#fff}.report{box-shadow:none;max-width:none}.toolbar{display:none}
+ .cover{min-height:96vh;page-break-after:always;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ h2{page-break-after:avoid}.callout,.verdict,.metric,.chart,.rank{break-inside:avoid}
+ .appendix{page-break-before:always;background:#fff}
+ a{color:#111;text-decoration:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main class="report">
+
+<section class="cover">
+  <div class="cover-top"><span>Full update · Institutional research</span><span>Friday, December 11, 2026</span></div>
+  <div class="cover-main">
+    <div class="company">GE VERNOVA · NYSE: GEV</div>
+    <h1>The backlog grew. The price fell. Both are telling the truth.</h1>
+    <p class="dek">GE Vernova raised guidance in October, guided in December to a backlog of at least $250 billion by the end of 2027 — and the stock still fell 42.7% from its July high. This update underwrites the gap, then ranks GEV against Caterpillar and the Vanguard Industrials ETF as places for the next industrials dollar.</p>
+  </div>
+  <div class="cover-foot">
+    <div class="cover-meta"><strong>GE Vernova Inc.</strong><span>Power · Electrification · Wind — with CAT &amp; VIS as allocation alternatives</span></div>
+    <div class="entry-stamp"><b>184</b><span>Research entry</span></div>
+  </div>
+</section>
+
+<section class="rating-strip" aria-label="Desk rating summary">
+  <div class="rating-cell"><div class="lab">Desk rating — GEV</div><div class="big buy">Buy</div><div class="sub">Conviction <strong>7/10</strong>, maintained</div><div class="conviction" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div></div>
+  <div class="rating-cell"><div class="lab">12-month target</div><div class="big">$1,200</div><div class="sub">Maintained; raised from $1,100 on the October 28 print</div></div>
+  <div class="rating-cell"><div class="lab">Reference close · Dec 11</div><div class="big">$684.93</div><div class="sub">Implied upside <strong class="pos">+75.2%</strong> to target</div></div>
+  <div class="rating-cell"><div class="lab">Position held</div><div class="big">30 sh</div><div class="sub">Avg cost $1,003.26 · −31.7% · ≈1.2% weight</div></div>
+</section>
+
+<div class="toolbar">
+  <button type="button" id="themeBtn" aria-label="Toggle dark or light theme">Dark / light</button>
+  <button type="button" id="pdfBtn">Download PDF</button>
+</div>
+
+<div class="page">
+<nav class="toc" aria-label="Report map">
+  <h2>Report map</h2>
+  <ol>
+    <li><a href="#verdict"><span class="n">—</span>Executive verdict</a></li>
+    <li><a href="#q3"><span class="n">1</span>The October print: orders doubled, guidance rose</a></li>
+    <li><a href="#gas"><span class="n">2</span>Gas: sold out into the next decade, priced like it</a></li>
+    <li><a href="#grid"><span class="n">3</span>Electrification: the quiet compounder</a></li>
+    <li><a href="#wind"><span class="n">4</span>Wind: a profitable quarter, a loss-making year</a></li>
+    <li><a href="#nuclear"><span class="n">5</span>Nuclear: first permit, first-of-a-kind risk</a></li>
+    <li><a href="#cash"><span class="n">6</span>Margins, cash and the balance sheet</a></li>
+    <li><a href="#selloff"><span class="n">7</span>Anatomy of the selloff</a></li>
+    <li><a href="#valuation"><span class="n">8</span>Valuation and the Street</a></li>
+    <li><a href="#position"><span class="n">9</span>The position: underwater, ungated, deliberate</a></li>
+    <li><a href="#checkpoints"><span class="n">10</span>January checkpoints</a></li>
+    <li><a href="#cat"><span class="n">11</span>Caterpillar: the cheaper way into data-centre power</a></li>
+    <li><a href="#vis"><span class="n">12</span>VIS: breadth that dilutes the thesis</a></li>
+    <li><a href="#allocation"><span class="n">13</span>Capital allocation: the desk ranking</a></li>
+    <li><a href="#appendix"><span class="n">A</span>Appendix — sources &amp; open questions</a></li>
+  </ol>
+</nav>
+
+<section id="verdict">
+<h2><span class="no">—</span>Executive verdict</h2>
+<p class="lede"><strong>Buy, conviction 7/10, $1,200 target maintained.</strong> At Friday's $684.93 close the target implies +75.2% upside. Nothing in the December decline came from GE Vernova's own numbers: there was no guidance cut and no earnings warning. What changed was the market's willingness to pay today for gas-turbine earnings that arrive in the 2030s — two December downgrades, a paused AI campus in West Virginia, Nvidia's new ownership model for regional clouds, and a Federal Reserve hike on December 9 with two more signalled for 2027.</p>
+<p>The fundamental record since the desk last underwrote the name points the other way. Third-quarter orders rose 96% organically to $29.3 billion, backlog reached $197 billion, full-year guidance was raised on revenue, margin and free cash flow, and on December 3 management guided to a backlog of at least $250 billion by the end of 2027 with at least 150 GW of gas equipment under contract. The bear case is not that the backlog is imaginary; it is that turbine supply overshoots into the 2030s, that free cash flow peaks as customer down-payments convert into shipments, and that slot reservations fail to convert if AI project financing breaks. That is a genuine debate, and it is why conviction stays at 7 rather than rising to 8 with the price down 42.7% from the July high. The January 2027 outlook — formal 2027 guidance plus equipment-backlog margin disclosure — is the print that informs it.</p>
+<div class="verdict">
+  <div class="lab">Desk verdict</div>
+  <p>The selloff is sentiment repricing duration, not a thesis break. GEV remains the highest conviction-weighted upside in industrials (+75.2% at 7/10) and ranks first for new capital, ahead of initiating Caterpillar (Buy 6/10, $850, +60.4%) and ahead of the Vanguard Industrials ETF, which diversifies by diluting the deliberate power-and-grid exposure the portfolio already holds through GEV and GRID. No price gate is installed on GEV and none is proposed here; sizing and funding remain the CIO's call.</p>
+</div>
+<div class="metrics">
+  <div class="metric"><div class="v">$197B</div><div class="l">Backlog (RPO) at Q3, +$20B sequentially, +$61.5B year on year — reported</div></div>
+  <div class="metric"><div class="v">≥$250B</div><div class="l">Backlog guided by end-2027, at improved margins — management, Dec 3</div></div>
+  <div class="metric"><div class="v">122 GW</div><div class="l">Gas under contract at Q3; ≥130 GW guided for year-end, ≥150 GW by end-2027</div></div>
+  <div class="metric"><div class="v">−42.7%</div><div class="l">From the $1,195.94 intraday high of July 6 to $684.93 — calculated</div></div>
+</div>
+</section>
+
+<section id="q3">
+<h2><span class="no">1</span>The October print: orders doubled, guidance rose</h2>
+<p>GE Vernova reported third-quarter 2026 results on October 28, for the quarter ended September 30. It was, operationally, an exceptionally strong print — and the stock has fallen roughly a fifth since, which tells you the argument is no longer about the present.</p>
+<p>Reported figures: orders of <strong class="num">$29.3 billion, +96% organically</strong>, a book-to-bill above 2×; revenue of <strong class="num">$12.642 billion, +27% reported and +18% organic</strong>; net income of $1.289 billion (10.2% margin) and diluted GAAP EPS of $4.81; adjusted EBITDA of $1.943 billion at a 15.4% margin, against $811 million and 8.1% a year earlier. Cash from operations was $6.1 billion and free cash flow $5.4 billion in the quarter, taking nine-month free cash flow to $15.3 billion. Against named consensus bars, kept separate as always: the Zacks consensus EPS estimate was $4.03 and a Benzinga-summarised bar was $4.01 on revenue of $11.991 billion — a beat on both lines against either.</p>
+<blockquote>"We now expect our backlog to exceed $200 billion in the fourth quarter, with improved margins, and to exit 2026 with at least 130 GW of gas equipment under contract."<cite>Scott Strazik, chief executive, in the October 28 release</cite></blockquote>
+<table>
+<caption>Q3 2026 by segment — reported</caption>
+<thead><tr><th>Segment</th><th class="num">Orders</th><th class="num">Revenue</th><th class="num">EBITDA</th><th class="num">Margin</th><th class="num">Backlog (RPO)</th></tr></thead>
+<tbody>
+<tr><td>Power</td><td class="num" data-label="Orders">$21.78B · +178% org.</td><td class="num" data-label="Revenue">$6.07B · +25%</td><td class="num" data-label="EBITDA">$1.30B</td><td class="num" data-label="Margin">21.4%</td><td class="num" data-label="Backlog">$130.9B</td></tr>
+<tr><td>Electrification</td><td class="num" data-label="Orders">$5.37B · −9% org.</td><td class="num" data-label="Revenue">$3.86B · +51% rep.</td><td class="num" data-label="EBITDA">$739M</td><td class="num" data-label="Margin">19.1%</td><td class="num" data-label="Backlog">$46.1B</td></tr>
+<tr><td>Wind</td><td class="num" data-label="Orders">$2.14B · +16% org.</td><td class="num" data-label="Revenue">$2.74B · +4% rep.</td><td class="num" data-label="EBITDA">$72M</td><td class="num" data-label="Margin">2.6%</td><td class="num" data-label="Backlog">$20.0B</td></tr>
+<tr class="total"><td>Group</td><td class="num" data-label="Orders">$29.3B · +96% org.</td><td class="num" data-label="Revenue">$12.64B · +27%</td><td class="num" data-label="EBITDA">$1.94B adj.</td><td class="num" data-label="Margin">15.4%</td><td class="num" data-label="Backlog">$196.7–197B</td></tr>
+</tbody>
+</table>
+<p>Inside Power, gas power revenue was $5.117 billion in the quarter, nuclear $719 million and hydro $231 million; steam is not disclosed as a separate line and sits inside the Power total, so no steam split is offered here. Electrification revenue split across power transmission ($1.868 billion), grid systems integration ($1.002 billion), power conversion and storage ($569 million) and grid automation and software ($424 million). Wind was $2.468 billion onshore and $273 million offshore.</p>
+<h3>Guidance raised, then raised again in tone</h3>
+<p>Full-year 2026 guidance was raised on October 28: group revenue to <strong class="num">$46.5–47.5 billion</strong> (from $45.5–46.5 billion), adjusted EBITDA margin to <strong class="num">13.5–14.5%</strong> (from 12–14%), and free cash flow to <strong class="num">$16–17 billion</strong> (from $11.5–12.5 billion) — a $4.5 billion lift at the midpoint, which is the single most important number in the print. By segment: Power organic revenue growth of 19–21% at a 19–21% EBITDA margin; Electrification revenue of $14.5–15.0 billion including roughly $3.1 billion from Prolec GE, at an 18–20% margin trending to the higher end; Wind organic revenue down mid-single digits with a segment EBITDA loss of $400–500 million.</p>
+<p>There was no standalone December investor day. The December update came at the Goldman Sachs industrials conference on December 3, and it should be read as management commentary rather than formal guidance: 2026 revenue of at least about $47 billion, faster growth and further margin expansion expected in 2027 as factory capacity comes on, backlog of at least $250 billion by the end of 2027 at improved margins, at least 150 GW of gas under contract by then, and fourth-quarter new gas contracts of 15–20 GW, up from at least 13 GW previously indicated. A formal 2027 financial outlook, with equipment-backlog margin detail, was promised with January earnings.</p>
+<div class="callout">
+  <div class="lab">Also announced October 28</div>
+  <p>The Trench Group acquisition: $9.0 billion, about 13× 2028 estimated adjusted EBITDA, on 2026 estimated revenue of $1.4 billion at a ~33% margin rising to $1.9 billion at ~36% in 2028, with backlog and frameworks of about $5 billion. Close is expected in the second half of 2027, funded roughly half cash and half debt, with $50–100 million of synergies by 2030. It deepens Electrification's highest-margin niches — bushings, instrument transformers, coils — rather than chasing volume.</p>
+</div>
+</section>
+
+<section id="gas">
+<h2><span class="no">2</span>Gas: sold out into the next decade, priced like it</h2>
+<p>The gas business is the thesis and the controversy in one. In the third quarter GE Vernova signed <strong class="num">11 GW</strong> of new gas contracts — 8 GW of slot reservation agreements and 3 GW of orders — converted 13 GW of earlier reservations into firm orders, and shipped 5 GW. Firm equipment backlog rose from 53 GW to 64 GW; reservations eased from 63 GW to 58 GW as they converted; total under contract rose from 116 GW to <strong class="num">122 GW</strong>, against guidance of at least 130 GW at year-end and at least 150 GW by the end of 2027, of which at least 90 GW would sit in firm backlog. Orders covered 112 units — 55 heavy-duty machines including 21 HA-class, plus 57 aeroderivatives — against 32 shipped.</p>
+<div class="chart">
+  <h3>Gas under contract: the GW bridge</h3>
+  <p class="cap">Gigawatts, reported at Q3 with management guidance for year-end 2026 and end-2027 (December 3 commentary).</p>
+  <div class="bar-row"><span>Firm backlog</span><div class="bar-track"><div class="bar-fill" style="width:42.7%"></div></div><span class="val">64 GW</span></div>
+  <div class="bar-row"><span>Slot reservations</span><div class="bar-track"><div class="bar-fill" style="width:38.7%"></div></div><span class="val">58 GW</span></div>
+  <div class="bar-row"><span>Total, Q3</span><div class="bar-track"><div class="bar-fill" style="width:81.3%"></div></div><span class="val">122 GW</span></div>
+  <div class="bar-row"><span>Guided YE 2026</span><div class="bar-track"><div class="bar-fill" style="width:86.7%"></div></div><span class="val">≥130 GW</span></div>
+  <div class="bar-row"><span>Guided YE 2027</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="val">≥150 GW</span></div>
+</div>
+<p>Pricing is where scarcity becomes earnings. Management said on the call that third-quarter gas equipment orders were priced more than 20% per kilowatt above the fourth quarter of 2025, and that full-year 2026 gas order pricing runs about 50% above 2025. December commentary put new contracts still 10–20% higher on a comparable basis versus the end of the prior year. These are different bases over different periods, not contradictions — but they all say the same thing: the backlog being booked now carries materially better unit economics than the backlog being shipped now, which is the mechanical case for margin expansion through the decade.</p>
+<p>Capacity is being sold years out: slots for 2030 and 2031 and multiple slots for 2032, which management characterised as effectively sold out through 2032 if the 150 GW target is hit. The capacity path is roughly 24 GW a year by 2028 and 30 GW by 2030, with more than 400 new machines installed in the gas factories and about 80% of the additional equipment needed in place by the end of 2027.</p>
+<h3>How much of this is AI?</h3>
+<p>Less than the share price implies, on the evidence available. The one named project is SoftBank's Ohio site at slightly under 8 GW — a single very large installation, with more than half the contract cash already collected, shipments ramping in 2028–29 and material revenue roughly eighteen months away from December. A Bank of America note cited in early December estimated only about 20% of the gas backlog is tied to data centres; that is an analyst estimate, not a disclosure. No other named gas customers were disclosed in the sources reviewed, and no hyperscaler names should be assumed. The grid side shows the AI load more directly: Electrification booked $1.4 billion of data-centre orders in the quarter and more than $6 billion year to date.</p>
+<div class="callout warn">
+  <div class="lab">Caveat that carries the bear case</div>
+  <p>Slot reservation agreements are not firm backlog. Conversion was strong in the third quarter — 13 GW — but 58 GW still sits in reservation form. If AI project financing breaks, reservations are where cancellations would show first. The desk treats the 64 GW firm backlog as underwritten and the 58 GW of reservations as high-quality optionality, not as revenue.</p>
+</div>
+</section>
+
+<section id="grid">
+<h2><span class="no">3</span>Electrification: the quiet compounder</h2>
+<p>Electrification is the segment the market underprices because it lacks a single dramatic number. Third-quarter orders fell 9% organically to $5.371 billion — against a prior-year quarter that included very large synchronous-condenser orders, including a roughly $1.6 billion Saudi award in one secondary account — while nine-month orders rose 39% organically to $18.831 billion. Book-to-bill was about 1.4×, equipment backlog reached $42.2 billion, up 60% year on year including $5 billion from Prolec GE, and revenue grew 51% reported and 16% organically to $3.862 billion at a 19.1% EBITDA margin, up 400 basis points reported. Management expected the fourth quarter to be the largest Electrification orders quarter of the year, with 2026 order pricing up high-single digits — better than entering the year.</p>
+<p>The demand drivers management cites are structural rather than cyclical: new generation and data-centre interconnection, grid modernisation, renewables intermittency, long-distance transmission, and stability services. The high-voltage market sizing behind it — roughly $90 billion in 2025 rising to about $130 billion by 2030, an ~8% compound rate — is an estimate built on external and internal sources, and should be read as such. Capacity follows the orders: Prolec GE, closed in February 2026, is investing to lift output materially by 2028, and Trench would take the segment past fifty sites pro forma. An 18–20% margin guide trending to the higher end, in a business with a $46.1 billion backlog, is the ballast under the whole equity story if gas orders ever do peak.</p>
+</section>
+
+<section id="wind">
+<h2><span class="no">4</span>Wind: a profitable quarter, a loss-making year</h2>
+<p>Wind posted positive EBITDA of $72 million at a 2.6% margin in the third quarter, against a $61 million loss a year earlier, on lower offshore project costs and improved onshore services. Orders rose 16% organically, led by onshore North America. That is the good news, and it needs its context: nine-month EBITDA was still a loss of $585 million at a −9.4% margin, and full-year guidance is a loss of $400–500 million — so the fourth quarter is guided to remain loss-making and the year remains a drag. Turbine deliveries fell to 333 units from 476 a year earlier.</p>
+<p>Backlog stands at $19.952 billion — $7.584 billion of equipment, down 14% year on year, and $12.368 billion of services, down 3%. The offshore-specific split of that backlog was not disclosed in the sources retrieved; offshore revenue is small ($273 million in the quarter) but offshore project costs have historically driven the losses, so the undisclosed split is a real gap in visibility. Management's stated priorities are completing offshore commitments and assessing domestic demand through 2027 before setting longer-term strategic direction. No exit or restructuring announcement was found in November–December sources. The desk carries Wind at roughly zero in the thesis: a services annuity with an equipment problem attached, whose main contribution to the valuation debate is that it gives bears a second front.</p>
+</section>
+
+<section id="nuclear">
+<h2><span class="no">5</span>Nuclear: first permit, first-of-a-kind risk</h2>
+<p>On September 29 the Nuclear Regulatory Commission issued the first US construction permit for the BWRX-300 small modular reactor, to the Tennessee Valley Authority for Clinch River at Oak Ridge, Tennessee — a 300 MW unit, on an application filed in April 2025 and reviewed in about fourteen months. In Canada, Ontario Power Generation holds a licence to construct at Darlington, construction is underway, and a licence-to-operate application submitted in March 2026 is under review. In September, Blue Energy submitted the first part of a construction permit application for a gas-plus-nuclear project in Texas.</p>
+<p>Against that, a single secondary source reported on November 10 that the first Darlington unit will miss its October 2030 commercial target and exceed its C$7.7 billion estimate, citing continuing GE Vernova Hitachi engineering on the first-of-a-kind design, with no new date or cost and a reassessment due by mid-2027 while construction continues. That report has not been confirmed against a primary OPG release and is flagged here as unverified. Current nuclear revenue — $719 million in the quarter — is services on the existing fleet. No quantified BWRX-300 order backlog or revenue guide was found in the third-quarter materials, and pipeline beyond TVA, Darlington and Blue Energy remains application-stage, not orders. Nuclear is optionality with a long fuse; the desk assigns it no load-bearing role in the $1,200 target.</p>
+</section>
+
+<section id="cash">
+<h2><span class="no">6</span>Margins, cash and the balance sheet</h2>
+<p>The margin trajectory is the cleanest evidence that this is a different company from the one spun out of GE. Group adjusted EBITDA margin went from 8.1% in the third quarter of 2025 to 15.4% a year later; Power from 13.4% to 21.4%; Electrification from 15.1% to 19.1%; Wind from −2.3% to +2.6% in the quarter, though still −9.4% for the nine months.</p>
+<div class="chart">
+  <h3>Segment EBITDA margin, Q3 2025 → Q3 2026</h3>
+  <p class="cap">Reported segment margins; group figure is adjusted EBITDA margin.</p>
+  <div class="bar-row"><span>Power</span><div class="bar-track"><div class="bar-fill" style="width:85.6%"></div></div><span class="val">13.4 → 21.4%</span></div>
+  <div class="bar-row"><span>Electrification</span><div class="bar-track"><div class="bar-fill" style="width:76.4%"></div></div><span class="val">15.1 → 19.1%</span></div>
+  <div class="bar-row"><span>Group (adj.)</span><div class="bar-track"><div class="bar-fill" style="width:61.6%"></div></div><span class="val">8.1 → 15.4%</span></div>
+  <div class="bar-row"><span>Wind</span><div class="bar-track"><div class="bar-fill" style="width:10.4%"></div></div><span class="val">−2.3 → +2.6%</span></div>
+</div>
+<p>Cash generation is where bull and bear read the same numbers oppositely. Free cash flow was $5.4 billion in the quarter and $15.3 billion for nine months, guided to $16–17 billion for the year — but it is heavily working-capital driven, with customer down-payments estimated in secondary accounts at roughly $19.5 billion over nine months and working capital contributing about $5.3 billion in the quarter alone. Negative working capital of roughly $11 billion is, in substance, customers funding GE Vernova's factories. The bear case, made explicitly by JPMorgan in December, is that this reverses: as down-payments convert into shipments, free cash flow falls — consensus cited in December coverage puts 2027 free cash flow near $8.3 billion, roughly half the 2026 guide. The desk's view is that a halving from an extraordinary level to a merely large one, while backlog margins rise, is a normalisation the current price more than discounts; but it is the single most testable bear claim, and January guidance will test it.</p>
+<p>The balance sheet gives management room to be patient. At September 30: cash of $16.8 billion against total debt of roughly $2.8 billion — net cash of about $14 billion, calculated — with 264.7 million shares outstanding, implying a market capitalisation near $181 billion at $684.93 (provider figures differ by share count and date). Capital return is already substantial: $5.7 billion returned in nine months, the buyback authorisation raised in October to $20 billion with $10.1 billion remaining at October 23, and about 15.6 million shares repurchased for roughly $9.9 billion through that date at an average near $635. The dividend is verified at $2.00 a year — $0.50 quarterly, the fourth-quarter payment declared September 30 and paid November 24 — a 0.29% yield at the reference close. Capex is rising with capacity: about $647 million in the quarter, $1.43 billion for nine months, $2.10 billion trailing twelve months.</p>
+</section>
+
+<section id="selloff">
+<h2><span class="no">7</span>Anatomy of the selloff</h2>
+<p>The stock closed at $878.03 on the day of the October print. It ended November near $803, rallied on the December 3 conference remarks to $841.39, then fell in five sessions to $684.93 — down 17.8% in the week to December 10 and 18.6% across five sessions to December 11. The fifty-two-week range is $607.40 to $1,195.94. Four forces did the damage, none of them a GE Vernova disclosure.</p>
+<div class="chart">
+  <h3>GEV share price, November 2025 – December 11, 2026</h3>
+  <p class="cap">Weekly sampled closes from daily market data, with the December 11 reference close appended. Intraday high $1,195.94 on July 6; reference close $684.93.</p>
+  <svg viewBox="0 0 760 260" role="img" aria-label="Line chart of GEV weekly closing prices rising to a June peak near 1175 dollars then falling to 685 dollars">
+    <line x1="28" y1="232" x2="732" y2="232" stroke="var(--line)" stroke-width="1"/>
+    <polyline fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linejoin="round" points="28.0,232.0 41.3,220.8 54.6,206.5 67.8,211.2 81.1,209.4 94.4,201.3 107.7,213.4 121.0,207.8 134.3,192.3 147.5,180.1 160.8,152.6 174.1,148.7 187.4,133.9 200.7,155.6 214.0,149.6 227.2,133.5 240.5,135.0 253.8,126.0 267.1,93.1 280.4,89.1 293.7,37.1 306.9,67.7 320.2,75.8 333.5,72.6 346.8,76.3 360.1,107.6 373.4,113.5 386.6,97.5 399.9,77.6 413.2,28.0 426.5,64.8 439.8,70.4 453.1,95.3 466.3,125.4 479.6,83.7 492.9,75.9 506.2,94.5 519.5,106.7 532.8,117.7 546.0,117.0 559.3,116.7 572.6,106.0 585.9,94.5 599.2,90.3 612.5,116.1 625.7,151.2 639.0,129.8 652.3,171.4 665.6,154.4 678.9,176.5 692.2,183.9 705.4,166.2 718.7,199.4 732.0,201.8"/>
+    <circle cx="413.2" cy="28" r="4" fill="var(--accent2)"/><circle cx="732" cy="201.8" r="4" fill="var(--red)"/>
+    <text x="413" y="18" text-anchor="middle" font-size="12" fill="var(--muted)">Jun close $1,175</text>
+    <text x="700" y="224" text-anchor="middle" font-size="12" fill="var(--muted)">Dec 11 · $685</text>
+    <text x="60" y="252" font-size="12" fill="var(--muted)">Nov 2025</text>
+    <text x="640" y="252" font-size="12" fill="var(--muted)">Dec 2026</text>
+  </svg>
+</div>
+<h3>Two downgrades framed the debate</h3>
+<p>On December 4, Rothschild &amp; Co Redburn (Simon Toyne) cut the stock from Buy to Neutral and the target from $1,200 to $590, arguing gas-turbine oversupply into the 2030s and questioning the sustainability of AI power demand; notably, Redburn's estimates sit above consensus through 2028 and below it by decade's end — the disagreement is about duration, not the next eight quarters. The stock fell 6.68% that day to $785.17, in a broad AI selloff sparked by reports of OpenAI missing internal revenue targets. On December 7, JPMorgan (Julian Mitchell) moved from Overweight to Neutral, target $950 from $1,000, on peaking power orders and declining free cash flow as down-payments convert. Earlier trims included Argus ($1,300 to $1,100 after the print, still Buy), Erste Group (Buy to Hold in November) and Jefferies removing the name from its Franchise Pick list. Against them, bulls reiterated: Bank of America Buy at $1,310, Bernstein Buy at $1,298, BMO Outperform at $1,075 on December 8, and Evercore ISI Buy at $1,350 maintained on December 11.</p>
+<h3>Then the financing story broke</h3>
+<p>On December 9–10, Nscale paused its Monarch Compute Campus in West Virginia while seeking project financing, delayed its IPO, and had not closed an Nvidia credit backstop. The S&amp;P 500 fell 2.91% on December 10 and the Nasdaq 3.03%; GE Vernova fell 6.71% to $691.76 with no company news. Layered on top were December reports that Nvidia will retain ownership of AI systems supplied to regional cloud providers, inspect GPU locations and require end-user disclosure — with its delayed 10-Q, filed December 9, warning that neocloud partners are struggling to secure financing, land and power. For a stock whose marginal buyer was underwriting AI power demand, this was the worst possible headline sequence. Finally, the Federal Reserve raised rates 25 basis points on December 9 to 4.00–4.25%, unanimously, with projections showing two more hikes in 2027, the ten-year near 4.92–4.94% and November CPI at 3.7% year on year. Long-duration earnings — which is what a 2032 turbine slot is — get repriced when the discount rate rises. That is the whole selloff: duration, financing sentiment, and two credible bears giving both a vocabulary.</p>
+</section>
+
+<section id="valuation">
+<h2><span class="no">8</span>Valuation and the Street</h2>
+<p>At $684.93 the stock trades at <strong class="num">26.4×</strong> fiscal 2027 estimated EPS of $25.98 and about <strong class="num">18.6×</strong> 2027 estimated EBITDA on the Tenet consensus compilation (20 analysts for 2027 EPS, range $23.01–28.71; revenue $53.7 billion; EBITDA $9.0 billion), and 19.0× 2028 EPS of $35.96. Morningstar's fair value is $1,080 with four stars, a narrow moat, very high uncertainty and exemplary capital allocation — raised from $1,050 on time value after the print, on a model of roughly 16% revenue compound growth over five years against the company's low-double-digit target. The desk's $1,200 sits above Morningstar and above every provider's average target, below the named bulls. That is a deliberate position: the backlog pricing evidence supports earnings above the consensus path, and the price now embeds the bear duration case.</p>
+<table>
+<caption>Street average targets by provider — kept separate, never averaged</caption>
+<thead><tr><th>Provider</th><th class="num">Consensus</th><th class="num">Average target</th><th class="num">Range / notes</th></tr></thead>
+<tbody>
+<tr><td>StockAnalysis</td><td class="num" data-label="Consensus">Buy</td><td class="num" data-label="Average target">$1,121</td><td class="num" data-label="Range">Median $1,125 · $590–$1,400</td></tr>
+<tr><td>MarketBeat</td><td class="num" data-label="Consensus">Moderate Buy</td><td class="num" data-label="Average target">$1,128</td><td class="num" data-label="Range">As of Dec 11</td></tr>
+<tr><td>Public.com</td><td class="num" data-label="Consensus">Buy · 24 analysts</td><td class="num" data-label="Average target">$1,097</td><td class="num" data-label="Range">75% Buy or Strong Buy</td></tr>
+<tr><td>BeStock</td><td class="num" data-label="Consensus">18 analysts</td><td class="num" data-label="Average target">$1,147</td><td class="num" data-label="Range">$540–$1,400 · 78% buy</td></tr>
+<tr><td>Morningstar</td><td class="num" data-label="Consensus">Fair value · 4★</td><td class="num" data-label="Average target">$1,080</td><td class="num" data-label="Range">Narrow moat · very high uncertainty</td></tr>
+<tr class="total"><td>Desk target</td><td class="num" data-label="Consensus">Buy · 7/10</td><td class="num" data-label="Average target">$1,200</td><td class="num" data-label="Range">+75.2% from $684.93</td></tr>
+</tbody>
+</table>
+<p>The dispersion is itself the fact: targets run from $540–590 at the bear end to $1,400 at the top. Named bulls — Evercore ISI $1,350, Bank of America $1,310, Bernstein $1,298 — against named bears — Redburn $590, JPMorgan $950. A stock with a $197 billion backlog and a $810-wide target range is a stock whose value lives in years the models disagree about.</p>
+<div class="callout warn">
+  <div class="lab">Valuation caveat — EPS bases conflict</div>
+  <p>Consensus EPS definitions differ materially by provider and must not be mixed. The Tenet compilation shows fiscal 2026 EPS of $31.70, which appears to include non-recurring gains (nine-month net income already totals $6.687 billion); on that basis the multiple is 21.6× 2026 and 26.4× 2027, with 2027 EPS below 2026. A non-GAAP basis compiled by StockAnalysis shows 2026 EPS of $15.53, implying 44.1× at $684.93. Both are shown here; neither is averaged into the other, and the reconciliation between them is unresolved in the sources. On guided adjusted EBITDA (roughly $47 billion of revenue at a ~14% margin, about $6.6 billion) enterprise value is about 25× 2026 — the honest statement is that GEV is not cheap on current-year earnings under any definition, and the case rests on backlog conversion at rising margins.</p>
+</div>
+<p>Peer context is thin and dated, and is offered for direction only: a July 2026 cohort table put GEV at 32.8× forward earnings against Eaton at 34.1× and Quanta at 42.9× at July prices; a December Morningstar normalised comparison put GEV at 22.1× against Siemens Energy at 29.2× and ABB at 30.5×. No reliable December multiple for Schneider Electric was retrieved. On either vintage, GEV no longer carries the scarcity premium to grid peers that it did at the high.</p>
+</section>
+
+<section id="position">
+<h2><span class="no">9</span>The position: underwater, ungated, deliberate</h2>
+<p>The portfolio holds <strong class="num">30 shares</strong> at a cost of $30,097.81 — an average of $1,003.26 — worth $20,548 at the reference close, an unrealised loss of $9,550, or −31.7%, at roughly 1.2% of portfolio weight (export 71, December 10 closes, marked to December 11). The previously recommended add level at or below $875 was never installed as a gate; the price is now $190 below it. No gate is installed today and none is proposed in this report — a gate set after the fact at a level the market has already passed would be decoration, not discipline.</p>
+<p>What the position needs is not a trigger but a size decision. At 1.2% weight, GEV is a meaningful but not portfolio-defining exposure; the GRID holding (61 shares, roughly 0.6% weight) adds grid exposure in which GEV itself is only about 0.9%, so the two positions overlap far less than their labels suggest. The loss is real and should be named plainly: the entry was made into strength that has since repriced. The question for the CIO is forward-looking — whether a 7/10 conviction name at +75.2% to target deserves more than 1.2% — and section 13 ranks that against the alternatives. Averaging down is not a strategy; adding to the highest-ranked use of capital, sized against total power-theme exposure, is.</p>
+</section>
+
+<section id="checkpoints">
+<h2><span class="no">10</span>January checkpoints</h2>
+<p>The fourth-quarter and full-year print is expected in late January 2027 — January 27 on one provider's estimate, not company-confirmed — with management committed to a formal 2027 outlook and equipment-backlog margin disclosure. Seven numbers settle the debate, in order:</p>
+<ul class="tight">
+<li><strong>2027 guidance</strong> for revenue, margin and free cash flow against consensus of $53.7 billion revenue and $25.98 EPS. Free cash flow guided near $8 billion confirms the bear normalisation; materially above it breaks the JPMorgan leg.</li>
+<li><strong>Q4 gas contracts</strong> against the 15–20 GW guide, year-end gigawatts against at least 130 GW, and the reservation-to-order conversion rate — the direct read on AI financing stress.</li>
+<li><strong>Backlog dollars and equipment-backlog margin</strong> — the first hard evidence on whether the ~50% pricing uplift is in the book at the margins claimed.</li>
+<li><strong>Electrification orders</strong> against the "largest quarter of the year" guide, and margin against 18–20%.</li>
+<li><strong>Down-payment balance and cash conversion</strong> — the working-capital engine, measured rather than argued about.</li>
+<li><strong>Wind loss narrowing</strong> and any offshore exposure disclosure.</li>
+<li><strong>Buyback pace</strong> at a price $190 below the old add level, with $10.1 billion of authorisation remaining at October 23.</li>
+</ul>
+<p>Conviction rises toward 8 if 2027 guidance holds revenue growth with expanding backlog margins and gas conversion intact. It falls if reservations stall, free cash flow guides below the bear path, or Electrification orders miss the guided record quarter. The target is maintained into the print; January is where it gets re-underwritten, not December sentiment.</p>
+</section>
+
+<section id="cat">
+<h2><span class="no">11</span>Caterpillar: the cheaper way into data-centre power</h2>
+<p><strong>Desk rating: Buy, conviction 6/10, target $850 maintained.</strong> Caterpillar is not held. At the $530.00 reference close the target implies +60.4% upside, and the stock sits about 50% below its June high ($1,064.90–1,073.46 depending on provider), having closed at $647.39 on October 29 — down 9.25% on the day of its own record print — and touched a fifty-two-week low of $508.11 on November 20.</p>
+<p>The third quarter, reported October 29, was a record: sales and revenues of $20.682 billion, +17%, on volume of +$2.207 billion and price of +$663 million; operating margin of 20.4% (adjusted 20.6%); GAAP EPS of $7.13 and adjusted EPS of $7.20. Against named bars kept separate: Zacks expected $7.12 adjusted, LSEG/Reuters $7.08, TipRanks $7.06 on revenue of $20.76 billion — a beat on earnings, a slight miss on revenue against that bar. Enterprise operating cash flow was $4.4 billion, enterprise cash $7.9 billion, and the quarter returned $1.2 billion of buybacks plus $0.7 billion of dividends. Chief executive Joe Creed cited "strong order rates and a record backlog" — $78.1 billion, up $6.0 billion sequentially and roughly 96% year on year, with about 58% expected to ship within twelve months and large engine and turbine orders running into 2029–30.</p>
+<table>
+<caption>CAT Q3 2026 by segment — reported</caption>
+<thead><tr><th>Segment</th><th class="num">Sales</th><th class="num">Profit</th><th class="num">Margin</th><th class="num">Note</th></tr></thead>
+<tbody>
+<tr><td>Power &amp; Energy</td><td class="num" data-label="Sales">$8.78B · +18%</td><td class="num" data-label="Profit">$2.14B · +31%</td><td class="num" data-label="Margin">24.4%</td><td class="num" data-label="Note">Power Generation $3.42B · +30%</td></tr>
+<tr><td>Construction Industries</td><td class="num" data-label="Sales">$7.98B · +18%</td><td class="num" data-label="Profit">$1.83B · +33%</td><td class="num" data-label="Margin">22.9%</td><td class="num" data-label="Note">Dealer drawdown guided Q4</td></tr>
+<tr><td>Resource Industries</td><td class="num" data-label="Sales">$4.62B · +15%</td><td class="num" data-label="Profit">$622M · +14%</td><td class="num" data-label="Margin">13.5%</td><td class="num" data-label="Note">Mining exposure</td></tr>
+</tbody>
+</table>
+<p>The data-centre angle is real and nearer-term than GEV's: Power Generation retail sales rose 75% in the quarter in secondary accounts, on demand for Solar turbines and large reciprocating engines as behind-the-meter power for data centres stuck in grid queues, with capacity the gating factor. That makes CAT, paradoxically, the more immediate AI-power revenue story and the cheaper stock: <strong class="num">16.5×</strong> 2027 estimated EPS of $32.19 at $530 (19.4× 2026 EPS of $27.28, 13.7× 2028), a dividend of $6.52 annualised after the June increase to $1.63 quarterly — a 1.23% yield, calculated — and Morningstar fair value of $760, four stars, wide moat, medium uncertainty. Street average targets by provider run $802 to $903 (BeStock $802, Public.com $816, MarketBeat $898, a December 29-analyst count $903), all above the desk's $850 at the top end and below it at the bottom; named actions include JPMorgan setting $1,000 on December 1 and DA Davidson cutting to $685, Neutral, on November 2.</p>
+<p>Why only 6/10? Guidance was maintained, not raised — full-year sales growth in the mid-to-high teens, adjusted operating margin near the bottom of the target range excluding IEEPA tariff recoveries, machinery free cash flow in the top half of the $6–15 billion target range — and the beat carried quality questions: tariff costs of about $2.2 billion against roughly $520 million of year-to-date IEEPA recoveries, about $128 million of it in the quarter. Add construction and mining cyclicality, a guided $1.6 billion Construction dealer-inventory drawdown in the fourth quarter, and a January print (expected late January to early February, not company-confirmed) where 2027 and the tariff path get discussed. CAT diversifies within industrials toward machinery and generation; it does not diversify away from the cycle. Initiation is the CIO's call and is presented here as an option, not a completed trade.</p>
+</section>
+
+<section id="vis">
+<h2><span class="no">12</span>VIS: breadth that dilutes the thesis</h2>
+<p>The Vanguard Industrials ETF carries no desk rating — it is a fund, not a name. It tracks the MSCI US Investable Market Industrials 25/50 Index by full replication, charges <strong class="num">0.09%</strong>, holds 393 positions, and had $7.7 billion of net assets at October 31. The top ten holdings sum to 29.1% (calculated): GE Aerospace 4.70%, Caterpillar 4.30%, RTX 4.04%, GE Vernova 3.46%, Deere 2.46%, Union Pacific 2.34%, Eaton 2.16%, Lockheed Martin 1.98%, Boeing 1.93% and ADP 1.76%. Aerospace and defence is the largest sub-industry at 23.3%, ahead of industrial machinery at 8.9% and electrical components at 8.2%. The fund trades at 25.8× earnings with a 22.2% return on equity and a thirty-day SEC yield of about 1.01%. Month-end November returns: +8.87% over one year, +17.33% annualised over three, +11.90% over five — before December's selloff took year-to-date NAV return down to 5.50% by December 10.</p>
+<div class="chart">
+  <h3>VIS top holdings — October 31, 2026</h3>
+  <p class="cap">Weights as reported by the fund; GEV, CAT and Eaton together are about 9.9% of the fund.</p>
+  <div class="bar-row"><span>GE Aerospace</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="val">4.70%</span></div>
+  <div class="bar-row"><span>Caterpillar</span><div class="bar-track"><div class="bar-fill" style="width:91.5%"></div></div><span class="val">4.30%</span></div>
+  <div class="bar-row"><span>RTX</span><div class="bar-track"><div class="bar-fill" style="width:86%"></div></div><span class="val">4.04%</span></div>
+  <div class="bar-row"><span>GE Vernova</span><div class="bar-track"><div class="bar-fill" style="width:73.6%"></div></div><span class="val">3.46%</span></div>
+  <div class="bar-row"><span>Eaton</span><div class="bar-track"><div class="bar-fill" style="width:46%"></div></div><span class="val">2.16%</span></div>
+</div>
+<p>The desk framing is simple: VIS is diversified industrials breadth at low cost, but it is not a hedge against GEV or CAT — it is a diluted version of them, plus defence, machinery and rail. For a portfolio that already holds GEV directly and GRID for smart-grid exposure, buying VIS dilutes the deliberate power-and-grid position and adds aerospace and defence exposure the portfolio does not currently target. Overlap with GRID is concentrated in Eaton — about 7.5% of GRID against 2.16% of VIS — while GEV is only about 0.9% of GRID, so the existing pair is cleaner than it looks. An exact VIS–GRID overlap coefficient was not retrieved and is not estimated here. VIS is the right instrument for an allocator who wants industrials without a view; this portfolio has a view, and pays for it in concentration knowingly.</p>
+</section>
+
+<section id="allocation">
+<h2><span class="no">13</span>Capital allocation: the desk ranking</h2>
+<table>
+<caption>Three ways to own industrials — reference closes, December 11, 2026</caption>
+<thead><tr><th>Criterion</th><th>GEV · $684.93</th><th>CAT · $530.00</th><th>VIS · $315.21</th></tr></thead>
+<tbody>
+<tr><td>Desk view</td><td data-label="GEV">Buy 7/10 · $1,200 · +75.2%</td><td data-label="CAT">Buy 6/10 · $850 · +60.4%</td><td data-label="VIS">No rating — fund</td></tr>
+<tr><td>Exposure</td><td data-label="GEV">Pure power, grid, wind; $197B backlog</td><td data-label="CAT">Machinery + generation; $78.1B backlog</td><td data-label="VIS">393 industrials; defence 23.3%</td></tr>
+<tr><td>Forward P/E</td><td data-label="GEV">26.4× FY27E (Tenet basis)</td><td data-label="CAT">16.5× FY27E</td><td data-label="VIS">25.8× fund P/E</td></tr>
+<tr><td>Margin</td><td data-label="GEV">15.4% adj. EBITDA, Q3</td><td data-label="CAT">20.6% adj. operating, Q3</td><td data-label="VIS">ROE 22.2%</td></tr>
+<tr><td>Yield</td><td data-label="GEV">0.29% ($2.00/yr)</td><td data-label="CAT">1.23% ($6.52/yr)</td><td data-label="VIS">≈1.01% SEC yield</td></tr>
+<tr><td>Drawdown from 2026 high</td><td data-label="GEV">−42.7%</td><td data-label="CAT">≈−50%</td><td data-label="VIS">≈−12.9% from 52-wk high</td></tr>
+<tr><td>Morningstar</td><td data-label="GEV">$1,080 · 4★ · narrow · very high uncertainty</td><td data-label="CAT">$760 · 4★ · wide · medium uncertainty</td><td data-label="VIS">—</td></tr>
+<tr><td>Key risk</td><td data-label="GEV">Turbine oversupply; FCF peak; SRA conversion</td><td data-label="CAT">Tariffs ≈$2.2B; machinery cycle</td><td data-label="VIS">Dilution; defence weight</td></tr>
+<tr><td>Overlap</td><td data-label="GEV">Held, ≈1.2% weight</td><td data-label="CAT">Not held; 4.30% of VIS</td><td data-label="VIS">Holds GEV 3.46%, CAT 4.30%, Eaton 2.16%</td></tr>
+</tbody>
+</table>
+<div class="rank"><div class="r">1</div><div><h3>Add to GEV</h3><p>Highest conviction-weighted upside in the group — +75.2% at 7/10 — on a $197 billion backlog guided to at least $250 billion by end-2027, with pricing already locked into the book. It is also the highest-uncertainty option and it concentrates the power theme further. Size any add against the existing ≈1.2% GEV weight and ≈0.6% GRID exposure combined, not against the loss on the current holding.</p></div></div>
+<div class="rank"><div class="r">2</div><div><h3>Initiate CAT</h3><p>+60.4% at 6/10 on a materially cheaper multiple (16.5× 2027 earnings), a 1.23% yield, a wide moat, and nearer-term data-centre generation revenue. It diversifies within industrials toward machinery while keeping a power leg. The tariff bill and the cycle are the price of that diversification.</p></div></div>
+<div class="rank"><div class="r">3</div><div><h3>Buy VIS</h3><p>Lowest single-name risk and the broadest diversification at 0.09% — and the weakest fit. It dilutes the power-and-grid thesis to about a tenth of each dollar (GEV, CAT and Eaton together are ≈9.9% of the fund) and buys defence exposure the portfolio does not target. Breadth is a virtue only when the concentrated view is wrong; the desk does not currently believe it is.</p></div></div>
+<div class="callout">
+  <div class="lab">Funding note</div>
+  <p>No earmarked sleeve exists for industrials in the current deployment buckets, so funding is a separate CIO decision: cash stands at $43,000 with $21,000 held as reserve. Nothing in this ranking has been executed, and no gate is proposed for any of the three. The ranking is a recommendation; the decision, the size and the funding source belong to the CIO.</p>
+</div>
+<p>The through-line of this update is that December repriced time, not turbines. GE Vernova's backlog, pricing and margins all moved in the shareholder's favour during the quarter in which the stock lost a fifth of its value, and the two credible bear cases are explicitly about years — 2028 and beyond — that January guidance will begin to illuminate. Buy, 7/10, $1,200 maintained; CAT the second use of capital; VIS the third. The desk will re-underwrite on the January print.</p>
+</section>
+</div>
+
+<section class="appendix" id="appendix">
+<h2>Appendix — sources &amp; open questions</h2>
+<p class="small muted">All references for this report live in this appendix. Figures in the body are labelled reported, calculated, estimated or opinion where the distinction is load-bearing; consensus providers are named and kept separate throughout, and provider bars are never averaged. Reference closes are Friday, December 11, 2026: GEV $684.93, CAT $530.00, VIS $315.21. Analyst targets and consensus are index-sourced as of the dates shown in the body and were not verified live in broker systems.</p>
+<h3>Primary sources</h3>
+<ol class="source-list">
+<li>GE Vernova, Q3 2026 press release, October 28, 2026 — <a href="https://www.gevernova.com/news/ge-vernova-reports-strong-third-quarter-2026-financial-performance">gevernova.com</a></li>
+<li>GE Vernova, Q3 2026 press release PDF — <a href="https://www.gevernova.com/sites/default/files/gev_webcast_pressrelease_10282026.pdf">gevernova.com</a></li>
+<li>GE Vernova, Q3 2026 presentation — <a href="https://www.gevernova.com/sites/default/files/gev_webcast_presentation_10282026.pdf">gevernova.com</a></li>
+<li>GE Vernova, Q3 2026 Form 10-Q — <a href="https://www.gevernova.com/sites/default/files/gev_webcast_10q_10282026.pdf">gevernova.com</a></li>
+<li>GE Vernova, fourth-quarter 2026 dividend declaration, September 30, 2026 — <a href="https://www.gevernova.com/news/press-releases/ge-vernova-declares-fourth-quarter-2026-dividend">gevernova.com</a></li>
+<li>GE Vernova Hitachi, NRC first US construction permit for BWRX-300 (TVA Clinch River), September 29, 2026 — <a href="https://www.gevernova.com/news/press-releases/nrc-issues-first-us-construction-permit-bwrx-300-small-modular-reactor-tva-clinch-river">gevernova.com</a></li>
+<li>Caterpillar, Q3 2026 results release, October 29, 2026 — <a href="https://www.caterpillar.com/en/news/corporate-press-releases/h/3q26-results-caterpillar-inc.html">caterpillar.com</a></li>
+<li>Caterpillar, Q3 2026 financial results 8-K PDF — <a href="https://www.caterpillar.com/content/dam/caterpillarDotCom/releases/3q26/3q26-caterpillar-inc-financial-results.pdf">caterpillar.com</a></li>
+<li>Caterpillar, dividend increase to $1.63 quarterly, June 2026 — <a href="https://s7d2.scene7.com/is/content/Caterpillar/CM20260610-7084f-9315b">caterpillar.com</a></li>
+<li>Vanguard, VIS product page and holdings as of October 31, 2026 — <a href="https://advisors.vanguard.com/investments/products/VIS">advisors.vanguard.com</a></li>
+<li>Vanguard, VIS fund details and SEC yield — <a href="https://workplace.vanguard.com/investments/product-details/fund/0953">workplace.vanguard.com</a></li>
+</ol>
+<h3>Market data, consensus and analyst actions</h3>
+<ol class="source-list">
+<li>GEV and VIS daily price history and ranges, fetched December 12, 2026 (index market data); CAT price path via Finnhub index.</li>
+<li>Zacks, GE Vernova Q3 earnings call highlights, October 29, 2026 — <a href="https://www.zacks.com/stock/news/3018996/ge-vernova-q3-earnings-call-highlights-pricing-and-grid-expansion?art_rec=quote-stock_overview-earnings_news-ID01-txt-3018996">zacks.com</a></li>
+<li>Webull/Benzinga, GEV Q3 consensus summary — <a href="https://www.webull.com/news/15826427653678080">webull.com</a></li>
+<li>DefenseWorld, GE Vernova December 3 conference remarks summary, December 5, 2026 — <a href="https://www.defenseworld.net/2026/12/05/ge-vernova-raises-gas-contract-outlook-sees-250-billion-backlog-by-2027.html">defenseworld.net</a></li>
+<li>Motley Fool, GE Vernova $250 billion backlog outlook, December 4, 2026 — <a href="https://www.fool.com/investing/2026/12/04/ge-vernova-eyes-over-usd250-billion-backlog-in-2027-could-the-stock-rally/">fool.com</a></li>
+<li>Benzinga via TradingView, GEV December trading — <a href="https://www.tradingview.com/news/benzinga:fe99c7565094b:0-why-are-ge-vernova-shares-trading-lower-on-friday/">tradingview.com</a></li>
+<li>Kalkine, GEV decline on Nscale pause — <a href="https://kalkine.com/news/energy/why-ge-vernova-nysegev-dropped-on-the-sp-500-ai-power-names-sold-off-after-the-nscale-pause">kalkine.com</a></li>
+<li>AInvest, AI power backlog and financing — <a href="https://www.ainvest.com/news/the-103-billion-backlog-that-hit-a-30-billion-wall-2612/">ainvest.com</a></li>
+<li>AT Pulse edition, December 11, 2026 — Nvidia ownership model and 10-Q — <a href="https://www.at-pulse.com/editions/2026-12-11/">at-pulse.com</a></li>
+<li>Barchart, December 9–10 market and Fed coverage — <a href="https://www.barchart.com/story/news/9222360/nasdaq-futures-slip-as-nscales-cash-crunch-saps-ai-sentiment-u-s-inflation-data-in-focus">barchart.com</a></li>
+<li>StockAnalysis, GEV forecast and analyst actions — <a href="https://stockanalysis.com/stocks/gev/forecast/">stockanalysis.com</a> · <a href="https://stockanalysis.com/stocks/gev/">stockanalysis.com</a></li>
+<li>MarketBeat, GEV and CAT consensus and comparisons — <a href="https://www.marketbeat.com/compare-stocks/?Symbols=NYSE:GEV,NYSE:BE,NYSE:KGS,NYSE:NEE,NYSE:ACM">marketbeat.com</a></li>
+<li>Public.com, GEV and CAT forecast pages — <a href="https://Public.com/stocks/gev/forecast-price-target">public.com</a></li>
+<li>BeStock, GEV analyst compilation, December 11, 2026 — <a href="https://www.bestock.tv/stocks/gev/">bestock.tv</a></li>
+<li>Tenet Investing, GEV consensus estimates — <a href="https://tenetinvesting.com/stock/GEV/analyst">tenetinvesting.com</a></li>
+<li>StockVane reproducing Morningstar notes, GEV and CAT valuation — <a href="https://www.stockvane.com/quote/gev/valuation/">stockvane.com</a> · <a href="https://www.stockvane.com/quote/cat/valuation/">stockvane.com</a></li>
+<li>Morningstar, CAT fair value coverage — <a href="https://www.morningstar.com/stocks/10-best-companies-invest-now">morningstar.com</a></li>
+<li>Perplexity Finance, GEV — <a href="https://www.perplexity.ai/finance/GEV">perplexity.ai</a></li>
+<li>DK Street Journal, July 2026 peer multiples cohort — <a href="https://www.dkstreetjournal.com/a-2026-07-28-0f308914">dkstreetjournal.com</a></li>
+<li>Tenet Investing, GRID holdings — <a href="https://tenetinvesting.com/etf/GRID/holdings">tenetinvesting.com</a></li>
+<li>Four Percent Rule, VIS returns comparison — <a href="https://www.fourpercentrule.com/etfs/vis">fourpercentrule.com</a></li>
+<li>Frontier Milestones, Darlington BWRX-300 delay report (single secondary source, unverified against a primary OPG release) — <a href="https://news.frontiermilestones.org/actors/ge-vernova/">news.frontiermilestones.org</a></li>
+</ol>
+<h3>Open questions and unverified items</h3>
+<ul class="tight small">
+<li>Steam revenue split inside Power — not disclosed; no split is presented.</li>
+<li>Offshore Wind backlog and exposure split — not disclosed in sources retrieved.</li>
+<li>Reconciliation of GEV consensus EPS bases (non-GAAP $15.53 versus the $31.70 compilation for 2026) — unresolved; both bases are shown in section 8 and never averaged.</li>
+<li>Darlington first-unit delay and cost overrun — single secondary source; primary OPG confirmation not retrieved.</li>
+<li>BWRX-300 order backlog value and revenue timing — no quantified disclosure found.</li>
+<li>Honeywell's exact weight in VIS (below the top ten) and an exact VIS–GRID overlap coefficient — not retrieved, not estimated.</li>
+<li>Schneider Electric December valuation multiple — no reliable figure retrieved.</li>
+<li>January 2027 earnings dates for GEV and CAT — provider estimates only, not company-confirmed.</li>
+<li>The December update was the December 3 Goldman Sachs conference, not a formal investor day; December backlog and gigawatt figures are management commentary, not formal guidance.</li>
+</ul>
+<p class="small muted">Desk ratings, targets and the capital-allocation ranking are the desk's opinion. Position figures are from export 71 (December 10 closes) marked to the December 11 reference close. Nothing in this report is an executed trade or an instruction to trade.</p>
+</section>
+
+<footer>
+  <span>GEV Full Update — December 2026 · Research entry 184</span>
+  <span>Reference closes: GEV $684.93 · CAT $530.00 · VIS $315.21 (Dec 11, 2026)</span>
+</footer>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script>
+(function(){
+  var root=document.documentElement;
+  document.getElementById('themeBtn').addEventListener('click',function(){
+    var cur=root.getAttribute('data-theme');
+    if(!cur){cur=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}
+    root.setAttribute('data-theme',cur==='dark'?'light':'dark');
+  });
+  function clean(s){return s.replace(/\s+/g,' ').trim().replace(/[—–]/g,'-').replace(/[≥]/g,'>=').replace(/[≈]/g,'~').replace(/[·•]/g,'-').replace(/[★]/g,' stars').replace(/[−]/g,'-').replace(/[×]/g,'x').replace(/[“”"]/g,'"').replace(/[‘’]/g,"'");}
+  document.getElementById('pdfBtn').addEventListener('click',function(){
+    var btn=this;
+    if(!window.jspdf){btn.textContent='PDF library loading - try again';return;}
+    btn.textContent='Building PDF...';
+    try{
+      var doc=new window.jspdf.jsPDF({unit:'pt',format:'a4'});
+      var W=595,H=842,M=54,y=M;
+      function line(txt,size,bold,gap){
+        doc.setFont('helvetica',bold?'bold':'normal');doc.setFontSize(size);
+        var lines=doc.splitTextToSize(clean(txt),W-2*M);
+        for(var i=0;i<lines.length;i++){
+          if(y>H-M){doc.addPage();y=M;}
+          doc.text(lines[i],M,y);y+=size*1.35;
+        }
+        y+=(gap||6);
+      }
+      line('GE VERNOVA (NYSE: GEV) - FULL UPDATE',11,true,4);
+      line('The backlog grew. The price fell. Both are telling the truth.',24,true,10);
+      line('Friday, December 11, 2026 - Research entry 184',12,false,4);
+      line('Desk rating: Buy, conviction 7/10. 12-month target $1,200 maintained. Reference close $684.93, implied upside +75.2%. Position: 30 shares, average cost $1,003.26, -31.7%, about 1.2% weight. CAT: Buy 6/10, $850. VIS: no desk rating.',11,false,14);
+      var nodes=document.querySelectorAll('.page section h2,.page section h3,.page section p,.page section li,.page section caption,.page section blockquote,.appendix h2,.appendix h3,.appendix p,.appendix li');
+      nodes.forEach(function(n){
+        if(n.closest('.toc'))return;
+        var t=n.innerText;if(!t||!t.trim())return;
+        if(n.tagName==='H2'){y+=10;line(t,16,true,6);}
+        else if(n.tagName==='H3'||n.tagName==='CAPTION'){y+=6;line(t,12,true,4);}
+        else if(n.tagName==='LI'){line('- '+t,10.5,false,3);}
+        else{line(t,10.5,false,6);}
+      });
+      line('GEV Full Update - December 2026 - Research entry 184 - Reference closes: GEV $684.93, CAT $530.00, VIS $315.21 (Dec 11, 2026)',9,false,0);
+      doc.save('gev-full-update-december-2026-entry-184.pdf');
+      btn.textContent='Download PDF';
+    }catch(e){btn.textContent='PDF failed - try again';}
+  });
+})();
+</script>
+</body>
+</html>
