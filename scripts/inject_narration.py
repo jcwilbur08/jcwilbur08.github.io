@@ -144,7 +144,7 @@ def main() -> None:
     for p in sorted(ROOT.rglob("*.html")):
         rel = p.relative_to(ROOT)
         # Preserve the owner-approved HTML for this edition byte for byte.
-        if rel.as_posix() in {"Anthropic_PBC_ANT_Full_Fundamental_Reunderwrite_2026-12-12.html", "Broadcom_AVGO_Full_Fundamental_Reunderwrite_2026-12-12.html"}:
+        if rel.as_posix() in {"Anthropic_PBC_ANT_Full_Fundamental_Reunderwrite_2026-12-12.html", "Broadcom_AVGO_Full_Fundamental_Reunderwrite_2026-12-12.html", "UnitedHealth_Group_UNH_Fundamental_Reunderwrite_2026-12-12.html"}:
             continue
         if rel.name in SKIP_FILES:
             continue
