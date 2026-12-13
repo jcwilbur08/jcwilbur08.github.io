@@ -860,13 +860,6 @@ body[data-theme="dark"] .data-freshness-footer span:not(:last-child)::after{colo
       <a class="thesis-report-link" style="margin-left:14px" href="Equity_Universe_Capital_Allocation_2026-12-12.pdf" target="_blank" rel="noopener">PDF</a>
     </div>
 
-    <div class="card" id="podcast-research-2026-12-12" style="margin:0 0 16px;padding:16px">
-      <div style="font-size:12px;letter-spacing:.05em;font-weight:700;color:#16858d">DECEMBER 12, 2026 · PODCAST · 21:56 · ANTHROPIC (ANT)</div>
-      <div style="font-size:17px;font-weight:750;margin:8px 0 10px">Portfolio Conversations — Anthropic (ANT): Investment Analysis and Discussion</div>
-      <audio controls preload="none" style="width:100%" src="Portfolio_Conversations_2026-12-12.mp3">Your browser does not support audio playback.</audio>
-      <a class="thesis-report-link" href="Portfolio_Conversations_2026-12-12.mp3" download>Download MP3</a>
-    </div>
-
     <div class="metrics-row">
       <div class="metric"><div class="lbl">Active Theses</div><div class="val" id="research-total-count">41</div></div>
       <div class="metric"><div class="lbl">Core Forever Holds</div><div class="val" id="research-core-count">5</div></div>
@@ -3676,6 +3669,8 @@ renderResearchSummary();
 
 // ---- REPORT LIBRARY (real files, linked into /reports on this repo) ----
 const reports = [
+  {date:'2026-12-12', title:'Anthropic, PBC (ANT) — Full Fundamental Re-underwrite', type:'research', file:'Anthropic_PBC_ANT_Full_Fundamental_Reunderwrite_2026-12-12.html', pdf:'Anthropic_PBC_ANT_Full_Fundamental_Reunderwrite_2026-12-12.pdf', assetType:'equity', key:'ANT'},
+  {date:'2026-12-12', title:'Portfolio Conversations — Anthropic (ANT): Investment Analysis and Discussion', type:'podcast', file:'Portfolio_Conversations_2026-12-12.mp3', key:'podcast-portfolio-conversations-ant-2026-12-12'},
   {date:'2026-12-12', title:'Taiwan Semiconductor Manufacturing Company (TSM) — Full Fundamental Re-underwrite', type:'research', file:'Taiwan_Semiconductor_Manufacturing_Company_TSM_Full_Fundamen_2026-12-12.html', pdf:'Taiwan_Semiconductor_Manufacturing_Company_TSM_Full_Fundamen_2026-12-12.pdf', ticker:'TSM', assetType:'equity', key:'TSM'},
   {date:'2026-12-12', title:'Portfolio Weekly — The Week in Review and the Week Ahead (Dec 7–18)', type:'podcast', file:'Portfolio_Weekly_2026-12-12.html', pdf:'Portfolio_Weekly_2026-12-12.pdf', audio:'Portfolio_Weekly_2026-12-12.mp3'},
   {date:'2026-12-12', title:'Equity Universe — Capital Allocation Review', type:'portfolio', file:'Equity_Universe_Capital_Allocation_2026-12-12.html', pdf:'Equity_Universe_Capital_Allocation_2026-12-12.pdf', key:'doc-equity-universe-capital-allocation'},
