@@ -1,0 +1,9 @@
+{
+  "hosts": {"Maya": "af_heart", "Dan": "am_michael"},
+  "gap_targets": {"VXUS": 0.10, "AVUV": 0.05},
+  "ai_cluster": ["NVDA","AVGO","TSM","ASML","GRID","GEV","DELL"],
+  "financials": ["JPM","GS","AXP","MA","V"],
+  "benchmarks": [["SPY","S&amp;P 500 ETF (SPY)"],["QQQ","Nasdaq-100 ETF (QQQ)"],["IWM","Russell 2000 ETF (IWM)"],["SMH","Semiconductor ETF (SMH)"],["XLK","Technology (XLK)"],["XLF","Financials (XLF)"],["XLE","Energy (XLE)"],["TLT","20+ Year Treasury (TLT)"],["GLD","Gold (GLD)"],["USO","Oil (USO)"]],
+  "names": {"JPM":"JPMorgan","AAPL":"Apple","META":"Meta Platforms","BMY":"Bristol Myers Squibb","GS":"Goldman Sachs","NFLX":"Netflix","MSFT":"Microsoft","MA":"Mastercard","QCOM":"Qualcomm","TSM":"TSMC","XOM":"Exxon Mobil","AMZN":"Amazon","V":"Visa","AXP":"American Express","GOOG":"Alphabet","AVGO":"Broadcom","NVDA":"Nvidia","ASML":"ASML","GEV":"GE Vernova","DELL":"Dell Technologies","PEP":"PepsiCo","PM":"Philip Morris","KO":"Coca-Cola","SO":"Southern Co","UNH":"UnitedHealth","CRM":"Salesforce","ADBE":"Adobe","UBER":"Uber","PLTR":"Palantir","GEHC":"GE HealthCare","DIS":"Walt Disney","AMT":"American Tower","VXUS":"Vanguard Total International Stock ETF","AVUV":"Avantis U.S. Small Cap Value ETF","SCHD":"Schwab U.S. Dividend Equity ETF","IJH":"iShares Core S&P Mid-Cap ETF","VTWO":"Vanguard Russell 2000 ETF","GRID":"First Trust Clean Edge Smart Grid ETF","BATRA":"Atlanta Braves Holdings","ANT":"Anthropic, PBC","VFFSX":"Vanguard 500 Index Fund"},
+  "pron": {"milvexian":"mill vex ee un","Nscale":"En scale","Kospi":"Koss pee"}
+}
