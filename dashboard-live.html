@@ -382,7 +382,7 @@ const FINNHUB_KEY = 'dargdr9r01qn6lvf8tggdargdr9r01qn6lvf8th0';
   document.getElementById('tsUp').addEventListener('click',function(){apply(cur+1);});
 })();
 
-const BUILD = 'rev55'; // bump on every revision — visible in the header so we know what's live
+const BUILD = 'rev56'; // bump on every revision — visible in the header so we know what's live
 // Prefix for analyst-report links, e.g. 'https://you.github.io/reports/'.
 // '' = same directory as this file.
 const REPORT_BASE = '';
@@ -880,7 +880,7 @@ function renderBets(){
   });
   const eqTotal = Object.keys(geq).reduce(function(a,g){return a+geq[g];},0);
   const bets = Object.keys(SPX_W).map(function(g){
-    const mine = eqTotal ? geq[g]/eqTotal*100 : 0;
+    const mine = eqTotal ? (geq[g]||0)/eqTotal*100 : 0;
     return {g:g, mine:mine, spw:SPX_W[g], diff:mine-SPX_W[g]};
   }).sort(function(a,b){return Math.abs(b.diff)-Math.abs(a.diff);});
   document.getElementById('betsBody').innerHTML = bets.map(function(b){
@@ -930,18 +930,20 @@ function renderTop20(){
 
 /* ---------------- open plan (NVDA gate is live) ---------------- */
 function renderPlan(){
-  const nvda=BY['NVDA'], tsm=BY['TSM'], uber=BY['UBER'], asml=BY['ASML'];
+  const _fb={qty:0,wt:0,px:0,chg:0};
+  const nvda=BY['NVDA']||_fb, tsm=BY['TSM']||_fb, uber=BY['UBER']||null, asml=BY['ASML']||_fb, gehc=BY['GEHC']||_fb;
   const gateD = nvda.px/220-1;
   document.getElementById('planBody').innerHTML =
     '<li><b>NVDA</b> — limit under $220. Last <b>$'+nvda.px.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'</b> ('+pct(nvda.chg)+', '+(gateD>=0?'+':'')+(gateD*100).toFixed(1)+'% vs gate); '+
     (nvda.px<220?'<span class="up">gate workable — consider the entry</span>':'do not chase above the gate')+'.</li>'+
     '<li><b>TSM</b> — staged ~$2.5k. Last <b>$'+tsm.px.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'</b> ('+pct(tsm.chg)+').</li>'+
-    '<li><b>GEHC</b> — second tranche on PCS-review resolution; first tranche done ('+qtyFmt(BY['GEHC'].qty)+' sh).</li>'+
+    '<li><b>GEHC</b> — second tranche on PCS-review resolution; first tranche done ('+qtyFmt(gehc.qty)+' sh).</li>'+
     '<li><b>ASML</b> — <span class="up">✓ done at $1,700</span> ('+qtyFmt(asml.qty)+' sh @ $'+asml.px.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'). No further adds at current levels.</li>'+
-    '<li><b>UBER</b> — <span class="up">✓ funded</span> ('+qtyFmt(uber.qty)+' sh / '+uber.wt.toFixed(2)+'% @ $'+uber.px.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'). No further adds this tranche.</li>'+
+    (uber?'<li><b>UBER</b> — <span class="up">✓ funded</span> ('+qtyFmt(uber.qty)+' sh / '+uber.wt.toFixed(2)+'% @ $'+uber.px.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'). No further adds this tranche.</li>'
+         :'<li><b>UBER</b> — position exited (export 72, Dec 2026); desk coverage stands at Strong Buy 8/10, $105.</li>')+
     '<li><b>Trim menu (~$102K):</b> GS/AAPL/KO/V/JPM/MA/SO — see ranking report for sizing; stage tax-efficiently.</li>'+
-    '<li><b>Next deploys:</b> TSM +8, GEHC +25, UBER +30 (≈$7.3K) · VXUS +$5K, AVUV +$3K.</li>';
-  document.getElementById('uberTag').textContent = 'now '+qtyFmt(uber.qty)+' sh';
+    '<li><b>Next deploys:</b> see current capital allocation ranking and gates panel.</li>';
+  document.getElementById('uberTag').textContent = uber ? 'now '+qtyFmt(uber.qty)+' sh' : 'exited Dec 2026';
 }
 
 /* ---------------- holdings tab + modal ---------------- */
