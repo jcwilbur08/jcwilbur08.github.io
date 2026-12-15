@@ -1,6 +1,22 @@
 {
   "episodes": [
     {
+      "title": "The Daily Close: Monday, December 14, 2026",
+      "date": "2026-12-14",
+      "duration": "12:07",
+      "hosts": "Muse & Alex",
+      "file": "podcasts/portfolio-intelligence-daily-2026-12-14.mp3",
+      "summary": "The S&P slipped below 7,000 as banks and megacaps led the fade: Nvidia closed through its reassess line, Bristol Myers fell 8.4% on a failed stroke trial, and Oracle beat after the bell while burning cash."
+    },
+    {
+      "title": "The Week Ahead: December 14–18, 2026 — Higher for Longer",
+      "date": "2026-12-13",
+      "duration": "29:20",
+      "hosts": "Muse & Alex",
+      "file": "podcasts/portfolio-intelligence-2026-12-14.mp3",
+      "summary": "Can AI growth and a tightening Fed coexist? Oracle on funding, Micron on memory, Nvidia's political week, and what would actually break a thesis."
+    },
+    {
       "title": "Portfolio Conversations — TSMC: The Economics Behind the AI Revolution",
       "date": "2026-12-12",
       "duration": "50:23",
