@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "title": "The Daily Close: Tuesday, December 15, 2026",
+      "date": "2026-12-15",
+      "duration": "12:09",
+      "hosts": "Muse & Alex",
+      "file": "podcasts/portfolio-intelligence-daily-2026-12-15.mp3",
+      "summary": "Hot core PPI sank stocks for a second day despite Oracle's near-10% jump: Nvidia fell on reported China shipment suspensions, Anthropic absorbed its first big lockup release, and export 72 records the Uber exit."
+    },
+    {
       "title": "The Daily Close: Monday, December 14, 2026",
       "date": "2026-12-14",
       "duration": "12:07",
