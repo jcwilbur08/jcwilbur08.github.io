@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>NVDA Re-underwrite — December 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6f3;--paper:#fff;--ink:#14201a;--muted:#5a6a61;--line:#dce3dc;--accent:#4d7c0f;--accent2:#76b900;--navy:#0a1f1a;--callout:#eef5e4;--warn:#fdf3e3;--warnline:#d99a2b;--red:#b42318;--redbg:#fdf0ee;--tablehead:#eef2ec;--shadow:0 10px 34px rgba(10,31,26,.10)}
+html[data-theme="dark"]{--bg:#0c1210;--paper:#141c19;--ink:#e8efe9;--muted:#9db0a4;--line:#27332d;--accent:#a3d65c;--callout:#1a2a1c;--warn:#2a2113;--redbg:#2c1714;--tablehead:#1c2621;--shadow:0 10px 34px rgba(0,0,0,.4)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Libre Franklin",system-ui,sans-serif;line-height:1.65;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:var(--accent)}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px 72px}
+.cover{margin:0 -20px;padding:52px 34px 40px;color:#f2f7ee;background:linear-gradient(135deg,#06150f 0%,#0a2a1c 46%,#1d4d12 82%,#3f7a08 100%);border-radius:0 0 22px 22px;position:relative;overflow:hidden}
+.cover:after{content:"";position:absolute;right:-90px;top:-90px;width:340px;height:340px;border:1px solid rgba(163,214,92,.35);border-radius:50%;box-shadow:0 0 0 42px rgba(163,214,92,.06),0 0 0 92px rgba(163,214,92,.05)}
+.cover .kicker{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#b9e284}
+.cover h1{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(36px,6.4vw,58px);line-height:1.04;margin:14px 0 12px;max-width:13em;position:relative;z-index:1}
+.cover .sub{font-size:18px;max-width:38em;color:#dbe8d2;position:relative;z-index:1}
+.cover .meta{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;font-family:"IBM Plex Mono",monospace;font-size:13px;color:#cfe3bd;position:relative;z-index:1}
+.toolbar{display:flex;gap:10px;justify-content:flex-end;margin:18px 0 0;flex-wrap:wrap}
+button{min-height:40px;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:600 14px "Libre Franklin",sans-serif;cursor:pointer}
+button:hover{border-color:var(--accent)}
+.rating{display:grid;grid-template-columns:repeat(4,1fr);background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);margin:22px 0;overflow:hidden}
+.rating>div{padding:20px 18px;border-right:1px solid var(--line)}
+.rating>div:last-child{border-right:0}
+.rating .lab{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.rating .val{font-family:"Source Serif 4",serif;font-size:34px;font-weight:700;line-height:1.15;margin-top:4px}
+.rating .note{font-size:13px;color:var(--muted)}
+.buy{color:var(--accent)}
+.convbar{height:8px;background:var(--line);border-radius:99px;margin-top:10px;overflow:hidden}
+.convbar i{display:block;height:100%;width:60%;background:linear-gradient(90deg,#3f7a08,var(--accent2))}
+nav.map{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px 26px;margin:22px 0}
+nav.map h2{margin:0 0 12px;font-size:15px;letter-spacing:.1em;text-transform:uppercase}
+nav.map ol{margin:0;padding-left:22px;columns:2;column-gap:44px}
+nav.map li{margin:7px 0;break-inside:avoid}
+nav.map a{text-decoration:none;color:var(--ink);font-weight:500;padding:4px 0;display:inline-block}
+nav.map a:hover{color:var(--accent);text-decoration:underline}
+section{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:34px 38px;margin:22px 0}
+.kick{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h2.title{font-family:"Source Serif 4",serif;font-size:clamp(27px,4vw,36px);line-height:1.15;margin:8px 0 18px}
+h3{font-size:18px;margin:28px 0 8px}
+p{margin:12px 0;font-size:16.5px}
+.lede{font-size:19px;line-height:1.6}
+.callout{background:var(--callout);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:22px 0}
+.callout.warn{background:var(--warn);border-color:var(--warnline)}
+.callout.risk{background:var(--redbg)}
+.callout .ct{font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+.callout p{margin:6px 0}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px}
+caption{text-align:left;font-weight:700;padding-bottom:8px}
+th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}
+th:first-child,td:first-child{text-align:left}
+thead th{background:var(--tablehead);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+td.num,th.num{font-family:"IBM Plex Mono",monospace;font-size:14px;white-space:nowrap}
+tr.total td{font-weight:800;border-top:2px solid var(--accent)}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:2px 8px;border-radius:99px;background:var(--callout);color:var(--accent);vertical-align:middle}
+.tag.est{background:var(--warn);color:#8a5a00}
+html[data-theme="dark"] .tag.est{color:#e8b45a}
+ul,ol.body{padding-left:22px}li{margin:8px 0;font-size:16.5px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.mini{border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.mini h4{margin:0 0 8px;font-size:15px}
+.mini p,.mini li{font-size:15px}
+.bars{margin:18px 0}
+.bar-row{display:grid;grid-template-columns:170px 1fr 74px;gap:12px;align-items:center;margin:10px 0;font-size:14px}
+.bar-track{height:20px;background:var(--tablehead);border-radius:6px;overflow:hidden}
+.bar-fill{height:100%;background:linear-gradient(90deg,#2e5c10,var(--accent2));border-radius:6px}
+.bar-fill.grey{background:#8aa08f}.bar-fill.amber{background:#d99a2b}.bar-fill.red{background:#c44536}
+.bar-val{font-family:"IBM Plex Mono",monospace;text-align:right}
+.scenario{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:20px 0}
+.scen{border:1px solid var(--line);border-radius:14px;padding:20px}
+.scen .sname{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.scen .sprice{font-family:"Source Serif 4",serif;font-size:40px;font-weight:700}
+.scen.base{border:2px solid var(--accent);background:var(--callout)}
+.scen p{font-size:14.5px}
+.timeline{border-left:3px solid var(--accent2);margin:20px 0 20px 6px;padding-left:24px}
+.timeline div{position:relative;margin:16px 0}
+.timeline div:before{content:"";position:absolute;left:-32px;top:8px;width:13px;height:13px;border-radius:50%;background:var(--paper);border:3px solid var(--accent)}
+.timeline .when{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:14px;color:var(--accent)}
+.small{font-size:14px;color:var(--muted)}
+.appendix{font-size:14.5px}
+.appendix li{font-size:14.5px;word-break:break-word}
+footer{color:var(--muted);font-size:13.5px;text-align:center;padding:10px 20px 0}
+@media(max-width:700px){
+ .wrap{padding:0 12px 56px}.cover{margin:0 -12px;padding:38px 22px 30px}
+ section{padding:26px 20px}
+ .rating{grid-template-columns:1fr 1fr}.rating>div{border-bottom:1px solid var(--line)}
+ nav.map ol{columns:1}
+ .grid2,.scenario{grid-template-columns:1fr}
+ .bar-row{grid-template-columns:112px 1fr 62px}
+ table{font-size:13.5px}th,td{padding:9px 7px}td.num{font-size:12.5px;white-space:normal;word-break:break-word}
+ .scrollx{overflow-x:auto}
+}
+@media print{
+ body{background:#fff}.toolbar{display:none}
+ section,nav.map,.rating{box-shadow:none;break-inside:avoid-page}
+ .cover{border-radius:0}
+ a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="cover">
+  <div class="kicker">NVIDIA Corporation · NASDAQ: NVDA · Entry 187</div>
+  <h1>The reassess line triggered. The earnings did not.</h1>
+  <p class="sub">A full re-underwrite after NVDA's first close below $124.50: governance, export-control and financing risks have deepened and been quantified — but consensus earnings power is unchanged, and demand cross-checks still confirm it.</p>
+  <div class="meta"><span>14 December 2026</span><span>Reference close $123.62</span><span>Prior report 23 Nov 2026</span><span>Senior Financial Analyst to CIO</span></div>
+</header>
+
+<div class="toolbar">
+  <button id="themeBtn" type="button" aria-label="Toggle dark or light theme">◐ Dark / light</button>
+  <button id="pdfBtn" type="button">Download PDF-ready report</button>
+</div>
+
+<div class="rating" aria-label="Rating summary">
+  <div><div class="lab">Rating</div><div class="val buy">BUY</div><div class="note">Maintained</div></div>
+  <div><div class="lab">Conviction</div><div class="val">6<span style="font-size:20px;color:var(--muted)">/10</span></div><div class="convbar"><i></i></div><div class="note" style="margin-top:6px">Capped by governance &amp; export risk</div></div>
+  <div><div class="lab">Price target</div><div class="val">$265</div><div class="note">Maintained · 16.0× FY2028E EPS $16.61</div></div>
+  <div><div class="lab">Reference close · upside</div><div class="val">$123.62</div><div class="note">14 Dec 2026 · <strong>+114%</strong> to target</div></div>
+</div>
+
+<nav class="map" aria-label="Report map">
+  <h2>Report map</h2>
+  <ol>
+    <li><a href="#verdict">Executive verdict</a></li>
+    <li><a href="#valuation">Valuation: a multiple reset, not an EPS reset</a></li>
+    <li><a href="#scenarios">Scenarios</a></li>
+    <li><a href="#fundamentals">Fundamentals and the balance-sheet entanglement</a></li>
+    <li><a href="#legal">Legal and governance overhang</a></li>
+    <li><a href="#export">Export controls and politics</a></li>
+    <li><a href="#demand">Demand cross-checks</a></li>
+    <li><a href="#sizing">Sizing and deployment</a></li>
+    <li><a href="#catalysts">Catalyst calendar, January–March 2027</a></li>
+    <li><a href="#risks">Risks and what would change our mind</a></li>
+    <li><a href="#appendix">Appendix: sources and open questions</a></li>
+  </ol>
+</nav>
+
+<section id="verdict">
+  <div class="kick">01 · Executive verdict</div>
+  <h2 class="title">Reassessment complete: Buy 6/10, $265 maintained</h2>
+  <p class="lede">On 14 December 2026 NVDA closed at <strong>$123.62, down 3.07%</strong> — $0.88 below the desk's $124.50 close-based reassess line, the first close through it. That line, set in the 23 November report alongside accumulate bands of $140–155 and $126–140, was a promise to re-underwrite rather than to react mechanically. This report is that reassessment. Its conclusion: <strong>the rating and target stand</strong>.</p>
+  <p>The logic is narrow and testable. The de-rating since late November is governance, export-control and financing multiple compression, not earnings impairment. Consensus FY2028 EPS is <strong>$16.61</strong> — essentially unchanged since the prior report — so the market now pays a calculated <strong>7.4×</strong> that EPS where the desk target pays 16.0×. Demand cross-checks in the last week, Oracle's after-close beat on 14 December and Broadcom's print on 9 December, confirm the earnings-power leg. What has worsened is everything around the earnings: admitted internal-control failures, a criminal indictment touching a former customer, an on-record admission that chips were diverted to China, a bipartisan Senate demand to revoke export licences, and a newly quantified stack of guarantees tying NVIDIA's credit to customer buildouts. Those facts cap conviction at 6/10. They do not, on current evidence, cut the EPS denominator.</p>
+  <p>Cutting the target because the price fell would be momentum-anchoring dressed as prudence. The 16× multiple already embeds a deep governance discount against NVDA's own history (roughly 35–60× on forward earnings, depending on window) and against peers. If the discount is wrong, it will be because earnings or market access actually break — and Section 10 names the evidence that would prove that.</p>
+
+  <h3>The five facts that changed since 23 November</h3>
+  <ol class="body">
+    <li><strong>Controls formally failed; the numbers, so far, did not.</strong> <span class="tag">Reported</span> A late-filing notice on 4 December admitted four material weaknesses in internal control over financial reporting (ICFR) and non-reliance on prior ICFR conclusions, including the auditor's ICFR opinion. The 10-Q then filed on 9 December contained <strong>no restatement</strong> and stated the weaknesses caused no misstatement. "Probes" became admitted governance failure — with a clean-numbers offset.</li>
+    <li><strong>Indictment plus admission.</strong> <span class="tag">Reported</span> A superseding federal indictment on 8 December tied the Megaspeed network to an alleged ~$2.5bn diversion of GPU servers to China (allegations unproven; NVIDIA is not a defendant). On 10 December the CEO told a House Intelligence session that, regrettably, NVIDIA chips have been diverted to China, and announced a retained-ownership and inspection model for regional cloud providers. Export risk moved from allegation to business-model change, with undisclosed economics.</li>
+    <li><strong>Licence revocation is now an explicit political demand.</strong> <span class="tag">Reported</span> On 14 December four senators from both parties demanded the Commerce Secretary immediately revoke or suspend licences for China <em>and</em> Southeast Asian intermediaries, ahead of his public Senate Banking testimony on 17 December. That targets the AI Clouds channel — 41% of revenue — not merely a China data-centre guide that already assumes zero.</li>
+    <li><strong>The balance-sheet entanglement is quantified.</strong> <span class="tag">Reported</span> The 10-Q disclosed <strong>$118.0bn</strong> of maximum guarantee exposure and <strong>$518bn</strong> of future commitments. In the same fortnight a major neocloud build paused for financing and Oracle printed −$24.4bn of quarterly free cash flow. Demand is increasingly vendor- and customer-financed; two broker target cuts on 14 December explicitly priced that.</li>
+    <li><strong>Price reset, EPS intact.</strong> <span class="tag">Calculated</span> From the $165.05 reinstatement close on 23 November to $123.62 is −25.1%; from the $243.37 high on 6 October, −49.2%. The entire reinstatement rally has retraced while FY2028 consensus EPS held at ~$16.61. Target upside above 100% is therefore a multiple-normalisation bet — which is precisely what must be argued, not assumed.</li>
+  </ol>
+
+  <h3>What did not change</h3>
+  <p>Estimates and demand. <span class="tag est">Consensus</span> FY2027 revenue ~$423bn and EPS $9.65; FY2028 revenue ~$726bn and EPS $16.61; revisions were upward after the 17 November print and essentially flat into mid-December. No consensus capitulation has occurred yet — the 14 December cuts are the leading edge to watch. Hyperscaler capex guidance for 2026 stands at roughly $720–740bn combined, with 2027 guided only qualitatively upward. The Q4 FY2027 guide of $130.0bn ±3% already assumes zero China data-centre compute, so licence escalation is an upside cap and a Southeast Asia channel risk, not a hole in guidance.</p>
+
+  <div class="callout">
+    <div class="ct">Desk judgment — why conviction is 6, not 7 and not 5</div>
+    <p><strong>Not 7 (and not Strong Buy):</strong> the board investigation is unresolved with no findings; ICFR material weaknesses are admitted, not remediated; export-licence escalation has a dated decision point on 17 December and a truce expiry on 10 January; and $118bn of guarantees make part of the growth story contingent on other people's financing.</p>
+    <p><strong>Not 5 (Hold):</strong> at 7.4× FY2028E consensus EPS and ~20× trailing free cash flow, the price already discounts a severe outcome; the filed accounts were not restated; and every demand print since the prior report has supported, not contradicted, the earnings path. A Hold here would require believing the EPS itself is impaired. We do not yet have that evidence.</p>
+    <p><strong>Conviction rises</strong> if the board probe clears without adverse findings, licence policy stabilises after 17 December / 10 January, and ICFR remediation is evidenced in the 10-K. <strong>It falls</strong> on actual licence revocation hitting the AI Clouds channel, any restatement, adverse board findings, or a consensus FY2028 EPS cut above 10%.</p>
+  </div>
+</section>
+
+<section id="valuation">
+  <div class="kick">02 · Valuation</div>
+  <h2 class="title">A multiple reset, not an EPS reset</h2>
+  <p class="lede">At $123.62 NVDA trades at calculated multiples that would have been unrecognisable for this company in any prior cycle — because the market is pricing governance and market-access risk, not because reported growth has slowed.</p>
+  <p><span class="tag">Reported</span> The 14 December session opened at $127.31, ranged $123.54–$129.67 and closed at $123.62, a new 52-week low, below the prior November closing low near $125.53. Shares outstanding were 24.0bn as of 7 December, giving a calculated market capitalisation of <strong>~$2.97tn</strong>, below $3tn for the first time since early 2025. The stock is down about a third year to date and roughly 24% in a month.</p>
+
+  <div class="scrollx"><table>
+    <caption>Valuation at $123.62 (14 Dec 2026)</caption>
+    <thead><tr><th>Metric</th><th>Basis</th><th>Multiple</th></tr></thead>
+    <tbody>
+      <tr><td>Forward P/E, FY2027E</td><td>Consensus EPS $9.65</td><td class="num">12.8×</td></tr>
+      <tr><td>Forward P/E, FY2028E</td><td>Consensus EPS $16.61</td><td class="num">7.4×</td></tr>
+      <tr><td>Trailing P/E</td><td>TTM EPS ~$9.3</td><td class="num">~13.3–13.7×</td></tr>
+      <tr><td>EV / Sales, TTM</td><td>TTM revenue $361.8bn; EV ~$2.95tn</td><td class="num">8.2×</td></tr>
+      <tr><td>EV / Sales, FY2027E / FY2028E</td><td>Consensus revenue ~$423bn / ~$726bn</td><td class="num">7.0× / 4.1×</td></tr>
+      <tr><td>Price / free cash flow, TTM</td><td>TTM FCF $148.7bn (yield ~5.0%)</td><td class="num">~20.0×</td></tr>
+      <tr class="total"><td>Desk target</td><td>16.0 × FY2028E EPS $16.61</td><td class="num">$265</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">Multiples are desk calculations from the cited consensus and filing inputs; enterprise value adds $32.4bn of debt and deducts $53.5bn of cash and marketable debt securities, excluding listed equity stakes. Aggregator definitions differ slightly; treat cross-checks as directional.</p>
+
+  <h3>Against its own history and its peers</h3>
+  <p><span class="tag est">Estimate</span> NVDA's five-year average P/E is roughly 59.7× and its ten-year median forward P/E roughly 35.6×; it now trades near 13.5× trailing. Even the desk's 16× target multiple sits at less than half the ten-year median — this is not a "return to bubble multiples" target. Among the four large AI-silicon names in mid-December snapshots, NVDA was the cheapest on forward earnings (roughly 7.4–8.6× depending on definition) versus Broadcom at ~12.6–17.8×, TSMC at ~14.5× and AMD at ~26–28×, despite the fastest reported growth and the highest gross margin. That ordering is the market's verdict in one line: a governance, export and financing discount, not a growth discount.</p>
+
+  <div class="bars" aria-label="Forward P/E comparison chart">
+    <div class="bar-row"><span>NVDA FY28E</span><div class="bar-track"><div class="bar-fill" style="width:26%"></div></div><span class="bar-val">7.4×</span></div>
+    <div class="bar-row"><span>NVDA at $265 target</span><div class="bar-track"><div class="bar-fill" style="width:56%"></div></div><span class="bar-val">16.0×</span></div>
+    <div class="bar-row"><span>TSM forward</span><div class="bar-track"><div class="bar-fill grey" style="width:51%"></div></div><span class="bar-val">~14.5×</span></div>
+    <div class="bar-row"><span>AMD forward</span><div class="bar-track"><div class="bar-fill grey" style="width:95%"></div></div><span class="bar-val">~26–28×</span></div>
+    <div class="bar-row"><span>NVDA 10-yr median fwd</span><div class="bar-track"><div class="bar-fill amber" style="width:100%"></div></div><span class="bar-val">~35.6×</span></div>
+  </div>
+  <p class="small">Peer multiples are mid-December aggregator snapshots on differing definitions — directional only. The point is the ordering, not false precision.</p>
+
+  <h3>Where the Street stands</h3>
+  <p><span class="tag est">Consensus</span> The best dated compilation, as of 11 December, covers 65 analysts: average target <strong>$232.60</strong>, median $230, high $350, low $130; 40 Strong Buy, 11 Buy, 12 Hold, no Sell and 2 Strong Sell. Morningstar's fair value is <strong>$250</strong>, cut from $310 set in August — some pages still circulate the stale $310, so the lower figure is the one to use. The desk's $265 sits above the Street average but below Morningstar's prior mark and well inside the range; it is a conviction position, not an outlier.</p>
+  <p>December's analyst actions tell the same story as the price: targets cut hard, ratings mostly kept. Citi went to $190, UBS to $170 and Baird (Neutral) to $154 on 7 December; Argus to $175 and Rosenblatt to $250 followed; StoneX cut to $200 on 11 December; and on 14 December Bank of America cut its Buy target from $280 to <strong>$180</strong>, citing management and reporting scrutiny, custom-silicon share loss and neocloud funding, while Evercore ISI (In Line) cut to <strong>$151</strong> after reducing calendar-2028 revenue and EPS estimates on neocloud financing. A handful of firms reiterated or raised. The pattern matters: these are overwhelmingly multiple cuts, not yet EPS capitulation. If consensus EPS starts following targets down, the desk thesis must be revisited — that is a named trigger in Section 10.</p>
+
+  <div class="callout">
+    <div class="ct">Target math, stated plainly</div>
+    <p><strong>16.0 × $16.61 = $265.</strong> The multiple is roughly double what the market pays today and less than half NVDA's own ten-year median. Maintaining it asserts that a large part of the current discount is temporary and event-driven. It does not assert that the risks are small — conviction 6/10 is where that judgment lives.</p>
+  </div>
+</section>
+
+<section id="scenarios">
+  <div class="kick">03 · Scenarios</div>
+  <h2 class="title">What has to be true at $120, $265 and $380</h2>
+  <p>Scenario EPS and multiples below are <span class="tag est">Desk estimates</span>, not consensus. They exist to make the bet falsifiable: each price corresponds to a describable world.</p>
+  <div class="scenario">
+    <div class="scen">
+      <div class="sname">Bear · 25% weight</div>
+      <div class="sprice">$120</div>
+      <p><strong>~$12 FY28 EPS × 10×.</strong> Licences are actually revoked or suspended for Southeast Asian intermediaries, hitting the AI Clouds channel; neocloud financing failures cancel or defer orders; consensus EPS is cut by roughly a quarter and the governance discount persists. Note the bear case sits essentially at today's price — the market is already paying for much of it.</p>
+    </div>
+    <div class="scen base">
+      <div class="sname">Base · 55% weight</div>
+      <div class="sprice">$265</div>
+      <p><strong>$16.61 FY28 EPS × 16×.</strong> Consensus earnings are delivered; licence policy tightens at the margin without closing the AI Clouds channel; the board probe and ICFR remediation conclude without restatement; the multiple normalises only part-way toward history. This is the desk target.</p>
+    </div>
+    <div class="scen">
+      <div class="sname">Bull · 20% weight</div>
+      <div class="sprice">$380</div>
+      <p><strong>~$19 FY28 EPS × 20×.</strong> Governance clearance, stable export rules and a clean 10-K remove the discount while Rubin-cycle demand pushes EPS above consensus; the multiple re-rates toward, but still below, historical norms.</p>
+    </div>
+  </div>
+  <p><span class="tag">Calculated</span> Weighting 25 / 55 / 20 gives a scenario cross-check of <strong>~$252</strong> (0.25×120 + 0.55×265 + 0.20×380 = $251.75) — close to Morningstar's $250 fair value, arrived at independently. The desk target remains the base case, $265; the weighted figure is a sanity check on asymmetry, and it says the skew at $123.62 is favourable even after assigning one-in-four odds to a world where earnings are cut by a quarter.</p>
+  <div class="callout warn">
+    <div class="ct">The honest caveat</div>
+    <p>Scenario weights are judgment, and the bear case is not a floor. A restatement or criminal exposure for the company itself — neither of which is in evidence today — would take the stock through $120 quickly. That is why sizing (Section 8) is staged around dated events rather than committed in one print.</p>
+  </div>
+</section>
+
+<section id="fundamentals">
+  <div class="kick">04 · Fundamentals</div>
+  <h2 class="title">Record quarter, zero-China guide, contingent balance sheet</h2>
+  <h3>Q3 FY2027: the reported base</h3>
+  <p><span class="tag">Reported</span> For the quarter ended 25 October 2026, reported 17 November, revenue was <strong>$115.844bn, +103% year on year and +20% sequentially</strong>, beating both consensus (~$109.1bn) and the company's own guide. Data Center revenue was <strong>$107.6bn, +110%</strong> — Hyperscale $60.1bn (+71%) and AI Clouds, Industrial &amp; Enterprise $47.5bn (+195%) — with Edge Computing at $8.2bn (+42%). Gross margin was 74.8% GAAP and 74.9% non-GAAP; EPS was $2.70 GAAP and $2.68 non-GAAP, the closeness reflecting that non-GAAP no longer excludes stock-based compensation. Vera Rubin systems have shipped, with roughly $20bn in their first quarter on secondary reporting of the call.</p>
+  <p><span class="tag">Reported</span> Q4 FY2027 guidance is revenue of <strong>$130.0bn ±3%</strong> in a 14-week quarter, explicitly <strong>assuming zero China data-centre compute</strong>, with gross margin of 71–72% described as the bottom and FY2028 margin of 72–73% indicated on the call. Management raised its FY2028 revenue-growth commentary to ~75% — a call comment, not formal guidance. <span class="tag est">Consensus</span> Q4 estimates sit at or above the guide midpoint (revenue ~$130–133bn, EPS ~$2.87–2.93 depending on provider); FY2027 consensus is ~$423bn revenue and $9.65 EPS; FY2028 ~$726bn and $16.61. Revisions rose after the print, then flattened. There is no estimate capitulation to explain the share price.</p>
+
+  <h3>Concentration and geography: where the exposure actually sits</h3>
+  <p><span class="tag">Reported</span> Three direct customers accounted for <strong>14%, 11% and 11%</strong> of Q3 revenue, and two customers for 35% of the $81.0bn receivables balance (inventory $39.7bn). AI Clouds, Industrial &amp; Enterprise is 41% of revenue and supplied 53% of year-on-year growth — and it is the channel most exposed to both new export rules and neocloud financing conditions. That single fact is why licence policy for intermediaries matters more than the already-zero China guide.</p>
+  <p><span class="tag">Reported</span> Geographic presentation changed in FY2026 from customer billing location to customer headquarters, and the Singapore breakout was dropped — Singapore-billed revenue had been ~$23.6bn, about 18% of FY2025 revenue, while under 2% shipped to Singapore. By headquarters in Q3: <strong>United States $72.9bn (63%), Taiwan $30.3bn (26%), China including Hong Kong $11.05bn (9.5%), Other $1.6bn (1.4%)</strong>, with Singapore and Malaysia now inside "Other." The US line includes an unnamed US-headquartered customer whose parent is restricted; the amount is undisclosed. Whether the presentation change was concealment or correction is precisely what senators have asked and what remains unverified — the desk treats the question as open, not answered in either direction.</p>
+
+  <h3>Cash, debt and shareholder returns</h3>
+  <div class="scrollx"><table>
+    <caption>Balance sheet and cash flow at 25 Oct 2026 (reported unless noted)</caption>
+    <tbody>
+      <tr><td>Cash + marketable debt securities</td><td class="num">$53.5bn</td></tr>
+      <tr><td>Marketable equity + non-marketable securities (AI ecosystem stakes)</td><td class="num">$44.2bn + $65.5bn</td></tr>
+      <tr><td>Long-term debt (short-term nil; $25bn notes issued June 2026)</td><td class="num">$32.4bn</td></tr>
+      <tr><td>Q3 operating cash flow / capex / free cash flow</td><td class="num">$48.3bn / $4.4bn / $43.8bn</td></tr>
+      <tr><td>Trailing-twelve-month free cash flow <span class="tag">Calculated</span></td><td class="num">$148.7bn</td></tr>
+      <tr><td>Q3 buybacks; authorisation remaining</td><td class="num">$22.1bn; $227.3bn</td></tr>
+      <tr><td>Dividend</td><td class="num">$0.25/sh, payable 23 Dec 2026</td></tr>
+      <tr><td>Stock-based compensation, Q3</td><td class="num">$2.088bn (1.8% of revenue)</td></tr>
+    </tbody>
+  </table></div>
+  <p>The core balance sheet is fortress-grade: net cash on the narrow definition, $43.8bn of free cash flow in one quarter, and a buyback authorisation large enough to matter at a $2.97tn market cap. The question the 10-Q newly forces is not solvency. It is entanglement.</p>
+
+  <h3>The guarantee stack: demand, underwritten</h3>
+  <p><span class="tag">Reported</span> Maximum guarantee exposure is <strong>$118.0bn</strong>: $105bn of SB Energy / OpenAI-affiliate Ohio data-centre leases (4.25GW, nine phases from FY2029, 20-year terms, terminating if OpenAI reaches investment grade), $3.5bn of neocloud land, power and shell support, and $9.5bn of power and systems support — with <strong>$0 paid to date</strong>. Alongside sit <strong>$518bn</strong> of future commitments, including $390bn of supply and capacity ($203bn in FY2028 alone), $74bn of uncommenced data-centre leases and cloud agreements.</p>
+  <div class="callout">
+    <div class="ct">Desk judgment — how to read $118bn</div>
+    <p>Guarantees are not debt, and maximum exposure is not expected loss. The correct reading is correlation: NVIDIA's credit now stands behind a meaningful slice of its customers' buildouts, so a financing failure in the channel can transmit back to NVIDIA as guarantee calls, deferred orders, or both. <span class="tag">Calculated</span> The guarantee load is ~<strong>0.79×</strong> trailing free cash flow ($118.0bn / $148.7bn). For context, Broadcom's residual-value guarantee exposure heading toward ~$50bn is roughly 1.10× its trailing free cash flow on the same crude yardstick — the practice is industry-wide, and NVIDIA is not the most stretched practitioner. But "everyone is doing it" is a description of a cycle, not a defence of it. This stack is a first-order reason conviction is 6.</p>
+  </div>
+</section>
+
+<section id="legal">
+  <div class="kick">05 · Legal and governance</div>
+  <h2 class="title">Admitted control failure; unproven everything else</h2>
+  <p class="lede">The discipline in this section matters: distinguish what the company has admitted in filings, what prosecutors allege against other people, and what nobody has established at all.</p>
+  <h3>Government investigations</h3>
+  <p><span class="tag">Reported</span> The 10-Q discloses investigations by the SEC, the Department of Justice, the Commerce Department and multiple state authorities covering Megaspeed and other customers, export-control compliance, the CEO's relationships, decisions and actions, internal controls, board oversight, and public disclosures. A grand jury subpoena from the US Attorney for the Northern District of California was served in <strong>December 2025</strong> regarding Megaspeed — roughly eleven months before the board's own investigation began, a sequencing that itself raises oversight questions. Separately reported: an SEC civil probe into Asia chip-sales disclosure and accounting, including the dropped Singapore breakout, and a California Attorney General investigative subpoena dated 19 November concerning chips and confidential information reaching China and whether investors were misled. No state case has been filed. <strong>The status of the company and of the CEO in these probes — witness, subject or target — is unverified in primary sources</strong>, and this report does not guess it.</p>
+  <h3>The Megaspeed indictment</h3>
+  <p><span class="tag est">Allegation</span> On 8 December a superseding indictment in the Southern District of New York added a further defendant to an existing case, alleging a conspiracy to divert roughly <strong>$2.5bn</strong> of NVIDIA-GPU servers (B200/H200) to China through front companies and dummy servers, with financing and coordination allegedly provided for Megaspeed and a military-linked conglomerate. Defendants face conspiracy counts; one awaits trial and others are fugitives; all are presumed innocent. <strong>NVIDIA, Megaspeed and Super Micro are not defendants.</strong> Megaspeed stated on 9 December that the newly named individual was not its employee or authorised representative and that it is investigating internally. Seven Megaspeed-network entities were added to the Entity List on 23 November under a presumption of denial. The investment relevance is not NVIDIA's criminal liability — none is charged — but the demonstrated scale of diversion through its channel and the regulatory response it invites.</p>
+  <h3>Board investigation and the CEO's reinstatement</h3>
+  <p><span class="tag">Reported</span> Independent directors, with independent counsel, began an investigation on <strong>8 November 2026</strong> following media reports, initially into the CEO's relationship with a former Megaspeed executive and whether it violated law or policy. Its scope widened to relationships with employees, a former sales chief's relationship with a former Super Micro sales leader, possible export-control violations, Taiwan shipments, and post-hearing disclosures. <strong>It was still ongoing at the 9 December 10-Q, with no findings published.</strong> A National Security &amp; Export Control Committee was created on 17 November and a chief compliance officer search launched, reporting to the nominating and governance committee rather than the CEO — the right architecture, arriving late.</p>
+  <p><span class="tag">Reported</span> The CEO resigned as president, CEO and director effective 11 November; the CFO served as interim CEO; the board said on 17 November it had no intent to reinstate him — then voted unanimously on 22 November to do exactly that, announced 23 November, citing discussions satisfying the board on candour and input from senior levels of the US government giving confidence of no national-security risk. The stock rose 31.5% that day; all of it has since retraced. Reinstatement is not exoneration while the probe continues. His base salary is $1 through FY2028, with no cash incentives, no new equity in the March 2027 process, and roughly $189m of unvested equity forfeited on resignation.</p>
+  <h3>Material weaknesses and the 10-Q</h3>
+  <p><span class="tag">Reported</span> The 4 December late-filing notice admitted <strong>four material weaknesses</strong>: control environment and tone at the top; senior executives not reporting relationships as the code and conflicts policy require; relationship information not reaching financial reporting or the Disclosure Committee; and Speak Up hotline reports about a former executive not being escalated. The company determined on 3 December that prior conclusions should no longer be relied upon: management's ICFR effectiveness conclusion at 25 January 2026, the auditor's ICFR opinion in the FY2026 10-K, and disclosure-controls conclusions in the 10-K and the first two FY2027 10-Qs. Critically, <strong>the auditor has not withdrawn its opinion on the financial statements themselves</strong>, and the matter was discussed with the auditor.</p>
+  <p><span class="tag">Reported</span> The 10-Q filed on 9 December — the last day of the extension — carried figures identical to the 17 November release, <strong>no restatement</strong>, and the company's statement that the weaknesses caused no misstatement of prior or current financials. Disclosure controls were concluded not effective at 25 October. Taiwan deliveries to one unnamed customer are under review, with self-reporting if a violation is found; <strong>fines and penalties are described as reasonably possible and potentially material, unquantified</strong>. Remediation timing is uncertain. The 10-K, with the auditor's ICFR verdict, is therefore an accounting catalyst in its own right (Section 9).</p>
+  <h3>Civil litigation</h3>
+  <p><span class="tag est">Allegation</span> Eight suits were filed between 9 November and 8 December: three putative securities class actions and five derivative suits across federal and state courts in California and Delaware. The lead case alleges securities fraud over a class period from December 2024 to November 2026, with a <strong>lead-plaintiff deadline of 8 January 2027</strong> and an initial case management conference on 12 February; a related case covers a shorter period. A separate Section 11 suit attacks the June 2026 bond-offering documents, citing the CEO's relationships and customer-financing revenue. Derivative suits allege fiduciary breaches and related claims. No class is certified, no liability found, no exposure quantified. Civil damages, if any, are a 2027–28 cash question; the nearer-term risk is discovery forcing disclosure the board probe has not volunteered.</p>
+  <div class="callout risk">
+    <div class="ct">What would make this section decisive</div>
+    <p>Three findings would convert governance discount into earnings impairment: a restatement; adverse board findings against senior management; or the company itself becoming a charged party. None is in evidence. Until one appears, the legal overhang argues for capped conviction and staged sizing — not for abandoning a 7.4× multiple on unchanged consensus.</p>
+  </div>
+</section>
+
+<section id="export">
+  <div class="kick">06 · Export controls and politics</div>
+  <h2 class="title">The channel, not China, is the exposure</h2>
+  <h3>The rules as they stand</h3>
+  <p><span class="tag">Reported</span> An interim final rule effective <strong>19 November 2026</strong> formally rescinded the AI Diffusion Rule and, in the same stroke, imposed licence requirements for advanced computing items destined to or within <strong>Brazil, Indonesia, Malaysia, Singapore and Thailand</strong>, with a US-headquarters consignee exclusion subject to monthly reporting. It also requires licences where there is knowledge that items are destined for data centres providing large-scale remote compute access to restricted-headquarters entities anywhere — a remote-access end-use control aimed at exactly the diversion pattern alleged in the indictment. Comments are due 19 January 2027.</p>
+  <p><span class="tag">Reported</span> On China directly, the position is already largely closed: licences from February 2026 permitted small H200 shipments to specific customers, Chinese restrictions limited what actually shipped, a 25% US tariff could not be passed through, and the company took a <strong>$0.4bn</strong> nine-month charge for excess H200 inventory and purchase obligations. In November it stopped shipping H200 to China and is not pursuing successor licences. Q3 China Hopper data-centre revenue of $2.4bn is expiring, and Q4 guidance assumes zero. <strong>Licence revocation therefore cannot punch a hole in guidance that is already zero; it caps upside and threatens the Southeast Asian intermediary channel through which AI Clouds growth flows.</strong></p>
+  <h3>The 10 December admission and the retained-ownership model</h3>
+  <p><span class="tag">Reported</span> In a roughly two-and-a-half-hour closed House Intelligence session on 10 December — his third congressional appearance of the month — the CEO acknowledged in prepared remarks that reports confirm NVIDIA chips have regrettably been diverted to China. He announced a <strong>retained-ownership model</strong> for regional cloud providers: NVIDIA supplies complete integrated systems, retains title for their entire useful life, conducts periodic physical inspections, verifies GPU identity and location through fleet telemetry, requires end-user disclosure, and obtains Commerce licences before access where required. Vera Rubin systems go to regional clouds <strong>only</strong> under this framework, effective immediately, in coordination with the US government; it is not retroactive to Blackwell systems already in the field. Lawmakers, including the committee's top Democrat, said their concerns were not allayed.</p>
+  <p>What is <strong>unverified</strong>: lease pricing, term, the definition of "regional cloud," and above all the accounting — whether retained ownership converts upfront system sales into lease revenue recognised over time, with NVIDIA carrying the assets and depreciation. One secondary estimate sized the revenue shift near $31bn; that is opinion, not disclosure. If the model materially defers revenue recognition in the fastest-growing channel, FY2028 EPS is at risk through accounting mechanics even with identical end demand. This is the single most important undisclosed variable in the story, and the desk flags it as such rather than modelling a guess.</p>
+  <h3>Senate escalation and the 17 December hearing</h3>
+  <p><span class="tag">Reported</span> Senators Warren and Wyden wrote to the CEO on 2 December asking why the Singapore breakout was dropped and presentation switched from billing location to headquarters — including whether it was to conceal Megaspeed ties (a question, not a finding) — what Megaspeed bought (the senators cite roughly $12bn from March 2024 to June 2025), who the other Singapore customers are, where product ultimately went, and when executives learned of the probes. A reply was due 14 December; <strong>no public report that a reply was sent or released was found by that evening — unverified</strong>, and any reply may be non-public.</p>
+  <p><span class="tag">Reported</span> On 14 December, Senators Warren, Banks, Kennedy and Kim — two Democrats, two Republicans, all Banking Committee members — wrote to Commerce Secretary Lutnick demanding he <strong>immediately revoke or suspend all active licences for NVIDIA AI chips and servers to China and Southeast Asian intermediaries</strong> (Malaysia, Thailand, Vietnam and Singapore named in reporting), impose anti-smuggling measures including in-person end-user verification before new licences, and determine whether NVIDIA executives materially misled officials. The letter cites reported presidential approvals resisted within Commerce, delayed Entity Listing of Megaspeed, and an alleged successor intermediary. Those underlying claims are reported and alleged, not established.</p>
+  <div class="callout warn">
+    <div class="ct">Authority check</div>
+    <p>A Senate letter changes nothing by itself. <strong>Commerce, through the Bureau of Industry and Security, issues, suspends and revokes export licences</strong> and maintains the Entity List; senators' leverage is oversight, legislation that is not currently law, and a change of Banking Committee chair in January. No revocation, Commerce reply or company comment had been reported by the evening of 14 December. Secretary Lutnick testifies publicly before Senate Banking on <strong>Thursday 17 December at 9:00am ET</strong> on oversight of export controls, as sole witness. Any written commitment on licences before or during that hearing is the near-term binary.</p>
+  </div>
+  <p><span class="tag">Reported</span> Behind the hearing sits a second dated cliff: suspension of the BIS Affiliates Rule — under which 50%-owned affiliates of listed parties inherit restrictions — and the associated US–China truce both expire on <strong>10 January 2027</strong>. Absent extension, the rule returns. Two dated political events in four weeks, both capable of moving the stock more than any earnings print, is the practical case for staged deployment.</p>
+</section>
+
+<section id="demand">
+  <div class="kick">07 · Demand cross-checks</div>
+  <h2 class="title">Demand intact; funding increasingly contingent</h2>
+  <h3>Oracle, 14 December after the close</h3>
+  <p><span class="tag">Reported</span> Oracle's Q2 FY2027 revenue was <strong>$22.1bn, +38%</strong>, with cloud infrastructure (IaaS) at <strong>$10.0bn, +146%</strong>, and non-GAAP EPS of $2.04 against ~$1.89 consensus. Remaining performance obligations stood at <strong>$638bn</strong> — up $115bn year on year but <strong>down $26bn sequentially</strong> despite $42bn of new cloud contracts. Free cash flow was <strong>−$24.4bn</strong> in the quarter on $30.8bn of capex; FY2027 capex guidance was reaffirmed at $90–95bn, with roughly $110bn of upfront outlays deferred through customer prepayments, customer-provided hardware and vendor financing. Read-through for NVDA: AI infrastructure demand is monetising faster than consensus, <em>and</em> the funding model is increasingly customer- and vendor-financed. Both halves of that sentence support this report's verdict — earnings leg intact, financing discount validated.</p>
+  <h3>Broadcom and the custom-silicon question</h3>
+  <p><span class="tag">Reported</span> Broadcom's Q4 FY2026 revenue was $35.4bn (+97%) with AI semiconductor revenue of <strong>$22.3bn, +245%</strong>, mostly custom XPUs; FY2027 AI guidance was raised from $115bn to <strong>$125bn</strong>; and residual-value guarantee exposure is expected to grow from $1.5bn to ~$50bn by end-FY2027 across two customers. Custom silicon is scaling faster than GPU revenue in percentage terms and using the same vendor-support financing. Share loss is real; so is market growth absorbing both.</p>
+  <p><span class="tag est">Estimate</span> Industry forecasts now expect custom ASIC unit shipments to exceed GPU units in 2027 for the first time (roughly 15.3m of 26.0m high-end cloud accelerators, with NVIDIA at ~9.1m units and Google's TPU at ~8.0m), and hyperscaler ASIC shipments growing far faster than GPU shipments. Unit share is not revenue or profit share — NVIDIA system prices are far higher — and the desk does not convert one into the other. But the direction caps any assumption that NVIDIA's share of incremental AI compute is stable, and it is embedded in the 16× target multiple rather than in a heroic share forecast.</p>
+  <h3>Hyperscaler capex and the neocloud channel</h3>
+  <p><span class="tag">Reported</span> Combined 2026 hyperscaler capex guidance is roughly <strong>$720–740bn</strong> across Amazon, Alphabet, Microsoft and Meta, against ~$376bn of 2025 cash capex. For 2027 there are no firm figures — only "increase significantly," "meaningfully more," acceleration language and aggressive-investment pledges; Street totals of $1.1–1.7tn are estimates with differing scope. The late-January Q4 prints are the 2027 capex reveal, and they are a genuine swing factor for FY2028 consensus.</p>
+  <p><span class="tag">Reported</span> Against that, the neocloud channel is showing financing stress: Nscale paused and managed a ramp-down at its 8GW Monarch campus built for Anthropic under ~$44.6bn of pay-on-delivery services agreements, citing unsecured full financing and slowing market conditions, with close now expected in Q1 2027 and its IPO slipped. NVIDIA's own 10-Q warns that neocloud funding, construction and power constraints may slow rollouts. Evercore's 14 December cut quantified the exposure: eleven neoclouds representing roughly $211bn, or 29%, of its 2027 NVIDIA sales estimate. That concentration — contracted demand, contingent funding — is the bear case's engine, and it is why the guarantee stack in Section 4 cannot be waved away.</p>
+</section>
+
+<section id="sizing">
+  <div class="kick">08 · Sizing and deployment</div>
+  <h2 class="title">Deploy the held bucket in two tranches</h2>
+  <p><span class="tag">Reported</span> The position is <strong>66 shares, $8,158.92</strong> at the 14 December close — roughly 0.5% of a ~$1.67m portfolio. The held deployment bucket earmarked for NVDA is <strong>$2,252.80</strong>, unspent while the reassessment was pending. That pending status is now discharged: this report is the reassessment, and the desk recommendation is to deploy — staged around dated event risk, not in a single print.</p>
+  <div class="grid2">
+    <div class="mini">
+      <h4>Tranche 1 — now</h4>
+      <p>Deploy half the bucket, ~<strong>$1,126 (~9 shares)</strong> at current levels. The price is below the old $126–140 deep band, the reassessment is complete, and the rating is maintained. Waiting for a better price after a maintained Buy at 7.4× FY2028E would be incoherent.</p>
+    </div>
+    <div class="mini">
+      <h4>Tranche 2 — after 17 December</h4>
+      <p>Deploy the second half after Secretary Lutnick's testimony, or on equivalent licence-policy clarity if it arrives sooner. If the hearing produces an actual revocation commitment, tranche 2 is re-underwritten before it is spent, not after.</p>
+    </div>
+  </div>
+  <p><span class="tag">Calculated</span> Full deployment takes the position to roughly <strong>84 shares, ~0.6% weight</strong> — still well under a 1% starter weight, which is the correct posture for a 6/10 conviction name with two dated political binaries in the next four weeks. This is a sizing recommendation; execution rests with the CIO.</p>
+  <h3>New bands</h3>
+  <div class="scrollx"><table>
+    <thead><tr><th>Band</th><th>Level</th><th>Meaning</th></tr></thead>
+    <tbody>
+      <tr><td>Accumulate</td><td class="num">$105–125</td><td>Tranche deployment zone; current price inside it</td></tr>
+      <tr><td>Deep</td><td class="num">≤ $105</td><td>Accelerate; revisit sizing toward 1%</td></tr>
+      <tr><td>Reassess</td><td class="num">≤ $95</td><td>Full re-underwrite, or immediately on thesis-break evidence at any price</td></tr>
+    </tbody>
+  </table></div>
+  <p>Thesis-break evidence means: actual licence revocation or suspension hitting the AI Clouds channel; any restatement; adverse board-probe findings; or a consensus FY2028 EPS cut greater than 10%. <strong>No gate is installed</strong> — these bands are desk guidance pending CIO approval, consistent with prior practice on this name. One housekeeping flag: the gates file note for NVDA still reads a $328 target, stale from an earlier edition; it should be corrected to $265 so no downstream display contradicts this report.</p>
+</section>
+
+<section id="catalysts">
+  <div class="kick">09 · Catalyst calendar</div>
+  <h2 class="title">January–March 2027: politics first, earnings second</h2>
+  <div class="timeline">
+    <div><span class="when">17 Dec 2026</span> — Secretary Lutnick's public Senate Banking testimony on export controls, 9:00am ET. Watch for any written licence commitment before or during the hearing. Tranche 2 decision point.</div>
+    <div><span class="when">23 Dec 2026</span> — $0.25 dividend payment (record date 2 December).</div>
+    <div><span class="when">6–9 Jan 2027</span> — CES, Las Vegas. A CEO keynote is expected by pattern but <strong>unconfirmed</strong>; product commentary matters less than any retained-ownership economics disclosure.</div>
+    <div><span class="when">8 Jan 2027</span> — Lead-plaintiff deadline in the principal securities class action.</div>
+    <div><span class="when">10 Jan 2027</span> — BIS Affiliates Rule suspension and US–China truce expire. Extension, lapse or escalation are all live outcomes.</div>
+    <div><span class="when">19 Jan 2027</span> — Comments due on the 19 November BIS remote-access rule; any revision signals the direction of licence policy for the five named countries.</div>
+    <div><span class="when">Late Jan 2027</span> — Hyperscaler Q4 prints and the first firm 2027 capex guides; TSMC and AMD prints as supply-chain cross-checks. This is where FY2028 consensus is defended or cut.</div>
+    <div><span class="when">12 Feb 2027</span> — Initial case management conference in the securities litigation.</div>
+    <div><span class="when">~24 Feb 2027</span> — Q4 FY2027 earnings (<strong>estimated date, not company-confirmed</strong>) against the $130.0bn ±3% guide and 71–72% gross margin, plus FY2028 guidance. The accompanying 10-K carries the auditor's ICFR verdict and remediation update — the accounting catalyst.</div>
+    <div><span class="when">15–18 Mar 2027</span> — GTC, San Jose (one source says 14–18 March; flagged). Rubin Ultra and successor roadmap; any lease-model disclosure lands here if not before.</div>
+  </div>
+  <p>No NVDA lockup or index event was identified for January–March 2027; that is an absence of findings, not proof none exists. The legal and export decision points — board probe conclusion, agency actions, Entity List additions, licence decisions — are event-driven with no scheduled dates, which is itself a sizing input.</p>
+</section>
+
+<section id="risks">
+  <div class="kick">10 · Risks</div>
+  <h2 class="title">What would change our mind</h2>
+  <div class="grid2">
+    <div class="mini">
+      <h4>Downgrade / target-cut triggers</h4>
+      <ul>
+        <li>Actual revocation or suspension of licences for Southeast Asian intermediaries, impairing AI Clouds revenue.</li>
+        <li>Any restatement, or the auditor withdrawing its financial-statement opinion.</li>
+        <li>Adverse board-probe findings, or the company/CEO becoming a charged party.</li>
+        <li>Consensus FY2028 EPS cut &gt;10%, especially via retained-ownership revenue deferral.</li>
+        <li>Guarantee calls or neocloud failures transmitting losses back to NVIDIA.</li>
+        <li>2027 hyperscaler capex guides that flatten the FY2028 revenue path.</li>
+      </ul>
+    </div>
+    <div class="mini">
+      <h4>Upgrade / conviction-raise triggers</h4>
+      <ul>
+        <li>Board probe concludes without adverse findings; ICFR remediation evidenced in the 10-K.</li>
+        <li>Licence policy stabilises: no revocation after 17 December, truce extended past 10 January.</li>
+        <li>Retained-ownership economics disclosed as revenue-neutral or better.</li>
+        <li>FY2028 guidance at or above the ~75% growth commentary, with EPS consensus rising.</li>
+        <li>Price at or below the $105 deep band without thesis-break evidence — sizing up toward 1%.</li>
+      </ul>
+    </div>
+  </div>
+  <p>The central risk to this report is not that the risks are understated — they are enumerated, dated and sized into conviction and staging. It is that one of the unverified items (probe status, lease-model accounting, Taiwan fine exposure) resolves adversely and converts a multiple discount into an earnings or liability event. The position is sized so that being wrong on that is survivable, and the triggers above are pre-committed so the response is mechanical rather than emotional. At $123.62, with consensus earnings intact and the bear case largely in the price, the desk maintains <strong>Buy, conviction 6/10, target $265</strong>.</p>
+</section>
+
+<section id="appendix" class="appendix">
+  <div class="kick">Appendix</div>
+  <h2 class="title">Sources and open questions</h2>
+  <p class="small">All sources read 14 December 2026. Figures in the body are labelled reported, calculated, consensus/estimate or opinion/allegation; allegations are unproven unless stated. This appendix is the report's only source list.</p>
+  <h3>Primary and official</h3>
+  <ul>
+    <li>NVIDIA Q3 FY2027 earnings release (17 Nov 2026): <a href="https://nvidianews.nvidia.com/_gallery/download_pdf/6afcc55b3d633299c104d103/">nvidianews.nvidia.com</a></li>
+    <li>NVIDIA Q3 FY2027 CFO commentary: <a href="https://investor.nvidia.com/files/doc_financials/2027/Q327/Q3FY27-CFO-Commentary.pdf">investor.nvidia.com</a></li>
+    <li>NVIDIA Q3 FY2027 supplemental financial information: <a href="https://investor.nvidia.com/files/doc_financials/2027/Q327/Supplemental-Financial-Information-NVDA-2027-Q3.pdf">investor.nvidia.com</a></li>
+    <li>NVIDIA Form 10-Q for Q3 FY2027, accession 0001045810-26-000101 (filed 9 Dec 2026), text via: <a href="https://app.pantri.ai/stocks/NVDA/filings/sec/0001045810-26-000101">app.pantri.ai</a></li>
+    <li>Oracle Q2 FY2027 results release (14 Dec 2026): <a href="https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx">investor.oracle.com</a></li>
+    <li>Senate Banking Committee (minority) release on the 14 Dec 2026 bipartisan letter to Secretary Lutnick: <a href="https://www.banking.senate.gov/newsroom/minority/ahead-of-public-testimony-bipartisan-banking-committee-members-call-on-lutnick-to-take-action-to-prevent-diversion-of-advanced-ai-chips/">banking.senate.gov</a></li>
+    <li>Akin Gump alert on the 19 Nov 2026 BIS interim final rule (91 FR 74970): <a href="https://www.akingump.com/print/v2/content/1140706/bis-issues-interim-final-rule-restricting-remote-access-to-advanced-semiconductors-adding-five-countries-to-advanced-computing-license-requirements-and-formally-rescinding-ai-diffusion-rule.pdf">akingump.com</a></li>
+  </ul>
+  <h3>Named outlets and market data</h3>
+  <ul>
+    <li>Finnhub NVDA quote and consensus snapshot, 14 Dec 2026: <a href="https://finnhub.io/?q=%22NVDA%22">finnhub.io</a></li>
+    <li>Wall Street Journal live coverage, 14 Dec 2026 (close below November low; ~$2.97tn value): <a href="https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026/card/nvidia-has-lost-all-gains-since-huang-s-return-9op6fIFViJgSO0RnlX05">wsj.com</a></li>
+    <li>Barron's stock movers, 14 Dec 2026: <a href="https://www.barrons.com/articles/stock-movers-4b141823">barrons.com</a></li>
+    <li>MarketWatch, senators' licence-revocation demand, 14 Dec 2026: <a href="https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36">marketwatch.com</a></li>
+    <li>MarketWatch, Evercore neocloud-financing cut, 14 Dec 2026: <a href="https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd">marketwatch.com</a></li>
+    <li>CNN, CEO House Intelligence testimony, 10 Dec 2026: <a href="https://www.cnn.com/2026/12/10/politics/jensen-huang-testimony-congress?cid=external-feeds_iluminar_meta">cnn.com</a></li>
+    <li>USA Today, CEO reinstatement, 23 Nov 2026: <a href="https://www.usatoday.com/story/money/2026/11/23/jensen-huang-reinstated-nvidia-ceo/92828717007/">usatoday.com</a></li>
+    <li>Motley Fool, Bank of America target cut, 14 Dec 2026: <a href="https://www.fool.com/investing/2026/12/14/nvidia-stock-just-took-a-36-price-target-cut-but-bank-of-america-still-sees-40-upside-is-it-a-buy/">fool.com</a></li>
+    <li>Broadcom Q4 FY2026 earnings call transcript, 10 Dec 2026: <a href="https://www.fool.com/earnings/call-transcripts/2026/12/10/broadcom-avgo-q4-2026-earnings-call-transcript/">fool.com</a></li>
+    <li>MarketBeat NVDA forecast and analyst-action compilation: <a href="https://www.marketbeat.com/stocks/NASDAQ/NVDA/forecast/">marketbeat.com</a></li>
+  </ul>
+  <h3>Consensus, valuation and filing-summary compilations</h3>
+  <ul>
+    <li>S&amp;P Global consensus via StockAnalysis compilation (11 Dec 2026 targets and ratings): <a href="https://primexbt.ch/market-research/nvda-stock-forecast/">primexbt.ch</a></li>
+    <li>FactSet target compilation via TradingView (5 Dec 2026): <a href="https://www.tradingview.com/news/tradingview:e9af109b09a2e:0-nvidia-corporation-stock-12-month-price-target-cut-to-238-32-implies-72-upside/">tradingview.com</a></li>
+    <li>Morningstar fair value $250 (aggregator; stale $310 still circulating): <a href="https://www.bestock.tv/stocks/nvda/">bestock.tv</a> · <a href="https://price-target.com/ai/nvidia/">price-target.com</a></li>
+    <li>Historical and peer multiples: <a href="https://perpequities.com/stocks/nvda-perp/financials">perpequities.com</a> · <a href="https://www.marketbeat.com/compare-stocks/?Symbols=NASDAQ:NVDA,NASDAQ:AMD,NASDAQ:AVGO,NYSE:TSM">marketbeat.com compare</a></li>
+    <li>Consensus forecast trackers: <a href="https://ikmholdings.com/forecast-tracker/">ikmholdings.com</a> · <a href="https://stockanaliz.com/stocks/nvda/forecast/">stockanaliz.com</a></li>
+    <li>10-Q guarantee and commitment summaries: <a href="https://datacenterfeed.com/article/nvidia-10q-118-billion-guarantees-sb-energy-ohio-openai-december-2026">datacenterfeed.com</a> · <a href="https://thefilingdesk.net/reports/nvidia-q3-fy2027/">thefilingdesk.net</a></li>
+    <li>Material-weakness and late-filing summaries: <a href="https://finstreetwire.com/filings/nvidia-material-weakness-internal-controls-filing-delay/">finstreetwire.com</a> · <a href="https://internalauditguide.com/2026/12/nvidia-material-weakness-late-10-q/">internalauditguide.com</a></li>
+    <li>Grand jury subpoena and investigation summaries: <a href="https://www.dailycortex.com/nvidia-discloses-a-grand-jury-subpoena">dailycortex.com</a> · <a href="https://aiworldwire.org/articles/megaspeed-indictment-nvidia-10q-chip-controls-under-test/">aiworldwire.org</a></li>
+    <li>Indictment summary: <a href="https://www.aiisnowhere.com/research-nvidia-chip-indictments.html">aiisnowhere.com</a></li>
+    <li>Litigation census: <a href="https://www.financialgurkha.com/blog/nvidia-litigation-map">financialgurkha.com</a> · <a href="https://openclassactions.com/lawsuits/nvidia-securities-class-action.php">openclassactions.com</a> · <a href="https://www.ktmc.com/nvda-nvidia-corporation-class-action-lawsuit/">ktmc.com</a></li>
+    <li>Warren/Wyden letter summary: <a href="https://ledgerlowdown.com/p/nvidia-singapore-revenue-reporting-senate">ledgerlowdown.com</a></li>
+    <li>Retained-ownership model reporting: <a href="https://aifrontierpost.com/articles/nvidia-keeps-ownership-ai-systems-chip-diversion/">aifrontierpost.com</a> · <a href="https://tech-insider.org/nvidia-vera-rubin-lease-regional-cloud-providers-no-prices-disclosed/">tech-insider.org</a></li>
+    <li>H200 / China exposure summary: <a href="https://www.vlsi.kr/en/nvidia-10q-h200-24b-factcheck-en/">vlsi.kr</a></li>
+    <li>Affiliates-rule suspension to 10 Jan 2027: <a href="https://hurricanecommerce.com/bis-50-percent-affiliates-rule-10-january-2027/">hurricanecommerce.com</a> · <a href="https://www.semi.org/en/semi-global-policy-brief-nov-2026">semi.org</a></li>
+    <li>Hyperscaler capex compilation: <a href="https://supercyclehq.com/buildout">supercyclehq.com</a></li>
+    <li>ASIC versus GPU unit forecasts: <a href="https://financialstrategynews.com/google-tpu-shipments-could-near-nvidias-in-2027/">financialstrategynews.com</a> · <a href="https://asiaict.com/cloud/23565.html">asiaict.com</a></li>
+    <li>Nscale pause reporting: <a href="https://www.vlsi.kr/en/nscale-monarch-44-6b-8gw-factcheck-en/">vlsi.kr</a> · <a href="https://capitalandcompute.net/blog/can-anthropic-exit-its-nscale-deal/">capitalandcompute.net</a></li>
+    <li>Geography and concentration analyses: <a href="https://www.ainvest.com/news/the-chip-fight-is-about-china-nvidias-real-risk-is-taiwan-2612/">ainvest.com</a> · <a href="https://filinginsights.substack.com/p/inside-nvidias-delayed-q3-10-q-submitted">filinginsights.substack.com</a></li>
+    <li>Catalyst dates: <a href="https://www.marketbeat.com/stocks/NASDAQ/NVDA/earnings/?AccountID=10478993&utm_source=newsletter&utm_medium=email&utm_campaign=newsletterclick">marketbeat.com earnings</a> · <a href="https://ghosttogether.net/ai-news/ai-events-calendar-2027/">ghosttogether.net</a></li>
+  </ul>
+  <h3>Could not verify — open questions</h3>
+  <ul>
+    <li>Whether NVIDIA replied to the Warren/Wyden letter by its 14 December deadline, and any contents; any Commerce or company response to the 14 December bipartisan letter by that evening.</li>
+    <li>Company and CEO status in the SEC/DOJ probes (witness, subject or target); SEC probe scope beyond secondary reporting; state probes beyond California and Missouri.</li>
+    <li>Board investigation findings and timing; Taiwan shipment quantum; potential fine range.</li>
+    <li>Retained-ownership lease pricing, term, accounting treatment, capex/depreciation burden, definition of "regional cloud," and share of FY2028 revenue affected.</li>
+    <li>Morningstar $250 fair value primary note and date (aggregator only); exact consensus by provider (ranges used in body).</li>
+    <li>Q4 FY2027 earnings date confirmation (~24 Feb 2027 estimated); CES keynote confirmation; GTC start date (14 vs 15 March); any lockup or index event.</li>
+    <li>The alleged successor intermediary, reported presidential licence approvals, and all criminal and civil allegations remain unproven; denials are noted where reported.</li>
+  </ul>
+  <p class="small">Desk calculations: drawdowns, market capitalisation, multiples, scenario weighting, guarantee-to-FCF ratios, position values and deployment share counts are arithmetic from the reported and consensus inputs above. Scenario EPS, multiples and weights are desk estimates. This report is internal research for portfolio decision-making, not investment advice to any other party.</p>
+</section>
+
+<footer>NVDA Re-underwrite · Entry 187 · 14 December 2026 · Buy 6/10 · Target $265 · Reference close $123.62</footer>
+</div>
+<script>
+(function(){
+  var root=document.documentElement;
+  try{
+    if(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches){root.setAttribute('data-theme','dark');}
+  }catch(e){}
+  document.getElementById('themeBtn').addEventListener('click',function(){
+    root.setAttribute('data-theme', root.getAttribute('data-theme')==='dark' ? 'light' : 'dark');
+  });
+  document.getElementById('pdfBtn').addEventListener('click',function(){
+    var clone=document.documentElement.cloneNode(true);
+    clone.setAttribute('data-theme','light');
+    var blob=new Blob(['<!doctype html>\n'+clone.outerHTML],{type:'text/html'});
+    var a=document.createElement('a');
+    a.href=URL.createObjectURL(blob);
+    a.download='nvda-re-underwrite-2026-12-14-print-ready.html';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){URL.revokeObjectURL(a.href);},4000);
+  });
+})();
+</script>
+</body>
+</html>

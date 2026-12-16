@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>GOOGN Depositary Shares Report — December 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--paper:#edf1f5;--surface:#ffffff;--ink:#14202e;--muted:#4c5d6e;--faint:#7d8fa1;--line:#d8e0e8;--navy:#0a2540;--blue:#1558b0;--teal:#0b7a6e;--lime:#b9e769;--gold:#a86e12;--red:#b23a42;--soft-teal:#e7f5f1;--soft-blue:#e9f1fa;--soft-gold:#fbf3e1;--soft-red:#fbecec;--shadow:0 18px 50px rgba(10,37,64,.12)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#08111c;--surface:#0e1b29;--ink:#edf4fa;--muted:#aec0d1;--faint:#8499ad;--line:#26394c;--navy:#06182c;--blue:#6aa9ec;--teal:#35b8a6;--gold:#e3b45c;--red:#e08a90;--soft-teal:#0f2c2a;--soft-blue:#10263d;--soft-gold:#332a17;--soft-red:#371e22;--shadow:0 18px 50px rgba(0,0,0,.3)}}
+:root[data-theme="dark"]{--paper:#08111c;--surface:#0e1b29;--ink:#edf4fa;--muted:#aec0d1;--faint:#8499ad;--line:#26394c;--navy:#06182c;--blue:#6aa9ec;--teal:#35b8a6;--gold:#e3b45c;--red:#e08a90;--soft-teal:#0f2c2a;--soft-blue:#10263d;--soft-gold:#332a17;--soft-red:#371e22;--shadow:0 18px 50px rgba(0,0,0,.3)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;font-size:16px;line-height:1.62;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:inherit}button{min-height:40px;font:inherit;cursor:pointer}
+.report{width:min(1120px,100%);margin:0 auto;background:var(--surface);box-shadow:var(--shadow)}
+.cover{min-height:680px;padding:64px 72px 52px;display:flex;flex-direction:column;justify-content:space-between;color:#f5faff;position:relative;overflow:hidden;background:linear-gradient(138deg,#06182c 0%,#0a3a6e 48%,#0b7a6e 105%)}
+.cover:after{content:"";position:absolute;width:560px;height:560px;right:-220px;bottom:-270px;border:1px solid rgba(255,255,255,.18);border-radius:50%;box-shadow:0 0 0 68px rgba(255,255,255,.05),0 0 0 138px rgba(255,255,255,.035);pointer-events:none}
+.cover-top,.cover-main,.cover-foot{position:relative;z-index:1}
+.cover-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-size:.84rem;font-weight:700;letter-spacing:.06em}
+.cover-top .type{padding:8px 12px;border:1px solid rgba(255,255,255,.42);border-radius:999px}
+.cover-main{max-width:860px;margin:56px 0}
+.company{font-size:clamp(3.4rem,9vw,7.4rem);font-weight:800;line-height:.88;letter-spacing:-.06em;margin:0 0 10px}
+.company-sub{font-size:1.05rem;font-weight:700;letter-spacing:.04em;color:#a8d8f0;margin:0 0 30px}
+.cover h1{font-family:"Libre Baskerville",serif;font-size:clamp(1.9rem,4.4vw,3.9rem);line-height:1.12;letter-spacing:-.03em;margin:0 0 24px;max-width:800px}
+.dek{font-size:clamp(1rem,1.6vw,1.2rem);max-width:740px;color:#d9ecf7;margin:0}
+.cover-foot{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;align-items:end;border-top:1px solid rgba(255,255,255,.22);padding-top:22px}
+.cover-meta strong{display:block;font-size:1.05rem}.cover-meta span{display:block;color:#c3dcee;font-size:.86rem}
+.rating-strip{display:grid;grid-template-columns:1.35fr repeat(4,1fr);background:#071c2e;color:#fff}
+.rating-cell{padding:22px 24px;border-right:1px solid rgba(255,255,255,.12)}.rating-cell:last-child{border:0}
+.rating-cell span{display:block;color:#9dbfd6;font-size:.69rem;text-transform:uppercase;letter-spacing:.1em;font-weight:700;margin-bottom:5px}
+.rating-cell strong{font-size:1.18rem;letter-spacing:-.02em}
+.rating-cell small{display:block;color:#9dbfd6;font-size:.78rem;margin-top:3px}
+.rating-cell.primary{background:var(--lime);color:#14231a}
+.rating-cell.primary span,.rating-cell.primary small{color:#33513e}
+.rating-cell.primary strong{font-size:1.45rem}
+.toolbar{display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap;padding:16px 72px;background:var(--surface);border-bottom:1px solid var(--line)}
+.tool-btn{display:inline-flex;align-items:center;gap:8px;background:transparent;color:var(--ink);padding:10px 16px;border-radius:8px;font-size:.86rem;font-weight:700;border:1px solid var(--line);min-height:42px}
+.page{padding:58px 72px}.page+.page{border-top:1px solid var(--line)}
+.section-kicker{display:flex;align-items:center;gap:12px;color:var(--teal);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px}
+.section-kicker:before{content:"";width:36px;height:3px;background:var(--teal);flex:none}
+h2{font-family:"Libre Baskerville",serif;font-size:clamp(1.85rem,3.8vw,3rem);line-height:1.16;letter-spacing:-.03em;margin:0 0 22px}
+h3{font-size:1.12rem;line-height:1.3;margin:30px 0 10px;letter-spacing:-.01em}
+p{margin:0 0 16px}.lead{font-family:"Libre Baskerville",serif;font-size:1.22rem;line-height:1.65;max-width:880px}.muted{color:var(--muted)}
+.toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;counter-reset:toc}
+.toc a{counter-increment:toc;display:flex;align-items:baseline;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:600;min-height:44px}
+.toc a:before{content:counter(toc,decimal-leading-zero);color:var(--teal);font-size:.75rem;font-weight:800;letter-spacing:.08em}
+.thesis-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:start;margin-top:32px}
+.callout{padding:26px 28px;background:var(--soft-teal);border-radius:4px}.callout.gold{background:var(--soft-gold)}.callout.red{background:var(--soft-red)}
+.callout h3{margin:0 0 10px}.callout p:last-child{margin:0}
+.verdict{background:var(--navy);color:#ecf4fb;padding:30px;border-radius:4px}
+.verdict h3{margin:0 0 10px;color:#8fd8ca}.verdict p{color:#cfdfec}.verdict p:last-child{margin:0}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:30px 0}
+.metric{background:var(--soft-blue);padding:20px 18px;min-height:124px;border-radius:4px}
+.metric .label{display:block;color:var(--muted);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px}
+.metric strong{display:block;font-family:"Libre Baskerville",serif;font-size:1.7rem;line-height:1.12}
+.metric small{display:block;color:var(--muted);margin-top:7px;line-height:1.4}
+.two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px}
+.three-col{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.pillar{padding:20px 0;border-top:3px solid var(--ink)}.pillar h3{margin:0 0 8px}.pillar p{color:var(--muted);margin:0}
+table.data{width:100%;border-collapse:collapse;margin:22px 0 10px;font-size:.93rem}
+table.data th{text-align:left;color:var(--muted);font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;padding:10px;border-bottom:2px solid var(--ink);vertical-align:bottom}
+table.data td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:break-word}
+table.data td.num,table.data th.num{text-align:right;font-variant-numeric:tabular-nums}
+table.data td.num{font-weight:700}
+table.data tr.total td{border-top:2px solid var(--ink);font-weight:800}
+table.data tr.hl td{background:var(--soft-teal)}
+.beat{color:var(--teal);font-weight:800}.warn{color:var(--red);font-weight:800}
+.table-note{font-size:.85rem;color:var(--muted);margin:6px 0 18px}
+.chart{margin:28px 0;padding:24px;background:var(--soft-blue);border-radius:4px}
+.chart-title{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.chart-title h3{margin:0}.chart-title p{font-size:.82rem;color:var(--muted);margin:0}
+.chart svg{width:100%;height:auto;display:block}
+.legend{display:flex;gap:22px;flex-wrap:wrap;font-size:.86rem;font-weight:700;margin-top:14px}
+.legend i{display:inline-block;width:26px;height:4px;border-radius:2px;vertical-align:middle;margin-right:8px}
+.zones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:26px 0}
+.zone{padding:22px;border-radius:4px;background:var(--soft-blue)}.zone.mid{background:var(--soft-gold)}.zone.high{background:var(--soft-teal)}
+.zone .zlabel{display:block;font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:8px}
+.zone strong{display:block;font-family:"Libre Baskerville",serif;font-size:1.35rem;line-height:1.2;margin-bottom:8px}
+.zone p{color:var(--muted);margin:0;font-size:.94rem}
+.watchlist{list-style:none;padding:0;margin:24px 0 0}
+.watchlist li{display:grid;grid-template-columns:42px 1fr;gap:16px;padding:17px 0;border-bottom:1px solid var(--line)}
+.watchlist .n{width:32px;height:32px;display:grid;place-items:center;background:var(--ink);color:var(--surface);font-weight:800;font-size:.78rem;border-radius:3px}
+.watchlist strong{display:block}.watchlist span{color:var(--muted)}
+.timeline{display:grid;grid-template-columns:170px 1fr;gap:0 26px;margin-top:26px}
+.timeline .date{font-weight:800;padding:15px 0;border-bottom:1px solid var(--line)}
+.timeline .event{padding:15px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+.timeline .event strong{color:var(--ink)}
+ul.tight{margin:0 0 16px;padding-left:20px}ul.tight li{margin-bottom:8px}
+.sources{font-size:.92rem;color:var(--muted)}.sources li{margin-bottom:12px;overflow-wrap:break-word}
+.foot{padding:28px 72px 40px;border-top:1px solid var(--line);color:var(--faint);font-size:.85rem}
+@media (max-width:820px){.cover{min-height:0;padding:44px 24px 36px}.cover-main{margin:40px 0}.rating-strip{grid-template-columns:1fr 1fr}.rating-cell{padding:18px 20px;border-bottom:1px solid rgba(255,255,255,.12)}.rating-cell.primary{grid-column:1/-1}.toolbar{padding:14px 24px;justify-content:flex-start}.page{padding:42px 24px}.toc{grid-template-columns:1fr}.thesis-grid,.two-col,.three-col,.zones{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}.timeline{grid-template-columns:1fr}.timeline .date{padding-bottom:0;border-bottom:0}.timeline .event{padding-top:4px}table.data{font-size:.82rem;table-layout:fixed}table.data th,table.data td{padding:10px 5px;overflow-wrap:anywhere;hyphens:auto}.foot{padding:24px}}
+@media (max-width:440px){.metric strong{font-size:1.35rem}.metrics{grid-template-columns:1fr}}
+@media print{body{background:#fff}.toolbar{display:none}.report{box-shadow:none;width:100%}.page{padding:36px 40px}.cover{min-height:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main class="report">
+<header class="cover">
+  <div class="cover-top"><span>SECURITY ANALYSIS · MANDATORY CONVERTIBLE PREFERRED</span><span class="type">NASDAQ: GOOGN</span></div>
+  <div class="cover-main">
+    <p class="company">GOOGN</p>
+    <p class="company-sub">ALPHABET 6.25% SERIES B MANDATORY CONVERTIBLE PREFERRED — DEPOSITARY SHARES</p>
+    <h1>Paid 7.8% to wait: the cushioned way to add Alphabet exposure</h1>
+    <p class="dek">Issued at $50 in June 2026, GOOGN closed at $39.92 on 14 December — a fifth below issue — while still paying a 6.25% cumulative dividend on its $50 liquidation preference and converting into Class C common (GOOG) in May 2029. This report works through what the security is, exactly what it pays in each conversion zone, and whether it beats simply adding to the 145 GOOG shares already held.</p>
+  </div>
+  <div class="cover-foot">
+    <div class="cover-meta"><strong>14 December 2026</strong><span>Reference close: GOOGN $39.92 · GOOG $263.04</span></div>
+    <div class="cover-meta"><strong>Desk research</strong><span>Senior Financial Analyst to the CIO</span></div>
+  </div>
+</header>
+<section class="rating-strip" aria-label="Rating summary">
+  <div class="rating-cell primary"><span>Desk rating</span><strong>Buy · 6/10</strong><small>Conviction 6 of 10</small></div>
+  <div class="rating-cell"><span>12-month target</span><strong>$48</strong><small>+20.2% price upside; ~28% incl. one year of dividends</small></div>
+  <div class="rating-cell"><span>Reference close</span><strong>$39.92</strong><small>14 Dec 2026, −0.13% on the day</small></div>
+  <div class="rating-cell"><span>Current yield</span><strong>7.83%</strong><small>$3.125 a year on the $39.92 price</small></div>
+  <div class="rating-cell"><span>Entry discipline</span><strong>≤ $40</strong><small>Accumulate at or below $40; add ≤ $38</small></div>
+</section>
+<div class="toolbar"><button class="tool-btn" id="themeToggle" type="button">Dark / light</button></div>
+
+<section class="page" id="map">
+  <div class="section-kicker">Report map</div>
+  <h2>What this report covers</h2>
+  <nav class="toc">
+    <a href="#summary">Executive summary — the thesis in one page</a>
+    <a href="#what">What GOOGN is — the security and its terms</a>
+    <a href="#conversion">How conversion works — three zones, one payoff table</a>
+    <a href="#cushion">Income and the downside cushion</a>
+    <a href="#googm">GOOGN vs GOOGM — picking the right series</a>
+    <a href="#issuer">Issuer context — Alphabet and the desk GOOG view</a>
+    <a href="#fit">Portfolio fit and sizing the $3,000 sleeve</a>
+    <a href="#risks">Risks — what can go wrong</a>
+    <a href="#catalysts">Catalysts and checkpoints</a>
+    <a href="#recommendation">Recommendation</a>
+    <a href="#appendix">Appendix — sources</a>
+  </nav>
+</section>
+
+<section class="page" id="summary">
+  <div class="section-kicker">Executive summary</div>
+  <h2>A cheaper, income-paying claim on the same Alphabet future</h2>
+  <p class="lead">GOOGN is not a bond and carries no principal protection — but at $39.92 it offers a trade the common stock cannot: a 7.83% current yield, a breakeven that tolerates a further 14% fall in GOOG, and a +44.8% total return to conversion if GOOG merely recovers to its $351.86 June issue price by May 2029. The cost of that cushion is capped participation in the middle of the range: above roughly $366 at conversion, the common stock wins outright.</p>
+  <div class="metrics">
+    <div class="metric"><span class="label">Price vs issue</span><strong>−20.2%</strong><small>$39.92 against the $50 June 2026 issue price; range since listing $39.50–$55.97</small></div>
+    <div class="metric"><span class="label">Dividend</span><strong>$3.125 / yr</strong><small>6.25% cumulative on $50 preference; $0.78125 quarterly, if declared</small></div>
+    <div class="metric"><span class="label">Breakeven</span><strong>GOOG $226</strong><small>GOOG can fall ~14% from $263.04 by 2029 and GOOGN still returns cost</small></div>
+    <div class="metric"><span class="label">Crossover</span><strong>GOOG ~$366</strong><small>Below this at conversion GOOGN beats the common; above it, common wins</small></div>
+  </div>
+  <div class="thesis-grid">
+    <div>
+      <h3>Why it screens well now</h3>
+      <p>The security was issued on 5 June 2026 at $50 per depositary share as part of Alphabet's $84.75 billion equity capital raise. Since then it has fallen with the common and the rate backdrop to $39.92 — near the bottom of its $39.50–$55.97 range since listing — while the dividend it pays is fixed on the $50 preference, not on the market price. That mismatch is the opportunity: the yield on price has risen to 7.83%, and ten quarterly payments of $0.78125 ($7.8125 in total) remain scheduled between now and conversion if declared in cash.</p>
+      <p>Conversion value at the maximum rate is 0.1421 × $263.04 = $37.38, so GOOGN trades at a 6.8% premium to immediate conversion value (calculated) — the market price of the dividend stream and the downside cushion. In the desk's view (opinion), that premium is cheap while Alphabet's 2027 capital-spending guide remains unresolved and conviction on the common is capped at 6/10: GOOGN pays you to wait through exactly the uncertainty that is holding the GOOG rating back.</p>
+    </div>
+    <div class="callout">
+      <h3>The honest trade-off</h3>
+      <p>GOOGN is not a substitute for the common if the base case is the desk's $430 GOOG target being reached and held. Between $351.86 and $439.75 the conversion value is flat at $50 — the dead zone — while the common keeps rising; at $430 the common returns +64.3% to conversion against GOOGN's +44.8%. GOOGN is the better marginal dollar only while the path is uncertain. That is why the desk recommends splitting the $3,000 sleeve rather than choosing one instrument outright.</p>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="what">
+  <div class="section-kicker">The security</div>
+  <h2>What GOOGN is — preferred stock in depositary-share form</h2>
+  <p class="lead">Each GOOGN depositary share is a 1/20th interest in one share of Alphabet's 6.25% Series B Mandatory Convertible Preferred Stock. It pays a cumulative dividend for just under three years, then must convert into Class C common stock (GOOG) in May 2029 — the same class already held in the portfolio. There is no maturity redemption and no principal protection: the $50 liquidation preference sets the dividend and the conversion maths, it does not promise $50 back.</p>
+  <p>GOOGN was issued on 5 June 2026 at $50 per depositary share as part of Alphabet's $84.75 billion equity capital raise, upsized from $80 billion. The raise comprised $18 billion of Class A and Class C common, $16.75 billion of depositary shares across the two preferred series (167.5 million each at base), a $40 billion at-the-market program, and a $10 billion Berkshire Hathaway private placement. With over-allotments exercised, 192.5 million GOOGN depositary shares are outstanding (9.625 million preferred shares), and the combined Series A and Series B preferred carries roughly $19 billion of liquidation preference. The twin series, GOOGM, converts into Class A (GOOGL); GOOGN converts into Class C (GOOG).</p>
+  <table class="data">
+    <thead><tr><th>Term</th><th>Detail</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Instrument</strong></td><td>Depositary shares (Nasdaq: GOOGN, CUSIP 02079K602), each representing a 1/20th interest in Alphabet 6.25% Series B Mandatory Convertible Preferred Stock</td></tr>
+      <tr><td><strong>Issue</strong></td><td>5 June 2026 at $50 per depositary share; 192.5 million depositary shares outstanding after over-allotment</td></tr>
+      <tr><td><strong>Liquidation preference</strong></td><td>$1,000 per preferred share = $50 per depositary share. No principal protection; this is not a bond</td></tr>
+      <tr><td><strong>Dividend</strong></td><td>6.25% per annum, cumulative, on the liquidation preference = $3.125 a year per depositary share, $0.78125 quarterly, payable 15 Feb / May / Aug / Nov through 15 May 2029, when, as and if declared. Alphabet may pay in cash, Class C shares, or a combination, at board discretion</td></tr>
+      <tr><td><strong>Dividends paid so far</strong></td><td>$0.6076 on 15 Aug 2026 (initial stub) and $0.78125 on 15 Nov 2026. Ten payments of $0.78125 ($7.8125 total) remain scheduled from December 2026 if declared in cash</td></tr>
+      <tr><td><strong>Mandatory conversion</strong></td><td>Second business day after the final averaging period — 20 consecutive trading days of Class C VWAP beginning on the 21st scheduled trading day before 15 May 2029. Conversion rate per depositary share depends on the applicable market value (see next section)</td></tr>
+      <tr><td><strong>Early conversion</strong></td><td>At holder option, in blocks of 20 depositary shares, into the minimum rate only (0.1137 GOOG per depositary share) — economically punitive at today's prices. A fundamental change triggers conversion with a make-whole dividend amount under the prospectus</td></tr>
+      <tr><td><strong>Ranking</strong></td><td>Senior to common and junior stock, on parity with other parity preferred (including Series A), junior to all existing and future indebtedness. Cumulative dividends; no maturity redemption and no issuer call in the terms reviewed</td></tr>
+      <tr><td><strong>Issuer hedge</strong></td><td>Alphabet bought capped calls with a $527.80 Class C cap (50% above the offering price) to offset dilution up to the cap. That is an issuer hedge, not holder protection</td></tr>
+    </tbody>
+  </table>
+  <p class="table-note">Terms as reported in the offering documents listed in the appendix. Dividend and conversion figures per depositary share throughout this report.</p>
+  <div class="callout gold">
+    <h3>Read the label carefully</h3>
+    <p>“Preferred” describes ranking and dividend priority, not safety of principal. Below the $351.86 initial price, GOOGN participates fully in the common's downside at the maximum conversion rate; the preferred ranking would matter only in a liquidation, which is remote for Alphabet. What the structure genuinely provides is income plus a conversion formula — nothing more, and at today's price that is enough to be interesting.</p>
+  </div>
+</section>
+
+<section class="page" id="conversion">
+  <div class="section-kicker">Conversion mechanics</div>
+  <h2>Three zones decide what you end up owning</h2>
+  <p class="lead">In May 2029 each GOOGN share becomes GOOG common at a rate set by where Class C trades during the final averaging period. The formula has three zones, anchored on the $351.86 initial price (the June offering reference) and a $439.75 threshold 25% above it.</p>
+  <div class="zones">
+    <div class="zone"><span class="zlabel">Zone 1 · GOOG ≤ $351.86</span><strong>0.1421 GOOG shares</strong><p>Maximum conversion rate. You receive a fixed number of shares, so value falls (or rises) one-for-one with GOOG below the initial price. At today's $263.04 that is $37.38 of stock.</p></div>
+    <div class="zone mid"><span class="zlabel">Zone 2 · $351.86 – $439.75</span><strong>$50 of GOOG shares</strong><p>The dead zone. Conversion value is fixed at $50 however far GOOG rises through the band — the share count shrinks as the price grows. All return here comes from dividends already collected.</p></div>
+    <div class="zone high"><span class="zlabel">Zone 3 · GOOG ≥ $439.75</span><strong>0.1137 GOOG shares</strong><p>Minimum conversion rate. Participation resumes, at roughly 80% of the maximum-rate exposure. At GOOG $500 that is $56.85 of stock; at $550, $62.53.</p></div>
+  </div>
+  <p>The table below is calculated on a consistent basis: buy GOOGN at the $39.92 reference close, hold to mandatory conversion in about 2.42 years, collect all ten remaining dividends in cash ($7.8125), no reinvestment. The final column puts the same dollars into GOOG common at $263.04 instead, including its $0.88-a-year dividend, so the two instruments can be compared line by line.</p>
+  <table class="data">
+    <thead><tr><th class="num">GOOG at conversion</th><th class="num">GOOGN conversion value</th><th class="num">+ dividends</th><th class="num">GOOGN total return</th><th class="num">Annualised</th><th class="num">Same $ in GOOG common</th></tr></thead>
+    <tbody>
+      <tr><td class="num">$150</td><td class="num">$21.32</td><td class="num">$29.13</td><td class="num warn">−27.0%</td><td class="num">−12.2%</td><td class="num warn">−42.2%</td></tr>
+      <tr><td class="num">$200</td><td class="num">$28.42</td><td class="num">$36.23</td><td class="num warn">−9.2%</td><td class="num">−3.9%</td><td class="num warn">−23.2%</td></tr>
+      <tr class="hl"><td class="num">$226 — breakeven</td><td class="num">$32.11</td><td class="num">$39.93</td><td class="num">~0%</td><td class="num">~0%</td><td class="num warn">−13.3%</td></tr>
+      <tr><td class="num">$263.04 — flat</td><td class="num">$37.38</td><td class="num">$45.19</td><td class="num beat">+13.2%</td><td class="num">+5.3%</td><td class="num">+0.8%</td></tr>
+      <tr><td class="num">$300</td><td class="num">$42.63</td><td class="num">$50.44</td><td class="num beat">+26.4%</td><td class="num">+10.2%</td><td class="num">+14.9%</td></tr>
+      <tr><td class="num">$351.86 — initial price</td><td class="num">$50.00</td><td class="num">$57.81</td><td class="num beat">+44.8%</td><td class="num">+16.5%</td><td class="num">+34.6%</td></tr>
+      <tr><td class="num">$400</td><td class="num">$50.00</td><td class="num">$57.81</td><td class="num beat">+44.8%</td><td class="num">+16.5%</td><td class="num beat">+52.9%</td></tr>
+      <tr><td class="num">$430 — desk GOOG target</td><td class="num">$50.00</td><td class="num">$57.81</td><td class="num beat">+44.8%</td><td class="num">+16.5%</td><td class="num beat">+64.3%</td></tr>
+      <tr><td class="num">$439.75 — threshold</td><td class="num">$50.00</td><td class="num">$57.81</td><td class="num beat">+44.8%</td><td class="num">+16.5%</td><td class="num beat">+68.0%</td></tr>
+      <tr><td class="num">$500</td><td class="num">$56.85</td><td class="num">$64.66</td><td class="num beat">+62.0%</td><td class="num">+22.1%</td><td class="num beat">+90.9%</td></tr>
+      <tr><td class="num">$550</td><td class="num">$62.53</td><td class="num">$70.35</td><td class="num beat">+76.2%</td><td class="num">+26.4%</td><td class="num beat">+109.9%</td></tr>
+    </tbody>
+  </table>
+  <p class="table-note">Calculated by the desk. Assumes all ten remaining dividends are declared and paid in cash, held to mandatory conversion (~2.42 years), no reinvestment; the common comparison includes a $0.88-a-year GOOG dividend. Actual conversion uses a 20-day VWAP averaging period, not a single closing price.</p>
+  <div class="chart">
+    <div class="chart-title"><h3>Total return to May 2029 conversion</h3><p>GOOGN bought at $39.92 vs the same dollars in GOOG at $263.04</p></div>
+    <svg viewBox="0 0 720 360" role="img" aria-label="Line chart of total return to conversion for GOOGN versus GOOG common across GOOG prices from 150 to 550 dollars. GOOGN is ahead below about 366 dollars, flat through the 352 to 440 dead zone, and behind the common above the crossover.">
+      <line x1="60" y1="320" x2="680" y2="320" stroke="var(--line)"/>
+      <line x1="60" y1="234.7" x2="680" y2="234.7" stroke="var(--faint)" stroke-dasharray="4 4"/>
+      <line x1="60" y1="149.4" x2="680" y2="149.4" stroke="var(--line)"/>
+      <line x1="60" y1="64.1" x2="680" y2="64.1" stroke="var(--line)"/>
+      <line x1="394.8" y1="40" x2="394.8" y2="320" stroke="var(--gold)" stroke-dasharray="4 4"/>
+      <text x="52" y="324" text-anchor="end" font-size="12" fill="var(--muted)">−50%</text>
+      <text x="52" y="239" text-anchor="end" font-size="12" fill="var(--muted)">0%</text>
+      <text x="52" y="154" text-anchor="end" font-size="12" fill="var(--muted)">+50%</text>
+      <text x="52" y="68" text-anchor="end" font-size="12" fill="var(--muted)">+100%</text>
+      <text x="60" y="344" text-anchor="middle" font-size="12" fill="var(--muted)">$150</text>
+      <text x="235" y="344" text-anchor="middle" font-size="12" fill="var(--muted)">$263</text>
+      <text x="373" y="344" text-anchor="middle" font-size="12" fill="var(--muted)">$352</text>
+      <text x="509" y="344" text-anchor="middle" font-size="12" fill="var(--muted)">$440</text>
+      <text x="680" y="344" text-anchor="middle" font-size="12" fill="var(--muted)">$550</text>
+      <text x="394.8" y="32" text-anchor="middle" font-size="12" font-weight="700" fill="var(--gold)">crossover ~$366</text>
+      <polyline points="60,306.7 137.5,274.3 235.2,233.3 372.9,175.7 509.1,118.7 602.5,79.6 680,47.2" fill="none" stroke="var(--blue)" stroke-width="3" stroke-linejoin="round"/>
+      <polyline points="60,280.8 137.5,250.4 235.2,212.2 372.9,158.3 509.1,158.3 602.5,128.9 680,104.7" fill="none" stroke="var(--teal)" stroke-width="3" stroke-linejoin="round"/>
+      <circle cx="177.8" cy="234.7" r="5" fill="var(--teal)"/>
+      <text x="177.8" y="222" text-anchor="middle" font-size="12" font-weight="700" fill="var(--teal)">breakeven $226</text>
+    </svg>
+    <div class="legend"><span><i style="background:var(--teal)"></i>GOOGN total return</span><span><i style="background:var(--blue)"></i>GOOG common total return</span></div>
+  </div>
+  <p>Two features deserve emphasis. First, the flat segment between $351.86 and $439.75 is real: across a $88 rise in the common, GOOGN holders gain nothing at conversion beyond dividends already banked. Second, even above the threshold, participation is at the minimum rate — about 80% of the maximum-rate exposure — so the common pulls steadily away in a strong tape. GOOGN's edge is entirely in the left and middle of the chart: flat-to-modestly-down outcomes for Alphabet, which is precisely the scenario space the unresolved 2027 capex guide keeps open.</p>
+</section>
+
+<section class="page" id="cushion">
+  <div class="section-kicker">Income and cushion</div>
+  <h2>What the 7.83% yield actually buys you</h2>
+  <p class="lead">The dividend is the engine of the whole trade. At $3.125 a year on a $39.92 purchase price, GOOGN pays 7.83% current yield (calculated) — against roughly 0.3% on the common — and the ten remaining quarterly payments total $7.8125, or 19.6% of the purchase price returned in cash before conversion if declared and paid in cash.</p>
+  <div class="three-col">
+    <div class="pillar"><h3>Breakeven at GOOG $226</h3><p>Conversion value plus dividends returns the $39.92 cost even if GOOG falls about 14% from $263.04 and stays there until May 2029. Over the same path the common loses 13.3% including its dividend.</p></div>
+    <div class="pillar"><h3>Flat is fine</h3><p>If GOOG goes nowhere for two and a half years, GOOGN still returns +13.2% in total (+5.3% annualised) purely from income, against +0.8% for the common. Time is on the holder's side in a sideways market.</p></div>
+    <div class="pillar"><h3>Cushioned, not floored</h3><p>At GOOG $150, GOOGN still loses 27.0% — better than the common's −42.2%, but a real loss. The cushion absorbs the first leg of a decline; it does not insure against a deep one.</p></div>
+  </div>
+  <p>Two qualifications keep this honest. The dividend is cumulative but declaration-dependent: each payment requires board declaration, and Alphabet may pay in Class C shares or a mix instead of cash. Cash income is the reasonable expectation for an issuer of Alphabet's standing (opinion), but it is not contractual debt service, and the payoff maths in this report assumes cash throughout. And because the coupon is fixed and long-dated, the market price carries interest-rate sensitivity — part of why GOOGN has fallen since June alongside the common and the rate backdrop. A holder to conversion is largely indifferent to that interim volatility; a forced seller is not.</p>
+  <div class="callout">
+    <h3>The crossover is the decision</h3>
+    <p>Everything reduces to one number: roughly $366. If GOOG's averaging-period value in May 2029 lands below it, GOOGN was the better marginal dollar; above it, the common was. The desk's $430 target sits above the crossover — which is exactly why this report recommends GOOGN alongside the common position, in a split, rather than instead of it.</p>
+  </div>
+</section>
+
+<section class="page" id="googm">
+  <div class="section-kicker">Series comparison</div>
+  <h2>GOOGN vs GOOGM — same structure, different class</h2>
+  <p>The June raise created two near-identical series: GOOGM (Series A) converts into Class A GOOGL, GOOGN (Series B) into Class C GOOG. On 14 December GOOGM closed at $40.17 against GOOGN's $39.92, with GOOGL at $266.59 against GOOG at $263.04. GOOGM's maximum conversion value is 0.1408 × $266.59 = $37.54 and its current yield 7.78% (calculated) — marginally more expensive than GOOGN, with a slightly lower maximum conversion rate.</p>
+  <table class="data">
+    <thead><tr><th></th><th>GOOGN (Series B)</th><th>GOOGM (Series A)</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Converts into</strong></td><td>Class C — GOOG, the class held</td><td>Class A — GOOGL</td></tr>
+      <tr><td><strong>Close, 14 Dec 2026</strong></td><td class="num">$39.92</td><td class="num">$40.17</td></tr>
+      <tr><td><strong>Underlying close</strong></td><td class="num">GOOG $263.04</td><td class="num">GOOGL $266.59</td></tr>
+      <tr><td><strong>Maximum conversion rate</strong></td><td class="num">0.1421</td><td class="num">0.1408</td></tr>
+      <tr><td><strong>Max conversion value</strong></td><td class="num">$37.38</td><td class="num">$37.54</td></tr>
+      <tr><td><strong>Current yield</strong></td><td class="num">7.83%</td><td class="num">7.78%</td></tr>
+    </tbody>
+  </table>
+  <p class="table-note">Closes as reported for 14 December 2026; conversion values and yields calculated by the desk.</p>
+  <p>For this portfolio the choice is straightforward (opinion): GOOGN is marginally cheaper, carries the slightly higher maximum rate, and converts into the class already held, keeping the position in one line. There is no diversification benefit in splitting across the two series — the issuer, coupon and conversion window are the same.</p>
+</section>
+
+<section class="page" id="issuer">
+  <div class="section-kicker">Issuer context</div>
+  <h2>Alphabet behind the security — and why conviction is capped at 6</h2>
+  <p class="lead">A mandatory convertible is ultimately a claim on the issuer's equity, so the GOOGN decision inherits the desk's Alphabet view: GOOG Buy, conviction 6/10, $430 target maintained in the 11 December full update — +63.5% from the $263.04 reference close. The target is not the constraint; the unresolved 2027 capital-spending guide is.</p>
+  <p>The operating picture from the third quarter is strong where it matters most for the AI build-out: Cloud revenue grew 103% with a $561 billion backlog, while Search grew 12% and missed expectations. Capital expenditure reached $51.355 billion in the quarter alone, and buybacks were zero over the first nine months of 2026 — the June preferred raise, GOOGN included, is part of how this spending is being funded. Morningstar's fair value estimate stands at $450 with a five-star rating, above even the desk target.</p>
+  <p>What caps conviction at 6 is 2027. Alphabet has guided only that capex will “increase significantly”; the Street is modelling roughly $323 billion, with 2027 free-cash-flow consensus around −$53 billion. The fourth-quarter print, expected in early February 2027 (unconfirmed), is the conviction mover: a 2027 capex guide at or below roughly $300 billion with Cloud intact would argue conviction up; $320 billion or more without a revenue upgrade would argue it down. Until that print, the desk is being paid — via GOOGN's 7.83% yield — to hold Alphabet exposure through the uncertainty rather than paying full common-stock risk for it.</p>
+  <div class="callout gold">
+    <h3>Why the issuer raised this money matters</h3>
+    <p>Alphabet chose to fund part of the build-out with mandatory convertible preferred rather than debt or straight common — equity that pays a 6.25% coupon for three years and then becomes common regardless. For the holder, the read-across is two-sided: the coupon exists because the issuer wanted equity credit and deferred dilution, and the conversion is mandatory because the issuer never intended to repay cash. Underwrite GOOGN as deferred GOOG ownership with an income kicker, because that is what it is.</p>
+  </div>
+</section>
+
+<section class="page" id="fit">
+  <div class="section-kicker">Portfolio fit and sizing</div>
+  <h2>Sizing it against the 145 GOOG shares already held</h2>
+  <p class="lead">The portfolio holds 145 GOOG shares at a cost of $9,285.60 (average $64.04), worth about $38.1 thousand at $263.04 — roughly a 2.3% weight. A $3,000 GOOG sleeve earmarked as deployable remains unspent, with no gate installed. The question is how that sleeve, and any GOOGN purchase alongside it, should be split between the two instruments.</p>
+  <table class="data">
+    <thead><tr><th>Option for the $3,000 sleeve</th><th class="num">Cost at reference closes</th><th class="num">Dividend income</th><th>What it becomes</th></tr></thead>
+    <tbody>
+      <tr><td><strong>75 GOOGN</strong> — full preferred</td><td class="num">$2,994</td><td class="num">$234.38 / yr</td><td>Converts into 8.53–10.66 GOOG shares in May 2029, depending on the zone</td></tr>
+      <tr><td><strong>11 GOOG</strong> — full common</td><td class="num">$2,893</td><td class="num">~$9.68 / yr</td><td>11 shares of uncapped upside, full downside, negligible income</td></tr>
+      <tr class="hl"><td><strong>Split: 40 GOOGN + 5 GOOG</strong> — desk recommendation</td><td class="num">$2,912</td><td class="num">$125 / yr from GOOGN</td><td>40 GOOGN ($1,597) convert into 4.55–5.68 GOOG shares, plus 5 GOOG ($1,315) held outright</td></tr>
+    </tbody>
+  </table>
+  <p class="table-note">Calculated at the 14 December 2026 reference closes (GOOGN $39.92, GOOG $263.04), before any dealing costs. GOOG dividend at $0.88 a year.</p>
+  <p>The desk recommends the split (opinion). It keeps uncapped upside on part of the sleeve — the part that wins if the $430 target path materialises — while harvesting the preferred's cushion and $125 a year of income on the rest. A full 75-share GOOGN deployment is acceptable if income and downside protection are the priority; it is the better choice in every scenario where GOOG ends 2029 below roughly $366, and the worse one only in the strong-tape scenarios where the existing 145-share common position is already doing very well. That asymmetry — GOOGN underperforms precisely when the portfolio least needs help — is the core of the fit argument.</p>
+  <p>On execution: GOOGN trades about 1.6 million shares a day on a three-month average (553 thousand on 14 December, 4.97 million on 11 December) — adequate liquidity, but far thinner than the common. Use limit orders, accumulate at or below $40, and add more aggressively at or below $38. Nothing has been executed; sizing and execution remain the CIO's decision.</p>
+</section>
+
+<section class="page" id="risks">
+  <div class="section-kicker">Risks</div>
+  <h2>What can go wrong</h2>
+  <ul class="watchlist">
+    <li><span class="n">1</span><div><strong>Full equity downside below $351.86</strong><span>There is no principal protection. Below the initial price GOOGN participates fully at the maximum rate; at GOOG $150 the loss is 27.0% after dividends. The preferred ranking matters only in liquidation — remote for Alphabet, and no comfort in a drawdown.</span></div></li>
+    <li><span class="n">2</span><div><strong>The dead zone and the 80% participation cap</strong><span>Between $351.86 and $439.75 conversion value is flat at $50 while the common rises; above the threshold participation is 0.1137 shares, about 80% of maximum-rate exposure. In a strong tape GOOGN is a drag by design — at the $430 desk target it returns +44.8% against the common's +64.3%.</span></div></li>
+    <li><span class="n">3</span><div><strong>Dividends are declaration-dependent and may be paid in stock</strong><span>Payments are cumulative but require board declaration, and Alphabet may settle in Class C shares or a combination. Every return figure in this report assumes ten cash payments of $0.78125; stock settlement would change the income character of the trade, though not necessarily its value.</span></div></li>
+    <li><span class="n">4</span><div><strong>Interest-rate sensitivity</strong><span>A fixed 6.25% coupon with a 2029 conversion is a long-duration instrument. The price fell with the common and the rate backdrop from $55.97 in June to $39.92; a further rise in yields would pressure the interim price even if Alphabet executes.</span></div></li>
+    <li><span class="n">5</span><div><strong>Liquidity and averaging-period mechanics</strong><span>Average volume near 1.6 million shares a day is workable but thin next to GOOG — limit orders are essential. Final conversion value is set by a 20-day VWAP averaging period, and capped-call counterparty hedging around May 2029 can affect the price through that window.</span></div></li>
+    <li><span class="n">6</span><div><strong>Tax and account placement</strong><span>In a retirement account, qualified-dividend treatment is moot. If GOOGN were held in a taxable account, the character of the dividends should be confirmed with a tax adviser — it was not verified against the prospectus tax section for this report. Fractional-share cash settlement at conversion and any future pari passu preferred issuance are secondary considerations.</span></div></li>
+  </ul>
+</section>
+
+<section class="page" id="catalysts">
+  <div class="section-kicker">Catalysts and checkpoints</div>
+  <h2>Dates that will move this position</h2>
+  <div class="timeline">
+    <div class="date">15 Feb 2027</div><div class="event"><strong>First checkpoint dividend.</strong> $0.78125 per depositary share if declared — the first test of cash settlement under new ownership, and $31.25 on a 40-share position.</div>
+    <div class="date">Early Feb 2027</div><div class="event"><strong>Alphabet Q4 print (expected, unconfirmed).</strong> The 2027 capex guide is the conviction mover for the whole Alphabet complex: at or below ~$300B with Cloud intact argues conviction up; $320B or more without a revenue upgrade argues it down — and would widen GOOGN's relative appeal.</div>
+    <div class="date">15 May / Aug / Nov</div><div class="event"><strong>Quarterly dividends.</strong> $0.78125 each quarter through 15 May 2029, when, as and if declared, in cash, stock or a mix at board discretion. Ten payments remain from December 2026.</div>
+    <div class="date">Apr–May 2029</div><div class="event"><strong>Final averaging period.</strong> Twenty consecutive trading days of Class C VWAP beginning on the 21st scheduled trading day before 15 May 2029 set the applicable market value — and therefore which conversion zone applies.</div>
+    <div class="date">May 2029</div><div class="event"><strong>Mandatory conversion.</strong> Second business day after the averaging period ends: each GOOGN becomes 0.1421, $50-worth, or 0.1137 GOOG shares depending on the zone. The preferred position ends as common stock.</div>
+  </div>
+  <p style="margin-top:26px">Between now and conversion, the practical checkpoints are the dividend declarations each quarter and Alphabet's capex commentary each print. A decision to pay dividends in stock, or a 2027 capex guide that breaks the desk's framework, would each prompt a re-underwrite of the position rather than passive holding.</p>
+</section>
+
+<section class="page" id="recommendation">
+  <div class="section-kicker">Recommendation</div>
+  <h2>Buy, 6/10 — accumulate at or below $40</h2>
+  <div class="verdict">
+    <h3>Desk verdict</h3>
+    <p><strong>GOOGN: Buy, conviction 6/10, 12-month target $48</strong> — an estimated pull toward the $50 band value plus remaining dividends if GOOG recovers toward the desk path, worth +20.2% in price and roughly 28% including one year of dividends from the $39.92 reference close. Accumulate at or below $40; add more aggressively at or below $38.</p>
+    <p>Deploy the $3,000 sleeve as a split — 40 GOOGN plus 5 GOOG — keeping uncapped upside on part of the sleeve while harvesting the preferred's cushion. A full 75 GOOGN is acceptable if income and downside priority dominate. Execution and final sizing are the CIO's decision; nothing has been executed.</p>
+  </div>
+  <p style="margin-top:26px">The logic, in one paragraph: GOOGN at $39.92 pays 7.83% to hold Alphabet exposure through the exact uncertainty — the 2027 capex guide — that caps desk conviction on the common at 6/10. It breaks even with GOOG down 14% by 2029, returns +13.2% if GOOG goes nowhere, and +44.8% if GOOG merely recovers to its June issue price. It loses to the common only above roughly $366 at conversion, the scenario in which the existing 145-share GOOG position is already compounding strongly. That is a good marginal dollar, sized as a complement to the common rather than a replacement for it.</p>
+  <div class="callout red">
+    <h3>Before any order</h3>
+    <p>No principal protection. Dividends are cumulative but declaration-dependent and may be paid in stock. Use limit orders given thinner liquidity than the common. Confirm account placement and, if taxable, dividend character with a tax adviser. This report is desk research for the CIO's decision — it is not an instruction to trade, and nothing in it has been executed.</p>
+  </div>
+</section>
+
+<section class="page" id="appendix">
+  <div class="section-kicker">Appendix</div>
+  <h2>Sources</h2>
+  <ol class="sources">
+    <li>Alphabet free writing prospectus (FWP), 2 June 2026 — offering terms for the Series A and Series B mandatory convertible preferred depositary shares.</li>
+    <li>Alphabet prospectus supplement (Form 424B5) — final terms, conversion rates, initial price $351.86 and threshold price $439.75.</li>
+    <li>Certificate of Designations (Exhibit 3.2) — Series B preferred terms: 6.25% cumulative dividend, ranking, mandatory and early conversion mechanics.</li>
+    <li>Finnhub market data — closing prices for 14 December 2026 (GOOGN $39.92, GOOG $263.04, GOOGL $266.59, GOOGM $40.17), range since listing, and trading volumes.</li>
+    <li>Desk research entry 183 (11 December 2026) — GOOG full update: Buy 6/10, $430 target, 2027 capex framework, Q3 results.</li>
+    <li>Desk research entry 178 (27 November 2026) — capital allocation edition: $3,000 GOOG sleeve earmarked deployable.</li>
+    <li>Morningstar export 71 — portfolio holdings: 145 GOOG shares, cost $9,285.60, ~2.3% weight; Morningstar fair value estimate for GOOG $450.</li>
+    <li>Desk calculations — current yields, conversion values, payoff table, breakeven (~$226), crossover (~$366) and sizing arithmetic, on the assumptions stated in the body of the report.</li>
+  </ol>
+  <h3>How to read the figures</h3>
+  <p class="muted">Reported figures are taken from the filings and market data above. Calculated figures are desk arithmetic on those inputs, with assumptions stated where they appear. The $48 target is an estimate, and the rating, entry discipline and sizing recommendation are desk opinion. Where a date or figure is unconfirmed — notably the early-February 2027 Q4 print timing — the report says so.</p>
+</section>
+
+<footer class="foot">
+  <p>GOOGN depositary shares report · 14 December 2026 · Reference closes: GOOGN $39.92, GOOG $263.04. Desk research prepared for the CIO. This report is for information and portfolio decision-making; it is not investment advice to any other person, not an offer or solicitation, and not an instruction to trade. Preferred stock carries equity risk, including loss of principal; dividends are declaration-dependent. Past price ranges do not predict future returns. Verify live prices and terms before acting.</p>
+</footer>
+</main>
+<script>
+(function(){
+  var btn=document.getElementById('themeToggle');
+  btn.addEventListener('click',function(){
+    var root=document.documentElement;
+    var dark=root.getAttribute('data-theme')==='dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    root.setAttribute('data-theme', dark ? 'light' : 'dark');
+  });
+})();
+</script>
+</body>
+</html>
