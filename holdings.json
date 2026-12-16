@@ -1,7 +1,7 @@
 {
  "asOf": "2026-12-15",
  "cash": 43000,
- "source": "retirement-portfolio-72.xlsx",
+ "source": "retirement-portfolio-73.xlsx",
  "holdings": [
   {
    "ticker": "TLXIX",
@@ -12,12 +12,12 @@
    "costBasis": 60695.1548,
    "fairValue": null,
    "fwdYield": null,
-   "fallbackPrice": 37.12,
+   "fallbackPrice": 36.72,
    "finnhub": false,
    "dps": 0.88627,
    "divSched": null,
    "divFreq": "Annually",
-   "lastPrice": 37.12
+   "lastPrice": 36.72
   },
   {
    "ticker": "AMZN",
@@ -252,12 +252,12 @@
    "costBasis": 5000,
    "fairValue": null,
    "fwdYield": null,
-   "fallbackPrice": 342.54,
+   "fallbackPrice": 338.11,
    "finnhub": false,
    "dps": 3.9731,
    "divSched": null,
    "divFreq": "Quarterly",
-   "lastPrice": 342.54
+   "lastPrice": 338.11
   },
   {
    "ticker": "PM",
@@ -404,6 +404,22 @@
    "lastPrice": 129.72
   },
   {
+   "ticker": "GEV",
+   "name": "GE Vernova Inc",
+   "qty": 35,
+   "sector": "Industrials",
+   "stars": "★★★★",
+   "costBasis": 33579.805,
+   "fairValue": 1080,
+   "fwdYield": 0.2843,
+   "fallbackPrice": 706.16,
+   "finnhub": true,
+   "dps": 2,
+   "divSched": "Feb, Apr, Jul, Nov",
+   "divFreq": "Quarterly",
+   "lastPrice": 706.16
+  },
+  {
    "ticker": "PEP",
    "name": "PepsiCo Inc",
    "qty": 165,
@@ -418,22 +434,6 @@
    "divSched": "Jan, Mar, Jun, Sep",
    "divFreq": "Quarterly",
    "lastPrice": 137.36
-  },
-  {
-   "ticker": "GEV",
-   "name": "GE Vernova Inc",
-   "qty": 30,
-   "sector": "Industrials",
-   "stars": "★★★★",
-   "costBasis": 30097.806,
-   "fairValue": 1080,
-   "fwdYield": 0.2843,
-   "fallbackPrice": 706.16,
-   "finnhub": true,
-   "dps": 2,
-   "divSched": "Feb, Apr, Jul, Nov",
-   "divFreq": "Quarterly",
-   "lastPrice": 706.16
   },
   {
    "ticker": "DELL",
