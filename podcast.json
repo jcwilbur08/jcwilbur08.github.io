@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "title": "The Daily Close: Wednesday, December 16, 2026",
+      "date": "2026-12-16",
+      "duration": "11:51",
+      "hosts": "Muse & Alex",
+      "file": "podcasts/portfolio-intelligence-daily-2026-12-16.mp3",
+      "summary": "Chips led a rebound as Jabil raised its AI outlook and Apple committed $8.5B to Micron memory: GE Vernova jumped 8.6% on a doubled dividend, Dell and Qualcomm surged, Salesforce fell on a KeyBanc downgrade, and Nvidia sits in its accumulate band ahead of Lutnick and Micron."
+    },
+    {
       "title": "The Daily Close: Tuesday, December 15, 2026",
       "date": "2026-12-15",
       "duration": "12:09",
@@ -17,7 +25,7 @@
       "summary": "The S&P slipped below 7,000 as banks and megacaps led the fade: Nvidia closed through its reassess line, Bristol Myers fell 8.4% on a failed stroke trial, and Oracle beat after the bell while burning cash."
     },
     {
-      "title": "The Week Ahead: December 14–18, 2026 — Higher for Longer",
+      "title": "The Week Ahead: December 14\u201318, 2026 \u2014 Higher for Longer",
       "date": "2026-12-13",
       "duration": "29:20",
       "hosts": "Muse & Alex",
@@ -25,20 +33,20 @@
       "summary": "Can AI growth and a tightening Fed coexist? Oracle on funding, Micron on memory, Nvidia's political week, and what would actually break a thesis."
     },
     {
-      "title": "Portfolio Conversations — TSMC: The Economics Behind the AI Revolution",
+      "title": "Portfolio Conversations \u2014 TSMC: The Economics Behind the AI Revolution",
       "date": "2026-12-12",
       "duration": "50:23",
       "hosts": "Maya & Ben",
       "file": "podcasts/portfolio-conversations-tsmc-2026-12-12.mp3",
-      "summary": "Manufacturing dominance, the capex super cycle and cash conversion: what TSMC must earn to justify $330.97, and why the next dollar can wait for $285–305."
+      "summary": "Manufacturing dominance, the capex super cycle and cash conversion: what TSMC must earn to justify $330.97, and why the next dollar can wait for $285\u2013305."
     },
     {
-      "title": "The AI Investment Cycle: Funding the Buildout — December 2026",
+      "title": "The AI Investment Cycle: Funding the Buildout \u2014 December 2026",
       "date": "2026-12-12",
       "duration": "21:07",
       "hosts": "Muse & Alex",
       "file": "podcasts/portfolio-intelligence-ai-cycle-2026-12-12.mp3",
-      "summary": "A hawkish Fed week through the whole AI stack — chips, infrastructure, cloud and software — and what the 4.6% dot means for the investment cycle."
+      "summary": "A hawkish Fed week through the whole AI stack \u2014 chips, infrastructure, cloud and software \u2014 and what the 4.6% dot means for the investment cycle."
     },
     {
       "title": "The Daily Close: Friday, December 11, 2026",
@@ -69,7 +77,7 @@
       "duration": "11:21",
       "file": "podcasts/portfolio-intelligence-daily-2026-12-08.mp3",
       "hosts": "Muse & Alex",
-      "summary": "A narrow software-led bounce ahead of the Fed — Microsoft up 4% while Nvidia fell a fifth straight session and Uber was downgraded — with the Fed, Broadcom, Adobe, and Nvidia's 10-Q all landing Wednesday.",
+      "summary": "A narrow software-led bounce ahead of the Fed \u2014 Microsoft up 4% while Nvidia fell a fifth straight session and Uber was downgraded \u2014 with the Fed, Broadcom, Adobe, and Nvidia's 10-Q all landing Wednesday.",
       "title": "The Daily Close: Tuesday, December 8, 2026"
     },
     {
@@ -77,7 +85,7 @@
       "duration": "9:09",
       "file": "podcasts/portfolio-intelligence-daily-2026-12-07.mp3",
       "hosts": "Muse & Alex",
-      "summary": "The AI complex led a second straight down day; the portfolio fell just 0.16% while Meta jumped nearly 4% — and Wednesday brings the Fed, Broadcom, Adobe, and Nvidia’s 10-Q.",
+      "summary": "The AI complex led a second straight down day; the portfolio fell just 0.16% while Meta jumped nearly 4% \u2014 and Wednesday brings the Fed, Broadcom, Adobe, and Nvidia\u2019s 10-Q.",
       "title": "The Daily Close: Monday, December 7, 2026"
     },
     {
@@ -86,7 +94,7 @@
       "file": "podcasts/portfolio-intelligence-2026-12-07.mp3",
       "hosts": "Muse & Alex",
       "summary": "The Fed meets, Broadcom reports, TSMC publishes November sales, CPI lands, and Nvidia's late 10-Q.",
-      "title": "The Week Ahead: December 7–11, 2026"
+      "title": "The Week Ahead: December 7\u201311, 2026"
     }
   ]
 }
