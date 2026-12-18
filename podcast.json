@@ -1,6 +1,22 @@
 {
   "episodes": [
     {
+      "title": "The Daily Close: Thursday, December 17, 2026",
+      "date": "2026-12-17",
+      "duration": "11:18",
+      "hosts": "Muse & Alex",
+      "file": "podcasts/portfolio-intelligence-daily-2026-12-17.mp3",
+      "summary": "Lutnick defended Nvidia's licences and the stock surged 11.8%, lifting the S&P 3.2% and the listed portfolio about $35K: the gate queue shrank to GEV and CAT, and Micron posted a record quarter after the bell only to fall on expectations."
+    },
+    {
+      "title": "The Morning Brief: Thursday, December 17, 2026",
+      "date": "2026-12-17",
+      "duration": "7:23",
+      "hosts": "Muse & Alex",
+      "file": "podcasts/portfolio-intelligence-morning-2026-12-17.mp3",
+      "summary": "Chips rally for a second day into a near-5% 10-year yield as Lutnick testifies on Nvidia export controls, Alphabet settles with the FTC for $1B, and Micron reports tonight."
+    },
+    {
       "title": "The Daily Close: Wednesday, December 16, 2026",
       "date": "2026-12-16",
       "duration": "11:51",

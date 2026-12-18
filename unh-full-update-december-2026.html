@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>UNH Full Update — December 2026</title>
+<style>
+:root{--bg:#f4f6f8;--card:#fff;--ink:#14202e;--mut:#5a6b7c;--line:#d9e2ea;--accent:#0b6e7a;--accent2:#123a6d;--good:#137547;--warn:#9a5b00;--bad:#a63a2e;--soft:#eaf2f4;--soft2:#eef3fa;--shadow:0 8px 28px rgba(18,42,70,.08)}
+html[data-theme="dark"]{--bg:#0d141d;--card:#16202d;--ink:#e8eef4;--mut:#a7b6c4;--line:#2a3a4a;--accent:#4fc3cf;--accent2:#8ab4e8;--good:#5fd08d;--warn:#f0b45a;--bad:#ff9a8a;--soft:#17303a;--soft2:#1a2a3d;--shadow:0 8px 28px rgba(0,0,0,.35)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px 64px}
+.cover{margin:0 -18px;padding:44px 28px 30px;color:#fff;background:linear-gradient(135deg,#0a2447 0%,#0b4f6c 55%,#0b7a6e 100%);border-radius:0 0 22px 22px}
+.cover .kicker{letter-spacing:.14em;text-transform:uppercase;font-size:12px;opacity:.85;font-weight:700}
+.cover h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(34px,6vw,54px);line-height:1.05;margin:10px 0 8px;font-weight:600}
+.cover .sub{font-size:clamp(16px,2.6vw,20px);opacity:.94;max-width:760px;margin:0}
+.cover .meta{margin-top:18px;font-size:13.5px;opacity:.88;display:flex;flex-wrap:wrap;gap:6px 18px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+button{min-height:40px;padding:9px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.12);color:#fff;font-weight:650;cursor:pointer;font-size:14px}
+button:hover{background:rgba(255,255,255,.22)}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:-2px 0 18px;transform:translateY(18px)}
+.strip .cell{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:var(--shadow)}
+.strip .lab{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);font-weight:750}
+.strip .val{font-size:clamp(24px,4vw,34px);font-weight:800;line-height:1.1;margin:4px 0}
+.strip .note{font-size:13px;color:var(--mut);line-height:1.45}
+.buy{color:var(--good)}
+.toc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:34px 0 8px;box-shadow:var(--shadow)}
+.toc h2{margin:0 0 10px;font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.toc ol{margin:0;padding-left:22px;columns:2;column-gap:36px}
+.toc li{margin:5px 0;break-inside:avoid}
+.toc a{text-decoration:none;font-weight:600;display:inline-block;padding:4px 0;min-height:32px}
+section{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;margin:18px 0;box-shadow:var(--shadow)}
+section h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(24px,3.6vw,32px);line-height:1.2;margin:0 0 6px;font-weight:600}
+section h3{font-size:17px;margin:22px 0 6px}
+.lede{color:var(--mut);font-size:16.5px;margin:0 0 14px}
+p{margin:10px 0}ul{margin:8px 0;padding-left:22px}li{margin:6px 0}
+.callout{border-radius:14px;padding:16px 18px;margin:16px 0;background:var(--soft);border:1px solid var(--line)}
+.callout.warn{background:#fff4e0;border-color:#ecd9ac;color:#4a3503}
+html[data-theme="dark"] .callout.warn{background:#33270f;border-color:#6b551f;color:#f3ddae}
+.callout.blue{background:var(--soft2)}
+.callout strong:first-child{display:block;margin-bottom:4px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mini{background:var(--soft2);border:1px solid var(--line);border-radius:14px;padding:15px}
+.mini .n{font-size:26px;font-weight:800}
+.mini .d{color:var(--mut);font-size:13.5px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top;word-break:break-word}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--mut);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+tr.total td{font-weight:750}
+.small{font-size:13.5px;color:var(--mut)}
+.fig{margin:18px 0}
+.fig figcaption{font-size:13px;color:var(--mut);margin-top:6px}
+.bar-row{display:grid;grid-template-columns:150px 1fr 74px;gap:10px;align-items:center;margin:8px 0;font-size:13.5px}
+.bar{height:18px;background:var(--soft);border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent2),var(--accent));border-radius:6px}
+.bar i.alt{background:linear-gradient(90deg,#b7791f,#d99a2b)}
+.scen{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0}
+.scen .s{border:1px solid var(--line);border-radius:16px;padding:17px;background:var(--card)}
+.scen .tag{font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:12px}
+.scen .price{font-size:30px;font-weight:850;margin:6px 0}
+.bear .tag{color:var(--bad)}.base .tag{color:var(--accent)}.bull .tag{color:var(--good)}
+.timeline{list-style:none;padding:0}
+.timeline li{padding:10px 0 10px 18px;border-left:3px solid var(--line);position:relative}
+.timeline b{display:block}
+footer{color:var(--mut);font-size:13.5px;padding:10px 4px}
+@media(max-width:760px){.strip{grid-template-columns:1fr 1fr}.toc ol{columns:1}.grid2,.scen{grid-template-columns:1fr}section{padding:20px 17px}.cover{padding:34px 20px 26px}.bar-row{grid-template-columns:104px 1fr 62px}table{font-size:13.5px}th,td{padding:8px 6px}}
+@media print{body{background:#fff}.toolbar{display:none}section,.toc{box-shadow:none;break-inside:avoid}.cover{border-radius:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="cover">
+<div class="kicker">UnitedHealth Group · NYSE: UNH · Full update</div>
+<h1>Margin repair is guided.<br>CRUSH is not yet priced by the company.</h1>
+<p class="sub">The 2027 outlook de-risks the earnings leg and a federal court removes a $2.1 billion overhang — but with no company quantification of Medicare Advantage audit exposure, conviction stays capped and adds stay paused.</p>
+<div class="meta"><span>Entry 188 · 17 December 2026</span><span>Supersedes entry 174 (18 Nov 2026)</span><span>Reference price $347.51 intraday, 17 Dec — not a close</span></div>
+<div class="toolbar"><button id="themeBtn" type="button">Dark / light</button><button id="dlBtn" type="button">Download report (HTML)</button></div>
+</header>
+
+<div class="strip" aria-label="Rating summary">
+<div class="cell"><div class="lab">Desk rating</div><div class="val buy">Buy</div><div class="note">Conviction <strong>6 / 10</strong> — maintained</div></div>
+<div class="cell"><div class="lab">12-month target</div><div class="val">$420</div><div class="note">Maintained · 17.9× the 2027 guide floor for adjusted EPS</div></div>
+<div class="cell"><div class="lab">Reference price</div><div class="val">$347.51</div><div class="note">Intraday 17 Dec 2026, not a close · +20.9% to target, desk-calculated</div></div>
+<div class="cell"><div class="lab">Gate</div><div class="val" style="font-size:clamp(20px,3.4vw,28px)">Accumulate → ~2%</div><div class="note"><strong>Adds paused</strong> — pause condition unmet</div></div>
+</div>
+
+<nav class="toc" aria-label="Report map">
+<h2>Report map</h2>
+<ol>
+<li><a href="#verdict">The verdict, and what changed since November</a></li>
+<li><a href="#outlook">2027 outlook: earnings up, revenue light</a></li>
+<li><a href="#q3">Q3 actuals and the FY2026 guidance staircase</a></li>
+<li><a href="#crush">CRUSH: proposed and unquantified</a></li>
+<li><a href="#legal">Poehling dismissed; the wider legal and policy map</a></li>
+<li><a href="#segments">Segments: pruning at UHC, realignment at Optum</a></li>
+<li><a href="#valuation">Valuation: deliberately below the Street</a></li>
+<li><a href="#scenarios">Bear / base / bull and the position</a></li>
+<li><a href="#calendar">Risks and catalysts through Q1 2027</a></li>
+<li><a href="#open-questions">Open questions, plainly marked</a></li>
+<li><a href="#appendix">Appendix — sources</a></li>
+</ol>
+</nav>
+
+<section id="verdict">
+<h2>1 · The verdict, and what changed since November</h2>
+<p class="lede">Buy 6/10, $420 maintained. The target arithmetic barely moves; the quality of the evidence underneath it improves on earnings and deteriorates nowhere — except that the one question that capped conviction in November is still unanswered.</p>
+<p>Entry 174 (18 November) downgraded UNH from Strong Buy 8/10, $475 to Buy 6/10, $420 after CMS proposed the CRUSH rule, with $420 set at 18.0× a desk FY2027 adjusted EPS input of $23.33. Since then the company has guided 2027 adjusted EPS above <strong>$23.50</strong> — above both that desk input and the $23.45 LSEG consensus that prevailed before the outlook — so $420 is now <strong>17.9× the guide floor</strong> (desk-calculated). The earnings leg of the thesis is de-risked. The revenue leg is not: guidance of more than $457 billion sits roughly $6 billion below pre-outlook consensus, and membership is guided to contract. This is, in our judgement, a margin-repair story, not a growth story, for 2027.</p>
+<div class="callout warn"><strong>Why conviction stays at 6, and why adds stay paused</strong>
+CRUSH remains a proposed rule. Comments are due 19 January 2027, CMS has given no final-rule date, and UnitedHealth has not quantified its exposure, taken a reserve, or stated an earnings impact in the materials reviewed through the 15–16 December outlook and summit. The desk's pause condition — company quantification — is therefore <strong>unmet</strong>. The accumulate-toward-~2% gate stays installed, with adds paused. The 2027 outlook does not release the pause, because it does not answer the CRUSH question.</div>
+<h3>What actually changed in the month</h3>
+<ul>
+<li><strong>2027 outlook disclosed 15 December (8-K) with detail at the 16 December Enterprise Summit</strong> — not 17 December. Adjusted EPS floor above desk and consensus inputs; revenue floor light.</li>
+<li><strong>DOJ Poehling case dismissed with prejudice on 14 December.</strong> The alleged $2.1 billion in retained Medicare Advantage overpayments — and treble exposure above $6 billion before penalties, on the company's counsel's framing — is removed, subject to a possible appeal. Separate DOJ civil and criminal probes into the Medicare business remain unresolved.</li>
+<li><strong>CRUSH: no quantification, no final rule, no litigation yet.</strong> Two Street upgrades (TD Cowen, Raymond James) explicitly call it manageable or priced in and anchor targets to 2028 EPS at roughly 16×; three post-summit target cuts (Evercore ISI, Deutsche Bank, Jefferies) sit at the low end of named targets.</li>
+<li><strong>Optum Rx becomes a standalone PBM on 1 January 2027</strong> with a segment realignment that breaks segment comparability. The recast Optum Rx margin of about 2.3% is arithmetic from the realignment, not a collapse.</li>
+<li><strong>Price essentially flat over the month:</strong> $347.51 intraday on 17 December against the $349.91 locked close on 18 November, despite the outlook and the dismissal. Upside to $420 is +20.9% on price, about +23.5% including the $9.28 annual dividend rate (desk-calculated).</li>
+<li><strong>Q4 print date is not company-confirmed.</strong> Provider estimates cluster in late January 2027 and disagree with each other. Treat any specific date as unconfirmed.</li>
+</ul>
+<div class="grid2">
+<div class="mini"><div class="n">50.22 sh · ~1.0%</div><div class="d">Current position, about 1.0% of the book. Cost $11,924.74 (average $237.45) in the 15 December export; market value about $17,450 at the intraday reference price, roughly +46% versus cost (desk-calculated, approximate).</div></div>
+<div class="mini"><div class="n">~44 sh · ~$15K</div><div class="d">Desk-calculated distance to a ~2% weight at $347.51: roughly 94 shares in total, so about 44 more shares or about $15,000 incremental. That arithmetic describes the gate; it is not an instruction to fill it while adds are paused.</div></div>
+</div>
+</section>
+
+<section id="outlook">
+<h2>2 · 2027 outlook: earnings up, revenue light</h2>
+<p class="lede">Company guidance floors, disclosed 15 December and detailed 16 December. The shape matters more than the levels: flat medical cost ratio, a 70-basis-point improvement in operating cost ratio, and absolute operating costs guided down.</p>
+<table>
+<tr><th>Item (company guidance)</th><th>2026E</th><th>2027 outlook</th></tr>
+<tr><td>Revenue</td><td>~$449.5B</td><td><strong>&gt;$457.0B</strong></td></tr>
+<tr><td>Adjusted EPS</td><td>~$20.75</td><td><strong>&gt;$23.50</strong></td></tr>
+<tr><td>GAAP EPS</td><td>~$19.40</td><td>&gt;$22.30</td></tr>
+<tr><td>Earnings from operations</td><td>~$27.15B</td><td>&gt;$29.5B</td></tr>
+<tr><td>Operating margin</td><td>~6.0%</td><td>~6.5%</td></tr>
+<tr><td>Medical cost ratio</td><td>~87.5%</td><td>87.4% ±50bp</td></tr>
+<tr><td>Operating cost ratio</td><td>~13.2%</td><td>12.5% ±50bp</td></tr>
+<tr><td>Operating cash flow</td><td>~$26.0B</td><td>&gt;$25.0B</td></tr>
+<tr><td>Buybacks / dividends at current rate</td><td>~$5.0B / ~$8.25B</td><td>~$5.0B / ~$8.3B</td></tr>
+<tr><td>Capex · diluted shares · tax rate</td><td>~$3.4B · ~905M · ~19.5%</td><td>~$3.7B · ~897M · ~18.5%</td></tr>
+</table>
+<p>At the floors, desk-calculated growth is about +1.7% on revenue and +13.3% on adjusted EPS. Against pre-outlook LSEG consensus, the EPS floor of $23.50 edges the $23.45 estimate while the $457 billion revenue floor trails the $463.3 billion estimate by roughly $6 billion. No 2027 dividend increase was declared in the materials reviewed; the $8.3 billion dividend figure is at the current rate, and buybacks are guided flat at about $5.0 billion.</p>
+<div class="callout blue"><strong>Desk reading</strong>
+A company that guides EPS above consensus and revenue below it is telling you where the recovery comes from: cost ratio, mix and pruning, not enrolment growth. That is credible given the 2026 guidance staircase, but it leaves less room for a medical-cost surprise, because the medical cost ratio is guided essentially flat at 87.4% ±50bp while management describes 2027 medical cost trend as high-single-digit, slightly above 2026 (summit remarks as reported secondarily).</div>
+<p>Long-term guidance was reaffirmed: EPS growth of 13–16% a year (about two-thirds from operations, with capital deployment contributing 3–5 points), Optum Health margin 6–8%, Optum Insight 25–30%, Optum Rx about 2%, UnitedHealthcare at a mid-single-digit margin over time, return on equity at least 20% and ROIC in the mid-teens or better. The company also guided $3.6 billion of AI investment across 2026–2027; a figure of about $8 billion of returns through 2028 and beyond, split across productivity, payment integrity and growth, comes from secondary reporting of summit remarks and should be weighted accordingly. Reported operating proof points include ambient scribes across 3.8 million visits with documentation time down more than 20%.</p>
+<p class="small">One inconsistency to flag plainly: December GAAP EPS guidance of about $19.40 for 2026 sits below October's “at least $19.50” even as adjusted guidance rose. Secondary analysis attributes the swing to a South American / divestiture line; the primary 8-K text was not directly verified for this report, so we do not present that attribution as established.</p>
+</section>
+
+<section id="q3">
+<h2>3 · Q3 actuals and the FY2026 guidance staircase</h2>
+<p class="lede">The last reported quarter (13 October) beat with help from reserve development; the full-year guide has only ever been raised during 2026.</p>
+<p>Company-reported Q3 2026: revenue $112.694 billion (versus $113.161 billion a year earlier), earnings from operations $6.563 billion, GAAP EPS $4.56, adjusted EPS $4.69, and a medical cost ratio of 88.4% versus 89.9% a year earlier. That ratio included <strong>$610 million of net favourable prior-period reserve development</strong> on 2026 dates of service, which flattered the beat; no comparator was disclosed. Operating cost ratio was 12.8%. For the first nine months: revenue $336.447 billion, GAAP EPS $17.50, adjusted EPS $18.30, operating cash flow $25.087 billion, buybacks $5.031 billion and dividends paid $6.170 billion. Debt-to-capital was 41.7%, targeting about 40% at year-end; days claims payable 47.0.</p>
+<figure class="fig" aria-label="FY2026 adjusted EPS guidance staircase">
+<div class="bar-row"><span>Jan: &gt;$17.75</span><div class="bar"><i style="width:72%"></i></div><span>&gt;17.75</span></div>
+<div class="bar-row"><span>Apr: &gt;$18.25</span><div class="bar"><i style="width:76%"></i></div><span>&gt;18.25</span></div>
+<div class="bar-row"><span>Jul: $19.50–20.00</span><div class="bar"><i style="width:84%"></i></div><span>19.75 mid</span></div>
+<div class="bar-row"><span>Oct: ≥$20.50</span><div class="bar"><i style="width:88%"></i></div><span>≥20.50</span></div>
+<div class="bar-row"><span>Dec: ~$20.75</span><div class="bar"><i class="alt" style="width:92%"></i></div><span>~20.75</span></div>
+<figcaption>FY2026 adjusted EPS guidance through 2026 (company guidance at each date). The December step also set revenue about $449.5B, medical cost ratio about 87.5%, operating cash flow about $26.0B. Desk-calculated: the guide rose $3.00 over the year; about $20.75 versus 2025 adjusted EPS of $16.35 (company-reported) is roughly +27%.</figcaption>
+</figure>
+<p>Desk-calculated from the December guide minus nine-month actuals, implied Q4 is adjusted EPS of about $2.45, GAAP EPS about $1.90 and revenue about $113.1 billion (approximate; share-count effects apply). That matters because entry 174 flagged Q4 Street bars of $2.27–2.29 sitting <em>above</em> the then guide-implied roughly $2.20. The bar has flipped: guide-implied Q4 now sits above those Street figures, subject to consensus refresh. Zacks' Q4 estimate in the 15 December snapshot was $2.28 on $112.57 billion.</p>
+<div class="callout"><strong>Dividend, settled</strong>
+The forward annual rate is <strong>$9.28</strong> ($2.32 a quarter, raised June 2026 from $2.21), company-reported in filings. Calendar-2026 cash paid sums to $9.17 because Q1 was paid at the old rate (desk-calculated) — that is the figure a holdings export will show, and it is not the forward rate. Yield at $347.51 is 2.67% (desk-calculated). The December payment (15 December, record 7 December) has already been paid.</div>
+<p>Star Ratings are a quiet headwind inside the MA book: at least 69% of MA members are in 4+-star plans for 2027 (company-reported at Q3), down from 78% in the November dossier. One firm's estimate puts the 2028 payment headwind at about $13 per member per month, roughly $1.5 billion — an analyst estimate, not a company figure.</p>
+</section>
+
+<section id="crush">
+<h2>4 · CRUSH: proposed, unquantified, concentrated in 2028–30</h2>
+<p class="lede">Nothing about CRUSH was resolved in December. What the calendar now gives us is a comment deadline and a collections profile that lands mostly after 2027 — time to mitigate, and time for the rule to change.</p>
+<p>The rule (CMS-6098-P) was issued 16 November 2026 and published in the Federal Register on 19 November. <strong>Comments are due 19 January 2027.</strong> Two secondary sources cite different January dates; 19 January is the operative date in agency materials and should be verified against the docket before anyone relies on it. As of 17 December there is no final rule, extension or withdrawal, and CMS has given no final-rule date. Any spring or summer 2027 finalisation date is inference, not guidance.</p>
+<p>On substance, CMS proposes to codify that there is no fee-for-service adjuster in Risk Adjustment Data Validation (RADV) audits, that CMS sets sampling, and that extrapolation begins with payment-year 2018 audits. CMS estimates average MA overpayment collections of about $9 billion a year and roughly $90 billion of federal savings over 2027–2036 — agency estimates, and notably the CMS Office of the Actuary had not completed its financial-impact assessment in the latest summary reviewed, so the $90 billion is unscored by OACT. The collections profile carried in entry 174 is concentrated: $2.2 billion in 2027, $16.8 billion in each of 2028 and 2029, $13.6 billion in 2030. Other provisions include mandatory fraud, waste and abuse reporting for MA and Part D (proposed from 1 January 2028), a requirement that providers billing MA enrol in Original Medicare (secondary summaries disagree on timing), and a hardship-exception framework whose decisions would not be appealable. CMS says it intends annual program-integrity rulemaking.</p>
+<div class="callout warn"><strong>The absence that governs the gate</strong>
+UnitedHealth and Humana offered no comment on 18 November, and no UNH quantification, reserve or earnings-impact statement was found through the 15–16 December outlook and summit coverage. That is an absence finding from the materials reviewed — a full summit transcript was not captured — but on the evidence available, the pause condition is unmet. AHIP said on 18 November it was “closely reviewing” the proposal; no insurer comment letters were found before the January deadline.</div>
+<h3>Scenario arithmetic — explicitly not an exposure estimate</h3>
+<p>Prorating the CMS pool by member share is <strong>not</strong> a valid exposure estimate: per-contract error rates are unknown, and that warning from entry 174 stands. The table below is scenario arithmetic only, to size what different shares of the CMS pool would mean if expensed as incurred — accounting treatment (reserve versus prospective bid pricing) is unknown and changes everything. Assumptions: tax at the 18.5% 2027 guided rate, about 897 million diluted shares.</p>
+<table>
+<tr><th>Share of CMS pool (scenario)</th><th>Average year: $9B pool</th><th>Peak years 2028–29: $16.8B pool</th></tr>
+<tr><td>15%</td><td>$1.35B pre-tax · ~$1.23 EPS</td><td>$2.52B pre-tax · ~$2.29 EPS</td></tr>
+<tr><td>20%</td><td>$1.80B pre-tax · ~$1.64 EPS</td><td>$3.36B pre-tax · ~$3.05 EPS</td></tr>
+<tr><td>26% (= MA member share)</td><td>$2.34B pre-tax · ~$2.13 EPS</td><td>$4.37B pre-tax · ~$3.97 EPS</td></tr>
+</table>
+<p class="small">Desk-calculated scenario arithmetic. An average-year hit at these shares is roughly 5–9% of the $23.50 guide floor; peak-year bunching, if expensed as incurred with limited bid recovery, is a multi-dollar EPS event in 2028–29. One published outlet's similar arithmetic (22–26% share) produced $1.77–2.09 a share after tax, capitalised at 15× to about $27–31 a share — shown for scale, not adopted.</p>
+<p>Named-analyst opinion divides on mitigants, and we present it as opinion: Oppenheimer argues plans would price recoveries into bids and expects legal challenges, calling the November selloff an overreaction; Raymond James argues RADV hits fundamentals more significantly in 2028 (Stars in 2031), leaving time to mitigate; TD Cowen calls the impact manageable and largely priced in, with a technical and legal pushback argument; Mizuho flags Humana, UnitedHealth and CVS as most exposed with impact subject to final rulemaking and litigation; Morningstar says clawbacks and lower MA margins have been in its managed-care models since May 2025 and made no estimate change on CRUSH, while rating uncertainty about a notch above typical (the dating of that commentary was not fully stamped in the material reviewed).</p>
+<p>On litigation posture: in September 2025 a Texas federal court vacated the 2023 RADV rule on notice-and-comment grounds only — it did not hold extrapolation unlawful or reach retroactivity on the merits. The government appealed; the Fifth Circuit heard argument on 5 October 2026 and no decision had been found as of 17 December. No challenge to CRUSH itself has been filed, which is expected while it is a proposal rather than final agency action. Existing RADV audits continue in the meantime. No CRUSH-specific congressional letter, hearing or bill was found.</p>
+</section>
+
+<section id="legal">
+<h2>5 · Poehling dismissed; the wider legal and policy map</h2>
+<p class="lede">One large, old case is gone. The surrounding docket — DOJ probes, PBM reform, MA rate cycles — is not.</p>
+<p>On 14 December, Judge Fernando Olguin in the Central District of California granted summary judgment for UnitedHealth in <em>United States ex rel. Poehling v. UnitedHealth Group</em> and dismissed the case <strong>with prejudice</strong>, adopting a special master's March 2025 recommendation. The qui tam suit, filed in 2011 by a former finance director and joined by the DOJ in 2017, alleged at least $2.1 billion in retained MA overpayments from one-sided chart reviews (secondary summaries disagree on the alleged period, so we do not cite one). The court gave two independent grounds: no concrete, non-speculative evidence that any payment was based on an unsupported code — the DOJ had not reviewed medical records — and no allegation of concealment or deceit sufficient for reverse-False-Claims-Act scienter and materiality. The DOJ had not announced an appeal in reporting through 15 December; a Ninth Circuit appeal remains possible. UnitedHealth said it was “pleased with the court's decision, which validated the integrity of our programs.”</p>
+<div class="callout"><strong>What Poehling does not resolve</strong>
+Separate ongoing DOJ civil and criminal investigations into UnitedHealth's Medicare business (no status update found since 18 November); CRUSH/RADV administrative recoveries, which are a different mechanism entirely; and other MA false-claims matters. One bank's opinion is that if other courts follow Poehling, the burden on regulators rises — helpful read-across, not a clearance.</div>
+<h3>Policy calendar around the name</h3>
+<ul>
+<li><strong>MA rates:</strong> CY2027 is already final (April 2026: +2.48%, about $13 billion; 4.98% including risk trend; unlinked chart-review diagnoses excluded for 2027). The live cycle is CY2028: a policy and technical proposed rule of 20 November 2026 has comments due 19 January 2027 — the same day as CRUSH — covering a CMMI model from 2029, Star Ratings streamlined to 15 measures, broker-compensation restructuring and an e-prior-auth API for 2028. A secondary reading estimates the Star changes alone at about $107 billion of plan payments over ten years; that figure is unverified and we do not rely on it. The CY2028 Advance Notice on rates and the risk model is expected in late January or early February 2027 and is the next MA payment catalyst, distinct from CRUSH.</li>
+<li><strong>PBM:</strong> the House passed a health extenders package on 14 December by 358–6 (Medicaid spread-pricing ban, MA e-prior-auth and denial reporting from 2029, transparency codification); the Senate had not passed it as of 17 December reporting, so it is not law. Part D delinking enacted in February 2026 (service-fee only from 2028) already is. In the FTC insulin case, Express Scripts settled in February 2026 and Caremark's settlement was proposed in July; Optum Rx was withdrawn from adjudication in June 2026 for settlement consideration and no final Optum agreement had been posted as of 17 December.</li>
+<li><strong>Prior authorisation:</strong> UnitedHealthcare's CEO pledged on 2–3 December that clinical and payment policy changes would occur at most twice a year with 90 days' notice from 1 January 2027, with faster provider payment. Voluntary; no consent order.</li>
+<li><strong>Change Healthcare:</strong> multidistrict litigation in Minnesota, about 192.7 million people affected, roughly 160 pending actions at 1 December, fact discovery running to 17 December 2026 and class-certification motions due 5 January 2027. No settlement or certified class, and no HHS OCR resolution found, in secondary legal sources.</li>
+<li><strong>Antitrust and states:</strong> the Amedisys matter closed before this period (164-location divestiture across 19 states, about $528 million of revenue, a $1.1 million HSR penalty); no new action since 18 November was found, and no new state attorney-general action dated in the window was found. State PBM and pricing efforts remain background risk.</li>
+</ul>
+</section>
+
+<section id="segments">
+<h2>6 · Segments: pruning at UHC, realignment at Optum</h2>
+<p class="lede">Membership is being deliberately shrunk where margins are thin, and Optum's segment lines are being redrawn. Both make year-on-year segment comparisons treacherous in 2027.</p>
+<p>Q3 segment results, company-reported: UnitedHealthcare revenue $86.330 billion, operating earnings $2.831 billion, margin 3.3%. Optum in total $66.883 billion and $3.732 billion (5.6%) — Optum Health $22.910 billion / $735 million (3.2%, revenue down 10% year on year on value-based-care pruning), Optum Insight $5.474 billion / $1.279 billion (23.4%), Optum Rx $39.927 billion / $1.718 billion (4.3%, adjusted scripts 393 million versus 414 million a year earlier). Consolidated operating margin was 5.8%.</p>
+<p>Membership at 30 September: total UHC medical 48.300 million (49.760 million at year-end 2025); Medicare Advantage 7.605 million (8.445 million at year-end); commercial risk 7.575 million and fee-based 22.180 million; Medicaid 6.695 million; Medicare Supplement 4.245 million; Part D 2.690 million. A broader MA presentation including complex-population Medicaid contracted by 935,000 since year-end — do not conflate that with the 840,000 decline in the table line (desk-calculated).</p>
+<h3>2027 segment guidance</h3>
+<table>
+<tr><th>2027 outlook (company guidance)</th><th>Revenue</th><th>Operating earnings / margin</th></tr>
+<tr><td>UnitedHealthcare</td><td>&gt;$347.0B</td><td>&gt;$14.3B · ~4.1% (vs ~3.8% 2026E)</td></tr>
+<tr><td>— Employer &amp; Individual</td><td>&gt;$74B (vs ~$81B)</td><td>Margin ~4.5% (summit remarks, secondary)</td></tr>
+<tr><td>— Medicare &amp; Retirement</td><td>&gt;$179B (vs ~$169B)</td><td>MA margin target 2–4% kept (secondary)</td></tr>
+<tr><td>— Community &amp; State</td><td>&gt;$94B (vs ~$94.5B)</td><td>Medicaid rates ~+6%, margins near break-even (secondary)</td></tr>
+<tr><td>Optum Health (recast base ~$158.5B)</td><td>&gt;$159.0B</td><td>&gt;$6.4B · ~4.0% (vs ~3.5% recast)</td></tr>
+<tr><td>Optum Insight (recast base ~$22.5B)</td><td>&gt;$23.5B</td><td>&gt;$5.6B · ~23.8%</td></tr>
+<tr><td>Optum Rx standalone (recast base ~$139.5B)</td><td>&gt;$137.5B</td><td>&gt;$3.2B · ~2.3% (vs ~2.4% recast)</td></tr>
+<tr class="total"><td>Optum total</td><td>&gt;$260B (vs ~$265B 2026E)</td><td>&gt;$15.2B · ~5.8%</td></tr>
+</table>
+<p>From 1 January 2027, pharmacy care delivery moves into Optum Health and tech-enabled pharmacy services into Optum Insight, leaving the core PBM as standalone Optum Rx. Against the reported-basis 2026 Optum Rx margin of 4.1%, the recast 2.3–2.4% looks like deterioration; it is not — it is the realignment. Use the recast 2026 base for every 2027 segment comparison, and expect the first clean read at the Q1 2027 print in April. Optum Rx is also rolling out a transparent fee-based per-member model in 2027 with 100% rebate pass-through by 1 January 2028 (company guidance), and the group targets 80% real-time prior-auth approval by end-2027. Commentator claims that the standalone PBM is about transparency or shielding are opinion; the company's stated rationale is visibility and integrated care.</p>
+<p>Membership guidance for 2027 is contraction of 1.715–2.385 million to 45.545–46.215 million total medical: commercial risk down 1.25–1.50 million, Medicaid down 515,000–685,000, Part D down 100,000–200,000. On MA, keep the two presentations separate: the table line is 7.365–7.565 million, flat to down 200,000, while the broader historical presentation including complex-population Medicaid is flat to down 250,000. No explicit 2027 MA bid-pricing percentage or benchmark assumption was found in the primary materials. The long-term commercial margin target was cut to mid-single-digit from 7–9% (summit remarks, secondary) — a candid reset that supports the “pruning, not erosion” reading, but the debate between deliberate pruning and franchise erosion is, in our view, the central operating question for 2027 alongside CRUSH.</p>
+</section>
+
+<section id="valuation">
+<h2>7 · Valuation: deliberately below the Street</h2>
+<p class="lede">At $347.51 the stock trades at about 14.7× the 2027 guide floor. Our $420 target is below every provider's Street average — that is a deliberate conservatism pending CRUSH, stated plainly rather than smoothed over.</p>
+<h3>Consensus, kept separate by provider</h3>
+<p>Providers are never averaged together here: as-of dates differ, and only the S&amp;P Global snapshot had refreshed after the outlook.</p>
+<table>
+<tr><th>Provider (as of)</th><th>2026E adj. EPS / revenue</th><th>2027E adj. EPS / revenue</th><th>2028E adj. EPS</th></tr>
+<tr><td>Company guidance (15–16 Dec)</td><td>~$20.75 / ~$449.5B</td><td>&gt;$23.50 / &gt;$457B</td><td>—</td></tr>
+<tr><td>Zacks (15 Dec)</td><td>$20.61 / $449.16B</td><td>$23.39 / $463.88B</td><td>—</td></tr>
+<tr><td>S&amp;P Global via StockAnalysis (17 Dec, post-outlook refresh)</td><td>$20.70 / $449.43B</td><td>$23.64 / $459.55B</td><td>Not in fetched table</td></tr>
+<tr><td>LSEG via Reuters (15 Dec, pre-outlook)</td><td>—</td><td>$23.45 / $463.29B</td><td>—</td></tr>
+<tr><td>MarketBeat / Benzinga (15 Dec)</td><td>—</td><td>$23.44 / $463.0B</td><td>—</td></tr>
+<tr><td>FMP-derived aggregators (~16 Dec)</td><td>$20.61 / $454.77B*</td><td>$23.44 / $463.05B</td><td>$27.27</td></tr>
+<tr><td>TD Cowen path (20 Nov)</td><td>$20.60</td><td>$23.57</td><td>$27.61</td></tr>
+<tr><td>Raymond James path (3 Dec)</td><td>$20.57</td><td>—</td><td>$28.38</td></tr>
+</table>
+<p class="small">*The FMP-derived 2026 revenue figure is inconsistent with guidance and other providers — a definition or staleness issue; do not blend it. Zacks showed revisions of 14 up / 0 down for 2026 and 13 up / 0 down for 2027 over the prior 60 days in its 8 December article. The 2027 EPS guide floor sits $0.05–0.11 above Zacks, LSEG and MarketBeat, and below S&amp;P Global's refreshed $23.64; the revenue floor is about $6B below pre-outlook consensus and about $2.5B below S&amp;P's refreshed figure.</p>
+<h3>Multiples</h3>
+<p>Desk-calculated at $347.51: about 16.7–16.8× 2026E across guide, Zacks and S&amp;P inputs; <strong>14.7–14.9× 2027E</strong> depending on provider (14.7× the guide floor, 14.8× Zacks and LSEG, 14.7× S&amp;P refreshed, 14.9× the old desk $23.33); and 12.2–12.7× 2028E on FMP-derived, TD Cowen and Raymond James paths. The $420 target is 17.9× the guide floor and 15.4× the FMP-derived 2028E. For history, forward P/E on a non-GAAP basis (single-provider series) ran 24.18× in 2021, 22.03× in 2022, 19.42× in 2023, 17.35× in 2024 and 19.55× in 2025, against about 16.8× for 2026E at the reference price. Trailing GAAP multiples for 2024–25 are distorted by trough GAAP EPS and are not used. Two other providers put trailing P/E at 19.85× versus a five-year median of 24.72×, and forward at about 15× versus a five-year average of 19.3×.</p>
+<p>Cash generation supports a re-rating case if CRUSH softens: trailing-twelve-month free cash flow to September 2026 was $22.83 billion (operating cash flow $26.20 billion less capex $3.37 billion, as reported by the data provider), a free-cash-flow yield of about 7.3% at $347.51 (desk-calculated). The same provider showed EV/EBITDA of 12.15× and EV/FCF of 15.38× at the 15 December close. From 2027 guidance floors, free cash flow is more than about $21.3 billion, or more than about $23.75 a share on roughly 897 million diluted shares (desk-calculated from guidance).</p>
+<h3>Peers (single provider, 15–16 December closes)</h3>
+<table>
+<tr><th>Name</th><th>Forward P/E</th><th>Note</th></tr>
+<tr><td><strong>UnitedHealth</strong></td><td><strong>14.7–14.9×</strong> (2027E, by provider)</td><td>Premium to ELV/CVS/CI; discount to HUM</td></tr>
+<tr><td>Elevance (ELV)</td><td>12.52×</td><td></td></tr>
+<tr><td>CVS Health (CVS)</td><td>9.03×</td><td></td></tr>
+<tr><td>Humana (HUM)</td><td>23.45×</td><td>Trough earnings; sharp recovery expected</td></tr>
+<tr><td>Cigna (CI)</td><td>7.65×</td><td></td></tr>
+</table>
+<p class="small">Desk implication, calculated: $420 at 17.9× 2027E widens UNH's premium to peers materially; even at 15.4× 2028E it sits above Elevance's current print. The target therefore already pays for margin recovery — it does not also pay for a benign CRUSH outcome. That is the conservatism, and its limit.</p>
+<h3>Street targets, by provider — and where $420 sits</h3>
+<table>
+<tr><th>Provider (as of)</th><th>Average / median target</th><th>Range / coverage</th></tr>
+<tr><td>S&amp;P Global via StockAnalysis (17 Dec)</td><td>Avg $465.46 · median $491</td><td>Low $354.03 (unattributed — unverified) · high $531 (Morgan Stanley, 27 Oct, pre-outlook) · 27 analysts: 17 Strong Buy / 6 Buy / 4 Hold / 0 Sell</td></tr>
+<tr><td>FactSet (17 Dec)</td><td>Mean $466.92</td><td></td></tr>
+<tr><td>MarketBeat (17 Dec article)</td><td>$470.96</td><td>Forecast page $472.20 was stale at 13 Dec</td></tr>
+<tr><td>TipRanks (9 Dec, 3-month window)</td><td>$484.67</td><td></td></tr>
+<tr><td>FundSpec (17 Dec)</td><td>Median $496</td><td>Range $380–531</td></tr>
+<tr><td>FMP-derived</td><td>Avg $478.57 · median $500</td><td></td></tr>
+<tr class="total"><td>Desk (this report)</td><td>$420</td><td>Below every provider average/median ($465–485 averages); above Baird $386 and Deutsche Bank $415, just below Jefferies $424 and Evercore ISI $430 (desk-calculated placement)</td></tr>
+</table>
+<p>Provider differences are inclusion-window and staleness effects, not same-day disagreement. Named-firm texture since 18 November: TD Cowen upgraded Hold to Buy on 20 November ($402 to $455, a 2027 Best Idea, target at 16.5× 2028E) and Raymond James upgraded Outperform to Strong Buy on 3 December ($450 unchanged, 15.9× 2028E) — both upgrades anchored to 2028, not 2027. Mizuho named UNH a top 2027 pick on 15 December at $500. After the summit, Goldman Sachs maintained $506 and Oppenheimer $500, UBS raised $490 to $500, Baird (Neutral) nudged $382 to $386, while Deutsche Bank (Hold) cut $438 to $415, Jefferies (Buy) cut $436 to $424 and Evercore ISI (Outperform) cut $480 to $430. The rationales for those three cuts were not in free sources, so we do not attribute them. There were no downgrades. Several reiterated targets in the $455–512 range pre-date the outlook and should be weighted as such.</p>
+<p>Morningstar's fair value is $475 with 4 stars, a narrow moat, high uncertainty and Standard capital allocation — the latest verifiable public figure, from a week-ended-20-November roundup in which fair value was raised 11%. Its stated assumptions include roughly 5% revenue CAGR, EBITDA margin recovering to under 10%, and adjusted EPS CAGR of 18% to 2030 and 14% to 2035 (provider opinion). It <strong>predates the 2027 outlook</strong> and no post-summit update was found; the holdings workbook's $475 is consistent with it. It is the only institutional DCF anchor available; one blend-based value sits at $430.23, and independent model sites span $237–886 on discount and terminal assumptions — sensitivity evidence only, several pre-outlook, not Street DCF. Desk sensitivity arithmetic makes the point: capitalising 2027 free cash flow per share of about $23.75 at a 7–9% yield with no growth gives roughly $264–339, while 8–12% FCF-per-share growth for five years then 3% terminal growth at an 8–9% discount rate spans roughly $380–520. A DCF conclusion here is entirely growth- and discount-driven, which is why the desk target is set on a multiple of a guided floor and labelled as such.</p>
+</section>
+
+<section id="scenarios">
+<h2>8 · Bear / base / bull and the position</h2>
+<p class="lede">Scenario framing built from the CRUSH arithmetic above. These are desk scenarios, not company exposure estimates, and no probabilities are asserted beyond the conviction rating itself.</p>
+<div class="scen">
+<div class="s bear"><div class="tag">Bear — CRUSH lands as proposed</div><div class="price">~13–15× 2027E</div><p>Final rule retains payment-year-2018 extrapolation with no fee-for-service adjuster, survives litigation, peak-year recoveries bunch into 2028–29 and are expensed with limited bid recovery. Multi-dollar EPS hit in those years on that arithmetic; the multiple stays at or below today's roughly 14.7× the guide floor. The $420 target would not hold in this world and the gate would need re-underwriting, not filling.</p></div>
+<div class="s base"><div class="tag">Base — softening, delay, bid pricing</div><div class="price">$420 · 17.9× floor</div><p>Comment process and litigation soften or delay the rule; recoveries are substantially priced into MA bids from 2028; EPS tracks guide and consensus; the multiple re-rates toward 16–18× 2027E — the Street's roughly 16× 2028 anchor is the same argument one year out. This is the world the maintained target underwrites, with adds still paused until the company quantifies exposure.</p></div>
+<div class="s bull"><div class="tag">Bull — rule fails, margins recover</div><div class="price">Toward ~19× forward</div><p>CRUSH is vacated or withdrawn, or the Fifth Circuit and a fresh-rulemaking failure remove extrapolation; margin recovery runs toward long-term targets; 2028 EPS of roughly $27.3–28.4 (provider and firm paths above) is delivered. The multiple moves toward the historical forward range near 19×, which on those 2028 paths is well above $420 — the upside the paused gate is positioned for, if quantification ever clears it.</p></div>
+</div>
+<div class="callout warn"><strong>Position and gate — the decision this report does and does not make</strong>
+Hold 50.22 shares, about 1.0% weight. The accumulate-toward-~2% gate stays installed with <strong>adds paused</strong>, because UnitedHealth has not quantified CRUSH exposure. The 2027 outlook de-risks earnings; it does not release the pause. What would release it: a company quantification or reserve, a final rule materially softer than proposed, or a court outcome that removes extrapolation — each verifiable, none present at 17 December. What would break the thesis: a final rule as proposed with peak-year bunching and no bid recovery, a medical-cost-ratio break above the guided 87.4% ±50bp, or adverse movement in the separate DOJ probes.</div>
+</section>
+
+<section id="calendar">
+<h2>9 · Risks and catalysts through Q1 2027</h2>
+<ul class="timeline">
+<li><b>5 January 2027 — Change Healthcare</b>Class-certification motions due in the Minnesota multidistrict litigation.</li>
+<li><b>19 January 2027 — CRUSH comments due; CY2028 MA/Part D policy comments due the same day</b>The first quantified UNH or AHIP exposure may appear in comment letters. This is the nearest dated catalyst for the paused gate.</li>
+<li><b>Late January 2027, unconfirmed — Q4 / FY2026 print</b>Provider estimates disagree (20, 25 and 26 January all appear; none is company-confirmed). Watch Q4 adjusted EPS against the roughly $2.45 guide-implied figure (desk-calculated) and Zacks' $2.28, any 2027 guide reiteration, any CRUSH reserve or quantification, and medical cost ratio with reserve development.</li>
+<li><b>Late January / early February 2027 — CY2028 MA Advance Notice</b>Rates and risk model; a payment catalyst separate from CRUSH.</li>
+<li><b>5 February 2027 — PY2024 RADV record submission window</b>Reported to close (secondary source).</li>
+<li><b>Q1 2027 — court and agency watch</b>Fifth Circuit decision in the RADV appeal (argued 5 October 2026; timing unknown), Poehling appeal-notice deadline, Senate action on the House health package, FTC Optum Rx consent finalisation, and first reporting under the Optum realignment at the April Q1 print. The dividend declaration follows the June cycle, outside Q1.</li>
+<li><b>Spring 2027 — CY2028 final policy rule expected</b>CRUSH final-rule timing is unknown; do not date it.</li>
+</ul>
+<p>Standing risks beyond the calendar: commercial cost trend running above the initial 11% expectation flagged at Q3; high-single-digit MA medical trend; only 69% of MA members in 4+-star plans for 2027; unresolved DOJ civil and criminal probes; PBM legislation and the FTC process; possible reintroduction of break-up legislation; and guided membership contraction of 1.7–2.4 million, where deliberate pruning versus franchise erosion remains the operating debate.</p>
+</section>
+
+<section id="open-questions">
+<h2>10 · Open questions, plainly marked</h2>
+<p class="lede">Unverified at publication. Nothing below is relied on for the rating or target.</p>
+
+<ul>
+<li>Primary text of the 15 December 8-K, including the GAAP EPS reconciliation behind the December guide sitting below October's floor.</li>
+<li>Full Enterprise Summit transcript: the “no CRUSH quantification” finding is an absence finding from coverage reviewed, not a transcript search.</li>
+<li>Regulations.gov docket CMS-2026-0826: confirm the 19 January 2027 comment deadline and any letters filed.</li>
+<li>Court dockets: Fifth Circuit RADV appeal docket number (secondary sources conflict), Poehling alleged period and any appeal filing, Change Healthcare docket detail.</li>
+<li>Optum eliminations split under the realignment; 2027 MA bid-pricing and benchmark assumptions (not disclosed in materials reviewed).</li>
+<li>Rationales for the Evercore ISI, Deutsche Bank and Jefferies target cuts; attribution of the $354.03 low Street target; any post-summit Morningstar fair-value update.</li>
+<li>Q4 print date: recheck investor relations and any new 8-K before treating a January date as confirmed. The 17 December regular-session close should replace the intraday reference price in any addendum.</li>
+<li>Net debt and cash refresh from the Q3 10-Q before any leverage-sensitive use.</li>
+</ul>
+<p class="small">Wording discipline in this report: company-reported and agency-reported figures are described as reported; company outlook as guidance; desk arithmetic as desk-calculated; analyst and agency figures as estimates or opinion, attributed to their provider or firm. Scenario figures in the CRUSH and scenario sections are arithmetic under stated assumptions, not exposure estimates. This report is desk research for portfolio decision-making, not investment advice to any other party.</p>
+</section>
+
+<section id="appendix">
+<h2>Appendix · Sources</h2>
+<p class="lede">Sources only. No other references are carried in the body of this report; provider and firm names in the consensus and target tables are the data itself.</p>
+<h3>Company and agency primary material</h3>
+<ul>
+<li>UnitedHealth Group Enterprise Summit Book 2026 and 14 December summit announcement; 15 December 2026 8-K outlook disclosure (primary text not directly verified — see open questions); Q3 2026 results release, 13 October 2026; Q3 and Q2 2026 Forms 10-Q; January, April and July 2026 guidance releases (unitedhealthgroup.com).</li>
+<li>HHS press release, 16 November 2026; CMS CRUSH fact sheet (CMS-6098-P), Federal Register 19 November 2026, 91 FR 74680, docket CMS-2026-0826; CMS CY2028 fact sheet (CMS-4214-P2).</li>
+<li>House Ways &amp; Means Committee, 14 December 2026 health package; FTC PBM case materials; DOJ Amedisys settlement release.</li>
+</ul>
+<h3>Secondary reporting and analysis</h3>
+<ul>
+<li>Crowell &amp; Moring client alerts on CRUSH and CY2028, 20 November 2026; Applied Policy CRUSH summary, updated 14 December 2026.</li>
+<li>Latham &amp; Watkins release on the Poehling dismissal, December 2026 (counsel to UnitedHealth — interested source, weighted as such); Healthcare Dive, 15 December; Becker's Hospital Review, 14–16 December (dismissal, health package, summit and Optum Rx).</li>
+<li>Barron's, 18 November (CRUSH selloff, company and AHIP comment), 20 November (TD Cowen upgrade), 16 December (2027 outlook); Reuters reporting carrying LSEG consensus and Optum margin detail, via secondary publication.</li>
+</ul>
+<h3>Market data and estimates, by provider</h3>
+<ul>
+<li>Finnhub intraday reference price, 17 December 2026 ($347.51, not a close); StockAnalysis forecast, ratings and statistics pages carrying S&amp;P Global consensus and targets (15–17 December snapshots); Zacks detailed estimates, 15 December, and revisions article, 8 December; MarketBeat guidance and analyst articles, 15–17 December; TipRanks / The Fly analyst-action reporting, 3–17 December; GuruFocus, 17 December; FundSpec, 17 December; FactSet mean target, 17 December.</li>
+<li>Morningstar fair value and rating via week-ended-20-November 2026 roundup and a reproduced Morningstar UNH report (assumptions as stated in the valuation section); predates the 2027 outlook.</li>
+<li>Holdings export of 15 December 2026 for position, cost and weight; prior desk report, entry 174, 18 November 2026.</li>
+</ul>
+</section>
+
+<footer>UNH full update · Entry 188 · 17 December 2026 · Buy 6/10, $420 maintained · Reference price $347.51 intraday (not a close) · Adds paused pending company quantification of CRUSH exposure.</footer>
+</div>
+<script>
+(function(){
+var root=document.documentElement,btn=document.getElementById('themeBtn');
+if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches){root.setAttribute('data-theme','dark');}
+btn.addEventListener('click',function(){root.setAttribute('data-theme',root.getAttribute('data-theme')==='dark'?'light':'dark');});
+document.getElementById('dlBtn').addEventListener('click',function(){
+var html='<!doctype html>\n'+document.documentElement.outerHTML;
+var blob=new Blob([html],{type:'text/html'});var a=document.createElement('a');
+a.href=URL.createObjectURL(blob);a.download='unh-full-update-december-2026.html';document.body.appendChild(a);a.click();a.remove();
+setTimeout(function(){URL.revokeObjectURL(a.href);},2000);});
+})();
+</script>
+</body>
+</html>
