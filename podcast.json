@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "title": "The Morning Brief: Friday, December 18, 2026",
+      "date": "2026-12-18",
+      "duration": "7:45",
+      "hosts": "Muse & Alex",
+      "file": "podcasts/portfolio-intelligence-morning-2026-12-18.mp3",
+      "summary": "Micron's record quarter is being sold premarket as futures dip into triple witching, the Bank of Japan hikes to 1.50%, and only the GEV and CAT gates sit in zone."
+    },
+    {
       "title": "The Daily Close: Thursday, December 17, 2026",
       "date": "2026-12-17",
       "duration": "11:18",
