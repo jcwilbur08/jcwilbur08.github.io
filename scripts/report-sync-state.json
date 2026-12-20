@@ -6,7 +6,8 @@
     "amzn-post-earnings-2026-10-29": "Already published directly to Claude PCC as Amazon_AMZN_Q3_2026_Post_Earnings_2026-10-29.html and .pdf on October 29, with active report row, dated AMZN research overlay and archived July report. Prevent nightly auto-sync from duplicating the injected HTML.",
     "so-post-earnings-2026-11-05": "Published directly to Claude PCC on 2026-11-05 using the approved bridge HTML and GitHub-workflow PDF; prevent duplicate sync. September 2026 SO report preserved in archive.",
     "market-selloff-capital-allocation-2026-11-20": "Approved Nov 20 portfolio allocation report published directly to Claude PCC on Nov 22 with HTML and exact PDF, indexed as Market_Selloff_Capital_Allocation_Portfolio_Update_2026-11-20; skip stale-token source sync to avoid duplicate card after credentials are repaired.",
-    "investment-committee-ten-great-stocks-2026-12-19": "Published directly to Claude PCC on 2026-12-19 as Investment_Committee_Ten_Great_Stocks_2026-12-19 (html, pdf, mp3); prevent the nightly sync from adding a duplicate card."
+    "investment-committee-ten-great-stocks-2026-12-19": "Published directly to Claude PCC on 2026-12-19 as Investment_Committee_Ten_Great_Stocks_2026-12-19 (html, pdf, mp3); prevent the nightly sync from adding a duplicate card.",
+    "lly-full-underwrite-2026-12-19": "Published directly to Claude PCC on 2026-12-19 as Equity_Research_Conversations_Eli_Lilly_2026-12-19 (html, pdf, mp3); prevent the nightly sync from adding a duplicate card."
   },
   "managed": {
     "daily-close": {
