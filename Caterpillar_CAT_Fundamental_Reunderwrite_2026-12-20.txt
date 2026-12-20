@@ -1,0 +1,69 @@
+PORTFOLIO CONVERSATIONS | EQUITY RESEARCH CONVERSATIONS
+Caterpillar — What is a funded order worth?
+December 20, 2026
+
+Alex: A week ago we were willing to wait at $530. Now Caterpillar is at $571.11. We have three research reports in front of us. Even the lowest valuation is $720. Are we missing a good business because we want a perfect price?
+
+Morgan: Possibly. Let me make the case against waiting. Imagine a contractor renting a compact excavator for a week. The local dealer has it ready, handles a problem the same afternoon, and offers to sell the contractor a machine when the next job starts. That relationship can be worth years of parts sales. It has very little to do with a data center in West Virginia.
+
+Alex: That’s the piece BofA thinks the market has forgotten. How much credit does construction deserve?
+
+Morgan: Give it three extra turns of EBITDA. That’s a sizable increase from ten to thirteen. Using their estimates you get about $49 per share. So we’re around $620. That’s progress, but we’re still a long way from their $746 objective.
+
+Alex: What happens if the market simultaneously gets more skeptical about power?
+
+Morgan: Two turns off power cost about $51. You can be right about those contractors and still make nothing on the revaluation. The power division is that large.
+
+Alex: Let's talk about Monarch. Nscale says it isn’t selling. That sounds reassuring.
+
+Morgan: It helps answer who wants to own the project. I still want to know who is going to pay for the next shipment and when. American Intelligence and Power ordered two gigawatts through the alliance with Caterpillar and Boyd. We have a delivery window. We don’t have a public schedule of accepted units or terms for getting deposits back.
+
+Alex: Put me in the control room. A generator arrives. What’s left before that becomes a good aftermarket business?
+
+Morgan: You need a gas connection with the right pressure, permits, commissioning, and load. Think about two identical engines. One sits ready for the loss of a utility feed. The other runs regularly because grid capacity is years away. Both require maintenance. Which one gets to a major overhaul first?
+
+Alex: The second one. And if the utility gets there sooner, the owner might keep the machine but run it less.
+
+Morgan: Exactly. That's why I want operating hours alongside equipment orders. There is a second possibility that helps Caterpillar. If someone else needs a generator now, a delayed project could free a scarce production slot. We need to know how much customization makes a swap difficult.
+
+Alex: Give me an idea of what a delay could cost.
+
+Morgan: Take a purely hypothetical billion in sales. At a quarter of that as incremental operating profit and a twenty percent tax rate, that’s two hundred million in earnings. Divide by 460 million shares and you shift about 43 cents. But if two hundred million of actual cash just arrives one year late, the time value lost is only about four cents a share.
+
+Alex: So the worry is the pattern across customers.
+
+Morgan: Yes. If unrelated customers need the same financing market, a factory can suddenly have excess capacity. Equipment waits, customers stop sending advances, and cash weakens before the income statement tells the whole story.
+
+Alex: Is there evidence cash is already weak?
+
+Morgan: I’d call it mixed. Trailing free cash flow recovered to about $9.6 billion. Take out the benefit of rising unearned revenue and neutralize the inventory build, and you get $8.9 billion. My model starts at $11.5 billion. I’m already giving management credit for better collections.
+
+Alex: And the market wants?
+
+Morgan: About $13.6 billion if I keep my growth and discount assumptions. Or investors could accept a lower return. At an eight and a half percent equity hurdle I get about $576. That’s a serious challenge to our view if service earnings have made the cycle permanently smoother.
+
+Alex: Morningstar seems sympathetic to that idea.
+
+Morgan: Yes. The August fair value carried in October was $720. Their 8.6 percent figure is a weighted financing cost. We’re discounting equity cash. We can’t just swap those numbers. But the underlying question about how resilient this franchise has become is exactly right.
+
+Alex: CFRA goes all the way to $900. How?
+
+Morgan: Start with nearly $40 in 2028 earnings and give it 22.7 times. Interestingly, BofA has even higher earnings that year, at $42. The gap between targets tells you more about the chosen year and multiple than who likes the business more.
+
+Alex: Are we being too conservative using 2027 earnings for a price at the end of 2027?
+
+Morgan: That’s the strongest objection. Apply eighteen times our 2028 estimate of $35 and you get $630. With dividends, roughly eleven and a half percent. If deliveries hold and cash catches up, someone buying now could do well without a heroic multiple.
+
+Alex: Why wait then?
+
+Morgan: Because in a downturn I can also see $24 of earnings and a fifteen multiple. That’s $360. Our portfolio already owns GE Vernova and GRID, plus several companies funding computing capacity. I’d like to buy the construction and mining exposure with some protection if power disappoints.
+
+Alex: What’s the practical plan?
+
+Morgan: Watch the next earnings release for dealers selling through inventory and margins excluding tariff recoveries. Check for funded deliveries or reassigned units in the first quarter. At $475, eight shares would cost $3,800. Even there I want the cash evidence. A lower quote accompanied by cancellations would require fresh work.
+
+Alex: And if the stock stays above $570?
+
+Morgan: Let the evidence change our mind. Show me a path to roughly $13.6 billion in cash without relying on ever larger advances, or prove the service business has reduced risk enough to warrant a lower hurdle. Either would make the current quote more interesting.
+
+Alex: That’s the question we’ll carry into the next quarter. When the machines leave the factory, how soon does the cash follow?
