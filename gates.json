@@ -1,85 +1,85 @@
 {
-  "gates": [
-    {
-      "ticker": "NVDA",
-      "type": "price",
-      "action": "ADD",
-      "level": 125,
-      "dir": "at_or_below",
-      "note": "Accumulate band $105-125 (entry 187) · Buy 6/10, 12-mo target $265 · held bucket $2,252.80, staged deployment is Cam's call · reassess at or below $95"
-    },
-    {
-      "ticker": "NVDA",
-      "type": "price",
-      "action": "ADD",
-      "level": 105,
-      "dir": "at_or_below",
-      "note": "Deep tranche at or below $105 (entry 187) · Buy 6/10, 12-mo target $265"
-    },
-    {
-      "ticker": "GOOG",
-      "type": "price",
-      "action": "ADD",
-      "level": 260,
-      "dir": "at_or_below",
-      "note": "Accumulate Alphabet Class C at or below $260 · Buy 6/10, 12-mo target $430 (entry 183) · conviction capped by unresolved 2027 capex guide"
-    },
-    {
-      "ticker": "GOOG",
-      "type": "price",
-      "action": "ADD",
-      "level": 230,
-      "dir": "at_or_below",
-      "note": "Deep tranche at or below $230 · Buy 6/10, 12-mo target $430 (entry 183)"
-    },
-    {
-      "ticker": "GEV",
-      "type": "price",
-      "action": "ADD",
-      "level": 875,
-      "dir": "at_or_below",
-      "note": "Add at or below $875 · Buy 7/10, 12-mo target $1,200 (entry 184) · first in industrials allocation ranking, sizing is Cam's call"
-    },
-    {
-      "ticker": "QCOM",
-      "type": "price",
-      "action": "ADD",
-      "level": 150,
-      "dir": "at_or_below",
-      "note": "Deep band $145-160 · Buy 6/10, 12-mo target $215"
-    },
-    {
-      "ticker": "AVGO",
-      "type": "price",
-      "action": "ADD",
-      "level": 340,
-      "dir": "at_or_below",
-      "note": "Add at or below $340 · Strong Buy 8/10, 12-mo target $535 (entry 181) · $3,000 held bucket deployment is Cam's call"
-    },
-    {
-      "ticker": "CAT",
-      "type": "price",
-      "action": "ADD",
-      "level": 670,
-      "dir": "at_or_below",
-      "note": "Initiate starter at or below $670 · Buy 6/10, 12-mo target $850 (entry 184) · second in industrials allocation ranking, sizing is Cam's call"
-    },
-    {
-      "ticker": "GEHC",
-      "type": "price",
-      "action": "ADD",
-      "level": 62,
-      "dir": "at_or_below",
-      "note": "Begin accumulating starter toward ~0.5% wt at or below $62 · Buy 7/10, base value $92"
-    },
-    {
-      "ticker": "UNH",
-      "type": "weight",
-      "action": "ACCUMULATE",
-      "level": 2.0,
-      "dir": "toward",
-      "note": "Buy 6/10, $420 (entry 174) · accumulate toward ~2% of portfolio · ADDS PAUSED pending CRUSH exposure quantification"
-    }
-  ],
-  "updated": "2026-12-15"
+ "gates": [
+  {
+   "ticker": "NVDA",
+   "type": "price",
+   "action": "ADD",
+   "level": 125,
+   "dir": "at_or_below",
+   "note": "Accumulate band $105-125 (entry 187) \u00b7 Buy 6/10, 12-mo target $265 \u00b7 held bucket $2,252.80, staged deployment is Cam's call \u00b7 reassess at or below $95"
+  },
+  {
+   "ticker": "NVDA",
+   "type": "price",
+   "action": "ADD",
+   "level": 105,
+   "dir": "at_or_below",
+   "note": "Deep tranche at or below $105 (entry 187) \u00b7 Buy 6/10, 12-mo target $265"
+  },
+  {
+   "ticker": "GOOG",
+   "type": "price",
+   "action": "ADD",
+   "level": 260,
+   "dir": "at_or_below",
+   "note": "Accumulate Alphabet Class C at or below $260 \u00b7 Buy 6/10, 12-mo target $430 (entry 183) \u00b7 conviction capped by unresolved 2027 capex guide"
+  },
+  {
+   "ticker": "GOOG",
+   "type": "price",
+   "action": "ADD",
+   "level": 230,
+   "dir": "at_or_below",
+   "note": "Deep tranche at or below $230 \u00b7 Buy 6/10, 12-mo target $430 (entry 183)"
+  },
+  {
+   "ticker": "GEV",
+   "type": "price",
+   "action": "ADD",
+   "level": 875,
+   "dir": "at_or_below",
+   "note": "Add at or below $875 \u00b7 Buy 7/10, 12-mo target $1,200 (entry 184) \u00b7 first in industrials allocation ranking, sizing is Cam's call"
+  },
+  {
+   "ticker": "QCOM",
+   "type": "price",
+   "action": "ADD",
+   "level": 150,
+   "dir": "at_or_below",
+   "note": "Deep band $145-160 \u00b7 Buy 6/10, 12-mo target $215"
+  },
+  {
+   "ticker": "AVGO",
+   "type": "price",
+   "action": "ADD",
+   "level": 340,
+   "dir": "at_or_below",
+   "note": "Add at or below $340 \u00b7 Strong Buy 8/10, 12-mo target $535 (entry 181) \u00b7 $3,000 held bucket deployment is Cam's call"
+  },
+  {
+   "ticker": "CAT",
+   "type": "price",
+   "action": "ADD",
+   "level": 670,
+   "dir": "at_or_below",
+   "note": "Initiate starter at or below $670 \u00b7 Buy 6/10, 12-mo target $700 (entry 189) \u00b7 second in industrials allocation ranking, sizing is Cam's call"
+  },
+  {
+   "ticker": "GEHC",
+   "type": "price",
+   "action": "ADD",
+   "level": 62,
+   "dir": "at_or_below",
+   "note": "Begin accumulating starter toward ~0.5% wt at or below $62 \u00b7 Buy 7/10, base value $92"
+  },
+  {
+   "ticker": "UNH",
+   "type": "weight",
+   "action": "ACCUMULATE",
+   "level": 2.0,
+   "dir": "toward",
+   "note": "Buy 6/10, $420 (entry 174) \u00b7 accumulate toward ~2% of portfolio \u00b7 ADDS PAUSED pending CRUSH exposure quantification"
+  }
+ ],
+ "updated": "2026-12-18"
 }

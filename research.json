@@ -1770,7 +1770,37 @@
    "summary": "Full update (entry 188, supersedes entry 174): Buy 6/10, $420 MAINTAINED, +20.9% from $347.51 intraday Dec 17 (17.9x 2027 guide floor adj EPS >$23.50). Dec 15 8-K/Dec 16 summit 2027 outlook de-risks earnings leg (EPS guide above desk $23.33 and LSEG $23.45) but revenue >$457B light vs $463.3B consensus \u2014 margin repair not growth: MCR 87.4%, membership contracting 1.7-2.4M. CRUSH still proposed, comments due Jan 19 2027, no UNH quantification \u2014 accumulate-to-2% gate stays with adds PAUSED. DOJ Poehling $2.1B case dismissed with prejudice Dec 14; separate probes unresolved. Desk target deliberately below Street averages $465-485. Q4 print late January, unconfirmed.",
    "target": 420,
    "ticker": "UNH"
+  },
+  {
+   "date": "2026-12-18",
+   "file": "cat-full-update-december-2026.html",
+   "kind": "company",
+   "name": "CAT Full Update \u2014 December 2026",
+   "rating": "Buy 6/10, $700",
+   "summary": "Full update/new underwrite (entry 189, supersedes CAT line in entry 184): Buy 6/10 maintained, target CUT $850->$700, +22.0% from $573.88 intraday Dec 18 (~21.5x FY27E EPS ~$32.5, ~18.1x FY28E). Entry 184 arithmetic corrected: 16.5x $32.19 = $531, not $850; $850 required 26.4x FY27E/22x FY28E and is now the bull case (bear $450-520, base $580-645). Q3 verified: sales $20.682B +17%, adj EPS $7.20, backlog $78.1B record, Power & Energy margin 24.4%, Power Generation +30%. Backlog quality (Monarch/Nscale pause), ~$2.2B tariffs, dealer inventories cap conviction at 6. Not held; initiation gate <=$670 in-zone; sizing ~15 sh =0.5% / ~29 sh =1%. GEV > CAT > VIS ranking unchanged. Q4 call Feb 2 2027 per company deck.",
+   "target": 700,
+   "ticker": "CAT"
+  },
+  {
+   "date": "2026-12-19",
+   "file": "lly-full-underwrite-december-2026.html",
+   "kind": "company",
+   "name": "LLY Full Underwrite \u2014 December 2026",
+   "rating": "Buy 6/10, $1,475",
+   "summary": "New coverage/full underwrite (entry 190): Buy 6/10, $1,475 target, +12.2% from $1,315.00 Dec 18 close (29.0x 2027E EPS ~$50.9; 25.8x at reference). Q3 revenue $24.397bn +39% (volume +53%, price -15%); tirzepatide 65.9% of sales. Foundayo (orforglipron) launched, retatrutide beat Zepbound head-to-head Dec 7; Novo Glemway launches Jan 2027, oral share inverted. Conviction capped at 6 by price-for-volume, MFN/Bridge expiry end-2027, concentration. Not held; health care 2.3% of book. Staged initiation ~7 sh starter, accumulate <=$1,200, add <=$1,050, build ~13 sh; no gate installed. Bear ~$1,120, bull ~$1,755. Q4 earnings early Feb 2027 estimated, not company-confirmed.",
+   "target": 1475,
+   "ticker": "LLY"
+  },
+  {
+   "date": "2026-12-21",
+   "file": "cat-full-underwrite-december-2026.html",
+   "kind": "company",
+   "name": "CAT Full Underwrite \u2014 December 2026",
+   "rating": "Buy 6/10, $700",
+   "summary": "Complete new underwriting (entry 191, supersedes entry 189): Buy 6/10, $700 target MAINTAINED, +20.4% from $581.44 Dec 21 close (21.5x FY27E EPS ~$32.5 = $698.75; 18.1x FY28E ~$38.6). $850 arithmetic correction restated (16.5x $32.19 = $531, not $850; $850 bull case only, bear $450-520, base $580-645). Q3 verified: sales $20.682B +17%, adj EPS $7.20, record backlog $78.1B, Power & Energy margin 24.4%, Power Generation +30%, no disclosed data-centre %. Street objectives verified provider by provider: BofA $746, Morningstar FV $760 (script $720 stale), CFRA $900. Monarch/Nscale financing still unclosed, expected Q1 2027, no CAT cancellation; ~$2.2B tariffs, dealer inventories and unguided 2027 margin cap conviction at 6. Not held; <=$670 initiation gate in-zone; sizing ~15 sh ~0.5% / ~29 sh ~1%; GEV > CAT > VIS. Q4 call Feb 2, 2027 per company deck.",
+   "target": 700,
+   "ticker": "CAT"
   }
  ],
- "updated": "2026-12-17"
+ "updated": "2026-12-21"
 }
