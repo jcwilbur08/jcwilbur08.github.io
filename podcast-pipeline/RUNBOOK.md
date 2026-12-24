@@ -23,6 +23,8 @@ python -m playwright install chromium      # if browsers missing
 sh podcast-pipeline/fetch_models.sh ~/kokoro-models      # ~350 MB, GitHub release
 which ffmpeg
 ```
+**Voice engine:** if env var `GOOGLE_TTS_API_KEY` is set, `render_audio.py` uses Google Cloud Text-to-Speech (Chirp 3 HD: Maya = en-US-Chirp3-HD-Aoede, Dan = en-US-Chirp3-HD-Orus, set in `config.json` `google_voices`; free tier 1M chars/month, an episode is ~12K). If the key is missing or ANY Google call fails, it falls back to offline Kokoro for the whole episode (voices are never mixed); the Kokoro model download above is only needed for that fallback, but do it anyway so the fallback works. The engine used is written to `EP/engine.txt`: say which one was used in the final message, and if it fell back, say so plainly. Never write the key to a file, the repo or the report.
+In `sources.html` the last bullet must name the engine actually used (`engine.txt`): "Google Cloud Text-to-Speech (Chirp 3 HD, two synthetic voices, Maya and Dan)" or "an offline text-to-speech model (Kokoro, two synthetic voices, Maya and Dan)".
 Clone the PCC repo with push access (add_repo jcwilbur08/jcwilbur08.github.io access=push), then `git pull --rebase` before editing: other automated processes push to `main` constantly. Attach `jcwilbur08/Portfolio-Summary` read-only for holdings: `agent-state/portfolio/holdings.json` (use the latest; report its `generated_at`/designated version in `episode.json` "basis"; if cash or positions look changed vs. last episode, say so).
 
 ## 2. Data → `EP/quotes.json`

@@ -1,5 +1,6 @@
 {
   "hosts": {"Maya": "af_heart", "Dan": "am_michael"},
+  "google_voices": {"Maya": "en-US-Chirp3-HD-Aoede", "Dan": "en-US-Chirp3-HD-Orus"},
   "gap_targets": {"VXUS": 0.10, "AVUV": 0.05},
   "ai_cluster": ["NVDA","AVGO","TSM","ASML","GRID","GEV","DELL"],
   "financials": ["JPM","GS","AXP","MA","V"],
