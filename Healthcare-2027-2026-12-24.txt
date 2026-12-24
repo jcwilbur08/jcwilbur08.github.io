@@ -1,0 +1,178 @@
+PORTFOLIO CONVERSATIONS
+The Big Investment Themes
+Who earns the next healthcare dollar?
+December 24, 2026
+
+Alex: If you had four thousand dollars to put into healthcare going into 2027, would you buy the company selling the weight-loss medicine, the company making the surgical equipment, or the insurer paying the bills?
+
+Morgan: Can I put a limit on the price?
+
+Alex: You can. You can even keep the money. But you have to explain why.
+
+Morgan: I’d consider a small position in Eli Lilly. The price I’d most like to see come down a little is Stryker’s. And I wouldn’t add to the insurer yet.
+
+Alex: We already own the insurer. UnitedHealth. And we own Bristol Myers Squibb. I thought the whole point of doing this exercise was to find something outside the expensive growth stocks we’ve already got in technology. You’ve just picked another growth stock.
+
+Morgan: That’s a fair objection. There are two questions hiding in that four thousand dollars. Which business offers the best modeled return? And which one changes what the portfolio depends on? I get different answers.
+
+Alex: Let’s start with the portfolio. How much is actually in healthcare?
+
+Morgan: The December twenty-second workbook shows about twenty thousand eight hundred dollars in UnitedHealth and nearly eighteen thousand in Bristol. Together that’s two point two eight percent of roughly one point seven million dollars. Those are the individual stocks. Index funds and other funds own healthcare companies too. I wouldn’t use that two percent number to declare a sector underweight.
+
+Alex: Suppose I want to take some risk away from those two positions. Why would another healthcare stock help?
+
+Morgan: Think about a knee replacement. The surgeon has a full schedule. A patient who’s been waiting six months gets a call saying an operating room just opened up. They’re delighted. The device representative gets an order. The hospital gets another case. Somewhere else, somebody who set an insurance premium last year is looking at more claims than they expected.
+
+Alex: Same knee. Different income statements.
+
+Morgan: Exactly. And the patient might genuinely be better off. That’s why I’d like to own some of the equipment side alongside the insurance side. It gives us another way to earn money if utilization stays high.
+
+Alex: Is that a hedge?
+
+Morgan: Only a partial one. A device maker can have its own supply problems. Both stocks can get hit by interest rates. And UnitedHealth has care delivery operations too. But the next incremental procedure has different consequences for each business.
+
+Alex: Let’s put the size of the opportunity in perspective. The government spending projections are enormous.
+
+Morgan: Roughly five point seven trillion dollars in US healthcare spending in 2025, heading toward nine trillion in 2034. That’s about five percent annual growth. Here’s the trap. A nurse gets a raise. Healthcare spending goes up. The hospital might earn less. Or premiums go up to pay for more drugs. You can’t count the premium and the drug payment twice and say you’ve found two separate growing markets.
+
+Alex: So who can actually keep some of that growth?
+
+Morgan: I’d look for a company that can show the person writing the check what they get back. Imagine a hospital receives ten thousand dollars for a procedure. Its costs are eight thousand. A salesperson walks in with a new instrument that costs five hundred dollars more and saves twenty minutes.
+
+Alex: That sounds pretty good.
+
+Morgan: What happens to those twenty minutes?
+
+Alex: Maybe the surgeon gets to lunch on time.
+
+Morgan: Exactly. That may be wonderful for the surgeon. The finance director just saw a quarter of the profit on that case disappear. Now put the same instrument in a hospital where those minutes across several cases let them schedule another operation without paying overtime. Different conversation.
+
+Alex: That sounds like a good way to evaluate the sales pitch around artificial intelligence in hospitals too.
+
+Morgan: Yes. Show me the paid hours saved, the denials avoided, the follow-up work that goes away. If a physician still has to review every line and a nurse has to correct it later, I’m going to be careful about the savings estimate. We put zero extra value in the model for an AI announcement.
+
+Alex: Let’s come back to Stryker. What makes you comfortable even considering it?
+
+Morgan: Organic sales grew seven point seven percent in the third quarter. Adjusted earnings per share grew just over ten percent. The stock was around two hundred ninety-five dollars on our December twenty-third price feed. Against next year’s earnings estimate, that’s about eighteen times. A year earlier the historical forward multiple was around twenty-four.
+
+Alex: We’ve heard the phrase buying quality on sale before. Sometimes a stock gets cheaper because the quality is changing.
+
+Morgan: And this is where I’d press management. There are allegations around the integration of Inari and manufacturing disruption. Those are allegations. We don’t know the legal outcome. The investment question we can investigate is whether hospitals that couldn’t get what they needed changed suppliers.
+
+Alex: Suppose management tells you orders have bounced right back.
+
+Morgan: I’d ask how much came from filling old orders. Then I’d ask what the same hospitals ordered the following quarter. Clearing a backlog can create one very nice quarter while the underlying business loses customers.
+
+Alex: What else?
+
+Morgan: Adjusted operating margin was about twenty-six percent. Reported margin was about sixteen. I’d want to reconcile that gap against actual cash. If a company keeps buying businesses, some of the expenses it calls exceptional can turn up with remarkable regularity.
+
+Alex: What price gives us room for that?
+
+Morgan: Our preferred range is about two hundred fifty-eight to two hundred eighty-seven dollars. I want dependable deliveries, organic growth above six percent and improving debt metrics. At two eighty-seven with accounts walking away, I’d wait.
+
+Alex: Okay. Now make the case for paying over thirteen hundred dollars for one share of Lilly.
+
+Morgan: First, the dollar price per share tells us very little. We’re paying around twenty-six times estimated 2027 earnings. That estimate is almost fifty-one dollars per share. The difficult part is getting there from just under thirty-six dollars expected this year.
+
+Alex: Forty-three percent growth before we even start your long-term forecast.
+
+Morgan: Right. And the comparison is distorted by research acquisition costs. Third-quarter revenue rose thirty-nine percent, but there were roughly nine hundred million dollars of benefits included in the quarter. You have to take both sides seriously when you normalize the results.
+
+Alex: What did the December trial change?
+
+Morgan: Lilly reported better weight loss for retatrutide than Zepbound in a head-to-head study. That strengthens the case that Lilly could have another generation of treatments. Now imagine the first person who switches to that new drug is already taking Zepbound.
+
+Alex: Lilly just won a customer from itself.
+
+Morgan: Right. There may still be value if that person stays on treatment longer or gets a better outcome. But we need to measure the whole franchise. I’m interested in paid months of treatment and how much Lilly keeps per month.
+
+Alex: Give me an example where demand looks great and the economics disappoint.
+
+Morgan: Say the average realized price falls fifteen percent. Treated months rise twenty-five percent. Multiply eighty-five cents by one and a quarter. You get a dollar and six cents. A quarter more volume gets you only about six percent more revenue. And you had to manufacture and distribute all those additional doses.
+
+Alex: Which brings us to Medicare. How much does the Bridge program change that calculation?
+
+Morgan: It creates an avenue for eligible beneficiaries through the end of 2027. I’d follow people who start early in the year and ask how many are still filling prescriptions six months later. By autumn, I’d want to know how those patients will pay in 2028. I wouldn’t build a permanent forecast on temporary access.
+
+Alex: You’ve just spent several minutes talking me out of your number one pick.
+
+Morgan: Good. Let’s make the strongest argument against it. Take the current free cash flow yield of roughly one point seven percent. Assume ten years of growth, a ten percent required return and three percent growth thereafter. To support the share price you need annual cash growth of around twenty-two percent.
+
+Alex: And your earnings model assumes sixteen percent after 2027. How do you close that gap?
+
+Morgan: A factory costs cash before it produces the first sale. As production ramps up, cash flow can grow faster than earnings if spending on the next factory starts to slow relative to sales. If Lilly has to keep spending at today’s intensity, the cash model gives us only about eight hundred fifty dollars per share.
+
+Alex: That’s a long way below thirteen hundred.
+
+Morgan: It is. The cash model takes one trailing year as its starting point and carries a growth assumption out ten years. I wouldn’t call eight fifty a price target. I would call it a reason to keep the first purchase small and insist on evidence of improving conversion.
+
+Alex: How does the same test look for Stryker?
+
+Morgan: About ten percent implied cash growth. That’s close to our earnings assumption. If you told me you trusted the cash test more than the earnings model, I’d understand putting Stryker first once we see reliable supply.
+
+Alex: And if I’m prepared to wait for a really good business, why not Intuitive Surgical?
+
+Morgan: Third place. I like the fact that procedures generate ongoing sales of instruments. Da Vinci procedures grew fourteen percent and the installed base grew twelve. That implies roughly two percent growth in use per system, with a caveat about when systems were installed.
+
+Alex: Is two percent enough?
+
+Morgan: It’s encouraging. The price is the issue. Even after a big decline, we’re paying around thirty-five times next year’s earnings. Let earnings grow fourteen percent a year for four years from that 2027 starting point. If the market pays twenty-five times in 2031, you get about five hundred twenty-seven dollars.
+
+Alex: Against four hundred thirty-six today. That’s less than four percent a year.
+
+Morgan: Exactly. You can get the operating story right and earn a very ordinary return. That’s why our entry range tops out around four hundred thirteen dollars, and even that assumes a much higher base exit multiple than twenty-five.
+
+Alex: Let’s go back to the two companies we actually own. What would make you buy more UnitedHealth?
+
+Morgan: I need two things to improve together. The underlying medical cost ratio, after stripping out the effect of prior estimates being revised, and the profitability of Optum Health. Our earlier work put that adjusted margin at just two point six percent. There’s room for recovery. There’s also room for another disappointment.
+
+Alex: Management expects more than twenty-three dollars and fifty cents of adjusted earnings next year. Isn’t that a meaningful recovery?
+
+Morgan: Yes. Analysts are already around twenty-three sixty-three. And management’s operating cash outlook is above twenty-five billion against roughly twenty-six billion this year. The earnings recovery deserves credit. I’d like to see the cash follow.
+
+Alex: What about the Medicare Advantage payment increase?
+
+Morgan: The headline average is two point four eight percent. You’ll also hear four point nine eight percent including a coding trend assumption. Neither tells us what UnitedHealth collects on the particular members it keeps. Here’s a simpler example. A hundred dollars of premium, eighty-nine dollars of claims. Eleven dollars left before overhead. Raise the premium four percent and claims six percent.
+
+Alex: Now the insurer collects a hundred and four and pays out ninety-four thirty-four.
+
+Morgan: Leaving nine sixty-six. The premium went up. The amount left to pay the bills dropped about twelve percent. That’s the arithmetic we need to watch in the first half.
+
+Alex: And Bristol Myers? It looks like the cheapest stock here.
+
+Morgan: It is on next year’s earnings. A little over eight times. The December stroke trial missed its main goal. We’ve taken out any incremental value from that use of milvexian. We should also acknowledge third-quarter revenue grew seven percent. Writing off the entire pipeline because of one result would be an overreaction.
+
+Alex: So why last place?
+
+Morgan: The dividend is attractive, but the question is what’s left after the older medicines lose exclusivity and the company spends money finding replacements. I want to see the gross profit coming in from new drugs compared with the gross profit going away. Then subtract the cost of launching those products. A dollar of new sales may replace considerably less than a dollar of the old economics.
+
+Alex: Does AbbVie give us a better version of that trade?
+
+Morgan: Sixth place. AbbVie has done a lot right replacing Humira. Skyrizi and Rinvoq together contributed nearly eight and a half billion dollars in a single quarter. That’s impressive. It also means the next negotiating round for two medicines matters enormously. At nearly eighteen times next year’s earnings and substantial net debt, I’d prefer more room.
+
+Alex: That leaves Regeneron.
+
+Morgan: Fifth, just behind UnitedHealth. Around sixteen billion dollars of net cash gives management options. Dupixent is growing rapidly, but Sanofi records the global sales. We own the economics of the collaboration if we buy Regeneron. We don’t get to count the entire sale. And I want the combined eye franchise numbers, because a patient switching formulations can make one line look spectacular.
+
+Alex: Before we close, explain the ranking so nobody hears twelve point nine percent for Lilly and mistakes that for a promise about next year.
+
+Morgan: We start with the analyst estimate for 2027. Grow it four times to get to 2031. Apply a different earnings multiple in each scenario and add five years of flat dividends. The middle case gets half the weight. The other two split the rest. Then we calculate the annual rate that gets us from today’s price to that weighted amount in five years.
+
+Alex: What’s the easiest way to break it?
+
+Morgan: Cut the starting estimate. All three cases share that estimate. Cut Lilly’s by fifteen percent and its modeled annual return drops from twelve point nine to roughly nine and a half. Stryker moves ahead if nothing else changes. That’s the first experiment I’d run in the workbook.
+
+Alex: Final decision. Four thousand dollars. What happens?
+
+Morgan: I’d consider Lilly as a starter at the reference price if the next check on prescriptions and pricing supports the estimate. Four thousand dollars is roughly a quarter of one percent of this portfolio. If the goal is specifically to diversify away from expensive growth, I’d keep the cash for Stryker. I wouldn’t split it between two stocks just to say we took action.
+
+Alex: And what goes on the calendar?
+
+Morgan: Start with full-year cash flow and fresh guidance. In spring compare procedure growth with insurance claims. In summer check whether new prescriptions turned into repeat customers. In the fall ask who pays when temporary coverage ends. For Bristol, keep that gross profit replacement calculation on the desk every quarter.
+
+Alex: One last question for the next earnings call, then. When the next healthcare dollar gets spent, how much reaches the shareholder?
+
+Morgan: And how much has to go straight back into the business to earn the dollar after that?
+
+Alex: That’s our 2027 healthcare outlook. Thanks for listening to Portfolio Conversations.
