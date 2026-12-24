@@ -11,6 +11,7 @@ Produces one episode per market-open day: a ~14 min two-host podcast (Maya = af_
 - Hedge any price-move cause you could not confirm in a source ("no confirmed trigger"). Flag unpriced funds (carried at cost).
 - Framework: 6–8% soft position cap, 8% = trim REVIEW not a sale; size the AI-infrastructure cluster in aggregate; close the VXUS (10%) / AVUV (5%) gap before new individual adds (2/3 VXUS : 1/3 AVUV); hold winners, don't trim compounders for macro reasons; GEV buy-on-weakness below ~$900; ASML prior add range high-$1,300s to low-$1,400s. Re-check these against the latest project docs/memory if available.
 - Voice: direct, outcome-focused. No filler.
+- Cold open: do NOT recite the analyst / portfolio-manager relationship ("you're the portfolio manager, we're the analysts") in the script, even though examples/2026-12-14 does. Greet, give the date, preview the agenda, go. (James's standing preference, Dec 23, 2026.)
 
 ## 0. Is the market open today? (stop early if not)
 NYSE 2027 closures: Jan 1, Jan 18, Feb 15, Mar 26, May 31, Jun 18 (observed), Jul 5 (observed), Sep 6, Nov 25, Dec 24 (observed). 2026: Dec 25. Early close (1 pm ET): day after Thanksgiving, Dec 24 when open. Also verify with data: Robinhood `get_index_quotes` SPX must show today's session; if the market was closed, say so in one line and STOP (no episode, no commit).
