@@ -1,0 +1,166 @@
+PORTFOLIO CONVERSATIONS — EQUITY RESEARCH CONVERSATIONS
+Intel Corporation (INTC): Who Gets Paid When America Builds a Fab?
+December 25, 2026 | Alex and Morgan | Narration-ready transcript
+Private research preview. Price reference: December 24 regular-session close.
+
+Alex: Welcome back to Portfolio Conversations. Imagine you buy processors for a cloud company. A potential supplier offers to manufacture your newest chip in the United States. You’d get another source of supply, closer to home, plus a team that can put several chips together in one package. Would you take the meeting?
+
+Morgan: Absolutely. I’d send the engineers too.
+
+Alex: Would you guarantee five years of purchases?
+
+Morgan: Now I want to see the factory. And I want to know what happens if their biggest customer needs my production slot.
+
+Alex: Who’s their biggest customer?
+
+Morgan: In Intel’s case, Intel. That’s what makes this such an interesting investment.
+
+Alex: Back in October, Intel traded at a hundred and seven dollars and thirteen cents. On Christmas Eve it closed at fifty-seven dollars and seven cents. Nearly half the price has disappeared. In between, Intel delivered a very good quarter. Help me square those two things.
+
+Morgan: In October the consensus estimate for next year was two dollars and eight cents of adjusted earnings. Now it’s a dollar seventy-nine. That explains part of the move. The bigger change is what investors will pay for each dollar. Fifty-one times next year’s earnings has become thirty-two.
+
+Alex: So we finally get to buy the turnaround?
+
+Morgan: I’m keeping the cash for now. But let me give you the strongest argument for buying first. Data center and AI sales grew seventy-eight percent in the third quarter. Seven point three billion dollars in three months. Investors who thought AI accelerators would make the server processor incidental should take a second look.
+
+Alex: Say I ask an AI assistant to check a hundred invoices against purchase orders and flag exceptions. What actually happens in the building?
+
+Morgan: The model might read a messy description and figure out which order it belongs to. That’s a good job for an accelerator. But somebody has to retrieve the documents, check permissions, query a database, run calculations and write the result somewhere safe. Much of that can run on ordinary CPUs. If the assistant goes back and forth fifteen times, the surrounding work can grow faster than the number of people using the application.
+
+Alex: Sounds like an Intel commercial.
+
+Morgan: Until you ask whose CPU. AMD can offer an EPYC processor. A cloud company can use its own Arm design. An enterprise with thousands of Xeons has reasons to stay with Intel because validation, tools and staff time cost money. Somebody designing a new service has more freedom.
+
+Alex: If the utility gives me a fixed amount of capacity, I also care about how much useful work I can get out of that connection.
+
+Morgan: Exactly. You can’t sell the same megawatt twice. A more expensive processor that frees up enough power for additional revenue-producing equipment can be the cheaper choice. I’d benchmark the customer’s actual workload and include memory, cooling, idle time and the software work required to move.
+
+Alex: Walk us through the rest of that server. James already owns NVIDIA, Broadcom, Taiwan Semiconductor and ASML. Where do they collect money?
+
+Morgan: Start with a cloud company choosing how to run a model. NVIDIA gives developers a broad set of software tools. If the customer expects to run the same calculation millions of times, it might design a specialized chip with a partner like Broadcom. There’s a big up-front cost, but enough repetitions can spread it very thin.
+
+Alex: And either choice can lead back to Taiwan Semiconductor.
+
+Morgan: Right. A foundry manufactures designs on silicon wafers. It can serve competing designers. When one loses share to another, the foundry may keep much of the work.
+
+Alex: Then ASML sells the equipment that puts those incredibly small patterns on the wafer.
+
+Morgan: Yes. Intel could spend heavily catching Taiwan Semiconductor. ASML could benefit from those orders while Intel shareholders sit through years of disappointing returns on the same machines. Which side of that purchase order would you rather own?
+
+Alex: You’re making factories sound like a bad business. Taiwan Semiconductor seems to have done pretty well with them.
+
+Morgan: Fair pushback. A full factory with a reliable process can be a phenomenal business. Let’s make up a wafer that costs twelve thousand dollars to process. Sixty good chips come off it. What did each one cost?
+
+Alex: Two hundred dollars before packaging.
+
+Morgan: Now the engineers figure out how to get seventy-five good chips from that wafer. Unit cost drops to a hundred and sixty. You’ve taken forty dollars out without cutting wages or asking for a price increase. That’s an illustration. We don’t know Intel’s actual yield from those figures.
+
+Alex: The first year on a new process could look awful right before everything gets better.
+
+Morgan: That’s the best challenge to my caution. Wait for mature margins and you may miss much of the return. Intel has built-in orders from its product teams. Every wafer teaches the manufacturing engineers something. If that learning improves the economics quickly, outside customers get a better starting point.
+
+Alex: I saw almost six point seven billion dollars of foundry revenue. How much was somebody else writing a check?
+
+Morgan: Four hundred and eleven million. About six cents on the dollar, including assembly and testing. Most of the balance is one part of Intel charging another. Combine the businesses and those internal sales cancel out.
+
+Alex: But four hundred and eleven million compares with two hundred and ninety-three million the previous quarter. Forty percent growth in three months.
+
+Morgan: Yes. I’d also want to know how much came from genuinely new customers. Take Altera. Once Intel stopped consolidating that business, sales to it could show up as external. The annual comparison changes even if the end customer buys exactly the same number of chips. Intel calls that out in its filing.
+
+Alex: What else should we watch?
+
+Morgan: The factory operating loss and consolidated cash after equipment purchases. The quarterly loss narrowed from two point three billion a year ago to just under one point nine billion. Good progress. But imagine the factory raises the internal price of a wafer by ten dollars. The factory looks better, the product group looks worse and the shareholder has exactly the same amount of cash.
+
+Alex: We’ve heard about eighteen A, eighteen A P and fourteen A. What evidence does each one give us?
+
+Morgan: Eighteen A is already helping us judge whether Intel can put its own products through an advanced process. In November we heard about a first outside customer for the enhanced eighteen A P process. We still need the volume, economics and timing. Fourteen A is the next big test. Intel released a version of the design kit in October.
+
+Alex: What’s in the kit?
+
+Morgan: Rules and models a designer needs to build something the factory can make. The engineer uses them to estimate how fast a circuit might run and how much power it could consume. Then you have to finish a design, make samples, test them, qualify the product and get repeat orders. You can lose a customer at each step.
+
+Alex: What would you want a big outside agreement to say?
+
+Morgan: I’d look for minimum purchases or a customer contribution to equipment costs. Then I’d ask what Intel gave up. If a customer prepays but gets a deep discount on every wafer for five years, the immediate cash looks wonderful. The return on capital may be ordinary.
+
+Alex: Could packaging be a quicker way in?
+
+Morgan: Yes. You might want an expensive leading-edge process for the compute part and something cheaper for connections to the outside world. Somebody has to join those pieces, move data between them and manage heat. Intel’s EMIB technology lets it compete for that work even when another company makes the silicon.
+
+Alex: What can go wrong once the pieces have passed testing?
+
+Morgan: A connection fails or the assembly warps. You can spoil a package containing several costly components. I want to know the final number of good assemblies and who pays when something fails.
+
+Alex: Reuters reported potential commitments in China for more than two million Crescent Island chips. The dollar figure was over twenty billion. Why leave that out?
+
+Morgan: The same report said there were no firm orders yet. Even if we knew the quantity, we wouldn’t know whether deliveries took one year or four. We’d need to know what’s legally shippable, whether customers can run their software efficiently and what other production might get displaced.
+
+Alex: Isn’t scarcity exactly the opening a challenger needs?
+
+Morgan: Absolutely. It can persuade buyers to do the software work they’d otherwise postpone. My favorite announcement would be a repeat purchase after the customer had alternatives again. That would tell us something about performance and cost that a shortage can conceal.
+
+Alex: Let’s get back to numbers we can verify. Third-quarter adjusted earnings came in at fifty-two cents against thirty-eight cents of guidance. How do we get to a fourth-quarter guide of just a quarter?
+
+Morgan: Look at gross profit. Third-quarter sales of sixteen and a half billion at forty-three percent gross margin gave Intel about seven point one billion. At the fourth-quarter midpoint, fifteen and a half billion at thirty-seven point one percent gives you about five and three-quarter billion. That’s roughly a billion three hundred and fifty million dollars gone before research or overhead.
+
+Alex: Same accounting basis both times?
+
+Morgan: Yes, GAAP gross margins. Adjusted earnings have their own reconciliation. The exercise shows the scale of the pressure. Client sales already fell five percent year over year. We need to separate weak PC demand from constraints on how many high-value server processors Intel can ship.
+
+Alex: The balance sheet gives them time, though.
+
+Morgan: It does. Intel completed a twenty-three-billion-dollar equity offering. There’s a reason we model five and a half billion diluted shares. The factories can recover while each existing share gets a smaller piece of that recovery.
+
+Alex: Let’s build the valuation out loud. I’ll take the optimistic side. By twenty twenty-nine put sales at eighty-eight billion and let Intel keep twenty-four cents of adjusted profit per sales dollar.
+
+Morgan: You get three dollars and eighty-four cents a share. Put thirty times that on the stock at the end of twenty twenty-eight, looking at the following year, and discount two years at eleven percent. Today that’s about ninety-three dollars and fifty cents.
+
+Alex: What am I assuming operationally?
+
+Morgan: Server demand holds up, outside customers come back for more wafers and enough good chips come off the equipment to support a strong margin. Investors still pay a premium once the recovery is more mature. We give that a one-in-five chance.
+
+Alex: Your middle case?
+
+Morgan: Seventy-five billion of sales, eighteen percent adjusted net margin, twenty-five times earnings. That’s forty-nine dollars and eighty cents today. At the current quote you need about twenty and a half percent margin if everything else stays the same.
+
+Alex: Two and a half points doesn’t sound impossible.
+
+Morgan: It isn’t. But it’s almost two billion dollars of additional annual profit. And our downside case gives us twenty-three dollars if sales stall at sixty-five billion, margin reaches twelve percent and the multiple drops to twenty. We give that thirty percent and the middle case fifty. The weighted result is fifty dollars and fifty-one cents.
+
+Alex: I think your downside probability may be too high. Move ten percentage points from the bear case straight to the bull case. What happens?
+
+Morgan: You add about seven dollars. That gets you to fifty-seven and change. You’ve described a reasonable way to justify today’s price. It leaves very little room for a delayed product.
+
+Alex: Why does the cash flow exercise make you more cautious?
+
+Morgan: Over the last twelve months Intel generated about seventeen and a half billion dollars of operating cash. Capital spending took nearly fourteen billion. That leaves roughly three point eight billion against an equity valuation around three hundred billion.
+
+Alex: What has to happen to make the math work?
+
+Morgan: Give them four billion in cash after investment next year, then seven, ten and fourteen. Use a ten percent return and three percent long-run growth. To support the share price, the fifth year has to deliver about twenty-eight billion dollars.
+
+Alex: You’ve forced cash flow to double in one year. That seems like a problem with the model.
+
+Morgan: Fair criticism. We chose a short recovery period before the business settles into steady growth. If we let it grow rapidly for longer, the fifth year needn’t do all the work. But now we’re asking someone to forecast factory returns even further into the future. I use this to see where the assumptions become uncomfortable.
+
+Alex: Let’s bring it home. No direct Intel holding. Roughly ninety-three thousand dollars across Broadcom, Taiwan Semiconductor, ASML and NVIDIA. Five and a half percent before looking inside funds. Does Intel diversify that group?
+
+Morgan: Geographically, to some degree. Economically, less than you’d hope. A cut to cloud capital spending can reach several of those businesses together. Intel adds domestic manufacturing and the personal computer cycle. It also adds the possibility that an expensive factory opens just as customers slow their orders.
+
+Alex: We’ve got forty-three thousand dollars in cash in the December twenty-second workbook. What would get you to put four thousand to work?
+
+Morgan: A price around thirty-eight to forty dollars, two quarters of positive cash after capital spending and a quarterly foundry loss below a billion and a half. A quarter of one percent of the portfolio is roughly forty-two hundred and fifty dollars. At forty dollars that’s a hundred and six whole shares. That’s how I’d size the risk if the evidence arrives. There’s no standing order.
+
+Alex: And if the stock never gets there?
+
+Morgan: Give me a contract that protects Intel against an empty factory, improving cash per share and repeat business. I’ll happily revisit a higher price. What I won’t do is use October’s hundred and seven dollars as proof that fifty-seven is cheap.
+
+Alex: What would make you walk away?
+
+Morgan: Two consecutive quarters of data center sales falling year over year while factory losses get worse would undermine both halves of the argument. And if we reach the end of next year without meaningful outside commitments for fourteen A, I’d remove that upside and rebuild the case around Intel’s own products.
+
+Alex: So when the next results arrive, start with gross profit, pull out the outside portion of foundry revenue and check how much cash survived the equipment bill.
+
+Morgan: Exactly. If all three improve together, we should have a very different conversation.
+
+Alex: That’s our Christmas edition of Portfolio Conversations. Intel stays on the watchlist. Thanks for listening, and we’ll see you next time.
