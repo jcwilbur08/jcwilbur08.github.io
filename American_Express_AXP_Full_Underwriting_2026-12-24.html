@@ -87,4 +87,106 @@ footer{background:var(--pa);border-top:1px solid var(--ru);margin-top:36px;paddi
 <p><b>Press and secondary:</b> <a href="https://www.investing.com/news/transcripts/american-express-at-goldman-sachs-conference-growth-plan-stays-intact-93CH-5074433">Goldman Sachs conference, Dec 8</a>; <a href="https://www.pbs.org/newshour/politics/trump-vows-to-work-with-democrats-to-cap-credit-card-interest-rates-at-10">AP/PBS</a> and <a href="https://www.axios.com/2026/11/21/trump-credit-cards-rates-warren">Axios</a> on the rate cap; <a href="https://www.debtdiscipline.com/credit-card-interest-rate-cap-2026/">bill terms, citing CRS</a>; <a href="https://www.paymentsdive.com/news/amex-weighs-in-on-rate-cap/876977/">Payments Dive</a>; <a href="https://uk.investing.com/news/stock-market-news/american-express-reports-card-delinquency-and-writeoff-rates-for-fall-2026-93CH-5037813">November credit data</a>; <a href="https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html">CNBC on the Fed</a>; <a href="https://www.fool.com/investing/2026/12/17/warren-buffett-held-american-express-stock-for-decades-is-it-a-buy-at-its-lowest-price-since-june-2025/">Motley Fool on Berkshire</a>; <a href="https://tickerscout.ai/axp/fy26q2/">Delta exposure</a>; <a href="https://truthtechnologies.com/american-express-aml-fine-2026/">laundering figure in the OCC order</a>; <a href="https://waypointmerchantservices.com/guides/visa-mastercard-settlement">merchant settlement status</a>; <a href="https://finance.yahoo.com/markets/stocks/articles/american-express-faces-major-test-104955378.html">CEO lawsuit</a>. Prices: Robinhood. Consensus: Alpha Vantage. Holdings: portfolio v74.</p>
 <h2>Known uncertainties, stated plainly</h2>
 <ol><li><b>The rate-cap cost is my estimate.</b> The 21% average rate, the 50% offset, the 14x multiple and the 15% probability are all assumptions. Change them on the “Rate cap” tab.</li><li>The EPS attribution uses estimated 2025 share counts. Q2 also included a legal reserve, venture gains and a gain on a portfolio sale that the company did not size, so nine-month “clean” figures adjust only for Q3 items.</li><li>I read parts of the 10-Q through a text tool, and did not see its full litigation note or legislative discussion. Merchant antitrust cases remain open.</li><li>The Delta figures and the $13 billion laundering figure come from secondary summaries of the filing and the order.</li><li>Year-end P/Es use weekly closes within about three days of year end.</li><li>Portfolio weights use the December 22 export. No earlier full AXP report was in the project, so “updated” is measured against the October 14 ranking.</li></ol>
-<p><b>Not investment advice.</b> I am an AI, not a licensed financial or tax advisor. The scenarios are assumptions and will be wrong in ways I cannot foresee. No trades were placed. Position sizing belongs with you, and ideally with a fiduciary who can see your whole balance sheet.</p></div></footer></body></html>
+<p><b>Not investment advice.</b> I am an AI, not a licensed financial or tax advisor. The scenarios are assumptions and will be wrong in ways I cannot foresee. No trades were placed. Position sizing belongs with you, and ideally with a fiduciary who can see your whole balance sheet.</p></div></footer>
+<!-- PCC-NARRATE:START -- universal narration widget, injected by scripts/inject_narration.py.
+     Reads the page aloud via the browser's built-in Web Speech API. Idempotent: this script
+     will not inject a second copy into a file that already references speechSynthesis. -->
+<style>
+  #pcc-narrate-bar{
+    position:fixed; bottom:18px; right:18px; z-index:2147483000;
+    display:flex; align-items:center; gap:6px;
+    background:#12395B; color:#fff; border-radius:999px; padding:8px 8px;
+    box-shadow:0 8px 24px rgba(10,22,40,.35);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  #pcc-narrate-bar button{
+    background:rgba(255,255,255,.10); border:1px solid rgba(255,255,255,.20); color:#fff;
+    border-radius:999px; padding:7px 12px; font-size:12px; font-weight:700; cursor:pointer;
+    display:flex; align-items:center; gap:5px; line-height:1;
+  }
+  #pcc-narrate-bar button:hover{background:rgba(255,255,255,.20);}
+  #pcc-narrate-bar button:disabled{opacity:.4; cursor:default;}
+  #pcc-narrate-bar .pcc-narrate-speed{min-width:40px; justify-content:center;}
+  #pcc-narrate-bar .pcc-narrate-label{font-size:11px; color:#bcd0ea; padding:0 4px 0 6px; white-space:nowrap;}
+  .pcc-narrate-highlight{
+    background:rgba(59,130,246,.18) !important; outline:2px solid rgba(59,130,246,.35);
+    border-radius:6px; transition:background .15s ease;
+  }
+  @media print{ #pcc-narrate-bar{display:none !important;} }
+</style>
+<div id="pcc-narrate-bar" style="display:none">
+  <button type="button" id="pcc-narrate-play" aria-label="Play">&#9654; Listen</button>
+  <button type="button" id="pcc-narrate-stop" disabled aria-label="Stop">&#9632;</button>
+  <button type="button" id="pcc-narrate-speed" class="pcc-narrate-speed" disabled aria-label="Playback speed">1x</button>
+  <span class="pcc-narrate-label" id="pcc-narrate-status"></span>
+</div>
+<script>
+(function(){
+  if (!('speechSynthesis' in window)) return;
+  var SEL = 'h1,h2,h3,h4,h5,p,li';
+  var EXCLUDE_ANCESTOR = 'table';
+  var RATES = [1, 1.25, 1.5, 0.85];
+  var bar = document.getElementById('pcc-narrate-bar');
+  var playBtn = document.getElementById('pcc-narrate-play');
+  var stopBtn = document.getElementById('pcc-narrate-stop');
+  var speedBtn = document.getElementById('pcc-narrate-speed');
+  var statusEl = document.getElementById('pcc-narrate-status');
+  var nodes = [], idx = 0, rateIdx = 0, playing = false;
+
+  function collect(){
+    var all = Array.prototype.slice.call(document.querySelectorAll(SEL));
+    var seen = [];
+    return all.filter(function(el){
+      if (el.closest(EXCLUDE_ANCESTOR)) return false;
+      if (el.closest('#pcc-narrate-bar')) return false;
+      var text = (el.innerText || '').trim();
+      if (!text) return false;
+      var prev = seen[seen.length - 1];
+      if (prev && prev.contains(el)) return false;
+      seen.push(el);
+      return true;
+    });
+  }
+  function clearHighlight(){
+    var h = document.querySelector('.pcc-narrate-highlight');
+    if (h) h.classList.remove('pcc-narrate-highlight');
+  }
+  function setStatus(){ statusEl.textContent = nodes.length ? (idx + 1) + ' / ' + nodes.length : ''; }
+  function speakNext(){
+    if (idx >= nodes.length) { stopAll(); return; }
+    var el = nodes[idx];
+    var text = el.innerText.trim();
+    clearHighlight();
+    el.classList.add('pcc-narrate-highlight');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    setStatus();
+    var u = new SpeechSynthesisUtterance(text);
+    u.rate = RATES[rateIdx];
+    u.onend = function(){ if (playing) { idx++; speakNext(); } };
+    window.speechSynthesis.speak(u);
+  }
+  function play(){
+    if (!nodes.length) nodes = collect();
+    if (!nodes.length) return;
+    playing = true;
+    playBtn.innerHTML = '&#9208; Pause';
+    stopBtn.disabled = false;
+    speedBtn.disabled = false;
+    if (!window.speechSynthesis.speaking) speakNext();
+    else window.speechSynthesis.resume();
+  }
+  function pause(){ playing = false; window.speechSynthesis.pause(); playBtn.innerHTML = '&#9654; Resume'; }
+  function stopAll(){
+    playing = false; window.speechSynthesis.cancel(); idx = 0; clearHighlight();
+    playBtn.innerHTML = '&#9654; Listen'; stopBtn.disabled = true; speedBtn.disabled = true; statusEl.textContent = '';
+  }
+  playBtn.addEventListener('click', function(){ if (playing) pause(); else play(); });
+  stopBtn.addEventListener('click', stopAll);
+  speedBtn.addEventListener('click', function(){ rateIdx = (rateIdx + 1) % RATES.length; speedBtn.textContent = RATES[rateIdx] + 'x'; });
+  window.addEventListener('beforeunload', function(){ window.speechSynthesis.cancel(); });
+  bar.style.display = 'flex';
+})();
+</script>
+<!-- PCC-NARRATE:END -->
+
+</body></html>
