@@ -1,6 +1,54 @@
 {
  "episodes": [
   {
+   "title": "The Midday Update: Thursday, December 24, 2026",
+   "date": "2026-12-24",
+   "duration": "09:09",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-midday-2026-12-24.mp3",
+   "summary": "Christmas Eve early-close wrap: indexes gain on the extended trade truce while semiconductors fade after President Trump says he will sign the chip export bill, Anthropic extends its jump, and only the GEV and CAT gates sit in zone on closing prices."
+  },
+  {
+   "title": "The Morning Brief: Thursday, December 24, 2026",
+   "date": "2026-12-24",
+   "duration": "7:49",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-morning-2026-12-24.mp3",
+   "summary": "Christmas Eve half-session with futures higher on the extended US-China truce, the unsigned chip bill's January 1 deadline, and only the GEV and CAT gates in zone."
+  },
+  {
+   "title": "The Daily Close: Wednesday, December 23, 2026",
+   "date": "2026-12-23",
+   "duration": "11:28",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-daily-2026-12-23.mp3",
+   "summary": "Stocks rally through a three-year high in core PCE as oil gives back its Iran premium and Washington extends the China trade truce to July, Nvidia recovers most of Tuesday's drop while Anthropic jumps eleven percent, and only the GEV and CAT gates sit in zone into Christmas."
+  },
+  {
+   "title": "The Midday Update: Wednesday, December 23, 2026",
+   "date": "2026-12-23",
+   "duration": "08:46",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-midday-2026-12-23.mp3",
+   "summary": "Stocks edge higher despite core PCE at a three-year high as oil gives back its Iran premium, chips bounce selectively while China weighs rare earth curbs, Anthropic jumps nine percent, and only the GEV and CAT gates sit in zone into Christmas."
+  },
+  {
+   "title": "The Morning Brief: Wednesday, December 23, 2026",
+   "date": "2026-12-23",
+   "duration": "08:46",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-morning-2026-12-23.mp3",
+   "summary": "November PCE runs warmer year over year and President Trump wavers on signing the chip-export bill while oil gives back its Iran risk premium, with only the GEV and CAT gates in zone into the last full session before Christmas."
+  },
+  {
+   "title": "The Daily Close: Tuesday, December 22, 2026",
+   "date": "2026-12-22",
+   "duration": "10:35",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-daily-2026-12-22.mp3",
+   "summary": "The chip-export selloff and an S&P governance downgrade of Nvidia end the four-day rally, but energy and megacap offsets lift the portfolio 0.13% as export 74 rotates out of CRM, QCOM and GEHC into Caterpillar and GE Vernova, with only the GEV and CAT gates in zone into Wednesday's PCE print."
+  },
+  {
    "title": "The Midday Update: Tuesday, December 22, 2026",
    "date": "2026-12-22",
    "duration": "08:05",

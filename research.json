@@ -1800,7 +1800,17 @@
    "summary": "Complete new underwriting (entry 191, supersedes entry 189): Buy 6/10, $700 target MAINTAINED, +20.4% from $581.44 Dec 21 close (21.5x FY27E EPS ~$32.5 = $698.75; 18.1x FY28E ~$38.6). $850 arithmetic correction restated (16.5x $32.19 = $531, not $850; $850 bull case only, bear $450-520, base $580-645). Q3 verified: sales $20.682B +17%, adj EPS $7.20, record backlog $78.1B, Power & Energy margin 24.4%, Power Generation +30%, no disclosed data-centre %. Street objectives verified provider by provider: BofA $746, Morningstar FV $760 (script $720 stale), CFRA $900. Monarch/Nscale financing still unclosed, expected Q1 2027, no CAT cancellation; ~$2.2B tariffs, dealer inventories and unguided 2027 margin cap conviction at 6. Not held; <=$670 initiation gate in-zone; sizing ~15 sh ~0.5% / ~29 sh ~1%; GEV > CAT > VIS. Q4 call Feb 2, 2027 per company deck.",
    "target": 700,
    "ticker": "CAT"
+  },
+  {
+   "date": "2026-12-24",
+   "file": "top-ideas-heading-into-2027-december-2026.html",
+   "kind": "thematic",
+   "name": "Top Ideas Heading into 2027 \u2014 December 2026",
+   "rating": "GEV Buy 7/10 top idea",
+   "summary": "Seven projected winners (GEV, AVGO, GOOG, NVDA band-only, CAT, TSM, LLY) and six losers to avoid heading into 2027, with catalyst calendar and gate actions.",
+   "target": "",
+   "ticker": ""
   }
  ],
- "updated": "2026-12-21"
+ "updated": "2026-12-24"
 }
