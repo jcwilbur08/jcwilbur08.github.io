@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="color-scheme" content="light dark"/>
+<link rel="icon" href="data:,"/>
+<title>HOOD Full Underwrite — December 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--paper:#eef2ee;--surface:#fff;--ink:#14211a;--muted:#52645a;--faint:#7d8f85;--line:#dbe4dd;--navy:#07160f;--green:#0a6b3a;--lime:#c8f169;--mint:#e9f6df;--soft:#f0f6f1;--gold:#b7791f;--softgold:#fbf3e0;--red:#b42318;--softred:#fdecea;--shadow:0 18px 50px rgba(10,40,25,.10)}
+@media(prefers-color-scheme:dark){:root{--paper:#08110c;--surface:#101a13;--ink:#eef7ef;--muted:#b3c4b7;--faint:#8ba193;--line:#26362b;--navy:#050d08;--green:#35b36b;--mint:#18301f;--soft:#142219;--softgold:#2e2412;--softred:#331714;--shadow:0 18px 50px rgba(0,0,0,.35)}}
+html[data-theme="light"]{--paper:#eef2ee;--surface:#fff;--ink:#14211a;--muted:#52645a;--faint:#7d8f85;--line:#dbe4dd;--navy:#07160f;--green:#0a6b3a;--mint:#e9f6df;--soft:#f0f6f1;--softgold:#fbf3e0;--softred:#fdecea}
+html[data-theme="dark"]{--paper:#08110c;--surface:#101a13;--ink:#eef7ef;--muted:#b3c4b7;--faint:#8ba193;--line:#26362b;--navy:#050d08;--green:#35b36b;--mint:#18301f;--soft:#142219;--softgold:#2e2412;--softred:#331714}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;font-size:16px;line-height:1.62;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button,a.btn{min-height:40px}
+.report{width:min(1120px,100%);margin:0 auto;background:var(--surface);box-shadow:var(--shadow)}
+.cover{min-height:700px;padding:64px 76px 52px;display:flex;flex-direction:column;justify-content:space-between;color:#f4fff2;position:relative;overflow:hidden;background:linear-gradient(140deg,#03130a 0%,#063d22 48%,#0a7a3d 100%)}
+.cover:after{content:"";position:absolute;width:580px;height:580px;right:-230px;bottom:-300px;border:1px solid rgba(255,255,255,.2);border-radius:50%;box-shadow:0 0 0 70px rgba(255,255,255,.05),0 0 0 142px rgba(255,255,255,.035)}
+.cover-top,.cover-main,.cover-foot{position:relative;z-index:1}
+.cover-top{display:flex;justify-content:space-between;gap:20px;align-items:center;font-size:.82rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.cover-top .type{padding:8px 13px;border:1px solid rgba(255,255,255,.45);border-radius:999px}
+.company{font-size:clamp(3.4rem,9vw,7.4rem);font-weight:800;line-height:.88;letter-spacing:-.065em;margin:0 0 26px}
+.cover h1{font-family:"Libre Baskerville",serif;font-size:clamp(1.9rem,4.4vw,3.9rem);line-height:1.12;letter-spacing:-.035em;margin:0 0 24px;max-width:800px}
+.dek{font-size:clamp(1rem,1.6vw,1.2rem);max-width:720px;color:#d9f2dc;margin:0}
+.cover-foot{display:flex;justify-content:space-between;gap:32px;align-items:end;border-top:1px solid rgba(255,255,255,.25);padding-top:22px}
+.cover-meta strong{display:block;font-size:1.08rem}.cover-meta span{display:block;color:#c4e8cb;font-size:.88rem}
+.mono{font-family:"Libre Baskerville",serif;font-size:2rem;font-weight:700}
+.rating-strip{display:grid;grid-template-columns:1.25fr repeat(4,1fr);background:#04140b;color:#fff}
+.rating-cell{padding:22px 24px;border-right:1px solid rgba(255,255,255,.13)}
+.rating-cell:last-child{border:0}
+.rating-cell span{display:block;color:#9fc7a8;font-size:.68rem;text-transform:uppercase;letter-spacing:.11em;font-weight:800;margin-bottom:5px}
+.rating-cell strong{font-size:1.16rem;letter-spacing:-.02em}
+.rating-cell small{display:block;color:#b9d6bf;font-size:.8rem;margin-top:2px}
+.rating-cell.primary{background:var(--lime);color:#12240f}.rating-cell.primary span{color:#3d5a25}.rating-cell.primary strong{font-size:1.55rem}.rating-cell.primary small{color:#3d5a25}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end;padding:16px 76px;border-bottom:1px solid var(--line);background:var(--surface)}
+.toolbar button,.toolbar a{font:inherit;font-size:.86rem;font-weight:700;padding:9px 15px;border-radius:8px;border:1px solid var(--line);background:var(--soft);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.toolbar button.primary{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.page{padding:58px 76px}.page+.page{border-top:1px solid var(--line)}
+.kicker{display:flex;align-items:center;gap:12px;color:var(--green);font-size:.76rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin-bottom:14px}
+.kicker:before{content:"";width:36px;height:3px;background:var(--green)}
+h2{font-family:"Libre Baskerville",serif;font-size:clamp(1.9rem,3.8vw,3.1rem);line-height:1.16;letter-spacing:-.035em;margin:0 0 22px}
+h3{font-size:1.14rem;margin:30px 0 10px;letter-spacing:-.01em}
+p{margin:0 0 16px}.lead{font-family:"Libre Baskerville",serif;font-size:1.22rem;line-height:1.66;max-width:880px}
+.muted{color:var(--muted)}.small{font-size:.88rem}
+.toc{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;counter-reset:toc}
+.toc a{counter-increment:toc;display:flex;align-items:baseline;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:600;color:var(--ink)}
+.toc a:before{content:counter(toc,decimal-leading-zero);color:var(--green);font-size:.75rem;font-weight:800}
+.toc a span{margin-left:auto;color:var(--faint);font-size:.8rem;text-align:right}
+.grid2{display:grid;grid-template-columns:1.08fr .92fr;gap:34px;align-items:start;margin-top:30px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:26px 0}
+.callout{padding:25px 27px;background:var(--mint);border-radius:6px}.callout h3{margin-top:0}.callout p:last-child{margin:0}
+.callout.gold{background:var(--softgold)}.callout.red{background:var(--softred)}
+.verdict{background:var(--navy);color:#eaf7ec;padding:29px;border-radius:6px}.verdict h3{margin-top:0;color:var(--lime)}.verdict p{color:#cfe3d2}.verdict p:last-child{margin:0}
+.card{border:1px solid var(--line);border-radius:8px;padding:22px;background:var(--surface)}
+.card .num{font-size:1.9rem;font-weight:800;letter-spacing:-.04em;line-height:1.1}
+.card .lab{color:var(--muted);font-size:.84rem;margin-top:4px}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.94rem}
+th{text-align:left;font-size:.72rem;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);padding:10px 12px;border-bottom:2px solid var(--line)}
+td{padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+td.r,th.r{text-align:right}tr.total td{font-weight:800;border-top:2px solid var(--line)}
+.pos{color:var(--green);font-weight:700}.neg{color:var(--red);font-weight:700}
+ul{margin:0 0 16px;padding-left:20px}li{margin-bottom:8px}
+.bar-row{display:grid;grid-template-columns:170px 1fr 92px;gap:14px;align-items:center;margin:11px 0;font-size:.92rem}
+.bar-track{height:20px;background:var(--soft);border-radius:4px;overflow:hidden}
+.bar-fill{height:100%;background:linear-gradient(90deg,#063d22,#0a9a4c);border-radius:4px}
+.bar-fill.alt{background:linear-gradient(90deg,#8a6d1f,#d9a441)}.bar-fill.grey{background:linear-gradient(90deg,#5b6b60,#93a598)}
+.scale{position:relative;height:86px;margin:34px 6px 8px}
+.scale-line{position:absolute;left:0;right:0;top:42px;height:6px;border-radius:3px;background:linear-gradient(90deg,#b42318,#d9a441 45%,#0a9a4c)}
+.tick{position:absolute;top:0;transform:translateX(-50%);text-align:center;width:110px}
+.tick b{display:block;font-size:1.05rem}.tick span{font-size:.74rem;color:var(--muted);display:block;line-height:1.25}
+.tick:after{content:"";display:block;width:2px;height:18px;background:var(--ink);margin:5px auto 0}
+.timeline{display:grid;gap:0;margin:22px 0}
+.tl{display:grid;grid-template-columns:150px 1fr;gap:22px;padding:16px 0;border-bottom:1px solid var(--line)}
+.tl .when{font-weight:800;color:var(--green)}
+.transcript{border:1px solid var(--line);border-radius:10px;padding:8px 28px;background:var(--soft)}
+.transcript p{margin:16px 0}.transcript .who{font-weight:800;color:var(--green)}
+.sources{font-size:.9rem}.sources li{margin-bottom:10px;word-break:break-word}
+.sources a{color:var(--green)}
+.foot{padding:34px 76px 48px;border-top:1px solid var(--line);color:var(--muted);font-size:.86rem}
+@media(max-width:820px){
+.cover{padding:44px 24px 38px;min-height:560px}.page{padding:42px 22px}.toolbar{padding:14px 22px;justify-content:flex-start}
+.rating-strip{grid-template-columns:1fr 1fr}.rating-cell{border-bottom:1px solid rgba(255,255,255,.13)}
+.toc,.grid2,.grid3{grid-template-columns:1fr}
+.bar-row{grid-template-columns:118px 1fr 76px;gap:9px;font-size:.84rem}
+.tl{grid-template-columns:1fr;gap:3px}
+table{font-size:.86rem}th,td{padding:9px 7px}
+.transcript{padding:4px 18px}.foot{padding:30px 22px 42px}
+.tick{width:78px}.tick b{font-size:.9rem}
+}
+@media print{.toolbar{display:none}.report{box-shadow:none;width:100%}.page{padding:36px 40px}.cover{min-height:auto}}
+</style>
+</head>
+<body>
+<div class="report">
+<header class="cover">
+  <div class="cover-top"><span>Portfolio Intelligence · Desk Research</span><span class="type">Full Underwrite</span></div>
+  <div class="cover-main">
+    <p class="company">HOOD</p>
+    <h1>Robinhood Markets: a great distribution machine, priced for a legal outcome it does not control</h1>
+    <p class="dek">The business has broadened far beyond commission-free trading — options, event contracts, Gold, banking, retirement, crypto and tokenization. The stock has fallen 39.5% from its September high. What keeps this a Hold is not the franchise; it is a dated prediction-market binary, falling estimates, and a price still roughly 30% above the DCF anchor.</p>
+  </div>
+  <div class="cover-foot">
+    <div class="cover-meta"><strong>25 December 2026</strong><span>Reference close $76.64 · Thursday 24 December early close · Not held</span></div>
+    <div class="mono">RH</div>
+  </div>
+</header>
+
+<section class="rating-strip" aria-label="Rating summary">
+  <div class="rating-cell primary"><span>Desk rating</span><strong>Hold · 5/10</strong><small>Conviction 5 of 10</small></div>
+  <div class="rating-cell"><span>12-month target</span><strong>$87</strong><small>Cut from $95 (Oct 2026)</small></div>
+  <div class="rating-cell"><span>Upside</span><strong>+13.5%</strong><small>From $76.64</small></div>
+  <div class="rating-cell"><span>Accumulate</span><strong>≤ $65</strong><small>Recommendation only</small></div>
+  <div class="rating-cell"><span>Add</span><strong>≤ $55</strong><small>No starter at $76.64</small></div>
+</section>
+
+<div class="toolbar">
+  <button id="themeBtn" type="button">Dark / light</button>
+  <button id="dlBtn" class="primary" type="button">Download HTML</button>
+  <a href="#podcast">Podcast transcript ↓</a>
+</div>
+
+<section class="page" id="map">
+  <div class="kicker">Report map</div>
+  <h2>What this underwrite covers</h2>
+  <nav class="toc">
+    <a href="#verdict">The verdict, and what changed since October <span>Hold 5/10 · $87</span></a>
+    <a href="#business">Fourteen business lines, one app <span>Business map</span></a>
+    <a href="#customers">Customers, assets and ARPU <span>28.7m funded</span></a>
+    <a href="#earnings">Q3 2026: record revenue, falling GAAP EPS <span>Mix &amp; quality</span></a>
+    <a href="#balance">Balance sheet <span>Liquidity fortress</span></a>
+    <a href="#industry">Industry and competition <span>Schwab to Coinbase</span></a>
+    <a href="#regulation">Regulation: the dated binaries <span>8 Jan · 8 Feb</span></a>
+    <a href="#valuation">Valuation: two anchors, one price <span>30× 2027E</span></a>
+    <a href="#scenarios">Scenarios, gates and sizing <span>$58 / $87 / $122</span></a>
+    <a href="#risks">Risks, catalysts and checkpoints <span>Jan–Feb 2027</span></a>
+    <a href="#podcast">Podcast: Muse &amp; Alex on HOOD <span>Two-person transcript</span></a>
+    <a href="#appendix">Appendix: sources and method <span>Sources only</span></a>
+  </nav>
+</section>
+
+<section class="page" id="verdict">
+  <div class="kicker">01 · The verdict</div>
+  <h2>Hold 5/10, target $87 — the upside clears the bar, the risk does not</h2>
+  <p class="lead">Robinhood is a materially better business than the one the desk last underwrote in October, and the stock is materially cheaper than its September peak. Neither fact is enough. The fastest-growing revenue line now sits in front of a Supreme Court conference and a CFTC rule with fixed January and February dates, consensus estimates are being cut into the Q4 print, and third-quarter revenue quality was flattered by items that will not annualize. That combination — a high-conviction business with thin risk-adjusted upside — is exactly what Hold 5/10 means on the desk scale.</p>
+  <div class="grid2">
+    <div>
+      <h3>What changed since the October card</h3>
+      <p>The prior desk card was Hold 5/10 with a $95 target, set 9 October 2026. The rating is unchanged; the target is cut to <strong>$87</strong>, a decline driven by falling earnings estimates and a month of December target cuts across the Street, partly offset by the share price itself: at $76.64 on the 24 December early close, HOOD sits 39.5% below its 52-week high of $126.74 (23 September 2026) and 25.1% above its low of $61.26 (25 November 2026) — roughly a quarter of the way up its range.</p>
+      <p>The arithmetic is shown in full in the valuation section. In brief: $87 is 30.0× 2027 estimated GAAP EPS of $2.90, and equivalently about 27.5× 2027 estimated non-GAAP EPS of $3.16. It is a multiples target and is <strong>not DCF-supported</strong>: Morningstar's fair value estimate is approximately $59 — flagged throughout this report as a relayed, paywalled figure that must be verified directly before publication — with a narrow moat and Very High uncertainty rating. The reference price stands about 29.9% above that anchor.</p>
+      <h3>Why conviction stops at five</h3>
+      <ul>
+        <li><strong>A dated legal binary on the growth engine.</strong> Event contracts were 12.1% of Q3 revenue and grew more than sixfold year on year. The Supreme Court conference on three certiorari petitions, including Robinhood Derivatives' own, is 8 January 2027; the CFTC's final rule takes effect 8 February 2027 unless enjoined. Nothing has been granted as of 25 December.</li>
+        <li><strong>Estimates falling into the print.</strong> Q4 EPS consensus of $0.56 was cut 10.7% in the thirty days to late December. The desk is being asked to pay a growth multiple for a quarter the Street is actively marking down.</li>
+        <li><strong>Revenue quality.</strong> Q3 was flattered by Trump Account service fees and by Robinhood Chain fees that third-party on-chain estimates put down roughly 93% in Q4 versus the Q3 daily average. Annualizing Q3 overstates the run rate.</li>
+        <li><strong>Volatility.</strong> Beta is approximately 2.6. A 0.5% starter position carries the portfolio risk of a much larger holding in a normal name, which argues for demanding a discount rather than paying up.</li>
+      </ul>
+    </div>
+    <div>
+      <div class="verdict">
+        <h3>Desk action</h3>
+        <p><strong>No starter at $76.64.</strong> Accumulate at or below <strong>$65</strong> (22.4× 2027E GAAP EPS; +33.8% to target) and add at or below <strong>$55</strong> (19.0×; near the bear case and the Morningstar anchor). These levels are a recommendation only — no gate is installed, and installing one is Cam's call.</p>
+        <p>If the accumulate level fires, a starter of roughly 0.5% of the book — about $8,600, or 132 shares at $65 on a roughly $1.72 million portfolio — funded from the $43,000 cash balance. It does not displace the in-gate GEV and CAT positions, which carry higher conviction. Build toward 1% only after the prediction-market legal path and the Q4 print clarify.</p>
+      </div>
+      <div class="callout gold" style="margin-top:18px">
+        <h3>Below the Street, deliberately</h3>
+        <p>Provider average targets in late December — S&amp;P Global $115.81, MarketBeat $119.79, TipRanks $115.17, Zacks $116.06 — sit far above the desk's $87, even after December cuts from Needham ($102), Mizuho ($110), Cantor ($105), Goldman Sachs ($97), Piper Sandler ($110), Wedbush ($80) and Redburn (Neutral, $70). Street multiples embed a favourable legal resolution and 2027 revenue growth of about 29%. The desk declines to underwrite either in advance.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="business">
+  <div class="kicker">02 · The business</div>
+  <h2>Fourteen business lines, one app</h2>
+  <p class="lead">Robinhood describes itself as a global financial-services platform spanning retail brokerage, crypto, advisory, digital banking and private-markets access, with fourteen business lines each running at $100 million or more of annualized revenue. There are no reportable segments; revenue is disaggregated by product, which is how this report treats it.</p>
+  <div class="grid3">
+    <div class="card"><div class="num">$992bn</div><div class="lab">Q3 equity notional traded, +53% year on year — a record. Options contracts 905 million, +48%, also a record.</div></div>
+    <div class="card"><div class="num">$399m</div><div class="lab">Q3 options revenue, 28.0% of total revenue — still the single largest line.</div></div>
+    <div class="card"><div class="num">16.4bn</div><div class="lab">Q3 event contracts, more than 7× year on year, producing $173m of revenue at roughly 1.05¢ per contract.</div></div>
+  </div>
+  <h3>Brokerage core</h3>
+  <p>Equities, ETFs and fractional shares, options, futures, margin and shorting remain the engine. The margin book reached a record $22.1 billion in Q3, up 59% year on year. The September 2026 HOOD Summit added seventeen products, including Agents and Agent Apps — roughly 200,000 Agentic Trading Accounts with more than $1.6 billion of notional traded — 24/7 trading in select equities, perpetual futures for eligible US customers, and earnings contracts. The product cadence is genuinely fast; the underwriting question is how much of it converts to durable, high-margin revenue rather than engagement.</p>
+  <h3>Prediction markets: the growth line and the legal exposure</h3>
+  <p>Robinhood Derivatives, a futures commission merchant, routes event-contract flow to Kalshi, ForecastEx, Crypto.com's OG.com, and Rothera — the Robinhood/Susquehanna joint venture built on the 90% stake in MIAXdx acquired in January 2026 for about $79 million and launched in late May/early June. Q3 event-contract revenue was $173 million, more than six times the prior year and 12.1% of total revenue, with sports roughly 70% of activity, down from about 85% in Q2. Rothera handled more than 6.4 billion contracts from launch and crossed $100 million of annualized revenue in its first full quarter, but contributed only about $28 million in Q3 — roughly 16% of event revenue. Most of the economics still run through third-party venues, which matters for both margin and legal exposure: Robinhood is largely a distributor of other exchanges' contracts, and its distribution leverage over Kalshi has already dissipated, as the industry section details.</p>
+  <h3>Crypto: shrinking share, wider footprint</h3>
+  <p>Crypto spans the app in the US and EU, Bitstamp (acquired June 2025), and the Canadian WonderFi/Bitbuy/Coinsquare business closed 1 June 2026 for roughly $178 million in cash. Q3 crypto notional was $50 billion, down 38% year on year — app $21 billion (−48%), Bitstamp $29 billion (−28%) — and crypto revenue fell 55% to $120 million, 8.4% of the total. The footprint is broadening precisely as the revenue pool contracts and incumbents enter, which is the wrong way round for near-term earnings.</p>
+  <h3>Gold, retirement, banking, advisory</h3>
+  <p>Gold, at $5 a month, had 5.2 million subscribers in Q3, up 34% year on year — 18% adoption overall and roughly 40% of new customers. Subscription revenue was only $62 million (4.4% of total); Gold's economic value is cross-sell into the card, banking, margin, cash yield and IRA match, not the fee itself. Retirement AUC reached a record $36.6 billion, +51%. Banking holds about $5 billion of deposits across more than 350,000 funded customers, roughly 40% with direct deposit. The Gold Card has 1.3 million customers and more than $19 billion of annualized payment volume; card interest revenue was $50 million in Q3, about triple the prior year — against a provision for credit losses of $71 million, up 173%. Advisory is earlier: Robinhood Strategies has 350,000 funded accounts and more than $2 billion of AUM; Trust Accounts hold more than $300 million at an average above $400,000; TradePMR's RIA custody business holds about $51.1 billion of assets.</p>
+  <h3>Trump Accounts, private markets, tokenization, international</h3>
+  <p>Robinhood is broker and initial trustee for Trump Accounts, launched July 2026, with roughly 70 million children auto-enrolled and 25 million holding $250 invested via the Dell family's $6.25 billion pledge. This drives "other" service revenue and inflates deposits and platform assets from July 2026 — an optics caveat that runs through every growth figure in this report. Private-markets vehicles Robinhood Ventures RVI and RVII took a $67 million unrealized mark-to-market loss in Q3. Robinhood Chain, an Ethereum layer-2 built on Arbitrum, went to mainnet 1 July 2026; Stock Tokens trade outside the US in more than 120 countries, around the clock. Q3 saw more than $80 billion of DEX volume and more than $50 million of chain fees, but third-party estimates put Robinhood's retained share at $23–46 million, stock-token balances at only about $167 million, and roughly 74% of the activity in memecoin and token-launch trading — with Q4 chain fees down an estimated 93% from the Q3 daily average. Q3 chain revenue is an annualization trap. Internationally — UK brokerage and ISAs, EU MiCA/MiFID crypto and Stock Tokens, Canada, a Singapore hub, Dubai DFSA authorization with rollout in 2027 — the build-out is real, but substantially all revenue and assets remain in the US.</p>
+</section>
+
+<section class="page" id="customers">
+  <div class="kicker">03 · Customers and assets</div>
+  <h2>Monetizing trading intensity, not asset scale</h2>
+  <p class="lead">Robinhood had 28.7 million funded customers at 30 September 2026, up 7% year on year, and $396 billion of total platform assets, up 19%. Annualized ARPU was $200, up 5%. Those are strong absolute numbers and, set against the incumbents, small ones — which is the central strategic fact about this company.</p>
+  <table>
+    <thead><tr><th>Metric (Q3 2026)</th><th class="r">Level</th><th class="r">Year on year</th></tr></thead>
+    <tbody>
+      <tr><td>Funded customers</td><td class="r">28.7m</td><td class="r">+7%</td></tr>
+      <tr><td>Investment accounts</td><td class="r">30.4m</td><td class="r">+9%</td></tr>
+      <tr><td>Total platform assets</td><td class="r">$396bn</td><td class="r">+19%</td></tr>
+      <tr><td>Net deposits</td><td class="r">$15.7bn in quarter; $71.0bn LTM</td><td class="r">21% growth rate</td></tr>
+      <tr><td>Gold subscribers</td><td class="r">5.2m</td><td class="r">+34%</td></tr>
+      <tr><td>ARPU (annualized)</td><td class="r">$200</td><td class="r">+5%</td></tr>
+      <tr><td>Retirement AUC</td><td class="r">$36.6bn</td><td class="r">+51%</td></tr>
+      <tr><td>Margin book</td><td class="r">$22.1bn</td><td class="r">+59%</td></tr>
+      <tr><td>Cash and deposits</td><td class="r">$20.4bn</td><td class="r">+43%</td></tr>
+      <tr><td>Cash sweep</td><td class="r">$32.3bn</td><td class="r">−9%</td></tr>
+    </tbody>
+  </table>
+  <p>Definitions matter here. Platform assets include non-custodied TradePMR RIA assets and, from July 2026, Trump Account assets; assets under custody exclude the non-custodied TradePMR balances. Assets per funded customer work out to roughly $13,800, against about $331,000 per Schwab active account and about $173,000 per Interactive Brokers account, definitions differing. Robinhood monetizes how intensely its customers trade, not how much wealth they park — a model that scales beautifully in risk-on markets and de-rates quickly when activity fades. October deposits of more than $13 billion month-to-date at 27 October included the $6 billion Dell Trump Account contribution: one-off optics inside a growth headline.</p>
+  <div class="callout">
+    <h3>November 2026 monthly data — the first post-Q3 read</h3>
+    <p>Funded customers 28.8 million, down roughly 70,000 month on month on escheatment of about 270,000 low-balance accounts, implying underlying growth of about 200,000. Platform assets $362.9 billion, down 5% month on month and up 12% year on year, on $9.0 billion of net deposits. Equity notional $348 billion (+73% year on year), options 271.2 million contracts (+40%), crypto notional $14.9 billion (−48%), event contracts 6.5 billion (+117% year on year, +10% month on month — growth decelerating from more than 7× to about 2.2×). The margin book fell 15% month on month to $19.5 billion; cash and deposits rose 51% year on year to $18.3 billion; sweep fell 8% to $30.0 billion; securities-lending net revenue was negative again, at −$21 million.</p>
+    <p>Platform assets fell $33 billion from quarter-end despite $24.1 billion of October and November deposits — implying roughly $57 billion of market and valuation decline in two months, consistent with crypto weakness and margin deleveraging. That is the beta, visible in the operating data before it reaches the income statement.</p>
+  </div>
+</section>
+
+<section class="page" id="earnings">
+  <div class="kicker">04 · Earnings</div>
+  <h2>Q3 2026: record revenue, falling GAAP EPS</h2>
+  <p class="lead">Third-quarter revenue was a record $1,424 million, up 12% year on year. GAAP diluted EPS fell 16% to $0.51. Both statements are true, and the gap between them — credit provisions, operating-cost creep, and a private-markets mark — is the earnings story.</p>
+  <h3>Revenue mix</h3>
+  <div class="bar-row"><span>Options</span><div class="bar-track"><div class="bar-fill" style="width:96%"></div></div><span class="r">$399m · 28.0%</span></div>
+  <div class="bar-row"><span>Net interest</span><div class="bar-track"><div class="bar-fill grey" style="width:100%"></div></div><span class="r">$415m · 29.1%</span></div>
+  <div class="bar-row"><span>Event contracts</span><div class="bar-track"><div class="bar-fill alt" style="width:43%"></div></div><span class="r">$173m · 12.1%</span></div>
+  <div class="bar-row"><span>Equities</span><div class="bar-track"><div class="bar-fill" style="width:30%"></div></div><span class="r">$121m · 8.5%</span></div>
+  <div class="bar-row"><span>Crypto</span><div class="bar-track"><div class="bar-fill grey" style="width:30%"></div></div><span class="r">$120m · 8.4%</span></div>
+  <div class="bar-row"><span>Other</span><div class="bar-track"><div class="bar-fill alt" style="width:36%"></div></div><span class="r">$142m · 10.0%</span></div>
+  <table>
+    <thead><tr><th>$ millions</th><th class="r">Q3 2026</th><th class="r">Year on year</th><th class="r">Share</th></tr></thead>
+    <tbody>
+      <tr><td>Transaction-based revenue</td><td class="r">867</td><td class="r">+19%</td><td class="r">60.9%</td></tr>
+      <tr><td>— Options</td><td class="r">399</td><td class="r">+31%</td><td class="r">28.0%</td></tr>
+      <tr><td>— Event contracts</td><td class="r">173</td><td class="r">more than 6×</td><td class="r">12.1%</td></tr>
+      <tr><td>— Equities</td><td class="r">121</td><td class="r">+41%</td><td class="r">8.5%</td></tr>
+      <tr><td>— Crypto</td><td class="r">120</td><td class="r">−55%</td><td class="r">8.4%</td></tr>
+      <tr><td>— Other transaction</td><td class="r">54</td><td class="r">+20%</td><td class="r">3.8%</td></tr>
+      <tr><td>Net interest revenue</td><td class="r">415</td><td class="r">−9%</td><td class="r">29.1%</td></tr>
+      <tr><td>Other revenue (Gold $62m; proxy $7m; other incl. Trump Account services $73m, +115%)</td><td class="r">142</td><td class="r">+61%</td><td class="r">10.0%</td></tr>
+      <tr class="total"><td>Total revenue</td><td class="r">1,424</td><td class="r">+12%</td><td class="r">Record quarter</td></tr>
+    </tbody>
+  </table>
+  <p>Inside net interest: margin interest $244 million (+59%), card interest $50 million, corporate cash $47 million, segregated balances $55 million net, sweep $45 million — and securities lending at <strong>−$19 million, from +$87 million a year earlier, a $106 million swing</strong>, with facility interest −$8 million. November's securities-lending figure was negative again. Citadel Securities accounted for 17% of Q3 total net revenue and was the only counterparty above 10% — a concentration figure taken from secondary summaries of the 10-Q that must be verified in the EDGAR text before publication. Rule 606 disclosures put Robinhood Securities' Q3 net payments at $543.2 million, of which options were $413.8 million, or 76%.</p>
+  <h3>Profitability and the print versus consensus</h3>
+  <p>Net income was $476 million, down 14%; attributable net income $468 million; diluted EPS $0.51, down 16%, including a $0.07 drag from the Robinhood Ventures mark. Adjusted net income was $550 million and adjusted EPS $0.60, down 3%. Adjusted EBITDA rose 9% to $808 million, a 57% margin; net margin compressed to 33% from 44%. Operating expenses rose 16% to $739 million, with operations up 139%, the credit provision up 173%, and stock-based compensation $80 million. For the first nine months of 2026: revenue $3,799 million (+19%), net income $1,395 million, EPS $1.51, adjusted EBITDA $2,083 million (55% margin), operating cash flow $3,983 million. Full-year 2025 revenue was $4,473 million (+52%) with net income of $1,883 million.</p>
+  <p>Consensus at the print, providers kept separate: LSEG expected revenue of $1.42 billion and EPS of $0.56; StreetAccount expected transaction revenue of $879 million against $867 million actual, a miss; Zacks' $0.56 EPS estimate sits against the $0.60 adjusted figure, a basis mismatch that should not be blended; Bloomberg expected $1.43 billion and $0.57. The desk read: the miss was the Ventures mark and credit provisions more than core trading — but GAAP EPS falling year on year on record revenue means cost and credit creep is real, not presentational.</p>
+  <div class="callout gold">
+    <h3>Guidance — what is not guided matters</h3>
+    <p>Robinhood gives no revenue or EPS guidance. At Q3 it cut its 2026 adjusted operating-expense-plus-SBC outlook to $2.675–2.75 billion — a figure that excludes credit provisions, acquisition and restructuring costs, and regulatory matters, so GAAP operating expense runs materially higher. Qualitatively, management expects most prediction-market flow to move to Rothera and Crypto.com's OG.com by end-2026 or early 2027, and holds roughly a 1% stake in OG.com with a path to 10%.</p>
+  </div>
+</section>
+
+<section class="page" id="balance">
+  <div class="kicker">05 · Balance sheet</div>
+  <h2>A liquidity fortress; the risks live in the customer book</h2>
+  <p class="lead">At 30 September 2026 Robinhood held $5,829 million of cash plus $164 million of stablecoin, against long-term borrowings of $2,660 million carrying value and no maturity before 2029. Corporate liquidity is not the constraint on this stock.</p>
+  <p>Total assets were $58,271 million, mostly customer-related: segregated balances $13,443 million, receivables from users $23,598 million, securities borrowed $4,781 million, fractional shares $5,123 million. Liabilities were $48,193 million, including payables to users of $18,473 million and securities loaned of $19,480 million. Long-term borrowings comprise $2.2 billion of 0% convertible notes due October 2029 — conversion price about $174.42, 12.6 million shares, with $123 million of capped calls — plus $500 million of card asset-backed securities, with a further $500 million issued in October 2026. Revolving facilities of $4.45 billion were undrawn. Equity was $10,078 million; shares outstanding 793 million Class A plus 108 million Class B, 901 million total, 911 million diluted.</p>
+  <p>Buybacks were $689 million in the first nine months of 2026, $1.3 billion cumulative at an average of about $48. There is no dividend. The real balance-sheet risks are not corporate funding but the quality of the customer book: margin lending that deleveraged 15% in November alone, a card portfolio growing into a credit provision up 173% with past-due balances of roughly $102 million, about 6% (per secondary summaries), and a securities-lending operation large enough to swing net interest revenue by $106 million year on year. Enterprise-value metrics are definition-dependent for brokers — net-basis and gross-basis provider figures differ by roughly $18 billion — so this report does not quote a single EV and leans on price/earnings and price/sales instead.</p>
+</section>
+
+<section class="page" id="industry">
+  <div class="kicker">06 · Industry and competition</div>
+  <h2>Two percent of the assets, a much larger share of the activity</h2>
+  <p class="lead">The US self-directed brokerage industry is dominated by incumbents an order of magnitude larger than Robinhood, and in 2026 those incumbents walked onto Robinhood's home turf — crypto — while Coinbase walked onto its other one, equities. The moat question is no longer whether the product can be copied. It is whether distribution, liquidity and licences compound faster than fee compression.</p>
+  <table>
+    <thead><tr><th>Competitor (Q3 2026)</th><th>Scale</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Charles Schwab</strong></td><td>40.3m active brokerage accounts; $13.33tn client assets; $190.4bn core net new assets in Q3 alone; revenue $7.171bn</td></tr>
+      <tr><td><strong>Fidelity</strong></td><td>~57m customers; $20.1tn assets under administration</td></tr>
+      <tr><td><strong>Morgan Stanley Wealth</strong></td><td>$8.433tn client assets</td></tr>
+      <tr><td><strong>Interactive Brokers</strong></td><td>5.58m accounts; $964.7bn customer equity; $105.2bn margin book</td></tr>
+      <tr><td><strong>Robinhood</strong></td><td>28.7m funded customers; $396bn platform assets — roughly 2% of US self-directed assets on Cerulli/Goldman exhibits, directional</td></tr>
+    </tbody>
+  </table>
+  <p>One quarter of Schwab net new assets is about 2.7 times Robinhood's entire last-twelve-months net deposits. The long-duration question is wallet share as Robinhood's customers age into advice, workplace plans and RIA custody — the profit pools where Schwab and Fidelity are strongest and Robinhood is only now building (Strategies, Trust Accounts, TradePMR). Gold, banking and retirement are the right answers to that question; they are not yet large enough to change the revenue mix, which remains 61% transaction-based.</p>
+  <h3>The incumbents enter crypto; Coinbase enters equities</h3>
+  <p>Schwab launched Schwab Crypto in May 2026 (Bitcoin and Ethereum at 75 basis points via Paxos, adding Solana, Avalanche and Chainlink in November); E*TRADE followed in July 2026 at 50 basis points via Zero Hash to 8.6 million clients; Fidelity Crypto charges 100 basis points and launched its FIDD stablecoin in February 2026; Interactive Brokers offers 30-plus tokens at roughly 12–18 basis points. This is a fee-and-trust war, and Robinhood's defence is breadth and bundling, not price.</p>
+  <p>Coinbase is now a symmetric rival: commission-free US stocks and ETFs since February 2026, Q3 revenue of about $1.22 billion, customer assets of $377 billion, a record 10.7% crypto volume share, subscription and services at roughly 49% of net revenue, and prediction markets via Kalshi already above $200 million of annualized revenue against Robinhood's $173 million in a single quarter. Neither company has a copy-proof product moat; distribution, liquidity and licences are the moats, and both are spending to widen them.</p>
+  <h3>Prediction markets: huge, contestable, fee-compressing</h3>
+  <p>November 2026 notional volume across venues was roughly $148–166 billion on $1-face counting, against open interest of only about $2.6 billion in mid-December — turnover, not stored value. Kalshi holds an estimated 75–82% share, Polymarket US about 10%, DraftKings about 4%, Rothera about 1.3%; sports and combos are roughly 62–70% of volume, tracker-dependent. Most telling: Robinhood customers' share of Kalshi volume has fallen to about 3.5% from more than 50% in November 2025, on tracker estimates. The distribution leverage that made Robinhood the kingmaker of this market has dissipated as Kalshi built its own direct channel and every broker and sportsbook entered. Revenue per contract is falling — 1.15¢ in Q2 to 1.05¢ in Q3 — as Rothera buys flow. Underwrite this line as high-growth, contestable, fee-compressing and legally binary. It is not a toll road. Bernstein's scenario of $1.7 billion of prediction revenue by 2028 is sell-side opinion that assumes favourable legal resolution; the desk treats it as a bull-case input, not a base case.</p>
+  <h3>Tokenized stocks: an option, not an earnings line</h3>
+  <p>Robinhood's roughly 2,000 EU tokenized stocks and about 200 Stock Tokens are Jersey-issued debt securities carrying no dividend or voting rights, offered outside the US. The SEC's Innovation Exemption of 17 September 2026 grants five-year relief only to rights-bearing tokens; synthetic wrappers are excluded. Tokenization is therefore an option on a future US regime, not a 2027 US earnings line, and this report capitalizes no US tokenized revenue without a filed rights-bearing product.</p>
+</section>
+
+<section class="page" id="regulation">
+  <div class="kicker">07 · Regulation</div>
+  <h2>The dated binaries: 8 January and 8 February</h2>
+  <p class="lead">Robinhood's regulatory calendar is unusually concrete. Two dates in the next six weeks will do more to set this stock's 2027 revenue base than any product launch: the Supreme Court conference on prediction-market preemption, and the effective date of the CFTC's final rule.</p>
+  <div class="timeline">
+    <div class="tl"><div class="when">7 Jan 2027</div><div><strong>OCC trust-charter comment period closes.</strong> Robinhood National Trust Bank applied 8 December 2026 for crypto custody — no deposits, lending or stablecoin issuance. No decision date. Coinbase received final approval in November 2026 and Kraken preliminary approval in December, making this table stakes; it also imports bank-grade supervision onto a firm that paid $45 million to the SEC and $26 million to FINRA in 2025 settlements over AML, recordkeeping and supervision. No new 2026 HOOD enforcement settlement was found in research; that must be verified against the Q4 10-K legal-proceedings disclosure.</div></div>
+    <div class="tl"><div class="when">8 Jan 2027</div><div><strong>Supreme Court conference</strong> on three certiorari petitions, including Robinhood Derivatives v. Dreitzer (No. 26-338). The circuit split stands 3-1 against Kalshi on sports contracts at the preliminary-injunction stage: the Third Circuit found preemption in April 2026; the Ninth, Sixth and Fourth Circuits ruled against in August–November 2026, and Robinhood itself lost in the Ninth Circuit on 28 August 2026. Sports contracts are blocked in Maryland, Michigan and Nevada and restricted in Ohio, Louisiana, Washington and Utah. Nothing has been granted as of 25 December.</div></div>
+    <div class="tl"><div class="when">18 Jan 2027</div><div><strong>GENIUS Act stablecoin regime effective</strong>, with no general phase-in: OCC and FDIC final rules require 1:1 reserves, redemption within two business days and $5 million of capital, with a Treasury one-year safe harbour for eligible state issuers. Robinhood is a distributor, not an issuer, so exposure is second-order — listings, rewards, sweep competition — and the issuer-yield ban protects sweep and Gold economics near term.</div></div>
+    <div class="tl"><div class="when">8 Feb 2027</div><div><strong>CFTC final rule effective</strong> — gaming, including sports, subject to contract-by-contract public-interest review — unless enjoined. Twenty-four states sued on 14 December 2026 to vacate it on quorum and authority grounds, and Congressional Review Act resolutions have been filed. A stay decision is needed before the effective date.</div></div>
+  </div>
+  <p>The two legal paths cut in opposite commercial directions. A state-licensing outcome raises compliance cost, fragments liquidity state by state, and advantages DraftKings and FanDuel, who already hold state gaming licences. A federal-preemption win nationalizes the market — and intensifies fee competition from Kalshi, Coinbase and the sportsbooks on a level field. Either way, the current economics, earned in a legal grey zone with limited licensed competition, are unlikely to survive contact with resolution unchanged. That asymmetry is why the desk will not pay a full growth multiple for the event-contract line in advance.</p>
+  <h3>The rest of the regulatory stack</h3>
+  <p><strong>Payment for order flow</strong> remains legal under a disclosure and best-execution regime. The Gensler-era order-competition and best-execution proposals were withdrawn in June 2025; amended Rule 605 compliance began 1 August 2026, producing monthly execution-quality data; rescission of Regulation NMS Rule 611 was adopted 18 December 2026, effective 21 June 2027, with the best-execution duty undiminished. Near-term ban risk is low; the risk has migrated to Rule 605 comparability, litigation, and wholesaler concentration — Citadel Securities at 17% of net revenue being the live example. EU PFOF-ban exemptions expired 30 June 2026, relevant to the European build-out.</p>
+  <p><strong>Crypto market structure</strong> has no statute. CLARITY Act cloture failed 49–50 on 15 September 2026; the bill lapses 3 January 2027 and must be reintroduced, into a 2027 committee map reported to be less favourable, with Senators Warren and Brown taking chairs. The SEC/CFTC joint interpretation of 17 March 2026 — sixteen named digital commodities treated as not securities — is revocable agency forbearance, not law. Do not underwrite statutory clarity.</p>
+</section>
+
+<section class="page" id="valuation">
+  <div class="kicker">08 · Valuation</div>
+  <h2>Two anchors, one price: Street $115–120, DCF ~$59, desk $87</h2>
+  <p class="lead">HOOD is the desk's classic two-anchor split in its purest form. Multiples on Street estimates support $115–120. A discounted-cash-flow anchor sits near $59. The desk target of $87 sits between them, closer to the multiples anchor, discounted for the legal binary and for estimates that are still falling.</p>
+  <div class="scale" aria-label="Valuation anchors">
+    <div class="scale-line"></div>
+    <div class="tick" style="left:8%"><b>~$58</b><span>Bear · 20× 2027E GAAP</span></div>
+    <div class="tick" style="left:30%"><b>$76.64</b><span>24 Dec close</span></div>
+    <div class="tick" style="left:46%"><b>$87</b><span>Desk target · 30×</span></div>
+    <div class="tick" style="left:72%"><b>~$116</b><span>Street averages</span></div>
+    <div class="tick" style="left:92%"><b>~$122</b><span>Bull · 35× 2028E</span></div>
+  </div>
+  <p class="small muted">Morningstar fair value of approximately $59 (relayed, paywalled — verify directly) sits essentially on the bear case. Accumulate ≤$65 and add ≤$55 are recommendation levels, not installed gates.</p>
+  <h3>The arithmetic, shown</h3>
+  <table>
+    <thead><tr><th>Case</th><th>Basis</th><th class="r">Value</th><th class="r">Vs $76.64</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Bear</strong></td><td>20.0× 2027E GAAP EPS $2.90</td><td class="r">~$58</td><td class="r neg">−24%</td></tr>
+      <tr><td><strong>Base (target)</strong></td><td>30.0× 2027E GAAP EPS $2.90 = $87.00; equivalently 27.5× 2027E non-GAAP EPS $3.16 = $86.90</td><td class="r"><strong>$87</strong></td><td class="r pos">+13.5%</td></tr>
+      <tr><td><strong>Bull</strong></td><td>35.0× 2028E GAAP EPS $3.48 = $121.80</td><td class="r">~$122</td><td class="r pos">+59%</td></tr>
+      <tr><td>Accumulate level</td><td>22.4× 2027E GAAP EPS</td><td class="r">$65</td><td class="r">+33.8% to target</td></tr>
+      <tr><td>Add level</td><td>19.0× 2027E GAAP EPS; near bear / Morningstar anchor</td><td class="r">$55</td><td class="r">+58.2% to target</td></tr>
+    </tbody>
+  </table>
+  <p>EPS basis is load-bearing in this name and is stated wherever used. GAAP and non-GAAP consensus differ by roughly $0.26 in 2027; blending them — as some print-day comparisons did — moves the multiple by more than two turns. The desk anchors on GAAP.</p>
+  <h3>Consensus, providers kept separate (late-December vintage)</h3>
+  <table>
+    <thead><tr><th>Estimate</th><th>Figure</th></tr></thead>
+    <tbody>
+      <tr><td>Revenue 2026E / 2027E / 2028E</td><td>$5.29–5.30bn / $6.81bn (+29%) / $7.96bn (FMP for 2028E)</td></tr>
+      <tr><td>EPS 2026E</td><td>$2.38 non-GAAP (S&amp;P Global) vs $2.18 (Zacks) / $2.10 GAAP (FMP)</td></tr>
+      <tr><td>EPS 2027E</td><td>$3.16 non-GAAP (S&amp;P Global) vs $2.90 GAAP (Zacks/FMP)</td></tr>
+      <tr><td>EPS 2028E</td><td>$3.48 GAAP (FMP)</td></tr>
+      <tr><td>Q4 2026 EPS consensus</td><td>$0.56, cut 10.7% in thirty days (Zacks) — estimates falling into the print</td></tr>
+      <tr><td>Average price targets</td><td>S&amp;P Global $115.81 (34 analysts) · MarketBeat $119.79 (32) · TipRanks $115.17 (24) · Zacks $116.06</td></tr>
+      <tr><td>Recent individual cuts</td><td>Needham $102 · Mizuho $110 · Cantor $105 · Goldman Sachs $97 · Piper Sandler $110 · Wedbush $80 · Redburn Neutral $70</td></tr>
+    </tbody>
+  </table>
+  <h3>Multiples at $76.64 and the peer set</h3>
+  <p>At the reference close HOOD trades at 35.3× trailing earnings; 32.2× 2026E non-GAAP and 35.2× 2026E GAAP; <strong>24.3× 2027E non-GAAP and 26.4× 2027E GAAP</strong>; 22.0× 2028E GAAP. Price/sales is 13.6× trailing and 10.1× 2027E; price/book 6.9×; free-cash-flow yield 4.37%. Trailing revenue is $5.08 billion with net income of $1.98 billion, diluted EPS of $2.17, a 39.0% net margin and $3.01 billion of free cash flow. Market capitalization is $69.01 billion on 900.49 million shares (float 787.05 million). Short interest of 43.05 million shares at 15 December settlement — 5.47% of float, 2.19 days to cover, borrow about 0.31% — carries no squeeze pressure in either direction.</p>
+  <table>
+    <thead><tr><th>Peer (24 Dec close)</th><th class="r">Price</th><th class="r">P/E trailing</th><th class="r">P/E forward</th><th class="r">P/S</th></tr></thead>
+    <tbody>
+      <tr><td><strong>HOOD</strong></td><td class="r">$76.64</td><td class="r">35.3×</td><td class="r">26.4× (2027E GAAP)</td><td class="r">13.6×</td></tr>
+      <tr><td>Schwab (SCHW)</td><td class="r">$95.54</td><td class="r">16.3×</td><td class="r">12.9×</td><td class="r">6.1×</td></tr>
+      <tr><td>Interactive Brokers (IBKR)</td><td class="r">$82.87</td><td class="r">31.6×</td><td class="r">26.4×</td><td class="r">20.0×</td></tr>
+      <tr><td>Coinbase (COIN)</td><td class="r">$101.72</td><td class="r">NM (trailing loss)</td><td class="r">—</td><td class="r">4.9×</td></tr>
+      <tr><td>Morgan Stanley (MS)</td><td class="r">$168.66</td><td class="r">13.4×</td><td class="r">—</td><td class="r">3.3×</td></tr>
+    </tbody>
+  </table>
+  <p class="small muted">EV/sales is not cross-comparable for brokers — customer-balance treatment swings it roughly twofold — and Interactive Brokers' total capitalization of about $141 billion including LLC units creates provider EV and P/S traps. The desk leans on P/E and P/S with margin context.</p>
+  <p>HOOD's roughly twofold P/E premium to Schwab and Morgan Stanley is justified only if the 39% net margin and roughly 29% 2027 revenue growth both hold. Morningstar's model — fair value approximately $59, raised from $57 after Q3, narrow moat, Very High uncertainty, three stars, on relayed figures to be verified — embeds a ten-year revenue CAGR of 14.1% and EPS CAGR of 18.9%, implying 2027 EPS of about $3.06 at 19.3×. Even those fundamentally bullish assumptions do not clear the current price in a DCF. The desk's $87 is therefore explicitly a multiples target, not DCF-supported, and is set below every provider average and below the freshest individual cuts except Redburn's.</p>
+</section>
+
+<section class="page" id="scenarios">
+  <div class="kicker">09 · Scenarios and action</div>
+  <h2>What has to go right, and what the desk will pay for it</h2>
+  <div class="grid3">
+    <div class="card"><div class="num">~$58</div><div class="lab"><strong>Bear.</strong> Adverse or fragmenting prediction-market outcome, event revenue curtailed or re-priced, crypto soft, credit costs rising. 20× 2027E GAAP EPS; essentially the Morningstar anchor.</div></div>
+    <div class="card"><div class="num">$87</div><div class="lab"><strong>Base.</strong> Legal path muddles through without curtailing the line, 2027 revenue grows toward consensus, margins hold near current levels. 30× 2027E GAAP EPS $2.90.</div></div>
+    <div class="card"><div class="num">~$122</div><div class="lab"><strong>Bull.</strong> Favourable preemption outcome, Rothera captures flow at better economics, Gold/banking/retirement compound, 2028 estimates delivered. 35× 2028E GAAP EPS $3.48.</div></div>
+  </div>
+  <p>The spread is the point. From $76.64, the bear case is about 24% down and the bull case about 59% up, but the probabilities are not symmetric while a court conference and a rule effective date sit inside the next six weeks and estimates are still being cut. At $65 the same spread offers +33.8% to the base target with the bear case only about 11% below entry; at $55 the entry sits below the DCF anchor itself. The gates are set where the risk/reward, not the story, becomes compelling.</p>
+  <div class="callout">
+    <h3>Recommendation levels — not installed gates</h3>
+    <p><strong>Accumulate at or below $65; add at or below $55. No starter at $76.64.</strong> If the accumulate level fires: a starter of roughly 0.5% of the book, about $8,600 or 132 shares at $65, funded from the $43,000 cash balance without displacing in-gate GEV or CAT. Build toward roughly 1% only after the prediction-market legal path and the Q4 print clarify. HOOD is not held in the current portfolio (export 74). Installing any gate is Cam's decision; this report recommends levels only.</p>
+  </div>
+</section>
+
+<section class="page" id="risks">
+  <div class="kicker">10 · Risks and catalysts</div>
+  <h2>Three risks, and the checkpoints that resolve them</h2>
+  <h3>1. The prediction-market legal binary</h3>
+  <p>Event contracts are 12.1% of revenue, the fastest-growing line, roughly 70% sports-linked, with revenue per contract already compressing from 1.15¢ to 1.05¢. An adverse Supreme Court or state outcome fragments or curtails the line; a favourable outcome nationalizes it and intensifies Kalshi, Coinbase and DraftKings fee competition. Heads, margins compress; tails, revenue is curtailed. The current run rate assumes neither happens.</p>
+  <h3>2. Revenue quality and estimate decay</h3>
+  <p>Q3 was flattered by Trump Account service fees, likely non-recurring Robinhood Chain fees (Q4 down an estimated 93%), and Dell deposit optics in the growth figures. Securities lending has been net negative two straight months after Q3. Crypto revenue fell 55% year on year as Schwab, E*TRADE, Fidelity and Interactive Brokers entered. Q4 consensus was cut 10.7% in thirty days, and GAAP EPS fell year on year on record revenue as credit provisions rose 173% and operating costs crept. The question for the Q4 print is what the clean run rate actually is.</p>
+  <h3>3. Valuation against the DCF anchor, plus consumer-credit and margin exposure</h3>
+  <p>At 35.3× trailing earnings and roughly 30% above the Morningstar fair-value anchor, with beta near 2.6, the stock prices in delivery. Underneath, the card book is growing into rising provisions, the margin book deleveraged from $22.1 billion to $19.5 billion in November, Citadel Securities concentrates 17% of net revenue, and crypto operates under revocable agency forbearance with the CLARITY Act lapsed.</p>
+  <h3>Catalysts and checkpoints</h3>
+  <table>
+    <thead><tr><th>When</th><th>Checkpoint</th><th>What the desk is watching</th></tr></thead>
+    <tbody>
+      <tr><td>7 Jan 2027</td><td>OCC trust-charter comment close</td><td>Application progress; supervision read-through</td></tr>
+      <tr><td>8 Jan 2027</td><td>Supreme Court conference</td><td>Certiorari granted or denied on prediction-market preemption</td></tr>
+      <tr><td>18 Jan 2027</td><td>GENIUS Act effective</td><td>Stablecoin distribution, rewards, sweep competition</td></tr>
+      <tr><td>8 Feb 2027</td><td>CFTC rule effective date</td><td>Stay decision before; state-suit and CRA progress</td></tr>
+      <tr><td>~9 Feb 2027 (estimated, not company-confirmed)</td><td>Q4 2026 print</td><td>Event-contract seasonality after football, Trump Account revenue run rate, Chain-fee normalization, card charge-offs, 2027 expense guide</td></tr>
+      <tr><td>Monthly</td><td>Operating data</td><td>Funded customers, deposits, event contracts, margin book, securities lending</td></tr>
+      <tr><td>Through 2027</td><td>Rule 605 first-year data; FINRA 5310 guidance</td><td>Execution-quality comparability and PFOF scrutiny</td></tr>
+    </tbody>
+  </table>
+  <div class="callout red">
+    <h3>Open verification items — flagged, not buried</h3>
+    <p>Five items in the research dossier rest on secondary summaries or relayed figures and must be verified before this report is treated as publication-final: the Citadel Securities 17% revenue concentration and event-contract revenue recognition, in the 10-Q/10-K EDGAR text; Morningstar's fair value and star rating, currently a paywalled relay (approximately $59); the current state-by-state sports geofencing list; legal proceedings after the 14 December state suit; and tracker methodology behind any prediction-market share figure cited. Values depending on these items are labelled as such where they appear.</p>
+  </div>
+</section>
+
+<section class="page" id="podcast">
+  <div class="kicker">11 · Podcast</div>
+  <h2>Muse &amp; Alex: Robinhood and the business of the retail investor</h2>
+  <p class="lead">A two-person conversation on the company and the industry it is trying to take share from — the verdict, the prediction-market binary, the incumbents' counterattack, and the price at which the desk would actually buy.</p>
+  <div class="toolbar" style="padding:0 0 18px;border:0;justify-content:flex-start">
+    <button id="copyBtn" type="button">Copy transcript</button>
+    <button id="dlTranscriptBtn" type="button">Download transcript (.txt)</button>
+  </div>
+  <div class="transcript" id="transcript">
+    <p><span class="who">Muse:</span> Welcome back. Today we're doing a full underwrite of Robinhood — HOOD — and the industry around it: retail brokerage, crypto, and the prediction-market business that has suddenly become the most contested ground in American finance. Alex, the desk verdict first, because everything else hangs off it.</p>
+    <p><span class="who">Alex:</span> Hold, five out of ten, target eighty-seven dollars, cut from ninety-five in October. The stock closed Christmas Eve at seventy-six sixty-four, so that's about thirteen and a half percent upside. And the interesting thing is that thirteen and a half percent actually clears our ten percent bar for a Buy. Conviction is what holds it at a Hold, not arithmetic.</p>
+    <p><span class="who">Muse:</span> Explain that distinction, because listeners will ask: if you think it's worth eighty-seven and it trades at seventy-six, why aren't you buying?</p>
+    <p><span class="who">Alex:</span> Because of what the eighty-seven is built on, and what sits between now and earning it. Eighty-seven is thirty times 2027 estimated GAAP earnings of two dollars ninety. It's a multiples target — explicitly not supported by a discounted cash flow. Morningstar's fair value is around fifty-nine dollars, and we flag that as a relayed figure to verify, but directionally the DCF anchor is far below the price. The Street, meanwhile, averages a hundred and fifteen to a hundred and twenty. So you have this classic two-anchor split: multiples say one thing, cash-flow value says another, and we sit in between, closer to multiples, discounted for risk.</p>
+    <p><span class="who">Muse:</span> And the risk has dates on it, which is unusual. Most risks are vague. This one has a calendar.</p>
+    <p><span class="who">Alex:</span> Exactly. Prediction markets — event contracts — were a hundred and seventy-three million dollars in the third quarter, twelve percent of revenue, up more than sixfold year on year. About seventy percent of the activity is sports. And on January eighth, the Supreme Court conferences on three petitions about whether federal law preempts state gambling regulation of these contracts — including Robinhood's own case. Then on February eighth, the CFTC's final rule takes effect unless a court enjoins it, and twenty-four states have already sued to vacate that rule. So the fastest-growing line in the company faces a legal binary inside six weeks.</p>
+    <p><span class="who">Muse:</span> Let's step back and give the business its due, because the bear case on Robinhood used to be "it's a meme-stock app." That's not this company anymore, is it?</p>
+    <p><span class="who">Alex:</span> No. Fourteen business lines each running at over a hundred million dollars of annualized revenue. Twenty-eight point seven million funded customers. Three hundred and ninety-six billion dollars of platform assets. Options are still the biggest line — three hundred and ninety-nine million in Q3, twenty-eight percent of revenue, on nine hundred and five million contracts, a record. Equity notional was nine hundred and ninety-two billion, also a record. Then Gold subscriptions — five point two million subscribers — banking with about five billion in deposits, a credit card with over nineteen billion in annualized payment volume, retirement accounts at thirty-six point six billion, up fifty-one percent. This is a genuine attempt to become the primary financial account for a generation.</p>
+    <p><span class="who">Muse:</span> And yet the asset numbers tell a humbling story when you put them next to the incumbents.</p>
+    <p><span class="who">Alex:</span> They do. Assets per funded customer are about thirteen thousand eight hundred dollars. Schwab is around three hundred and thirty-one thousand per active account, Interactive Brokers about a hundred and seventy-three thousand. Schwab took in a hundred and ninety billion dollars of core net new assets in the third quarter alone — that's two point seven times Robinhood's entire last twelve months of net deposits. Robinhood has roughly two percent of US self-directed assets. It monetizes trading intensity, not wealth. That's a wonderful model in a risk-on market and a brutal one when activity fades.</p>
+    <p><span class="who">Muse:</span> Which we may be watching in real time. November's monthly data —</p>
+    <p><span class="who">Alex:</span> — was a warning light. Platform assets fell to three hundred and sixty-two point nine billion, down five percent in a month, despite nine billion of net deposits in November and over thirteen billion in October — and remember October included the six billion dollar Dell contribution to Trump Accounts, so the deposit optics were flattered. Do the arithmetic and you get roughly fifty-seven billion dollars of market and valuation decline in two months. The margin book fell fifteen percent in November. Crypto notional was down forty-eight percent year on year. Event contracts still grew — six point five billion, up a hundred and seventeen percent — but that's decelerating from more than seven times growth to about two point two times. And securities lending revenue was negative again, minus twenty-one million, after minus nineteen in Q3 versus plus eighty-seven a year earlier. That's a hundred and six million dollar swing in one line.</p>
+    <p><span class="who">Muse:</span> Q3 itself: record revenue, one point four billion, up twelve percent — but GAAP earnings per share fell sixteen percent to fifty-one cents. How do both happen?</p>
+    <p><span class="who">Alex:</span> Credit and costs. The provision for credit losses rose a hundred and seventy-three percent to seventy-one million — the card book is growing fast, card interest revenue tripled to fifty million, but you're provisioning ahead of it. Operating expenses up sixteen percent, operations up a hundred and thirty-nine percent. There was a sixty-seven million dollar unrealized loss on the Robinhood Ventures private-markets vehicles — seven cents of the EPS decline. Adjusted EPS was sixty cents, down three percent. And revenue quality: the "other" line jumped sixty-one percent, helped by Trump Account service fees, and Robinhood Chain — their Ethereum layer-two — generated over fifty million in fees in Q3, mostly memecoin and token-launch activity by third-party estimates, with stock-token balances of only about a hundred and sixty-seven million. Those chain fees then collapsed an estimated ninety-three percent in Q4. So if you annualize Q3, you're annualizing things that don't repeat.</p>
+    <p><span class="who">Muse:</span> Let's talk industry structure, because 2026 looks like the year the walls came down. Schwab, E*TRADE, Fidelity all launched crypto. Coinbase launched commission-free stocks. Everybody is in everybody else's business.</p>
+    <p><span class="who">Alex:</span> That's the story. Schwab Crypto in May at seventy-five basis points, E*TRADE in July at fifty, Fidelity at a hundred with its own stablecoin, Interactive Brokers at twelve to eighteen basis points on thirty-plus tokens. And Coinbase, from February, commission-free US stocks and ETFs, three hundred and seventy-seven billion in customer assets, prediction markets already above two hundred million annualized. So Robinhood's defence can't be price and can't be a unique product. It has to be breadth, bundling, and distribution — Gold tying together the card, banking, margin, cash yield, the IRA match. The question is whether the bundle compounds faster than fees compress everywhere.</p>
+    <p><span class="who">Muse:</span> Prediction markets are where that compression is most visible, aren't they? The volume numbers are enormous — a hundred and fifty billion dollars of notional in November across venues — but open interest is only about two point six billion. It's turnover, not stored value. And Robinhood's position in it is weakening even as it grows.</p>
+    <p><span class="who">Alex:</span> That's the most important data point in the whole report, I think. A year ago, Robinhood customers were more than half of Kalshi's volume. Now, on tracker estimates, they're about three and a half percent. Kalshi built its own direct channel, every broker and sportsbook entered, and Robinhood's distribution leverage dissipated. Kalshi has seventy-five to eighty-two percent share; Robinhood's own exchange, Rothera — the Susquehanna joint venture — is about one point three percent, and only about sixteen percent of Robinhood's event revenue ran through Rothera in Q3. Most economics still go through third-party venues. Revenue per contract fell from one point one five cents to one point zero five. So this is high-growth, contestable, fee-compressing — and legally binary. It is not a toll road, and we shouldn't pay a toll-road multiple for it.</p>
+    <p><span class="who">Muse:</span> Walk through the legal paths, because there's a paradox: winning might not be great either.</p>
+    <p><span class="who">Alex:</span> Right. The circuit split is three-to-one against Kalshi on sports at the preliminary stage. Robinhood itself lost in the Ninth Circuit in August. Sports contracts are blocked in Maryland, Michigan and Nevada, restricted in several other states. Path one: state licensing wins. Then compliance costs rise, liquidity fragments state by state, and DraftKings and FanDuel — who already hold state gaming licences — have a structural advantage. Path two: federal preemption wins at the Supreme Court. The market nationalizes — and then Kalshi, Coinbase and the sportsbooks all compete on a level field and fees compress faster. Heads, margins compress; tails, revenue gets curtailed. The current run rate was earned in a legal grey zone with limited licensed competition. Resolution, in either direction, changes the economics. That's why we won't pay for the favourable outcome in advance, which is what Street targets of a hundred and fifteen-plus are doing — they embed both a good legal result and twenty-nine percent revenue growth in 2027.</p>
+    <p><span class="who">Muse:</span> And estimates are moving the wrong way into the Q4 print — consensus cut ten point seven percent in thirty days. What about the rest of the regulatory stack? Payment for order flow was supposed to be the existential risk for years.</p>
+    <p><span class="who">Alex:</span> It has receded. The Gensler-era proposals were withdrawn in June 2025. Rule 605 execution-quality disclosure is live, the trade-through rule rescission takes effect in June 2027, best-execution duty intact. The risk now is comparability and concentration — Citadel Securities was seventeen percent of net revenue in Q3, per summaries of the 10-Q that we flag for verification in the filing itself. Crypto market structure is the softer spot: the CLARITY Act failed cloture forty-nine to fifty, lapses January third, and has to be reintroduced into a less favourable committee map. What exists today is revocable agency forbearance, not statute. The GENIUS stablecoin regime takes effect January eighteenth — Robinhood is a distributor, not an issuer, so that's second-order, and the yield ban actually protects its sweep economics. And the OCC trust-charter application — crypto custody — is table stakes now that Coinbase and Kraken have theirs, though it imports bank-grade supervision onto a firm that paid seventy-one million in SEC and FINRA settlements in 2025.</p>
+    <p><span class="who">Muse:</span> Balance sheet — any concerns?</p>
+    <p><span class="who">Alex:</span> Corporate liquidity, no. Five point eight billion in cash, no debt maturity before the 2029 converts, four point four five billion of undrawn revolvers. The risks live in the customer book: margin lending that deleveraged fifteen percent in a month, a card portfolio provisioning hard, securities lending swinging nine figures. This is a fortress balance sheet attached to a cyclical, leveraged-to-sentiment revenue base. Beta of about two point six tells you how the market sees it.</p>
+    <p><span class="who">Muse:</span> So the scenarios. Bear around fifty-eight — twenty times 2027 earnings, essentially the Morningstar anchor. Base eighty-seven. Bull about a hundred and twenty-two — thirty-five times 2028 earnings, which needs the favourable legal outcome and Rothera capturing flow at better economics. From seventy-six, that's roughly twenty-four percent down, fifty-nine percent up. Why not take that bet?</p>
+    <p><span class="who">Alex:</span> Because the probabilities aren't symmetric while the binary is unresolved and estimates are still falling. At sixty-five dollars — our accumulate level, twenty-two point four times 2027 earnings — you get thirty-three point eight percent to target with the bear case only about eleven percent below your entry. At fifty-five, the add level, you're below the DCF anchor itself. We'd start with about half a percent of the book — roughly eighty-six hundred dollars, a hundred and thirty-two shares at sixty-five — funded from cash, not displacing GEV or CAT, which are in their gates today at higher conviction. And we'd only build toward one percent after the legal path and the Q4 print clarify. To be clear, those are recommendation levels only. No gate is installed; that's Cam's call.</p>
+    <p><span class="who">Muse:</span> What would change your mind — make this a Buy at this price?</p>
+    <p><span class="who">Alex:</span> Two things. A legal resolution that preserves national distribution without a fee war — hard to see, but possible — or evidence in the Q4 print that the clean run rate is stronger than the flattered Q3 suggested: event contracts holding up after football season, Trump Account revenue proving recurring, card charge-offs contained, a disciplined 2027 expense guide. The print is expected around February ninth, not company-confirmed. Conversely, a cert grant with hostile signals, or a CFTC rule taking effect with real teeth, and we'd be looking at the bear case as the base case.</p>
+    <p><span class="who">Muse:</span> Final word, then. Robinhood the company versus HOOD the stock.</p>
+    <p><span class="who">Alex:</span> The company is winning its argument: fourteen lines over a hundred million, twenty-eight point seven million funded customers, a bundle that gives a young investor fewer reasons to leave as they age into retirement accounts, banking and advice. The stock, at seventy-six dollars after a forty percent fall from the high, still asks you to pre-pay for a court decision, a rule-making, and twenty-nine percent growth — while estimates fall. We like the franchise. We'll buy it at sixty-five, add at fifty-five, and let January and February tell us what the prediction-market business is actually worth. Hold, five out of ten, target eighty-seven.</p>
+    <p><span class="who">Muse:</span> That's the underwrite. Full report, with the arithmetic shown and sources in the appendix, is above this transcript. Thanks for listening — we'll be back after the January eighth conference, whatever it brings.</p>
+  </div>
+</section>
+
+<section class="page" id="appendix">
+  <div class="kicker">Appendix</div>
+  <h2>Sources and method</h2>
+  <p>Reference price: $76.64, Thursday 24 December 2026 early close. Prior desk card: Hold 5/10, $95, 9 October 2026. Position: not held (export 74). Rating scale: Strong Buy requires conviction 8–10 and 15%+ upside; Buy requires conviction 6–7 and 10%+ upside; Hold is conviction 4–5, or high conviction with thin upside; Reduce is conviction 3; Sell is conviction 1–2. Consensus providers are kept separate throughout, and EPS basis (GAAP versus non-GAAP) is stated wherever used. Figures described in the body as relayed, estimated, tracker-based or taken from secondary summaries carry that caveat deliberately; the verification list in Section 10 names each item requiring confirmation against primary filings. This report is desk research for portfolio decision-making, not investment advice to any other party.</p>
+  <h3>Primary sources</h3>
+  <ul class="sources">
+    <li>Robinhood Q3 2026 results release, 27 October 2026 (GlobeNewswire): <a href="https://www.globenewswire.com/news-release/2026/10/27/3389611/0/en/robinhood-reports-third-quarter-2026-results.html">globenewswire.com</a></li>
+    <li>Robinhood Form 10-Q, quarter ended 30 September 2026 (SEC EDGAR): <a href="https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/R13.htm">sec.gov</a></li>
+    <li>Robinhood November 2026 operating data, 10 December 2026: <a href="https://www.stockwatch.com/News/Item/U-z9893940-U!HOOD-20261210/U/HOOD">stockwatch.com</a></li>
+    <li>Robinhood Q1 2026 results: <a href="https://investors.robinhood.com/news-releases/news-release-details/robinhood-reports-first-quarter-2026-results">investors.robinhood.com</a></li>
+    <li>Robinhood Q4 and full-year 2025 results: <a href="https://investors.robinhood.com/news-releases/news-release-details/robinhood-reports-fourth-quarter-and-full-year-2025-results">investors.robinhood.com</a></li>
+  </ul>
+  <h3>Market, valuation and consensus</h3>
+  <ul class="sources">
+    <li>Finnhub closing quotes, 24 December 2026 (desk CLI retrieval).</li>
+    <li>StockAnalysis forecast and statistics: <a href="https://stockanalysis.com/stocks/hood/forecast/">stockanalysis.com/stocks/hood/forecast</a> · <a href="https://stockanalysis.com/stocks/hood/statistics/">stockanalysis.com/stocks/hood/statistics</a></li>
+    <li>MarketBeat forecast: <a href="https://www.marketbeat.com/stocks/NASDAQ/HOOD/forecast/">marketbeat.com</a></li>
+    <li>Zacks trending-stock note: <a href="https://www.zacks.com/stock/news/3050221/robinhood-markets-inc-hood-is-a-trending-stock-facts-to-know-before-betting-on-it">zacks.com</a></li>
+    <li>Morningstar fair value via relay (paywalled — verify directly): <a href="https://www.stockvane.com/quote/hood/valuation/">stockvane.com</a></li>
+    <li>Short interest: <a href="https://quantellect.ai/us/stocks/nasdaq/hood/short-interest">quantellect.ai</a></li>
+  </ul>
+  <h3>Industry and regulation</h3>
+  <ul class="sources">
+    <li>Schwab Q3 2026 earnings release: <a href="https://content.schwab.com/web/retail/public/about-schwab/schwab_q3_2026_earnings_release.pdf">content.schwab.com</a></li>
+    <li>Interactive Brokers earnings release: <a href="https://www.interactivebrokers.com/mkt/getFileNew.php?file=latestEarningsPR">interactivebrokers.com</a></li>
+    <li>Fidelity Q3 2026 business update: <a href="https://about.fidelity.com/data-and-insights/q3-2026-business-update">about.fidelity.com</a></li>
+    <li>Morgan Stanley Q3 2026 supplement: <a href="https://www.morganstanley.com/about-us-ir/shareholder/3q2026.pdf">morganstanley.com</a></li>
+    <li>Prediction-market litigation tracker: <a href="https://volumerace.com/legal">volumerace.com/legal</a></li>
+    <li>States' suit against CFTC rule: <a href="https://policyquant.com/news/24-states-sue-cftc-block-prediction-markets-sports-event-contracts-rule-2026/">policyquant.com</a></li>
+    <li>Robinhood v. Dreitzer docket tracker: <a href="https://ticker-tracker.com/legal/cases/robinhood-v-dreitzer">ticker-tracker.com</a></li>
+    <li>CLARITY Act status: <a href="https://crypto.news/us/clarity-act/">crypto.news</a></li>
+    <li>GENIUS Act OCC framework (Chapman alert): <a href="https://www.chapman.com/media/publication/15228_Chapman-Alert_E2_80_93OCC-Finalizes-Stablecoin-Framework_E2_80_93110626.pdf">chapman.com</a></li>
+    <li>SEC tokenized-stock rules coverage: <a href="https://www.tradingview.com/news/cointelegraph:5e14fca06094b:0-winners-and-losers-of-the-sec-s-new-tokenized-stocks-rules">tradingview.com</a></li>
+    <li>Robinhood National Trust Bank application (OCC): <a href="https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/robinhood-national-trust-bank.pdf">occ.gov</a></li>
+    <li>Robinhood Chain Q3 estimates: <a href="https://data.arco.financial/en/fundamentals/reports/robinhood-chain-2026-q3">data.arco.financial</a></li>
+  </ul>
+</section>
+
+<footer class="foot">
+  HOOD Full Underwrite — December 2026 · Hold 5/10 · Target $87 · Reference close $76.64 (24 Dec 2026) · Accumulate ≤$65 / add ≤$55, recommendation only, no gate installed. Prepared 25 December 2026 from desk research; verification items listed in Section 10 remain open.
+</footer>
+</div>
+<script>
+(function(){
+  var root=document.documentElement;
+  document.getElementById('themeBtn').addEventListener('click',function(){
+    var cur=root.getAttribute('data-theme');
+    var dark = cur==='dark' || (cur==='auto' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    root.setAttribute('data-theme', dark ? 'light' : 'dark');
+  });
+  function download(name, content, type){
+    var blob=new Blob([content],{type:type});
+    var a=document.createElement('a');
+    a.href=URL.createObjectURL(blob); a.download=name;
+    document.body.appendChild(a); a.click();
+    setTimeout(function(){URL.revokeObjectURL(a.href); a.remove();},400);
+  }
+  document.getElementById('dlBtn').addEventListener('click',function(){
+    download('hood-full-underwrite-december-2026.html','<!doctype html>\n'+document.documentElement.outerHTML,'text/html');
+  });
+  function transcriptText(){
+    var ps=document.querySelectorAll('#transcript p'), out=['HOOD Full Underwrite — December 2026','Podcast transcript: Muse & Alex','Hold 5/10 · Target $87 · Reference close $76.64 (24 Dec 2026)',''];
+    ps.forEach(function(p){out.push(p.textContent.trim()); out.push('');});
+    return out.join('\n');
+  }
+  document.getElementById('dlTranscriptBtn').addEventListener('click',function(){
+    download('hood-podcast-transcript-december-2026.txt',transcriptText(),'text/plain');
+  });
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var btn=this;
+    function done(){btn.textContent='Copied ✓'; setTimeout(function(){btn.textContent='Copy transcript';},2000);}
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(transcriptText()).then(done,function(){fallback();});
+    } else fallback();
+    function fallback(){
+      var ta=document.createElement('textarea'); ta.value=transcriptText();
+      document.body.appendChild(ta); ta.select();
+      try{document.execCommand('copy'); done();}catch(e){btn.textContent='Copy failed — use download';}
+      ta.remove();
+    }
+  });
+})();
+</script>
+</body>
+</html>
