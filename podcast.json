@@ -1,260 +1,276 @@
 {
-  "episodes": [
-    {
-      "title": "Top Ideas Heading into 2027",
-      "date": "2026-12-24",
-      "duration": "17:51",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-top-ideas-2027-2026-12-24.mp3",
-      "summary": "Seven projected winners ranked gate-first, six losers to avoid, and the January 2027 catalyst gauntlet."
-    },
-    {
-      "title": "The Midday Update: Thursday, December 24, 2026",
-      "date": "2026-12-24",
-      "duration": "09:09",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-midday-2026-12-24.mp3",
-      "summary": "Christmas Eve early-close wrap: indexes gain on the extended trade truce while semiconductors fade after President Trump says he will sign the chip export bill, Anthropic extends its jump, and only the GEV and CAT gates sit in zone on closing prices."
-    },
-    {
-      "title": "The Morning Brief: Thursday, December 24, 2026",
-      "date": "2026-12-24",
-      "duration": "7:49",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-morning-2026-12-24.mp3",
-      "summary": "Christmas Eve half-session with futures higher on the extended US-China truce, the unsigned chip bill's January 1 deadline, and only the GEV and CAT gates in zone."
-    },
-    {
-      "title": "The Daily Close: Wednesday, December 23, 2026",
-      "date": "2026-12-23",
-      "duration": "11:28",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-daily-2026-12-23.mp3",
-      "summary": "Stocks rally through a three-year high in core PCE as oil gives back its Iran premium and Washington extends the China trade truce to July, Nvidia recovers most of Tuesday's drop while Anthropic jumps eleven percent, and only the GEV and CAT gates sit in zone into Christmas."
-    },
-    {
-      "title": "The Midday Update: Wednesday, December 23, 2026",
-      "date": "2026-12-23",
-      "duration": "08:46",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-midday-2026-12-23.mp3",
-      "summary": "Stocks edge higher despite core PCE at a three-year high as oil gives back its Iran premium, chips bounce selectively while China weighs rare earth curbs, Anthropic jumps nine percent, and only the GEV and CAT gates sit in zone into Christmas."
-    },
-    {
-      "title": "The Morning Brief: Wednesday, December 23, 2026",
-      "date": "2026-12-23",
-      "duration": "08:46",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-morning-2026-12-23.mp3",
-      "summary": "November PCE runs warmer year over year and President Trump wavers on signing the chip-export bill while oil gives back its Iran risk premium, with only the GEV and CAT gates in zone into the last full session before Christmas."
-    },
-    {
-      "title": "The Daily Close: Tuesday, December 22, 2026",
-      "date": "2026-12-22",
-      "duration": "10:35",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-daily-2026-12-22.mp3",
-      "summary": "The chip-export selloff and an S&P governance downgrade of Nvidia end the four-day rally, but energy and megacap offsets lift the portfolio 0.13% as export 74 rotates out of CRM, QCOM and GEHC into Caterpillar and GE Vernova, with only the GEV and CAT gates in zone into Wednesday's PCE print."
-    },
-    {
-      "title": "The Midday Update: Tuesday, December 22, 2026",
-      "date": "2026-12-22",
-      "duration": "08:05",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-midday-2026-12-22.mp3",
-      "summary": "The chip-export selloff deepens to 3-5% across the held complex and Anthropic falls 8.6% while consumer confidence collapses to 92.2, the 20-year auction clears cleanly at 5.440%, and only the GEV and CAT gates sit in zone into Wednesday's PCE print."
-    },
-    {
-      "title": "The Morning Brief: Tuesday, December 22, 2026",
-      "date": "2026-12-22",
-      "duration": "08:28",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-morning-2026-12-22.mp3",
-      "summary": "The House sends the chip-export bill to President Trump 331-0 and the held chip complex falls 3-5% premarket while megacaps hold up, the 10-year sits above 5% and Brent near $92 into Wednesday's PCE print, and only the GEV and CAT gates sit in zone."
-    },
-    {
-      "title": "The Daily Close: Monday, December 21, 2026",
-      "date": "2026-12-21",
-      "duration": "10:15",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-daily-2026-12-21.mp3",
-      "summary": "Fourth straight index gain with the 10-year above 5% as Alphabet and Amazon carry the portfolio, the House passes the chip export bill 331-0 after the bell, and only the GEV and CAT gates sit in zone."
-    },
-    {
-      "title": "The Midday Update: Monday, December 21, 2026",
-      "date": "2026-12-21",
-      "duration": "8:28",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-midday-2026-12-21.mp3",
-      "summary": "Alphabet and platform megacaps carry a split midday tape while chip equipment and Anthropic sell off ahead of the House chip-export vote, the 10-year pushes above 5%, and only the GEV and CAT gates sit in zone."
-    },
-    {
-      "title": "The Morning Brief: Monday, December 21, 2026",
-      "date": "2026-12-21",
-      "duration": "8:26",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-morning-2026-12-21.mp3",
-      "summary": "Futures rise on Alphabet's Gemini Helium launch as the Senate chip export package heads to the House, Anthropic joins the Nasdaq-100, Brent holds above $90, and only the GEV and CAT gates sit in zone into Wednesday's PCE print."
-    },
-    {
-      "title": "The Week Ahead: December 21\u201325, 2026",
-      "date": "2026-12-20",
-      "duration": "22:17",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-2026-12-21.mp3",
-      "summary": "Christmas week: Wednesday PCE and GDP, Anthropic's Nasdaq-100 debut, no held earnings, and only the GEV and CAT gates in zone."
-    },
-    {
-      "title": "The Daily Close: Friday, December 18, 2026",
-      "date": "2026-12-18",
-      "duration": "9:44",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-daily-2026-12-18.mp3",
-      "summary": "A third straight rally through record triple witching lifted the S&P 1.5% to 7,301 and the listed portfolio about $18.7K: Micron was sold after a record quarter, Anthropic jumped 12.8% into the Nasdaq-100, CAT's target was corrected to $700, and only the GEV and CAT gates remain in zone into Wednesday's PCE print."
-    },
-    {
-      "title": "Alphabet, Two Ways: GOOG and GOOGN \u2014 December 2026",
-      "date": "2026-12-18",
-      "duration": "11:34",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-alphabet-2026-12-18.mp3",
-      "summary": "Desk discussion of GOOG (Buy 6/10, $430) and GOOGN depositary shares (Buy 6/10, $48): Cloud backlog, capex cap, payoff crossover, gates."
-    },
-    {
-      "title": "Caterpillar: Great Business, Fair Price \u2014 December 2026",
-      "date": "2026-12-18",
-      "duration": "13:53",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-caterpillar-2026-12-18.mp3",
-      "summary": "Desk discussion of the CAT re-underwrite (entry 189): Buy 6/10, target cut $850 to $700, backlog quality, two-anchor valuation, gate and sizing."
-    },
-    {
-      "title": "The Midday Update: Friday, December 18, 2026",
-      "date": "2026-12-18",
-      "duration": "8:39",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-midday-2026-12-18.mp3",
-      "summary": "Stocks rally for a third day despite Micron's slide as sentiment improves and Anthropic jumps into its Nasdaq-100 inclusion, with only the GEV and CAT gates in zone into a record triple-witching close."
-    },
-    {
-      "title": "The Morning Brief: Friday, December 18, 2026",
-      "date": "2026-12-18",
-      "duration": "7:45",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-morning-2026-12-18.mp3",
-      "summary": "Micron's record quarter is being sold premarket as futures dip into triple witching, the Bank of Japan hikes to 1.50%, and only the GEV and CAT gates sit in zone."
-    },
-    {
-      "title": "The Daily Close: Thursday, December 17, 2026",
-      "date": "2026-12-17",
-      "duration": "11:18",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-daily-2026-12-17.mp3",
-      "summary": "Lutnick defended Nvidia's licences and the stock surged 11.8%, lifting the S&P 3.2% and the listed portfolio about $35K: the gate queue shrank to GEV and CAT, and Micron posted a record quarter after the bell only to fall on expectations."
-    },
-    {
-      "title": "The Morning Brief: Thursday, December 17, 2026",
-      "date": "2026-12-17",
-      "duration": "7:23",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-morning-2026-12-17.mp3",
-      "summary": "Chips rally for a second day into a near-5% 10-year yield as Lutnick testifies on Nvidia export controls, Alphabet settles with the FTC for $1B, and Micron reports tonight."
-    },
-    {
-      "title": "The Daily Close: Wednesday, December 16, 2026",
-      "date": "2026-12-16",
-      "duration": "11:51",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-daily-2026-12-16.mp3",
-      "summary": "Chips led a rebound as Jabil raised its AI outlook and Apple committed $8.5B to Micron memory: GE Vernova jumped 8.6% on a doubled dividend, Dell and Qualcomm surged, Salesforce fell on a KeyBanc downgrade, and Nvidia sits in its accumulate band ahead of Lutnick and Micron."
-    },
-    {
-      "title": "The Daily Close: Tuesday, December 15, 2026",
-      "date": "2026-12-15",
-      "duration": "12:09",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-daily-2026-12-15.mp3",
-      "summary": "Hot core PPI sank stocks for a second day despite Oracle's near-10% jump: Nvidia fell on reported China shipment suspensions, Anthropic absorbed its first big lockup release, and export 72 records the Uber exit."
-    },
-    {
-      "title": "The Daily Close: Monday, December 14, 2026",
-      "date": "2026-12-14",
-      "duration": "12:07",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-daily-2026-12-14.mp3",
-      "summary": "The S&P slipped below 7,000 as banks and megacaps led the fade: Nvidia closed through its reassess line, Bristol Myers fell 8.4% on a failed stroke trial, and Oracle beat after the bell while burning cash."
-    },
-    {
-      "title": "The Week Ahead: December 14\u201318, 2026 \u2014 Higher for Longer",
-      "date": "2026-12-13",
-      "duration": "29:20",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-2026-12-14.mp3",
-      "summary": "Can AI growth and a tightening Fed coexist? Oracle on funding, Micron on memory, Nvidia's political week, and what would actually break a thesis."
-    },
-    {
-      "title": "Portfolio Conversations \u2014 TSMC: The Economics Behind the AI Revolution",
-      "date": "2026-12-12",
-      "duration": "50:23",
-      "hosts": "Maya & Ben",
-      "file": "podcasts/portfolio-conversations-tsmc-2026-12-12.mp3",
-      "summary": "Manufacturing dominance, the capex super cycle and cash conversion: what TSMC must earn to justify $330.97, and why the next dollar can wait for $285\u2013305."
-    },
-    {
-      "title": "The AI Investment Cycle: Funding the Buildout \u2014 December 2026",
-      "date": "2026-12-12",
-      "duration": "21:07",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-ai-cycle-2026-12-12.mp3",
-      "summary": "A hawkish Fed week through the whole AI stack \u2014 chips, infrastructure, cloud and software \u2014 and what the 4.6% dot means for the investment cycle."
-    },
-    {
-      "title": "The Daily Close: Friday, December 11, 2026",
-      "date": "2026-12-11",
-      "duration": "11:43",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-daily-2026-12-11.mp3",
-      "summary": "A partial bounce after Thursday's washout: Broadcom's cash-flow win, Nvidia testing the reassess line, Dell's disintermediation question, and oil's 6% slide."
-    },
-    {
-      "title": "The Daily Close: Thursday, December 10, 2026",
-      "date": "2026-12-10",
-      "duration": "11:41",
-      "hosts": "Muse & Alex",
-      "file": "podcasts/portfolio-intelligence-daily-2026-12-10.mp3",
-      "summary": "A washout day: the S&P fell 2.9% as Nscale paused its Anthropic data center, Nvidia's Huang admitted chips were diverted to China, and the Adobe close-lock held the $2,000 sleeve."
-    },
-    {
-      "date": "2026-12-09",
-      "duration": "11:27",
-      "file": "podcasts/portfolio-intelligence-daily-2026-12-09.mp3",
-      "hosts": "Muse & Alex",
-      "summary": "The biggest day of the month delivered: the Fed hiked 25bp but tightened through the dots, Broadcom beat and raised while flagging a $50B financing exposure, Adobe's guide missed, and Nvidia's 10-Q landed on time.",
-      "title": "The Daily Close: Wednesday, December 9, 2026"
-    },
-    {
-      "date": "2026-12-08",
-      "duration": "11:21",
-      "file": "podcasts/portfolio-intelligence-daily-2026-12-08.mp3",
-      "hosts": "Muse & Alex",
-      "summary": "A narrow software-led bounce ahead of the Fed \u2014 Microsoft up 4% while Nvidia fell a fifth straight session and Uber was downgraded \u2014 with the Fed, Broadcom, Adobe, and Nvidia's 10-Q all landing Wednesday.",
-      "title": "The Daily Close: Tuesday, December 8, 2026"
-    },
-    {
-      "date": "2026-12-07",
-      "duration": "9:09",
-      "file": "podcasts/portfolio-intelligence-daily-2026-12-07.mp3",
-      "hosts": "Muse & Alex",
-      "summary": "The AI complex led a second straight down day; the portfolio fell just 0.16% while Meta jumped nearly 4% \u2014 and Wednesday brings the Fed, Broadcom, Adobe, and Nvidia\u2019s 10-Q.",
-      "title": "The Daily Close: Monday, December 7, 2026"
-    },
-    {
-      "date": "2026-12-06",
-      "duration": "17:56",
-      "file": "podcasts/portfolio-intelligence-2026-12-07.mp3",
-      "hosts": "Muse & Alex",
-      "summary": "The Fed meets, Broadcom reports, TSMC publishes November sales, CPI lands, and Nvidia's late 10-Q.",
-      "title": "The Week Ahead: December 7\u201311, 2026"
-    }
-  ]
+ "episodes": [
+  {
+   "title": "Robinhood: The Casino Learns to Bank",
+   "date": "2026-12-25",
+   "duration": "15:16",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-robinhood-2026-12-25.mp3",
+   "summary": "Robinhood underwrite: prediction markets, revenue quality, and the January legal binary."
+  },
+  {
+   "title": "Bloom Energy: Selling Time to Power",
+   "date": "2026-12-25",
+   "duration": "18:15",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-bloom-energy-2026-12-25.mp3",
+   "summary": "Bloom Energy underwrite and the power/electrification industry: transformers, grid queues, GEV/CAT peers."
+  },
+  {
+   "title": "Top Ideas Heading into 2027",
+   "date": "2026-12-24",
+   "duration": "17:51",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-top-ideas-2027-2026-12-24.mp3",
+   "summary": "Seven projected winners ranked gate-first, six losers to avoid, and the January 2027 catalyst gauntlet."
+  },
+  {
+   "title": "The Midday Update: Thursday, December 24, 2026",
+   "date": "2026-12-24",
+   "duration": "09:09",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-midday-2026-12-24.mp3",
+   "summary": "Christmas Eve early-close wrap: indexes gain on the extended trade truce while semiconductors fade after President Trump says he will sign the chip export bill, Anthropic extends its jump, and only the GEV and CAT gates sit in zone on closing prices."
+  },
+  {
+   "title": "The Morning Brief: Thursday, December 24, 2026",
+   "date": "2026-12-24",
+   "duration": "7:49",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-morning-2026-12-24.mp3",
+   "summary": "Christmas Eve half-session with futures higher on the extended US-China truce, the unsigned chip bill's January 1 deadline, and only the GEV and CAT gates in zone."
+  },
+  {
+   "title": "The Daily Close: Wednesday, December 23, 2026",
+   "date": "2026-12-23",
+   "duration": "11:28",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-daily-2026-12-23.mp3",
+   "summary": "Stocks rally through a three-year high in core PCE as oil gives back its Iran premium and Washington extends the China trade truce to July, Nvidia recovers most of Tuesday's drop while Anthropic jumps eleven percent, and only the GEV and CAT gates sit in zone into Christmas."
+  },
+  {
+   "title": "The Midday Update: Wednesday, December 23, 2026",
+   "date": "2026-12-23",
+   "duration": "08:46",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-midday-2026-12-23.mp3",
+   "summary": "Stocks edge higher despite core PCE at a three-year high as oil gives back its Iran premium, chips bounce selectively while China weighs rare earth curbs, Anthropic jumps nine percent, and only the GEV and CAT gates sit in zone into Christmas."
+  },
+  {
+   "title": "The Morning Brief: Wednesday, December 23, 2026",
+   "date": "2026-12-23",
+   "duration": "08:46",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-morning-2026-12-23.mp3",
+   "summary": "November PCE runs warmer year over year and President Trump wavers on signing the chip-export bill while oil gives back its Iran risk premium, with only the GEV and CAT gates in zone into the last full session before Christmas."
+  },
+  {
+   "title": "The Daily Close: Tuesday, December 22, 2026",
+   "date": "2026-12-22",
+   "duration": "10:35",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-daily-2026-12-22.mp3",
+   "summary": "The chip-export selloff and an S&P governance downgrade of Nvidia end the four-day rally, but energy and megacap offsets lift the portfolio 0.13% as export 74 rotates out of CRM, QCOM and GEHC into Caterpillar and GE Vernova, with only the GEV and CAT gates in zone into Wednesday's PCE print."
+  },
+  {
+   "title": "The Midday Update: Tuesday, December 22, 2026",
+   "date": "2026-12-22",
+   "duration": "08:05",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-midday-2026-12-22.mp3",
+   "summary": "The chip-export selloff deepens to 3-5% across the held complex and Anthropic falls 8.6% while consumer confidence collapses to 92.2, the 20-year auction clears cleanly at 5.440%, and only the GEV and CAT gates sit in zone into Wednesday's PCE print."
+  },
+  {
+   "title": "The Morning Brief: Tuesday, December 22, 2026",
+   "date": "2026-12-22",
+   "duration": "08:28",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-morning-2026-12-22.mp3",
+   "summary": "The House sends the chip-export bill to President Trump 331-0 and the held chip complex falls 3-5% premarket while megacaps hold up, the 10-year sits above 5% and Brent near $92 into Wednesday's PCE print, and only the GEV and CAT gates sit in zone."
+  },
+  {
+   "title": "The Daily Close: Monday, December 21, 2026",
+   "date": "2026-12-21",
+   "duration": "10:15",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-daily-2026-12-21.mp3",
+   "summary": "Fourth straight index gain with the 10-year above 5% as Alphabet and Amazon carry the portfolio, the House passes the chip export bill 331-0 after the bell, and only the GEV and CAT gates sit in zone."
+  },
+  {
+   "title": "The Midday Update: Monday, December 21, 2026",
+   "date": "2026-12-21",
+   "duration": "8:28",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-midday-2026-12-21.mp3",
+   "summary": "Alphabet and platform megacaps carry a split midday tape while chip equipment and Anthropic sell off ahead of the House chip-export vote, the 10-year pushes above 5%, and only the GEV and CAT gates sit in zone."
+  },
+  {
+   "title": "The Morning Brief: Monday, December 21, 2026",
+   "date": "2026-12-21",
+   "duration": "8:26",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-morning-2026-12-21.mp3",
+   "summary": "Futures rise on Alphabet's Gemini Helium launch as the Senate chip export package heads to the House, Anthropic joins the Nasdaq-100, Brent holds above $90, and only the GEV and CAT gates sit in zone into Wednesday's PCE print."
+  },
+  {
+   "title": "The Week Ahead: December 21\u201325, 2026",
+   "date": "2026-12-20",
+   "duration": "22:17",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-2026-12-21.mp3",
+   "summary": "Christmas week: Wednesday PCE and GDP, Anthropic's Nasdaq-100 debut, no held earnings, and only the GEV and CAT gates in zone."
+  },
+  {
+   "title": "The Daily Close: Friday, December 18, 2026",
+   "date": "2026-12-18",
+   "duration": "9:44",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-daily-2026-12-18.mp3",
+   "summary": "A third straight rally through record triple witching lifted the S&P 1.5% to 7,301 and the listed portfolio about $18.7K: Micron was sold after a record quarter, Anthropic jumped 12.8% into the Nasdaq-100, CAT's target was corrected to $700, and only the GEV and CAT gates remain in zone into Wednesday's PCE print."
+  },
+  {
+   "title": "Alphabet, Two Ways: GOOG and GOOGN \u2014 December 2026",
+   "date": "2026-12-18",
+   "duration": "11:34",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-alphabet-2026-12-18.mp3",
+   "summary": "Desk discussion of GOOG (Buy 6/10, $430) and GOOGN depositary shares (Buy 6/10, $48): Cloud backlog, capex cap, payoff crossover, gates."
+  },
+  {
+   "title": "Caterpillar: Great Business, Fair Price \u2014 December 2026",
+   "date": "2026-12-18",
+   "duration": "13:53",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-caterpillar-2026-12-18.mp3",
+   "summary": "Desk discussion of the CAT re-underwrite (entry 189): Buy 6/10, target cut $850 to $700, backlog quality, two-anchor valuation, gate and sizing."
+  },
+  {
+   "title": "The Midday Update: Friday, December 18, 2026",
+   "date": "2026-12-18",
+   "duration": "8:39",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-midday-2026-12-18.mp3",
+   "summary": "Stocks rally for a third day despite Micron's slide as sentiment improves and Anthropic jumps into its Nasdaq-100 inclusion, with only the GEV and CAT gates in zone into a record triple-witching close."
+  },
+  {
+   "title": "The Morning Brief: Friday, December 18, 2026",
+   "date": "2026-12-18",
+   "duration": "7:45",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-morning-2026-12-18.mp3",
+   "summary": "Micron's record quarter is being sold premarket as futures dip into triple witching, the Bank of Japan hikes to 1.50%, and only the GEV and CAT gates sit in zone."
+  },
+  {
+   "title": "The Daily Close: Thursday, December 17, 2026",
+   "date": "2026-12-17",
+   "duration": "11:18",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-daily-2026-12-17.mp3",
+   "summary": "Lutnick defended Nvidia's licences and the stock surged 11.8%, lifting the S&P 3.2% and the listed portfolio about $35K: the gate queue shrank to GEV and CAT, and Micron posted a record quarter after the bell only to fall on expectations."
+  },
+  {
+   "title": "The Morning Brief: Thursday, December 17, 2026",
+   "date": "2026-12-17",
+   "duration": "7:23",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-morning-2026-12-17.mp3",
+   "summary": "Chips rally for a second day into a near-5% 10-year yield as Lutnick testifies on Nvidia export controls, Alphabet settles with the FTC for $1B, and Micron reports tonight."
+  },
+  {
+   "title": "The Daily Close: Wednesday, December 16, 2026",
+   "date": "2026-12-16",
+   "duration": "11:51",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-daily-2026-12-16.mp3",
+   "summary": "Chips led a rebound as Jabil raised its AI outlook and Apple committed $8.5B to Micron memory: GE Vernova jumped 8.6% on a doubled dividend, Dell and Qualcomm surged, Salesforce fell on a KeyBanc downgrade, and Nvidia sits in its accumulate band ahead of Lutnick and Micron."
+  },
+  {
+   "title": "The Daily Close: Tuesday, December 15, 2026",
+   "date": "2026-12-15",
+   "duration": "12:09",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-daily-2026-12-15.mp3",
+   "summary": "Hot core PPI sank stocks for a second day despite Oracle's near-10% jump: Nvidia fell on reported China shipment suspensions, Anthropic absorbed its first big lockup release, and export 72 records the Uber exit."
+  },
+  {
+   "title": "The Daily Close: Monday, December 14, 2026",
+   "date": "2026-12-14",
+   "duration": "12:07",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-daily-2026-12-14.mp3",
+   "summary": "The S&P slipped below 7,000 as banks and megacaps led the fade: Nvidia closed through its reassess line, Bristol Myers fell 8.4% on a failed stroke trial, and Oracle beat after the bell while burning cash."
+  },
+  {
+   "title": "The Week Ahead: December 14\u201318, 2026 \u2014 Higher for Longer",
+   "date": "2026-12-13",
+   "duration": "29:20",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-2026-12-14.mp3",
+   "summary": "Can AI growth and a tightening Fed coexist? Oracle on funding, Micron on memory, Nvidia's political week, and what would actually break a thesis."
+  },
+  {
+   "title": "Portfolio Conversations \u2014 TSMC: The Economics Behind the AI Revolution",
+   "date": "2026-12-12",
+   "duration": "50:23",
+   "hosts": "Maya & Ben",
+   "file": "podcasts/portfolio-conversations-tsmc-2026-12-12.mp3",
+   "summary": "Manufacturing dominance, the capex super cycle and cash conversion: what TSMC must earn to justify $330.97, and why the next dollar can wait for $285\u2013305."
+  },
+  {
+   "title": "The AI Investment Cycle: Funding the Buildout \u2014 December 2026",
+   "date": "2026-12-12",
+   "duration": "21:07",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-ai-cycle-2026-12-12.mp3",
+   "summary": "A hawkish Fed week through the whole AI stack \u2014 chips, infrastructure, cloud and software \u2014 and what the 4.6% dot means for the investment cycle."
+  },
+  {
+   "title": "The Daily Close: Friday, December 11, 2026",
+   "date": "2026-12-11",
+   "duration": "11:43",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-daily-2026-12-11.mp3",
+   "summary": "A partial bounce after Thursday's washout: Broadcom's cash-flow win, Nvidia testing the reassess line, Dell's disintermediation question, and oil's 6% slide."
+  },
+  {
+   "title": "The Daily Close: Thursday, December 10, 2026",
+   "date": "2026-12-10",
+   "duration": "11:41",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-daily-2026-12-10.mp3",
+   "summary": "A washout day: the S&P fell 2.9% as Nscale paused its Anthropic data center, Nvidia's Huang admitted chips were diverted to China, and the Adobe close-lock held the $2,000 sleeve."
+  },
+  {
+   "date": "2026-12-09",
+   "duration": "11:27",
+   "file": "podcasts/portfolio-intelligence-daily-2026-12-09.mp3",
+   "hosts": "Muse & Alex",
+   "summary": "The biggest day of the month delivered: the Fed hiked 25bp but tightened through the dots, Broadcom beat and raised while flagging a $50B financing exposure, Adobe's guide missed, and Nvidia's 10-Q landed on time.",
+   "title": "The Daily Close: Wednesday, December 9, 2026"
+  },
+  {
+   "date": "2026-12-08",
+   "duration": "11:21",
+   "file": "podcasts/portfolio-intelligence-daily-2026-12-08.mp3",
+   "hosts": "Muse & Alex",
+   "summary": "A narrow software-led bounce ahead of the Fed \u2014 Microsoft up 4% while Nvidia fell a fifth straight session and Uber was downgraded \u2014 with the Fed, Broadcom, Adobe, and Nvidia's 10-Q all landing Wednesday.",
+   "title": "The Daily Close: Tuesday, December 8, 2026"
+  },
+  {
+   "date": "2026-12-07",
+   "duration": "9:09",
+   "file": "podcasts/portfolio-intelligence-daily-2026-12-07.mp3",
+   "hosts": "Muse & Alex",
+   "summary": "The AI complex led a second straight down day; the portfolio fell just 0.16% while Meta jumped nearly 4% \u2014 and Wednesday brings the Fed, Broadcom, Adobe, and Nvidia\u2019s 10-Q.",
+   "title": "The Daily Close: Monday, December 7, 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "duration": "17:56",
+   "file": "podcasts/portfolio-intelligence-2026-12-07.mp3",
+   "hosts": "Muse & Alex",
+   "summary": "The Fed meets, Broadcom reports, TSMC publishes November sales, CPI lands, and Nvidia's late 10-Q.",
+   "title": "The Week Ahead: December 7\u201311, 2026"
+  }
+ ]
 }

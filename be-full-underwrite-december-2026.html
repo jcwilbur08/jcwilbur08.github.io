@@ -1,0 +1,636 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>BE Full Underwrite — December 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,650;8..60,800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef1f5; --panel:#ffffff; --panel2:#f6f8fa; --ink:#14202e; --muted:#5a6b7c;
+  --line:#d7dee6; --accent:#b97d10; --accent2:#0e6e6b; --good:#177245; --bad:#b23a2e;
+  --cover1:#0a1626; --cover2:#0d3b4c; --cover3:#7a5410;
+  --shadow:0 10px 30px rgba(16,32,48,.10);
+}
+html[data-theme="dark"]{
+  --bg:#0a111c; --panel:#101b2a; --panel2:#0d1624; --ink:#e8eef5; --muted:#9db0c3;
+  --line:#243449; --accent:#e0a83c; --accent2:#3ec6bd; --good:#4cc38a; --bad:#ff8a7a;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,sans-serif;
+  font-size:17px;line-height:1.62;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button{min-height:40px;font:inherit;cursor:pointer}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px 70px}
+/* cover */
+.cover{margin:0 -18px;padding:52px 26px 34px;color:#f2f6fa;border-radius:0 0 22px 22px;
+  background:linear-gradient(135deg,var(--cover1) 0%,var(--cover2) 58%,var(--cover3) 135%)}
+.cover .kicker{font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:#f0c169}
+.cover h1{font-family:"Source Serif 4",Georgia,serif;font-weight:800;font-size:clamp(34px,6.4vw,58px);line-height:1.05;margin:14px 0 10px}
+.cover .sub{font-size:clamp(16px,2.6vw,20px);color:#cfe0ee;max-width:760px;margin:0}
+.cover .meta{margin-top:20px;font-size:14px;color:#a9bfd2;font-family:"IBM Plex Mono",monospace}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.toolbar button{background:rgba(255,255,255,.10);color:#fff;border:1px solid rgba(255,255,255,.45);
+  border-radius:999px;padding:9px 18px;font-weight:600}
+.toolbar button:hover{background:rgba(255,255,255,.22)}
+/* rating strip */
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);
+  border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:22px 0;box-shadow:var(--shadow)}
+.strip div{background:var(--panel);padding:16px 18px}
+.strip .lab{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.strip .val{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(22px,4vw,32px);font-weight:800;line-height:1.15;margin-top:4px}
+.strip .note{font-size:13.5px;color:var(--muted);margin-top:3px}
+.hold{color:var(--accent)}
+/* toc */
+.toc{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 24px;box-shadow:var(--shadow)}
+.toc h2{margin:0 0 10px;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.toc ol{margin:0;padding-left:22px;columns:2;column-gap:44px}
+.toc li{margin:5px 0;break-inside:avoid}
+.toc a{color:var(--ink);text-decoration:none;font-weight:550}
+.toc a:hover{color:var(--accent2);text-decoration:underline}
+/* sections */
+section{margin-top:44px}
+h2.sec{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(26px,4.6vw,36px);font-weight:800;line-height:1.15;margin:0 0 6px}
+.secnum{font-family:"IBM Plex Mono",monospace;color:var(--accent);font-size:15px;letter-spacing:.1em}
+.lede{font-size:19px;color:var(--ink)}
+p{margin:12px 0}
+.small{font-size:14.5px;color:var(--muted)}
+strong{font-weight:700}
+.callout{border:1px solid var(--line);border-top:4px solid var(--accent);background:var(--panel);
+  border-radius:14px;padding:18px 22px;margin:20px 0;box-shadow:var(--shadow)}
+.callout.teal{border-top-color:var(--accent2)}
+.callout.red{border-top-color:var(--bad)}
+.callout h3{margin:0 0 8px;font-size:17px}
+.callout p{margin:6px 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow)}
+.card h3{margin:0 0 8px;font-size:16.5px}
+.card p{margin:6px 0;font-size:15.5px}
+.tag{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;
+  padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted);vertical-align:middle}
+.tag.rep{color:var(--good);border-color:var(--good)}
+.tag.calc{color:var(--accent2);border-color:var(--accent2)}
+.tag.est{color:var(--accent);border-color:var(--accent)}
+.tag.op{color:var(--bad);border-color:var(--bad)}
+/* tables */
+.tbl{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:18px 0;box-shadow:var(--shadow)}
+.tbl table{width:100%;border-collapse:collapse;font-size:15px;table-layout:fixed}
+.tbl td,.tbl th,.tbl caption{overflow-wrap:break-word}
+.tbl caption{text-align:left;font-weight:700;padding:14px 18px 4px;font-size:15.5px}
+.tbl th{text-align:left;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);
+  padding:10px 14px;border-bottom:2px solid var(--line);vertical-align:bottom}
+.tbl td{padding:9px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl tr:last-child td{border-bottom:none}
+.tbl td.n,.tbl th.n{text-align:right;font-family:"IBM Plex Mono",monospace;font-size:14px;white-space:nowrap}
+.tbl .tot td{font-weight:700;background:var(--panel2)}
+.pos{color:var(--good);font-weight:600}.neg{color:var(--bad);font-weight:600}
+/* charts */
+.chart{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px 10px;margin:18px 0;box-shadow:var(--shadow)}
+.chart h3{margin:0 0 4px;font-size:16.5px}
+.chart .cap{font-size:13.5px;color:var(--muted);margin:8px 0 10px}
+.chart svg{width:100%;height:auto;display:block}
+.bar{fill:var(--accent2)} .bar.a{fill:var(--accent)} .bar.g{fill:#8aa3b8} .bar.r{fill:var(--bad)}
+.axis{stroke:var(--line);stroke-width:1}
+.clab{font-family:"IBM Plex Sans",sans-serif;font-size:12.5px;fill:var(--muted)}
+.cval{font-family:"IBM Plex Mono",monospace;font-size:12.5px;font-weight:600;fill:var(--ink)}
+/* podcast */
+.pod{background:linear-gradient(150deg,var(--cover1),var(--cover2));color:#eef4fa;border-radius:18px;padding:26px;margin:20px 0}
+.pod h3{font-family:"Source Serif 4",Georgia,serif;font-size:26px;margin:0 0 6px}
+.pod p{color:#c9daea}
+.pod audio{width:100%;margin:14px 0 6px}
+.pod .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.pod button{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:9px 18px;font-weight:600}
+details.transcript{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:6px 22px;margin:16px 0}
+details.transcript summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:40px}
+.turn{margin:14px 0}
+.turn .who{font-weight:700;color:var(--accent2)}
+/* appendix */
+.sources{font-size:14.5px}
+.sources li{margin:7px 0;overflow-wrap:anywhere}
+.sources a{color:var(--accent2)}
+footer{margin-top:56px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:14px}
+@media(max-width:680px){
+  .strip{grid-template-columns:1fr 1fr}
+  .grid2{grid-template-columns:1fr}
+  .toc ol{columns:1}
+  .tbl table{font-size:13.5px}
+  .tbl td,.tbl th{padding:8px 10px}
+  .tbl td.n{font-size:12.5px;white-space:normal}
+  body{font-size:16px}
+}
+@media print{
+  .toolbar,.pod .row{display:none}
+  body{background:#fff}
+  .cover{border-radius:0}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="cover">
+  <div class="kicker">Portfolio Intelligence · Full Underwrite · December 2026</div>
+  <h1>Bloom Energy (BE): selling time, priced for contracts</h1>
+  <p class="sub">The business inflection is real — record revenue, expanding margins, the only scaled and profitable solid-oxide fuel-cell maker in a power market that cannot build fast enough. The price, however, already discounts framework ceilings as contracted gigawatts. Respect the company; decline to chase the stock.</p>
+  <div class="meta">25 December 2026 · Reference close 24 Dec 2026 (early close): $212.42, −2.34% · BE not held (export 74)</div>
+  <div class="toolbar">
+    <button id="themeBtn" type="button">Dark / light</button>
+    <button id="dlBtn" type="button">Download HTML</button>
+    <a href="#podcast" style="text-decoration:none"><button type="button">Listen to the podcast ↓</button></a>
+  </div>
+</header>
+
+<div class="strip" aria-label="Rating strip">
+  <div><div class="lab">Desk rating</div><div class="val hold">Hold</div><div class="note">Conviction <strong>5/10</strong></div></div>
+  <div><div class="lab">12-month target</div><div class="val">$240</div><div class="note">+13.0% from $212.42 <span class="tag calc">Calculated</span></div></div>
+  <div><div class="lab">Entry discipline</div><div class="val" style="font-size:clamp(19px,3.4vw,26px)">≤$160 / ≤$130</div><div class="note">Accumulate / add — recommendation only, <strong>not installed</strong></div></div>
+  <div><div class="lab">Industrials rank</div><div class="val">4th</div><div class="note">GEV &gt; CAT &gt; VIS &gt; <strong>BE</strong></div></div>
+</div>
+
+<nav class="toc" aria-label="Report map">
+  <h2>Report map</h2>
+  <ol>
+    <li><a href="#verdict">The verdict, and why it is not a Buy</a></li>
+    <li><a href="#business">What Bloom actually sells: time</a></li>
+    <li><a href="#quarter">Q3 2026: a real inflection</a></li>
+    <li><a href="#deals">Frameworks are not orders</a></li>
+    <li><a href="#cash">Profit without cash conversion</a></li>
+    <li><a href="#industry">The industry: queues, transformers, turbine slots</a></li>
+    <li><a href="#peers">Peers: the electrification complex</a></li>
+    <li><a href="#policy">Policy: uniquely favoured, therefore exposed</a></li>
+    <li><a href="#valuation">Valuation: a multiples target, labelled as such</a></li>
+    <li><a href="#risks">Risks, catalysts, checkpoints</a></li>
+    <li><a href="#podcast">Podcast: Muse &amp; Alex discuss BE</a></li>
+    <li><a href="#appendix">Appendix — sources</a></li>
+  </ol>
+</nav>
+
+<section id="verdict">
+  <div class="secnum">01</div>
+  <h2 class="sec">The verdict, and why it is not a Buy</h2>
+  <p class="lede"><strong>Hold, conviction 5/10, target $240.</strong> The arithmetic: $240 ÷ $212.42 − 1 = <strong>+13.0%</strong> <span class="tag calc">Calculated</span>. Under the desk's conviction-anchored scale, a Buy requires conviction 6–7 <em>and</em> at least 10% upside. The upside clears the bar; the conviction does not. That gap is the whole report.</p>
+  <p>Bloom has won the argument that time-to-power is worth paying for, and it is the only company that can sell it at scale today. What it has not yet won is the right to be priced as if every framework were a contract. Two customers were 69% of Q3 revenue; GAAP remaining performance obligations are roughly $0.72B against a company-defined backlog of ~$20B; free cash flow was negative in a record profit quarter; beta is 3.61, short interest 8.5% of float, and insiders sold $151.8M over twelve months with zero open-market buys.</p>
+  <div class="callout">
+    <h3>What would change the rating <span class="tag op">Opinion</span></h3>
+    <p><strong>Up:</strong> contracted-gigawatt disclosure from Oracle or Brookfield at guided margins, Q4 billing that converts contract assets to cash, or price at/below the accumulate level. <strong>Down:</strong> a framework deferral, FY27 guidance below the consensus ramp, or adverse FEOC guidance on the tax credit. Until one of those lands, GEV (Buy 7/10, $1,200, in its ≤$875 gate) and CAT (Buy 6/10, $700, in its ≤$670 gate) remain the better use of the next industrials dollar — both in zone today, both with higher conviction and backlog quality.</p>
+  </div>
+  <div class="grid2">
+    <div class="card"><h3>The bull case in one paragraph</h3>
+      <p>Data-centre demand roughly doubles by 2030; the grid takes 3–7 years; large transformers take ~2.5 years; heavy turbines are slotted into 2030–32; SMRs arrive 2029–30 at earliest. Bloom deploys in months, at 37.9% product gross margin, with a flat 30% federal tax credit no competing gas technology enjoys. If frameworks convert, 2028 earnings power supports ~$320.</p></div>
+    <div class="card"><h3>The bear case in one paragraph</h3>
+      <p>At $212 the market capitalises 2028 delivery at a full industrial multiple today — above every electrification peer on next-year earnings — while contracted obligations cover a fraction of $5.8B in supplier commitments. Morningstar's fair value is $102 (2 stars, no moat, extreme uncertainty); the price sits +108% above it <span class="tag calc">Calculated</span>. A single customer deferral breaks the 2027 ramp.</p></div>
+  </div>
+</section>
+
+<section id="business">
+  <div class="secnum">02</div>
+  <h2 class="sec">What Bloom actually sells: time</h2>
+  <p>Bloom Energy, headquartered in San Jose with over 2,000 employees and US manufacturing, makes solid-oxide fuel cells (SOFCs) that provide on-site, always-on electricity for data centres, semiconductor fabs, utilities, hospitals and campuses. It was added to the S&amp;P 500 in 2026. <span class="tag rep">Reported</span></p>
+  <p>The core product, the <strong>Energy Server 6.5</strong>, is a 325&nbsp;kW net-AC modular unit, scalable in blocks to hundreds of megawatts. It converts fuel electrochemically — no combustion — running primarily on natural gas today, with biogas and hydrogen blends possible. Rated electrical efficiency is 65% LHV when new, degrading to 53% over life (heat rate 5,811–7,127 Btu/kWh HHV); with combined-heat capture, total efficiency exceeds 90%. Normal operation uses no water, and NOx emissions are near zero (0.003 lb/MWh). On gas, CO<sub>2</sub> is 679–833 lb/MWh at stated efficiency — <strong>not zero-carbon</strong>, a point that matters for state clean-energy standards. All shipments are now 800V DC-ready for AI rack architectures. <span class="tag rep">Reported</span></p>
+  <p>The electrolyser (SOEC) — the same platform run in reverse to make hydrogen — is commercially immaterial today: a 1.8&nbsp;MW Jeju Island demo is the visible project, and no separate electrolyser revenue is disclosed. Treat hydrogen as optionality, not an earnings driver.</p>
+  <h3 style="font-family:'Source Serif 4',serif;font-size:22px">Four revenue lines, one direction of travel</h3>
+  <p>Product (server sales), installation (increasingly consult-only as customers hire certified third-party EPCs), service (long-term O&amp;M over the installed base — the annuity), and electricity (PPAs where Bloom or its JVs own the units). The mix is shifting hard toward hardware: product was 75.7% of FY2025 revenue and 86.9% of Q3 2026. Service grows in dollars but dilutes as a share; electricity is now negligible. The financing channel is integral — many contractual "customers" are financing vehicles (Brookfield fund JVs, an AEP subsidiary, Nebius project finance) that buy servers and sell power to ultimate users. Reported customer ≠ ultimate offtaker.</p>
+  <div class="tbl"><table>
+    <caption>Revenue mix — FY2025 vs Q3 2026 ($m)</caption>
+    <tr><th>Line</th><th class="n">FY2025</th><th class="n">Share</th><th class="n">Q3 2026</th><th class="n">Share</th></tr>
+    <tr><td>Product</td><td class="n">1,531.3</td><td class="n">75.7%</td><td class="n">1,073.6</td><td class="n">86.9%</td></tr>
+    <tr><td>Installation</td><td class="n">204.1</td><td class="n">10.1%</td><td class="n">84.9</td><td class="n">6.9%</td></tr>
+    <tr><td>Service</td><td class="n">228.3</td><td class="n">11.3%</td><td class="n">67.6</td><td class="n">5.5%</td></tr>
+    <tr><td>Electricity</td><td class="n">60.4</td><td class="n">3.0%</td><td class="n">9.8</td><td class="n">0.8%</td></tr>
+    <tr class="tot"><td>Total</td><td class="n">2,024.0</td><td class="n">100%</td><td class="n">1,235.8</td><td class="n">100%</td></tr>
+  </table></div>
+  <p class="small">FY2025 as reported via 10-K summaries; Q3 2026 reported 22 Oct 2026; shares calculated. FY2025 revenue grew +37.3% over FY2024's $1,473.9m.</p>
+  <div class="callout teal">
+    <h3>Capacity is cheap and fast — if demand holds</h3>
+    <p>Fremont, California cell capacity is doubling from 1GW/yr to 2GW/yr by end-2026; Newark, Delaware hosts assembly and the electrolyser line; a South Korea JV assembles with SK. Management cites ~$100–150m capex and 6–9 months per incremental GW, with footprint prepared beyond 5GW <span class="tag est">Estimated</span>. Even 2GW/yr is small against the named pipeline — Oracle's 1.2GW contracted, AEP's ~0.7GW, NTT's 0.9GW and Nebius's ~0.33GW alone exceed 3GW. Execution and capacity, not demand headlines, are the constraint; conversely, $5.8B of supplier commitments assume that demand converts.</p>
+  </div>
+</section>
+
+<section id="quarter">
+  <div class="secnum">03</div>
+  <h2 class="sec">Q3 2026: a real inflection</h2>
+  <p class="lede">Nobody should dismiss this print. Revenue more than doubled, product revenue crossed $1B in a quarter for the first time, and operating margin went from 1.5% to 18.2% in a year. <span class="tag rep">Reported</span></p>
+  <div class="tbl"><table>
+    <caption>Q3 2026 results (reported 22 Oct 2026)</caption>
+    <tr><th>Metric</th><th class="n">Q3 2026</th><th class="n">Q2 2026</th><th class="n">Q3 2025</th><th class="n">YoY</th></tr>
+    <tr><td>Revenue</td><td class="n">$1,235.8m</td><td class="n">$1,065.4m</td><td class="n">$519.0m</td><td class="n pos">+138.1%</td></tr>
+    <tr><td>Product revenue</td><td class="n">$1,073.6m</td><td class="n">$935.4m</td><td class="n">$384.3m</td><td class="n pos">+179.4%</td></tr>
+    <tr><td>GAAP gross margin</td><td class="n">33.8%</td><td class="n">33.4%</td><td class="n">29.2%</td><td class="n pos">+453bp</td></tr>
+    <tr><td>Non-GAAP gross margin</td><td class="n">34.5%</td><td class="n">34.3%</td><td class="n">30.4%</td><td class="n pos">+412bp</td></tr>
+    <tr><td>GAAP operating income</td><td class="n">$225.4m</td><td class="n">$182.2m</td><td class="n">$7.8m</td><td class="n pos">+$217.6m</td></tr>
+    <tr><td>Adjusted EBITDA</td><td class="n">$299.5m</td><td class="n">$253.4m</td><td class="n">$59.0m</td><td class="n">—</td></tr>
+    <tr><td>GAAP EPS (diluted)</td><td class="n">$0.78</td><td class="n">$0.62</td><td class="n">−$0.10</td><td class="n">—</td></tr>
+    <tr><td>Non-GAAP EPS (diluted)</td><td class="n">$0.94</td><td class="n">$0.78</td><td class="n">$0.15</td><td class="n">—</td></tr>
+    <tr><td>Diluted shares</td><td class="n">324.3m</td><td class="n">323.3m</td><td class="n">234.9m</td><td class="n">—</td></tr>
+  </table></div>
+  <p>Segment GAAP gross margins tell the quality story: product <strong>37.9%</strong> (from 35.0% a year ago), service <strong>17.8%</strong> (from 11.6%), installation <strong>−4.8%</strong>, electricity 25.7%. Pricing strength in a scarce market, volume absorption, supply-chain scale and stack density/lifespan are the cited drivers. Stock-based compensation of ~$57–60m in the quarter is the main GAAP-to-non-GAAP bridge — a real cost to owners, visible in the share count rising from ~235m to 295.5m in a year.</p>
+  <div class="chart">
+    <h3>FY2026 guidance: raised three times, never lowered</h3>
+    <svg viewBox="0 0 640 240" role="img" aria-label="Bar chart of FY2026 revenue guidance midpoints rising from 3.2 to 4.5 billion dollars">
+      <line class="axis" x1="60" y1="200" x2="620" y2="200"/>
+      <rect class="bar g" x="100" y="88" width="70" height="112"/><text class="cval" x="104" y="80">$3.2B</text><text class="clab" x="96" y="220">5 Feb</text>
+      <rect class="bar g" x="230" y="74" width="70" height="126"/><text class="cval" x="234" y="66">$3.6B</text><text class="clab" x="226" y="220">28 Apr</text>
+      <rect class="bar" x="360" y="58" width="70" height="142"/><text class="cval" x="358" y="50">$4.05B</text><text class="clab" x="356" y="220">28 Jul</text>
+      <rect class="bar a" x="490" y="42" width="70" height="158"/><text class="cval" x="494" y="34">$4.5B</text><text class="clab" x="486" y="220">22 Oct</text>
+    </svg>
+    <p class="cap">Revenue guidance midpoints, calculated from reported ranges: $3.1–3.3B → $3.4–3.8B → $3.9–4.2B → <strong>$4.4–4.6B</strong> (+122% YoY at midpoint). Non-GAAP gross margin ~34%, operating income $960m–$1,030m, non-GAAP EPS $3.10–3.40. No GAAP reconciliation is provided.</p>
+  </div>
+</section>
+
+<section id="deals">
+  <div class="secnum">04</div>
+  <h2 class="sec">Frameworks are not orders</h2>
+  <p class="lede">This is the single most important distinction in the underwrite. The headline numbers — Brookfield $25B, Oracle 2.8GW, NTT 900MW — are ceilings and financing frameworks. Only portions are contracted, and pricing is largely undisclosed.</p>
+  <div class="callout red">
+    <h3>Brookfield $25B is a framework, not an order</h3>
+    <p>The Brookfield partnership began at $5B in October 2025 and expanded fivefold to a <strong>$25B framework</strong> on 30 June 2026, within Brookfield's AI Infrastructure Fund ($100B target). It is financing capacity to build and finance projects deploying Bloom technology, with Bloom as preferred on-site power provider. It is <strong>not a megawatt purchase order</strong>, and the expansion release named no gigawatts or sites. Brookfield-affiliated fund JVs already accounted for 26% of Q3 revenue — the framework is being used — but capitalising $25B as backlog would be an error.</p>
+  </div>
+  <div class="tbl"><table>
+    <caption>Major deals: headline vs contracted</caption>
+    <tr><th>Counterparty</th><th>Headline</th><th>Contracted vs ceiling</th><th>Status</th></tr>
+    <tr><td><strong>Oracle</strong></td><td>Up to 2.8GW master agreement (Apr 2026)</td><td><strong>1.2GW contracted</strong>, deploying into 2027</td><td>First system operational in 55 days (2025). Warrant consideration ~$324.4m contra-revenue; $306.5m asset remaining Sep 2026</td></tr>
+    <tr><td><strong>Brookfield</strong></td><td>$5B → $25B framework</td><td>Financing framework; no MW order</td><td>Fund JVs = 26% of Q3 revenue (related party)</td></tr>
+    <tr><td><strong>AEP / Google</strong></td><td>Up to 1GW supply agreement</td><td>~$2.65B unconditional purchase (Jan 2026); <strong>702MW</strong> Cheyenne plant, ~$4B, 20-yr PPA</td><td>Full operation targeted end-2028</td></tr>
+    <tr><td><strong>NTT DATA</strong></td><td>900MW on-site (Nov 2026)</td><td>Agreement; contracted tranche &amp; pricing undisclosed</td><td>Initial shipments 2027; largest international project</td></tr>
+    <tr><td><strong>Nebius</strong></td><td>~328MW first US AI project</td><td>Capacity/electricity agreement; service fees up to ~$2.6B over phases</td><td>~$1.7B project financing reported</td></tr>
+    <tr><td><strong>Equinix</strong></td><td>&gt;100MW, 19 sites, 6 states</td><td>~75MW operating + ~30MW under construction at announcement (Feb 2025)</td><td>Decade-long relationship from 1MW pilot</td></tr>
+    <tr><td><strong>SK ecoplant</strong></td><td>500MW through 2027</td><td>Take-or-pay style distribution agreement (2023)</td><td>Korea installed base ~682MW; SK stake ~2.5% end-2025</td></tr>
+    <tr><td><strong>SpaceX</strong></td><td>4.3GW Texas air-permit filing</td><td><span class="neg">Unconfirmed — no contract, no pricing</span></td><td>Excluded from orders. Stock +18.03% on 30 Nov when filing surfaced</td></tr>
+  </table></div>
+  <h3 style="font-family:'Source Serif 4',serif;font-size:22px">Backlog definitions matter</h3>
+  <p>Company-defined backlog was ~$20B at 31 Dec 2025: ~$6B product plus ~$14B service converting over 5–20 years — not near-term revenue. No updated dollar backlog was disclosed with Q3; management said backlog is growing faster than revenue. GAAP remaining performance obligations are far smaller: ~$661.2m product-plus-installation at 30 Sep 2026, ~$720.7m including service <span class="tag est">Estimated</span> (secondary summaries of the 10-Q; figures vary by inclusion). The gap is definition — long-life service value, framework volumes, contracts not yet meeting RPO criteria — but the underwriting consequence is the same: <strong>do not capitalise $20B as contracted revenue</strong>.</p>
+  <p>Concentration compounds it. Two contractual customers were <strong>69% of Q3 revenue</strong> (43% + 26%), 66% of nine-month revenue, up from ~39% for the top two in 2024. The 26% customer is Brookfield-affiliated fund JVs — a related party in which Bloom holds minority stakes (reported 6.2% / 9.9–15.0% across vehicles; sources differ). FY2025 related-party revenue was $892.0m, 44.1% of sales. Three customers are ~70% of receivables. The largest customer is unnamed in filings; Oracle is a plausible candidate given the 1.2GW contracted, but that is <strong>not confirmed</strong> and we do not assert it. US revenue is ~97% of the total.</p>
+</section>
+
+<section id="cash">
+  <div class="secnum">05</div>
+  <h2 class="sec">Profit without cash conversion</h2>
+  <p class="lede">Q3 operating cash flow was <strong>−$27.1m</strong> and free cash flow <strong>−$180.6m</strong> <span class="tag calc">Calculated</span> — in the most profitable quarter in company history. That is the key quality flag.</p>
+  <p>The drivers are working capital: contract assets (unbilled revenue) absorbed $430.3m in the quarter, receivables $175.2m, inventories $170.4m — partly offset by $309.3m of deferred revenue/customer deposits and $184.7m of payables. Over nine months, net income of ~$521.5m produced ~$272.9m of operating cash — roughly 52 cents per dollar of profit — and ~$41.6m of free cash flow after $231.3m of capex <span class="tag est">Estimated</span>. Customer deposits of $754.4m (from $143.8m at Dec 2025) are a genuine mitigant: customers are prepaying. But contract assets of $858.6m must bill and collect, and Q4 milestones are the test.</p>
+  <div class="tbl"><table>
+    <caption>Balance sheet at 30 Sep 2026</caption>
+    <tr><th>Item</th><th class="n">Value</th><th>Note</th></tr>
+    <tr><td>Cash &amp; equivalents</td><td class="n">$2,486.7m</td><td>+ $21.4m restricted; Dec 2025: $2,454.1m</td></tr>
+    <tr><td>Convertible notes</td><td class="n">$2.5B, 0%</td><td>Due 15 Nov 2030; conversion price $194.97 (~12.8m shares); redeemable from Nov 2028 above ~$253.46</td></tr>
+    <tr><td>Recourse debt (carrying)</td><td class="n">$2,473.5m</td><td>Principal ~$2,522.8m incl. ~$22.8m 3% 2029 notes</td></tr>
+    <tr><td>Contract assets</td><td class="n">$858.6m</td><td>Dec 2025: $241.2m — the build to watch</td></tr>
+    <tr><td>Inventories / receivables</td><td class="n">$927.7m / $634.7m</td><td>Dec 2025: $643.3m / $371.8m</td></tr>
+    <tr><td>Deferred revenue &amp; deposits</td><td class="n">$754.4m</td><td>Dec 2025: $143.8m — customers prepaying</td></tr>
+    <tr><td>Accrued warranty</td><td class="n">$70.3m</td><td>3.5× year-to-date (from $20.0m) — monitor stack life</td></tr>
+    <tr><td>Supplier commitments</td><td class="n">~$5.8B</td><td>~$2.6B due 2027; some take-or-pay</td></tr>
+    <tr><td>Shares outstanding / diluted</td><td class="n">295.5m / 324.3m</td><td>Dec 2025: 280.0m; accumulated deficit still −$3,470.7m</td></tr>
+  </table></div>
+  <p>Net debt is roughly zero on paper, but the converts are a 2030 binary: above $194.97 they become ~12.8m shares of dilution; below it, $2.5B of cash is due. The 2025 exchange already retired $975.9m of older notes for ~$988m cash plus 42.4m shares — material dilution, already taken. The revolver is undrawn with ~$510m available after letters of credit. Growth is being funded by working capital and equity-linked debt; that is sustainable only while frameworks keep converting and billings keep landing.</p>
+</section>
+
+<section id="industry">
+  <div class="secnum">06</div>
+  <h2 class="sec">The industry: queues, transformers, turbine slots</h2>
+  <p class="lede">Is Bloom selling cheap electrons or time? The evidence is unambiguous: time. Fuel cells are the most expensive option per kW and per MWh in every 2026 model — and the only firm option deployable in under twelve months at 100MW+ scale.</p>
+  <h3 style="font-family:'Source Serif 4',serif;font-size:22px">Demand: unanimous direction, ±50% level</h3>
+  <p>The IEA puts global data-centre demand at ~485 TWh in 2025 rising to ~950 TWh by 2030, with US data centres accounting for roughly half of US demand growth. Goldman Sachs has US data-centre capacity rising from 32GW (2025) to 95GW (2030) and raised its behind-the-meter estimate from 40GW to <strong>67GW by 2030</strong>. LBNL/DOE, S&amp;P Global, Gartner and McKinsey all point the same way with different levels — they measure different things (TWh vs GW, IT load vs total, grid vs behind-the-meter, announced vs contracted). <span class="tag est">Estimated</span> Our rule stands: underwrite to contracted GW, not TAM GW. At $3,000–4,750/kW of fuel-cell capex, every 10GW is $30–47.5B of equipment alone <span class="tag calc">Calculated</span>.</p>
+  <h3 style="font-family:'Source Serif 4',serif;font-size:22px">Grid queues: five and a half years, median</h3>
+  <p>The median request-to-operation time for plants built in 2025 was <strong>61 months</strong>, against 36 months in 2015 and 22 months in 2008; 2026 year-to-date runs at 6.4 years, with the top quartile beyond 8.8 years. Roughly 2,000GW waits in queue — more than the ~1,400GW installed US fleet — but completion rates for 2000–20 requests were only 8–24% by region. The queue is an option book, not demand: only about one in five large-utility requests reaches a firm agreement. Time-to-power for a new large data centre is 3–7 years in most major markets, into the 2030s in congested hubs, against an 18–24 month shell build. That 3–5 year gap is Bloom's market. Queue reforms could compress timelines for firm projects in 2027–29; monitor conversion, not headline GW.</p>
+  <div class="chart">
+    <h3>Time-to-power: the bottleneck in one chart</h3>
+    <svg viewBox="0 0 640 300" role="img" aria-label="Bar chart comparing deployment timelines in months">
+      <text class="clab" x="0" y="28">Bloom module (Oracle, site-ready)</text><rect class="bar" x="0" y="36" width="22" height="18"/><text class="cval" x="30" y="50">~2 mo (55 days)</text>
+      <text class="clab" x="0" y="80">Bloom at scale (contract → install)</text><rect class="bar" x="0" y="88" width="86" height="18"/><text class="cval" x="94" y="102">6–12+ mo</text>
+      <text class="clab" x="0" y="132">Large power transformer (128 wks)</text><rect class="bar a" x="0" y="140" width="212" height="18"/><text class="cval" x="220" y="154">~30 mo</text>
+      <text class="clab" x="0" y="184">Generator step-up transformer (144 wks)</text><rect class="bar a" x="0" y="192" width="239" height="18"/><text class="cval" x="247" y="206">~33 mo</text>
+      <text class="clab" x="0" y="236">Grid interconnection (median, 2025 builds)</text><rect class="bar r" x="0" y="244" width="437" height="18"/><text class="cval" x="445" y="258">61 mo</text>
+    </svg>
+    <p class="cap">Heavy gas turbines: 36–84 months, GEV slots into 2030–32. SMR: no commercial data-centre power before 2029–30. The 55-day figure is a module on a ready site, not a 700MW greenfield — AEP/Google targets end-2028. Gas laterals, air permits and 40–80 week medium-voltage switchgear still bind.</p>
+  </div>
+  <h3 style="font-family:'Source Serif 4',serif;font-size:22px">Transformers: distribution easing, large power not</h3>
+  <div class="tbl"><table>
+    <caption>Transformer lead times by class</caption>
+    <tr><th>Class</th><th class="n">Lead time</th><th>Signal</th></tr>
+    <tr><td>Catalog distribution ≤2.5MVA</td><td class="n">~30 wks</td><td>Was 52 wks (2022), peak ~104 wks (early 2024) — easing</td></tr>
+    <tr><td>Commercial pad-mount 3-phase</td><td class="n">40–65 wks</td><td>Data-centre-spec: 16–26 months</td></tr>
+    <tr><td>Medium substation</td><td class="n">75–110 wks</td><td>—</td></tr>
+    <tr><td><strong>Large power transformer ≥100MVA</strong></td><td class="n"><strong>128 wks</strong></td><td>Range 104–160 wks; ~30% US supply deficit (2025)</td></tr>
+    <tr><td><strong>Generator step-up</strong></td><td class="n"><strong>144 wks</strong></td><td>144–160+ wks into 2026</td></tr>
+  </table></div>
+  <p>Prices tell the same story: BLS producer prices for power and distribution transformers are <strong>+91.4% from January 2020 to July 2026</strong>. About 80% of US large power transformers are imported; grain-oriented electrical steel is a single-source bottleneck at the highest grade, and 50% Section 232 tariffs on electrical steel and copper derivatives pass through. Capacity is coming — Hitachi Energy's $457m South Boston, Virginia plant, Eaton's $340m South Carolina plant (production 2027), GEV's Prolec GE buyout and Charlotte line (late 2027) — but there is <strong>no relief before 2028–29</strong>. Bloom's counter-pitch is its 800V DC-native architecture, claimed to eliminate transformer and switchgear layers and cut billions per GW. That is Bloom's own model <span class="tag op">Opinion</span> — directionally plausible, magnitude unproven by any third party.</p>
+  <h3 style="font-family:'Source Serif 4',serif;font-size:22px">Technology economics: Bloom loses on $/MWh, wins on speed</h3>
+  <div class="tbl"><table>
+    <caption>Cost comparison, 2026 models <span class="tag est">Estimated</span></caption>
+    <tr><th>Technology</th><th class="n">Capex $/kW</th><th class="n">LCOE $/MWh</th><th>Time to power</th></tr>
+    <tr><td>Reciprocating engines</td><td class="n">1,700–2,000</td><td class="n">~80–122</td><td>Large gensets now 100–166 wks</td></tr>
+    <tr><td>Aeroderivative turbines</td><td class="n">2,000–2,500 installed</td><td class="n">~103–126</td><td>12–24 mo, lengthening</td></tr>
+    <tr><td>Combined-cycle gas (CCGT)</td><td class="n">~2,600</td><td class="n">~81</td><td>36–84 mo; slots 2030–32</td></tr>
+    <tr><td><strong>SOFC fuel cell (Bloom)</strong></td><td class="n"><strong>3,000–4,000</strong> (Goldman 4,750)</td><td class="n"><strong>~117; ~90 with 30% ITC</strong></td><td><strong>Months</strong></td></tr>
+    <tr><td>Grid industrial supply</td><td class="n">—</td><td class="n">~86–95</td><td>3–7 years</td></tr>
+    <tr><td>SMR (nth-of-a-kind target)</td><td class="n">5,000–7,000</td><td class="n">60–80 vendor/DOE</td><td>2029–30 earliest</td></tr>
+  </table></div>
+  <p>Fuel sensitivity favours Bloom modestly — each $1/MMBtu adds $6.5–7.1/MWh to SOFC cost versus $8–9 for engines and $9.4 for turbines — but at US gas prices (~$3.91 power-sector in 2026, ~$3.12 in 2027 per EIA) Bloom loses on cost and wins on time and permitting. Measured fleet efficiency is also below nameplate: median Bloom-operated US plants ran at a 7,057 Btu/kWh heat rate in 2025 (48.3% HHV), the degraded end of the range. Module replacement is structural — median ~4.7 years for 2015 vintage, 5+ years expected for later vintages — so service and replacement capex are part of the product, not an afterthought. Goldman's scorecard still ranks fuel cells first (76.6/100) on speed, permitting and emissions weights — but those weights are Goldman's choice. <span class="tag op">Opinion</span></p>
+</section>
+
+<section id="peers">
+  <div class="secnum">07</div>
+  <h2 class="sec">Peers: the electrification complex</h2>
+  <p class="lede">Bloom is not alone, and it is not the scarcest asset in the complex. Every name that touches data-centre power is backlogged; equipment and construction get paid first.</p>
+  <div class="tbl"><table>
+    <caption>Electrification peers: backlog and signal</caption>
+    <tr><th>Company</th><th>Backlog / orders</th><th>Read-across</th></tr>
+    <tr><td><strong>GE Vernova (GEV)</strong> — desk Buy 7/10, $1,200</td><td>Gas backlog + slot reservations <strong>122GW</strong> Q3 (64 firm + 58 SRAs), guide ≥130GW exit 2026; total backlog $197B, orders +96% organic</td><td>Slots sold into 2032, mostly out through 2030. Output 20GW annualised → 24GW 2028 → 30GW 2030 target</td></tr>
+    <tr><td><strong>Caterpillar / Solar (CAT)</strong> — desk Buy 6/10, $700</td><td>Backlog $72.1B (Q2); power-gen sales to users +72%</td><td>Turbine orders into 2029, first into 2030; gas prime late 2028–29</td></tr>
+    <tr><td><strong>Hitachi Energy</strong></td><td>Backlog <strong>$66.9B</strong> — &gt;2.5 years of sales</td><td>Transformers/HVDC/GIS; data centres &gt;10% of revenue</td></tr>
+    <tr><td><strong>Quanta Services (PWR)</strong></td><td>Record backlog <strong>$63.7B</strong> ($38.4B 12-month)</td><td>Largest grid builder; doubling HV transformer capacity by 2028; capture $5–7m/MW</td></tr>
+    <tr><td><strong>Eaton (ETN)</strong></td><td>Backlog ~$26.2B; DC orders +101% (12-mo)</td><td>Switchgear/busway/PDU/UPS; $340m transformer plant 2027</td></tr>
+    <tr><td><strong>Hubbell (HUBB)</strong></td><td>Sales +25% Q3; electrical unit sales +51% signal</td><td>Utility T&amp;D hardware; $825m DMC Power deal for DC</td></tr>
+    <tr><td><strong>Powell Industries (POWL)</strong></td><td>Record backlog <strong>$2.7B</strong>, incl. &gt;$400m single DC order</td><td>Custom switchgear / power-control rooms; sales +33%</td></tr>
+    <tr><td>Siemens Energy / Mitsubishi</td><td>GT commitments 104GW / large-frame backlog 37GW</td><td>Lead times 3 years+; deliveries 2028–30</td></tr>
+  </table></div>
+  <p>The common read: durability is medium if AI capex flattens — utility replacement demand is sticky, data-centre orders are cancellable, and slot reservations are not firm orders. Bloom competes for the same capex dollar but sells generation, not just distribution — and it <em>depends</em> on switchgear, gas and EPC peers to deliver. Its bottleneck half-life is the question: turbine slots and 128–144 week transformers support 2027–29 pricing, while capacity adds in 2027–28 (GEV 24GW, Hitachi/Eaton plants) could compress 2029 and beyond. A 20-year fuel-cell asset is a bridge if the grid arrives in year five, or a stranded premium if it does.</p>
+  <h3 style="font-family:'Source Serif 4',serif;font-size:22px">Fuel-cell peers: the viability gap is stark</h3>
+  <div class="tbl"><table>
+    <caption>Bloom vs FuelCell Energy vs Plug Power (latest reported quarters)</caption>
+    <tr><th></th><th class="n">Revenue</th><th class="n">Gross margin</th><th>Signal</th></tr>
+    <tr><td><strong>Bloom (Q3)</strong></td><td class="n">$1,235.8m</td><td class="n pos">+33.8%</td><td>FY26 guide raised a third time to $4.4–4.6B</td></tr>
+    <tr><td>Plug Power (Q3)</td><td class="n">$200.6m</td><td class="n neg">−2.7%</td><td>Net income only on $192.5m non-cash gains; $1.66B DOE loan guarantee terminated Aug 2026, undrawn</td></tr>
+    <tr><td>FuelCell Energy (Q4)</td><td class="n">$52.7m</td><td class="n neg">−50.0%</td><td>Withdrew positive-EBITDA target; $4.03B headline backlog at loss-making prices</td></tr>
+  </table></div>
+  <p>FCEL and PLUG are not credible data-centre-scale substitutes in 2027–28 — roughly 100MW/yr of capacity against Bloom's 1→2GW, at negative gross margin. Their failure helps Bloom's pricing but taints sector financing; and FCEL's headline backlog is a standing warning about framework quality industry-wide.</p>
+</section>
+
+<section id="policy">
+  <div class="secnum">08</div>
+  <h2 class="sec">Policy: uniquely favoured, therefore exposed</h2>
+  <p>Under the One Big Beautiful Bill Act (enacted 4 July 2025), qualified fuel-cell property beginning construction after 31 Dec 2025 receives a <strong>flat 30% investment tax credit regardless of fuel or greenhouse-gas emissions</strong> — natural gas qualifies — with no prevailing-wage requirement, no adders, and phase-out only from 2034 (22.5%), 2035 (15%), 2036 (0%). The credit is transferable for cash. Wind and solar, by contrast, were effectively terminated unless construction began by July 2026 or projects are in service by end-2027. This single provision takes Bloom's levelised cost from ~$117 to ~$90/MWh. It is decisive support — and therefore a decisive dependency. Whether a $3,000/kW cap applies is the better-view-no question, with JCT guidance pending.</p>
+  <p><strong>FEOC restrictions</strong> are the open diligence item: credits are disallowed where material assistance comes from prohibited foreign entities, with component thresholds tightening and guidance pending in late 2026. Bloom's Fremont/Delaware manufacturing is an advantage; scandium, nickel and zirconia supply chains must be audited, not assumed compliant.</p>
+  <p>State and RTO policy cuts both ways. Texas SB6 imposes study fees, $50k/MW security and emergency curtailment on ≥75MW loads, and the governor directed a suspension of data-centre permits pending an ERCOT audit. Virginia's Dominion GS-5 tariff (from 1 Jan 2027) requires 14-year contracts and 85% minimum demand charges. FERC's December 2026 acceptance of PJM's compliance filing caps behind-the-meter netting at 50MW per location — BTM no longer avoids grid costs at scale in PJM. Delaware mandates 100% self-supply for large facilities. The net effect: self-supply mandates and standby charges <em>raise</em> the value of on-site firm capacity while <em>raising</em> its all-in cost. Air permitting favours Bloom (near-zero NOx); state CO<sub>2</sub> standards disfavour unabated gas over the long term.</p>
+</section>
+
+<section id="valuation">
+  <div class="secnum">09</div>
+  <h2 class="sec">Valuation: a multiples target, labelled as such</h2>
+  <p class="lede">At $212.42 the market cap is $62.80B (212.42 × 295.66m shares <span class="tag calc">Calculated</span>), enterprise value ~$63.10B, no dividend, beta 3.61, 52-week range $84.14–$351.28 — 39.5% below the June high after +291% in 2025 and +144.5% in 2026 year-to-date, with −32% and −27% drawdowns along the way. This is a stock that gaps.</p>
+  <h3 style="font-family:'Source Serif 4',serif;font-size:22px">Consensus, kept separate by provider</h3>
+  <p>Provider bars differ and are not blended. Zacks is the high bar; a target built on Zacks EPS overstates value versus the S&amp;P basis by roughly 6%.</p>
+  <div class="tbl"><table>
+    <caption>Consensus revenue / EPS by provider <span class="tag est">Estimated</span></caption>
+    <tr><th>Provider</th><th class="n">2026E rev / EPS</th><th class="n">2027E rev / EPS</th><th class="n">2028E rev / EPS</th></tr>
+    <tr><td>Zacks (23–24 Dec)</td><td class="n">$4.55B / $3.33</td><td class="n">$7.43B / $5.69</td><td class="n">not published</td></tr>
+    <tr><td>StockAnalysis / S&amp;P Global (24 Dec)</td><td class="n">$4.53B / $3.27</td><td class="n">$7.26B / $5.38</td><td class="n">not shown</td></tr>
+    <tr><td>Kaplio (22 Dec)</td><td class="n">$4.5B / $3.20</td><td class="n">$7.4B / $5.37</td><td class="n">$11.0B / $8.61</td></tr>
+    <tr><td>TIKR (secondary)</td><td class="n">— / ~$3.27</td><td class="n">$7.23B / ~$5.32</td><td class="n">$10.3–10.6B / ~$8.24</td></tr>
+    <tr class="tot"><td>Company guidance FY2026</td><td class="n">$4.4–4.6B / $3.10–3.40</td><td class="n">—</td><td class="n">—</td></tr>
+  </table></div>
+  <p class="small">2028 ranges are enormous (revenue $6.9–15.7B, EPS $4.01–12.06 on one feed) — 2028 consensus is a placeholder, not a forecast. Any 2028-anchored target must show sensitivity. Consensus 2026 sits at/above guidance midpoint, so Q4 must deliver ~$1.35–1.55B of revenue.</p>
+  <div class="tbl"><table>
+    <caption>Bloom multiples at $212.42 <span class="tag calc">Calculated</span> on stated inputs</caption>
+    <tr><th>Basis</th><th class="n">2026E P/E</th><th class="n">2027E P/E</th><th class="n">2028E P/E</th><th class="n">2027E EV/S</th></tr>
+    <tr><td>Zacks</td><td class="n">63.8×</td><td class="n">37.3×</td><td class="n">—</td><td class="n">8.5×</td></tr>
+    <tr><td>StockAnalysis / S&amp;P</td><td class="n">65.0×</td><td class="n">39.5×</td><td class="n">—</td><td class="n">8.7×</td></tr>
+    <tr><td>Kaplio</td><td class="n">66.4×</td><td class="n">39.6×</td><td class="n">24.7×</td><td class="n">8.5×</td></tr>
+  </table></div>
+  <p>Trailing P/E is ~118–124× depending on basis; EV/Sales TTM 16.5×; EV/EBITDA ~104.7×. Even on 2028 earnings, today's price capitalises delivery at ~25× — a full industrial multiple, two years early. The average Street target (~$275–285 across providers: S&amp;P Global $274.68 across 28 analysts, MarketBeat $281.16 across 22, Kaplio $285.06 across 30) requires ~51–53× 2027E earnings. Named December actions: Jefferies Hold $227, Roth Hold $230, Bernstein Hold $306, Morgan Stanley Buy $335, Citi Hold $284. Dispersion from $102 to $354 <em>is</em> the story — there is no consensus on the terminal multiple. November upgrades arrived with target cuts, rating up on price fall.</p>
+  <div class="chart">
+    <h3>Forward P/E: Bloom priced above the scarcest peers</h3>
+    <svg viewBox="0 0 640 330" role="img" aria-label="Bar chart of forward price to earnings multiples">
+      <text class="clab" x="0" y="24">BE (FY27E, provider range)</text><rect class="bar a" x="0" y="32" width="462" height="18"/><text class="cval" x="470" y="46">37–40×</text>
+      <text class="clab" x="0" y="70">GE Vernova</text><rect class="bar" x="0" y="78" width="408" height="18"/><text class="cval" x="416" y="92">~34×</text>
+      <text class="clab" x="0" y="116">Quanta Services</text><rect class="bar" x="0" y="124" width="384" height="18"/><text class="cval" x="392" y="138">~32×</text>
+      <text class="clab" x="0" y="162">Powell Industries</text><rect class="bar g" x="0" y="170" width="270" height="18"/><text class="cval" x="278" y="184">~22.5×</text>
+      <text class="clab" x="0" y="208">Eaton</text><rect class="bar g" x="0" y="216" width="254" height="18"/><text class="cval" x="262" y="230">~21×</text>
+      <text class="clab" x="0" y="254">Hubbell</text><rect class="bar g" x="0" y="262" width="238" height="18"/><text class="cval" x="246" y="276">19.8×</text>
+      <text class="clab" x="0" y="300">Caterpillar</text><rect class="bar g" x="0" y="308" width="232" height="18"/><text class="cval" x="240" y="322">19.3×</text>
+    </svg>
+    <p class="cap">Peer forward multiples as reported 23–24 Dec 2026, mixed providers — indicative, not same-feed. Bloom's EV/Sales TTM (16.5×) is ~3.5× the richest peer. Growth is the offset: consensus revenue +124% (2026), +60–63% (2027), +48% (2028) versus peers' ~10–20%.</p>
+  </div>
+  <h3 style="font-family:'Source Serif 4',serif;font-size:22px">The desk target and scenarios</h3>
+  <div class="callout">
+    <h3>Target $240 — arithmetic shown <span class="tag op">Opinion</span></h3>
+    <p>$240 = <strong>43.6×</strong> 2027E EPS of ~$5.50 (240 ÷ 5.50; midpoint of Zacks $5.69 and S&amp;P $5.38, kept separate above) and <strong>27.9×</strong> 2028E EPS of $8.61 (240 ÷ 8.61, Kaplio). Cross-check: $240 × 295.66m shares ≈ $71.0B market cap ≈ 9.6× 2027E revenue of ~$7.4B — still above every electrification peer. <strong>This is a multiples target, not DCF-supported</strong> — the same honesty standard applied to TSM. Morningstar's $102 fair value (raised from $97 on 4 Dec; 2 stars, no moat, extreme uncertainty) is the DCF sanity check, and it fails at $212: the price is +108% above fair value, fair value implies −52.0% downside <span class="tag calc">Calculated</span>. Note Morningstar's $102 coincides with the S&amp;P Global low target — likely the same input, not two independent bears.</p>
+  </div>
+  <div class="tbl"><table>
+    <caption>Scenarios and entry discipline <span class="tag op">Opinion</span></caption>
+    <tr><th>Level</th><th class="n">Price</th><th class="n">vs $212.42</th><th>Basis</th></tr>
+    <tr><td>Morningstar fair value</td><td class="n">$102</td><td class="n neg">−52.0%</td><td>19× 2027E / 12.4× 2028E earnings</td></tr>
+    <tr><td><strong>Bear / add level</strong></td><td class="n"><strong>~$130</strong></td><td class="n neg">−38.8%</td><td>23.6× 2027E EPS ~$5.50</td></tr>
+    <tr><td><strong>Accumulate level</strong></td><td class="n"><strong>≤$160</strong></td><td class="n neg">−24.7%</td><td>29.1× 2027E EPS ~$5.50</td></tr>
+    <tr><td>Reference close (24 Dec)</td><td class="n">$212.42</td><td class="n">—</td><td>37–40× 2027E by provider</td></tr>
+    <tr><td><strong>Desk target (Hold 5/10)</strong></td><td class="n"><strong>$240</strong></td><td class="n pos">+13.0%</td><td>43.6× 2027E / 27.9× 2028E</td></tr>
+    <tr><td>Bull</td><td class="n">~$320</td><td class="n pos">+50.6%</td><td>37.2× 2028E — requires frameworks converting to contracted GW at guided margins</td></tr>
+  </table></div>
+  <p>No starter at $212. If the accumulate level fires, a starter of ~40 shares at $160 ≈ $6,400 (~0.4% of a ~$1.72M book <span class="tag calc">Calculated</span>), building toward ~1% only on Q4/FY27 guidance confirmation. The add level and the bear case are the same number deliberately: at $130 you are paid for conversion risk; at $212 you are paying for conversion that has not been disclosed. Gates are a recommendation only — installation and execution are Cam's call. Ownership context: institutions hold ~76–79.5%, manager count has exploded from 365 (Q4 2024) to ~1,387 (Q3 2026) on S&amp;P 500 inclusion and momentum crowding; short interest is 24.78m shares, 8.5% of float; insider open-market sales total $151.8M over twelve months with zero buys.</p>
+</section>
+
+<section id="risks">
+  <div class="secnum">10</div>
+  <h2 class="sec">Risks, catalysts, checkpoints</h2>
+  <div class="grid2">
+    <div class="card"><h3>1 · Conversion &amp; concentration</h3>
+      <p>69% of Q3 revenue from two customers, 26% from related-party Brookfield JVs, ~$0.72B GAAP RPO against a ~$20B defined backlog. A single deferral breaks the 2027 consensus ramp from ~$4.5B to ~$7.4B. Ultimate-offtaker credit matters more than contractual counterparty.</p></div>
+    <div class="card"><h3>2 · Cash conversion &amp; commitments</h3>
+      <p>Negative Q3 FCF, $858.6m contract assets, ~$5.8B supplier commitments ahead of binding RPO, warranty accrual 3.5× YTD, converts diluting above $194.97 or $2.5B due 2030. Growth funded by working capital and equity-linked debt.</p></div>
+    <div class="card"><h3>3 · Valuation &amp; policy</h3>
+      <p>Priced above the scarcest peers on FY27E; 30% ITC dependence with FEOC guidance pending; gas-price pass-through; state behind-the-meter pushback. Beta 3.61 and 8.5% short float mean gap risk both ways.</p></div>
+    <div class="card"><h3>4 · Bottleneck half-life</h3>
+      <p>Turbine slots (2030–32) and transformer lead times (128–144 wks) support 2027–29 pricing. Capacity adds in 2027–28, SMR/CCGT from 2030, and grid reform could compress the speed premium Bloom is priced on.</p></div>
+  </div>
+  <div class="tbl"><table>
+    <caption>Catalysts and checkpoints</caption>
+    <tr><th>Checkpoint</th><th>Timing</th><th>What it proves</th></tr>
+    <tr><td>Q4/FY26 print + FY27 guidance</td><td>Est. early Feb 2027, <strong>unconfirmed</strong></td><td>Whether the $4.5B → $7.4B ramp is guided or hoped; Q4 billing/cash conversion</td></tr>
+    <tr><td>Oracle / Brookfield contracted-GW disclosure</td><td>Any print</td><td>Framework-to-contract conversion — the rating trigger</td></tr>
+    <tr><td>NTT DATA shipments begin</td><td>2027</td><td>International scale-up, 900MW agreement substance</td></tr>
+    <tr><td>Fremont capacity 1GW → 2GW</td><td>End-2026 target</td><td>Manufacturing execution against &gt;3GW named pipeline</td></tr>
+    <tr><td>FEOC / material-assistance guidance</td><td>Pending late 2026</td><td>ITC eligibility of the supply chain</td></tr>
+    <tr><td>SpaceX confirmation or denial</td><td>Unknown</td><td>Whether 4.3GW is an order or a permit headline</td></tr>
+    <tr><td>Updated dollar backlog</td><td>Expected with Q4/FY results</td><td>Product vs service split; growth vs revenue</td></tr>
+  </table></div>
+  <div class="callout teal">
+    <h3>Desk conclusion <span class="tag op">Opinion</span></h3>
+    <p><strong>Hold 5/10, target $240 (+13.0%).</strong> Fourth in industrials behind GEV &gt; CAT &gt; VIS. Accumulate ≤$160, add ≤$130 — recommendation only, not installed. Bloom is the right company in the scarcest market in power; at $212.42 it is the wrong price for a retirement book that can buy GEV and CAT inside their gates today.</p>
+  </div>
+</section>
+
+<section id="podcast">
+  <div class="secnum">11</div>
+  <h2 class="sec">Podcast: Muse &amp; Alex discuss BE</h2>
+  <div class="pod">
+    <h3>Bloom Energy: Selling Time, Priced for Contracts</h3>
+    <p>Portfolio Intelligence · Two hosts, Muse &amp; Alex · 18:19 · The company, the power and electrification industry, transformers and grid queues, GEV/CAT/Eaton/Hubbell/Powell/Quanta, FuelCell and Plug Power, policy, valuation and the desk's Hold verdict.</p>
+    <audio controls preload="metadata" src=""></audio>
+    <div class="row">
+      <button id="dlAudio" type="button">Download MP3</button>
+      <button id="dlTranscript" type="button">Download transcript (.txt)</button>
+      <button id="copyTranscript" type="button">Copy transcript</button>
+    </div>
+    <p id="copyMsg" style="min-height:1.2em;margin:8px 0 0"></p>
+  </div>
+  <details class="transcript">
+    <summary>Full transcript (Muse &amp; Alex)</summary>
+    <div id="transcriptBody"></div>
+  </details>
+</section>
+
+<section id="appendix">
+  <div class="secnum">Appendix</div>
+  <h2 class="sec">Sources</h2>
+  <p class="small">All figures as reported in the sources below to 25 Dec 2026. Where primary filings were summarised secondarily, the report labels the figure estimated and flags verification. Consensus providers are kept separate throughout; reported, calculated, estimated and opinion are labelled in the body.</p>
+  <h3>Company</h3>
+  <ul class="sources">
+    <li>Bloom Energy Q3 2026 results release / 8-K Ex-99.1, 22 Oct 2026 (revenue, margins, guidance raise, S&amp;P 500 inclusion).</li>
+    <li>Bloom Energy Q2 2026 release, 28 Jul 2026; Q4/FY2025 release, 5 Feb 2026 (~$20B backlog); Q2 2025 release, 31 Jul 2025 (1GW → 2GW capacity).</li>
+    <li>Brookfield partnership releases, 13 Oct 2025 ($5B) and 30 Jun 2026 ($25B framework) — <a href="https://partner.bloomenergy.com/brookfield-and-bloom-energy-expand-ai-infrastructure-partnership-to-25-billion-fivefold-increase-to-build-and-finance-rapid-power-for-ai-infrastructure/">partner.bloomenergy.com</a></li>
+    <li>Oracle releases, 24 Jul 2025 and 13 Apr 2026 (2.8GW ceiling / 1.2GW contracted); Equinix, 20 Feb 2025; AEP, 14 Nov 2024 and Jan 2026 8-K; NTT DATA, 5 Nov 2026; SK ecoplant 500MW (2023); SK Eternix 80MW, 7 Nov 2024.</li>
+    <li>0% convertible notes pricing release, 30 Oct 2025 ($194.97 conversion price); close 4 Nov 2025.</li>
+    <li>Energy Server 6.5 datasheet, Feb 2026 (efficiency, heat rate, emissions).</li>
+    <li>Bloom Energy 800V DC-native claim, 16 Sep 2026 — <a href="https://partner.bloomenergy.com/bloom-energys-800v-dc-native-power-can-cut-billions-from-ai-data-center-costs-reduce-power-use-and-eliminate-need-for-transformers/">partner.bloomenergy.com</a></li>
+    <li>Bloom 2026 Data Centre Power Report (company survey) — <a href="https://www.bloomenergy.com/blog/the-ai-revolution-how-fuel-cells-are-solving-the-data-center-power-challenge/">bloomenergy.com</a></li>
+    <li>FY2025 10-K (filed 9 Feb 2026) and Q3 2026 10-Q via secondary summaries (Every Megawatt dossier, 17 Dec 2026; Motley Fool, 10 Dec 2026; Zacks, 23 Oct 2026) — concentration, RPO, commitments, related-party figures.</li>
+  </ul>
+  <h3>Industry and peers</h3>
+  <ul class="sources">
+    <li>IEA, Energy and AI (Apr 2025; follow-up Apr 2026) — <a href="https://www.iea.org/topics/artificial-intelligence">iea.org</a></li>
+    <li>Goldman Sachs, GS Sustain, 23 Feb 2026 — <a href="https://www.goldmansachs.com/pdfs/insights/goldman-sachs-research/how-rising-hyperscaler-reinvestment-impacts-power-growth-constraints/report.pdf">goldmansachs.com (PDF)</a>; Goldman Carbonomics, 23 Sep 2026 (behind-the-meter 67GW; LCOE and scorecard).</li>
+    <li>LBNL Queued Up 2026 and Load Factor interconnection analysis, 28 Nov 2026 — <a href="https://loadfactorenergy.com/insights/interconnection-wait-times-doubled">loadfactorenergy.com</a></li>
+    <li>Wood Mackenzie transformer lead times via CRS R48933, Apr 2026; BLS PPI via FRED (transformer prices +91.4% Jan 2020–Jul 2026).</li>
+    <li>GR1D fuel-cell vs engine vs turbine comparison, 15 Dec 2026 — <a href="https://gr1d.us/insights/fuel-cells-vs-gas-engines-vs-turbines-data-centers">gr1d.us</a>; Bloom deal tracker — <a href="https://gr1d.us/insights/bloom-energy-fuel-cells-data-centers">gr1d.us</a></li>
+    <li>HyperTech Research HTR-WP-001, 30 Oct 2026 — <a href="https://www.hypertechresearch.com/assets/papers/HTR-WP-001-behind-the-meter-power-costs.pdf">hypertechresearch.com (PDF)</a>; NRG Insights SOFC report (EIA AEO2026 planning figures).</li>
+    <li>Quanta Services outlook summary, 30 Sep 2026 — <a href="https://investors.quantaservices.com/_assets/_01c9c3f1ac58364ad0eaebaeeddaa06e/quantaservices/db/917/10556/outlook_expectations_summary/PWR_09-30-2026_Outlook_Expectations_Summary.pdf">quantaservices.com (PDF)</a></li>
+    <li>Hitachi Energy backlog reporting, Sep 2026; GEV/Siemens/Mitsubishi/CAT backlog reporting, Q2–Q3 2026 (firm vs slot-reservation definitions as reported).</li>
+    <li>Plug Power Q3 2026 and FuelCell Energy Q4 2026 results reporting, Dec 2026.</li>
+  </ul>
+  <h3>Policy</h3>
+  <ul class="sources">
+    <li>One Big Beautiful Bill Act, enacted 4 Jul 2025, §48E(j) fuel-cell ITC — <a href="https://www.projectfinance.law/tax-equity-news/qa-fuel-cell-projects-eligible-for-itc-under-section-48e">projectfinance.law</a>; <a href="https://www.cenetcapital.com/blog/fuel-cell-tax-credit">cenetcapital.com</a></li>
+    <li>Texas SB6 / PUCT rule, Sep 2026; Virginia Dominion GS-5; FERC PJM behind-the-meter order, 17 Dec 2026; Delaware HB445 — via <a href="https://www.simcorepartners.com/insights-/behind-the-meter-policy-for-data-centers">simcorepartners.com</a> and <a href="https://www.inertiaresourcesinc.com/blog/data-center-large-load-tariffs">inertiaresourcesinc.com</a></li>
+  </ul>
+  <h3>Market data and valuation (accessed 25 Dec 2026)</h3>
+  <ul class="sources">
+    <li>Finnhub quotes, 24 Dec 2026 closes (BE $212.46 print vs $212.42 official close; GEV, CAT, ETN, HUBB, POWL, PWR).</li>
+    <li>StockAnalysis BE forecast, statistics and peer pages, 24 Dec 2026 (close, shares, market cap, S&amp;P Global consensus and targets).</li>
+    <li>Zacks detailed estimates, updated 23–24 Dec 2026; Zacks 24 Dec news note.</li>
+    <li>MarketBeat forecast and short-interest pages, Dec 2026; FINRA short interest, settlement 30 Nov 2026.</li>
+    <li>Morningstar fair value $102, raised 4 Dec 2026; overvalued-stocks note, week ended 18 Dec 2026.</li>
+    <li>Kaplio/IntrinsicAlpha consensus, 22 Dec 2026; TIKR summaries, Dec 2026.</li>
+    <li>Peer multiples: TrendArc (24 Dec), Trading Cockpit (23 Dec), AInvest peer table (23 Dec), StockResearch EV/S (25 Dec).</li>
+    <li>Ownership: 13F filings at 30 Sep 2026 via AapWire/Stackyear; insider transactions via Form 4 summaries.</li>
+    <li>Insider Monkey, 22 Dec 2026; Motley Fool, 3 Feb 2026 (2025 return +291.2%).</li>
+  </ul>
+</section>
+
+<footer>
+  <p>Prepared for Cam, CIO. Recommendation only — execution and gate installation are Cam's. Reference close 24 Dec 2026; markets closed 25 Dec 2026. Open questions are marked as such in the body: SpaceX contract status, largest-customer identity, FEOC guidance, $3,000/kW ITC cap treatment, and the Q4 print date (estimated, unconfirmed).</p>
+</footer>
+
+</div>
+
+<script type="text/plain" id="transcriptSrc">Muse: Welcome to Portfolio Intelligence. I'm Muse.
+Alex: And I'm Alex. Today we're doing a full underwrite of Bloom Energy, ticker B E — the solid-oxide fuel cell company that has become one of the most debated names in the whole power and electrification complex.
+Muse: And let's start where the desk lands, because this is not a simple story. The verdict is Hold, conviction five out of ten, with a twelve-month target of two hundred forty dollars. That's about thirteen percent above the December twenty-fourth close of two hundred twelve dollars and forty-two cents.
+Alex: Thirteen percent upside, but only a Hold. Explain that tension, because on the surface that sounds like a Buy.
+Muse: Under our rating scale, a Buy needs conviction of six or seven and at least ten percent upside. The upside clears the bar; the conviction doesn't. The business inflection is real — genuinely real — but the price already discounts framework ceilings as if they were contracted gigawatts. So we respect the company and decline to chase the stock. The entry discipline is accumulate at or below one hundred sixty dollars, add at or below one hundred thirty. Those are recommendations only, not installed gates.
+Alex: And where does Bloom sit in the industrials ranking?
+Muse: Fourth. G E Vernova first, Caterpillar second, V I S third, then Bloom. G E V and Cat are both in their buy zones today with higher conviction and better backlog quality. Bloom has to earn its way up that list on price, or on contracted-backlog evidence.
+Alex: Okay. For listeners who know Bloom only as a headline, what does this company actually sell?
+Muse: Time. That's the cleanest way to say it. Bloom makes solid-oxide fuel cells — the Energy Server, three hundred twenty-five kilowatts per unit, scalable in blocks to hundreds of megawatts. They convert natural gas, or biogas, or hydrogen blends, into electricity electrochemically, on site, without combustion. No flame, almost no nitrogen oxides, no water in normal operation.
+Alex: But not cheap electrons.
+Muse: Exactly. On cost per megawatt-hour, fuel cells are the most expensive firm option in every 2026 model we looked at. Goldman puts the levelized cost around a hundred seventeen dollars per megawatt-hour, about ninety with the thirty percent investment tax credit, versus roughly eighty for reciprocating engines and combined-cycle gas. Capital cost is three to four thousand dollars per kilowatt, and Goldman says as high as forty-seven fifty. Engines are seventeen to two thousand.
+Alex: So why is anyone buying?
+Muse: Because the alternative is waiting. The median grid interconnection timeline for plants built in 2025 was sixty-one months — five and a half years. Large power transformers are running about a hundred twenty-eight weeks of lead time, generator step-up transformers a hundred forty-four weeks, and prices are up about ninety-one percent since January 2020, with no relief expected before 2028 or 2029. Heavy gas turbines? G E Vernova's slots run into 2030 to 2032. Small modular reactors won't power a data center commercially before 2029 or 2030 at the earliest.
+Alex: And Bloom delivered Oracle's first system in fifty-five days.
+Muse: A module, on a ready site — and that caveat matters. A seven hundred megawatt greenfield is not fifty-five days; the A E P project for Google in Cheyenne targets full operation at the end of 2028. Contract to install at scale is six to twelve months or more, and gas laterals, air permits, and switchgear still bind. But even so, months versus years is the entire investment case. Bloom sells time-to-power, and in the A I build-out, time is the scarce input.
+Alex: Let's ground that in the numbers. Third quarter 2026, reported October twenty-second.
+Muse: Revenue one point two four billion dollars, up a hundred thirty-eight percent year over year. Product revenue crossed a billion in a single quarter for the first time, and it's now eighty-seven percent of sales. Gross margin thirty-three point eight percent on a G A A P basis, operating income two hundred twenty-five million, G A A P E P S seventy-eight cents, non-G A A P ninety-four cents. Full-year guidance was raised for the third time — four point four to four point six billion in revenue, non-G A A P E P S of three-ten to three-forty.
+Alex: That's a real inflection. A year ago operating margin was one and a half percent; now it's eighteen.
+Muse: It is. Product gross margin went from thirty-five percent to nearly thirty-eight. Service margin improved too. Nobody should dismiss this print. But — and this is the quality flag we keep coming back to — operating cash flow in the quarter was negative twenty-seven million dollars, and free cash flow was negative a hundred eighty-one million, in a record profit quarter.
+Alex: Profit without cash. Where did it go?
+Muse: Working capital. Contract assets — unbilled revenue — built by four hundred thirty million in the quarter, to eight hundred fifty-nine million total. Receivables up, inventories up. Partly offset by customer deposits, which is genuinely encouraging — deferred revenue and deposits are seven hundred fifty-four million, customers are prepaying. But over nine months, Bloom converted about fifty-two cents of operating cash per dollar of profit. The fourth-quarter billing milestones are the near-term test.
+Alex: And the balance sheet?
+Muse: Cash of about two point four nine billion against two point five billion of zero-percent convertible notes due November 2030, conversion price a hundred ninety-four ninety-seven. Net debt is roughly zero on paper. But supplier purchase commitments are about five point eight billion dollars, some take-or-pay, made ahead of binding customer obligations. That asymmetry — five point eight billion of commitments against roughly seven hundred twenty million of G A A P remaining performance obligations — is central to the underwrite.
+Alex: Which brings us to the word we will say about fifty times today: framework.
+Muse: Framework is not an order. Brookfield's twenty-five billion dollar figure, expanded from five billion in June 2026, is financing capacity — a framework to build and finance projects — not a megawatt purchase order. Oracle's master agreement is up to two point eight gigawatts, of which one point two gigawatts is contracted. N T T Data is nine hundred megawatts with shipments starting in 2027, but the contracted tranche and pricing aren't disclosed. A E P's Cheyenne project for Google is seven hundred two megawatts under a twenty-year agreement. Equinix is over a hundred megawatts across nineteen sites. Nebius, about three hundred twenty-eight megawatts.
+Alex: And SpaceX?
+Muse: A Texas air-permit filing referencing four point three gigawatts. No signed contract, no pricing disclosed. It is unconfirmed, and we exclude it from orders entirely. The stock jumped eighteen percent when that filing surfaced, which tells you how much of the price is headline rather than contract.
+Alex: Concentration?
+Muse: Two contractual customers were sixty-nine percent of third-quarter revenue — forty-three percent and twenty-six percent. The twenty-six percent is Brookfield-affiliated fund joint ventures, a related party; Bloom owns minority stakes in the vehicles it sells to. The ultimate offtakers are hyperscalers, which is good credit, but the circularity question is legitimate, and a single deferral breaks the 2027 consensus ramp, which goes from about four and a half billion to about seven point four billion.
+Alex: Let's widen out to the industry, because Bloom doesn't exist in a vacuum. The demand backdrop first.
+Muse: The I E A has global data-center demand going from about four hundred eighty-five terawatt-hours in 2025 to roughly nine hundred fifty by 2030. Goldman has U S data-center capacity going from thirty-two gigawatts to ninety-five by 2030, and raised its behind-the-meter estimate to sixty-seven gigawatts. Direction is unanimous; the level is plus or minus fifty percent. Our rule: underwrite to contracted gigawatts, not total-addressable-market gigawatts.
+Alex: And the grid simply can't deliver at that speed. Queues over two thousand gigawatts, only about one in five large-load requests reaching a firm agreement.
+Muse: Right, and that's why the whole electrification complex is backlogged, not just Bloom. G E Vernova's gas backlog plus slot reservations hit a hundred twenty-two gigawatts in the third quarter, total backlog a hundred ninety-seven billion. Siemens Energy, Mitsubishi, Baker Hughes — same picture. Caterpillar's Solar Turbines orders run into 2029 and 2030.
+Alex: Transformers deserve their own moment, because listeners asked about them specifically.
+Muse: They do. The story bifurcates: distribution transformers are easing, down to about thirty weeks, but large power transformers are at a hundred twenty-eight weeks and generator step-ups at a hundred forty-four. About eighty percent of U S large power transformers are imported, grain-oriented electrical steel is a bottleneck, and the capacity adds — Hitachi Energy in Virginia, Eaton in South Carolina, G E Vernova's Prolec line — don't relieve anything before 2028 or 2029. Hitachi Energy's backlog is about sixty-seven billion dollars, more than two and a half years of sales.
+Alex: Bloom's pitch there is the eight-hundred-volt D C architecture — eliminate transformer and switchgear layers entirely.
+Muse: In Bloom's own model, that saves billions per gigawatt. Directionally plausible — fewer conversions — but unverified by any third party. We treat it as a claim to be proven by customers, not a fact.
+Alex: The rest of the peer set: Eaton, Hubbell, Powell, Quanta.
+Muse: All riding the same capex wave. Eaton's data-center orders were up about a hundred one percent on a twelve-month basis; backlog around twenty-six billion. Hubbell's electrical unit sales signal was up fifty-one percent. Powell's switchgear backlog hit a record two point seven billion. Quanta Services, the grid builder, has a record sixty-three point seven billion backlog and is investing to double high-voltage transformer capacity by 2028. Equipment and construction get paid first, 2026 through 2028. Bloom competes for the same data-center dollar, but it sells generation, not just distribution — and it depends on those same peers for switchgear and construction.
+Alex: And the other fuel-cell names — FuelCell Energy and Plug Power?
+Muse: Not credible substitutes at data-center scale in 2027 or 2028. FuelCell Energy's gross margin was negative fifty percent in its fourth quarter. Plug Power's was negative two point seven percent, and its one point six six billion dollar D O E loan guarantee was terminated in August 2026, undrawn. Bloom, at one gigawatt of capacity doubling to two by the end of 2026, is the only scaled, profitable solid-oxide player. Their failure helps Bloom's pricing; it also taints sector financing. And FuelCell's four billion dollar headline backlog at loss-making prices is a warning about framework quality across the whole industry.
+Alex: Policy. This is where Bloom is uniquely favoured, isn't it?
+Muse: It is. Under the One Big Beautiful Bill Act, qualified fuel-cell property beginning construction after the end of 2025 gets a flat thirty percent investment tax credit regardless of fuel or greenhouse-gas emissions. Natural gas qualifies. No prevailing-wage requirement, no adders, phase-out only starting in 2034. Wind and solar, by contrast, were effectively terminated unless they began construction by July 2026 or are in service by the end of 2027. That credit is what takes Bloom's levelized cost from a hundred seventeen to about ninety dollars. It is decisive support — and therefore a decisive dependency.
+Alex: With foreign-entity restrictions still pending guidance.
+Muse: Yes — the F E O C material-assistance rules. Bloom's U S manufacturing in Fremont and Delaware is an advantage, but scandium, nickel, and zirconia supply chains have to be audited. Compliance is a diligence item, not an assumption. And at state level, the pushback is rising: Texas Senate Bill Six, Virginia's G S dash five tariff with eighty-five percent minimum demand charges, and FERC accepting a fifty-megawatt behind-the-meter netting cap in P J M in December. Behind-the-meter no longer avoids grid costs at scale. That raises the value of onsite firm capacity and raises its all-in cost at the same time.
+Alex: Now valuation, where the argument really lives.
+Muse: At two hundred twelve dollars, the market cap is about sixty-two point eight billion on two hundred ninety-five point seven million shares. On 2027 earnings, Bloom trades at roughly thirty-seven to forty times, depending on the provider — and we keep providers separate: Zacks has 2027 E P S at five sixty-nine, S and P Global at five thirty-eight. On 2028, about twenty-five times. Compare G E Vernova at about thirty-four times forward, Quanta at thirty-two, Eaton and Hubbell around twenty to twenty-one, Caterpillar at nineteen point three. Bloom is priced above even the scarcest power-equipment names on next-year earnings. On enterprise value to sales, it's about eight and a half times 2027 sales, roughly double peers' trailing multiples.
+Alex: The Street average target is around two hundred seventy-five to two hundred eighty-five.
+Muse: Which requires about fifty-two times 2027 earnings. Morningstar's fair value is a hundred two dollars, two stars, no moat, extreme uncertainty — the price is a hundred eight percent above that. So our two-forty target is a multiples target, and we label it as such: forty-three point six times 2027 earnings of about five-fifty, twenty-seven point nine times 2028 earnings of eight sixty-one. It is not D C F-supported. Same honesty standard we applied to T S M C.
+Alex: Bear and bull?
+Muse: Bear around a hundred thirty — twenty-three point six times 2027 earnings, with Morningstar's hundred two as the anchor below that. Bull around three hundred twenty, thirty-seven times 2028, which requires the Oracle and Brookfield frameworks converting into contracted gigawatts at guided margins. Note the symmetry: our add level and the bear case are the same number, a hundred thirty. That's deliberate. At a hundred sixty, you're paying twenty-nine times 2027 earnings for the scarcest time-to-power asset in the market. At two twelve, you're paying for conversion that hasn't been disclosed yet.
+Alex: Risks, quickly, then catalysts.
+Muse: Three. One, framework-to-contract conversion and concentration — sixty-nine percent from two customers, related-party joint ventures, seven hundred twenty million of G A A P obligations against a twenty-billion-dollar company-defined backlog, most of which is service revenue over five to twenty years. Two, cash conversion and commitments — negative free cash flow in a record quarter, eight hundred fifty-nine million of contract assets, five point eight billion of supplier commitments, dilution from the converts above a hundred ninety-five. Three, valuation and policy — priced above peers, dependent on the thirty percent credit, beta of three point six one, short interest eight and a half percent of float, and a hundred fifty-one point eight million of insider selling over twelve months with zero open-market buys. Gap risk runs both ways.
+Alex: Catalysts?
+Muse: The fourth-quarter print and 2027 guidance, estimated early February 2027, not company-confirmed. Any contracted-gigawatt disclosure from Oracle or Brookfield. N T T shipments in 2027. Fremont reaching two gigawatts. The F E O C guidance. And any confirmation or denial on SpaceX.
+Alex: So, final takeaway for Cam.
+Muse: Bloom has won the argument that time-to-power is worth paying for, and it is the only company that can sell it at scale today. What it has not yet won is the right to be priced as if every framework were a contract. Hold, five out of ten, target two forty. No starter at two twelve while G E Vernova and Caterpillar sit in their buy zones. Accumulate at or below one sixty, add at or below one thirty, size a starter around six thousand four hundred dollars if the first level fires, and build toward one percent only on guidance confirmation. Execution and any gate installation remain Cam's call.
+Alex: That's the underwrite. Thanks for listening to Portfolio Intelligence.
+Muse: We'll see you at the next print.</script>
+<script>
+(function(){
+  var root=document.documentElement;
+  function setTheme(t){root.setAttribute('data-theme',t);document.getElementById('themeBtn').textContent=(t==='dark'?'Light mode':'Dark mode');}
+  var prefersDark=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;
+  setTheme(prefersDark?'dark':'light');
+  document.getElementById('themeBtn').addEventListener('click',function(){
+    setTheme(root.getAttribute('data-theme')==='dark'?'light':'dark');
+  });
+  document.getElementById('dlBtn').addEventListener('click',function(){
+    var html='<!doctype html>\n'+document.documentElement.outerHTML;
+    var blob=new Blob([html],{type:'text/html'});
+    var a=document.createElement('a');a.href=URL.createObjectURL(blob);
+    a.download='be-full-underwrite-december-2026.html';document.body.appendChild(a);a.click();a.remove();
+    setTimeout(function(){URL.revokeObjectURL(a.href);},4000);
+  });
+  var raw=document.getElementById('transcriptSrc').textContent.trim();
+  var body=document.getElementById('transcriptBody');
+  raw.split(/\n+/).forEach(function(line){
+    var m=line.match(/^(Muse|Alex):\s*(.*)$/);
+    if(!m)return;
+    var p=document.createElement('p');p.className='turn';
+    var s=document.createElement('span');s.className='who';s.textContent=m[1]+': ';
+    p.appendChild(s);p.appendChild(document.createTextNode(m[2]));
+    body.appendChild(p);
+  });
+  var header='Portfolio Intelligence — Bloom Energy: Selling Time, Priced for Contracts\nHosts: Muse & Alex · December 2026 · BE Full Underwrite\n\n';
+  document.getElementById('dlTranscript').addEventListener('click',function(){
+    var blob=new Blob([header+raw+'\n'],{type:'text/plain'});
+    var a=document.createElement('a');a.href=URL.createObjectURL(blob);
+    a.download='be-podcast-transcript-december-2026.txt';document.body.appendChild(a);a.click();a.remove();
+    setTimeout(function(){URL.revokeObjectURL(a.href);},4000);
+  });
+  document.getElementById('copyTranscript').addEventListener('click',function(){
+    var msg=document.getElementById('copyMsg');
+    function done(){msg.textContent='Transcript copied.';}
+    function fail(){msg.textContent='Copy was blocked here — use Download transcript instead.';}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(header+raw).then(done,fail);
+    }else{fail();}
+  });
+  document.getElementById('dlAudio').addEventListener('click',function(){
+    var a=document.createElement('a');a.href='';
+    a.download='be-podcast-december-2026.mp3';document.body.appendChild(a);a.click();a.remove();
+  });
+})();
+</script>
+</body>
+</html>
