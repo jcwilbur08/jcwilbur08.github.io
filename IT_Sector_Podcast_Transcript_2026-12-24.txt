@@ -1,0 +1,195 @@
+Alex: Here's a strange fact about this technology sleeve. Ten companies, and seven of them are really one bet. They sell to each other, they supply each other, and lately they've started lending to each other.
+
+Jordan: And that's the part that worries me. Because on a statement it looks like diversification.
+
+Alex: It does. So today, Christmas Eve 2026, we're going through all ten. What each one is worth, how they rank, and the exact price or proof each one needs before it gets another dollar.
+
+Jordan: One disclosure before we start, because it matters. This script was written by Claude, which is made by Anthropic. Anthropic is one of the ten holdings, and it does business with several of the others. So when we get there, take it with that in mind, and get an independent view.
+
+Alex: Good. Let's give people the answer first. No new technology money right now. The gap in the international fund, VXUS, and the small-cap value fund, AVUV, gets filled first. That's the standing rule, and the gap is about a hundred and eighty-six thousand dollars.
+
+Jordan: And when technology does get its turn?
+
+Alex: Microsoft first, then T-S-M-C. Two positions should also get smaller. Sell Adobe. Trim Dell.
+
+Jordan: Okay. I want to argue about at least one of those. But set the scene first. What's the market handing us?
+
+Alex: A nervous one. The Fed raised rates again on December ninth, to a range of four to four and a quarter percent, and signaled two more hikes in 2027. The ten-year Treasury pays about five percent.
+
+Jordan: Which is real competition for a stock at thirty-seven times earnings.
+
+Alex: Exactly. And then there's the A-I money. Morningstar thinks the big cloud companies spend about one point two trillion dollars on this in 2027. That's up around thirty percent.
+
+Jordan: Thirty percent growth sounds wonderful.
+
+Alex: It does, until you hear that this year's number roughly doubled. So it's still growing, but the growth is slowing. And these suppliers are priced on the growth.
+
+Jordan: And who's paying? That's the question I keep coming back to.
+
+Alex: Right. The giants pay out of cash flow. But there's about six hundred and eighty billion dollars of A-I data center debt out there, and the smaller cloud companies are feeling it. Insuring CoreWeave's debt costs roughly thirteen percent a year.
+
+Jordan: That's the bond market saying, we are not sure you make it.
+
+Alex: Yes. Then the third piece is Washington. Congress just passed a big chip export package. Three hundred thirty-one to nothing in the House. The President says he'll sign it. It squeezes sales to China, and it squeezes A-S-M-L in particular.
+
+Jordan: All right. Let's rank them. How did you do it?
+
+Alex: For each company we built three versions of 2031. A bad one, a middle one, and a good one. Then we asked what you'd earn a year from today's price. Ten percent is the minimum. Twelve percent is where a stock earns new money.
+
+Jordan: And those are our own assumptions. They're not Wall Street's, and they will be wrong somewhere.
+
+Alex: They will. Number one is Microsoft, at about four sixty-seven. The middle case earns close to thirteen percent a year. And here's what I love. The bad case only loses about two percent a year.
+
+Jordan: Let me poke at it. Operating income is up forty-two percent in two years. But free cash flow went down ten percent. Where did the money go?
+
+Alex: Data centers. A hundred and sixteen billion dollars last fiscal year. That's the whole debate on this stock. Does that spending pay off?
+
+Jordan: And a good chunk of the payoff depends on OpenAI. About eleven percent of last quarter's revenue. And the last time Microsoft split it out, a year ago, OpenAI was around forty-five percent of the backlog.
+
+Alex: That's the risk. OpenAI's sales were reported flat for two months, around a fifty billion dollar pace. So on January twenty-seventh, I want to see three things. Azure growing at least forty-five percent. Cash flow holding up. And OpenAI becoming a smaller share of that backlog.
+
+Jordan: The price already works, though.
+
+Alex: It does. The line is four eighty-seven, and we're under it.
+
+Jordan: Number two.
+
+Alex: T-S-M-C. They make the chips for everybody. If NVIDIA wins, they get paid. If Broadcom's custom chips win, they get paid.
+
+Jordan: November sales up sixty-three and a half percent. And the stock's down twenty-nine percent from its high. Somebody's wrong.
+
+Alex: Or somebody's scared. Remember 2023. They had record spending the year before, and then sales shrank. The market thinks 2027 could be another one of those.
+
+Jordan: And then there's Taiwan. Which you can't model.
+
+Alex: You can't. So we left it out of the math and handle it with size. Three percent of the portfolio, maximum. At three forty-eight it's just under our line, which is three fifty-three. So I'd wait for January fourteenth. If they guide to twenty-five percent growth with gross margin above sixty, that's the green light.
+
+Jordan: Three is A-S-M-L. And this is one where we're changing our mind.
+
+Alex: We are. In November the plan was to double it, to sixteen shares. But that plan had a tripwire. If Congress banned servicing machines in China before the add, stop at eight.
+
+Jordan: And Congress just did it.
+
+Alex: So we stop at eight. It's the best moat of the ten. Nobody else makes these machines. But I want to know how much China business goes away. Either the price drops to about twelve seventy-five, or on January twenty-seventh they show us 2027 revenue of at least fifty-five billion euros with the new law counted.
+
+Jordan: Which brings us to the soap opera.
+
+Alex: NVIDIA. Number four.
+
+Jordan: Let me just list it. The founder resigns in November. Eleven days later he's back. The S-E-C, the Justice Department, and the Commerce Department are all investigating. The stock gets cut in half from October. And they still doubled their revenue.
+
+Alex: And at a hundred and forty-two dollars, it's under fifteen times this year's earnings. On price alone, it qualifies. The good case is thirty-three percent a year, the highest of the ten.
+
+Jordan: So why isn't it number one?
+
+Alex: Because of what's in the filing. NVIDIA has up to a hundred and eighteen billion dollars of guarantees out there. It's backing the obligations of partners who build data centers. A hundred and five billion of that is one partner.
+
+Jordan: So it's helping pay for its own demand.
+
+Alex: Some of it. And we can't tell how much. That's the problem. There's also a detail in the guidance I don't want people to miss. They guided to a hundred and thirty billion next quarter, but that quarter has an extra week in it. Take the week out, and growth is about four percent from the prior quarter. The headline is twelve.
+
+Jordan: That is a very different sentence.
+
+Alex: Very. So NVIDIA doesn't need a lower price. It needs evidence. Guarantees that stop growing. The board's investigation closed. No restatement. And the old buy zone, in the two-fifteens to two-forties, is retired.
+
+Jordan: Five is Broadcom. Great quarter.
+
+Alex: Fantastic quarter. A-I chip sales up two hundred forty-five percent. They expect a hundred and twenty-five billion in A-I revenue this coming fiscal year, up from fifty-eight.
+
+Jordan: And you still say hold.
+
+Alex: Because the stock already knows. It's up forty-three percent from its November low. The middle case earns under ten percent. And Broadcom has started doing what NVIDIA does. About seventy-two billion dollars of backstops on its customers' equipment leases.
+
+Jordan: Is Anthropic in there?
+
+Alex: The filing I saw doesn't name every customer behind those backstops. But Anthropic's own prospectus shows about a hundred and sixty billion dollars of equipment rent, so it's a very big customer. So the add price is around three fifty-five. And you already own a lot of it.
+
+Jordan: Now Adobe. This is my fight.
+
+Alex: Go ahead.
+
+Jordan: It ranks sixth. Your own middle case earns almost eleven percent. That's better than Broadcom. It's cheap, they're buying back a mountain of stock. And you want to sell it. After it's already down thirty-seven percent this year. That's how people lose money.
+
+Alex: It's a fair punch. Here's my answer. On November twenty-eighth we wrote down a rule. If Adobe guides recurring revenue growth under six percent, we sell. They guided three.
+
+Jordan: But rules can be wrong.
+
+Alex: They can. But think about why we wrote it down before the report. We knew that if the news was bad, the stock would be lower, and it would look cheaper, and we'd talk ourselves into staying. Which is this conversation.
+
+Jordan: That's annoyingly good.
+
+Alex: And look at what the middle case needs. It needs Adobe to retire about a third of its shares. The growth is mostly buybacks. If the business starts shrinking, those buybacks are being spent on something worth less every year.
+
+Jordan: I'll say this. If growth stabilizes at three or four percent, selling here is going to look early.
+
+Alex: It will. I accept that. It's half a percent of the portfolio. I'd rather keep the discipline.
+
+Jordan: Fine. Dell. Seventh.
+
+Alex: Dell's been a great trade. A record hundred and thirty-two billion dollar backlog. But the position is about one and a half percent of the portfolio, and the cap we set was about one.
+
+Jordan: And the business?
+
+Alex: Thin margins, and two things that may both be peaking. A-I orders were flat, sixty billion after almost sixty-one. And memory prices are making server sales look bigger than they are. The reported adjusted cash flow was fifteen point six billion over nine months. Take out the money lent to customers and it's closer to seven and a half.
+
+Jordan: So trim about twenty-three shares, back to one percent.
+
+Alex: And that, plus the Adobe money, is roughly seventeen thousand dollars. It goes to VXUS and AVUV, two thirds and one third.
+
+Jordan: Now the elephant. Apple. It's almost forty percent of this whole sleeve.
+
+Alex: Eighth. And nobody's saying it's a bad company. Record revenue. But earnings are expected to grow five percent next year, and the stock costs almost thirty-seven times those earnings.
+
+Jordan: What do you have to believe to make ten percent a year from here?
+
+Alex: About a trillion dollars of revenue in 2031. They did four hundred seventy-nine billion this year.
+
+Jordan: Wow. Okay. So why not sell some?
+
+Alex: Because the rule is that we don't trim great compounders. It cost twenty-two dollars a share. So it's a hold. But no new money until something near two twenty-five, or until growth really picks up. And if it goes past eight percent of the portfolio, that triggers a review.
+
+Jordan: Nine is Palantir. Five shares.
+
+Alex: Five shares is perfect. Revenue almost doubled last quarter. It may be the best set of results in software. And it's eighty-one times next year's earnings.
+
+Jordan: You found something in the taxes, too.
+
+Alex: They're paying almost none. If you tax them like a normal company, this year's earnings are about a dollar thirty-four. The headline is a dollar seventy-one. Our middle case has revenue growing five times by 2031, and you still make less than one percent a year.
+
+Jordan: So the good news is in the price. What would change your mind?
+
+Alex: A hundred and twenty to a hundred and thirty-three dollars. It was at one-oh-six in June, so that isn't crazy.
+
+Jordan: And last. The one with the disclosure.
+
+Alex: Anthropic. Again, this was written by Anthropic's own model, so please get another opinion. We ran exactly the same math as everyone else. The middle case earns under two percent a year. It ranks tenth.
+
+Jordan: The growth is something, though. Seventeen billion in a quarter.
+
+Alex: It is. And against that, about nine hundred billion dollars of spending commitments, mostly computing power. The stock is up eighty-nine percent from its offering price in five weeks. And more shares get released for sale through next November. Our lines are ninety-seven to a hundred and six dollars.
+
+Jordan: The honest answer is that nobody knows what profit margin a company like that earns in 2031.
+
+Alex: Nobody does. We assumed twenty-two percent. Change that number and everything changes.
+
+Jordan: So let me try to say it back. The best deals are the ones where you're paid even if the story disappoints. That's Microsoft, and then T-S-M-C.
+
+Alex: Yes.
+
+Jordan: NVIDIA is cheap, but it has to prove something. Broadcom and A-S-M-L need a better price or better information. Apple, Palantir and Anthropic are priced for things going very right. Dell shrinks. Adobe goes.
+
+Alex: That's it. And if every one of those bad cases happened together, which they might, because it's really one chain, the sleeve loses about eight and a half percent a year. Around a hundred and eight thousand dollars by 2031.
+
+Jordan: Which is why the next dollar goes somewhere else.
+
+Alex: Which is why it goes to VXUS and AVUV.
+
+Jordan: Give people the dates.
+
+Alex: January fourteenth, T-S-M-C. January twenty-seventh, A-S-M-L and Microsoft. Apple on the twenty-eighth. Then in February, Palantir on the first, Anthropic on the twenty-third, NVIDIA on the twenty-fourth, Dell on the twenty-fifth. Broadcom is March third, and Adobe March eleventh. Most of those are still tentative.
+
+Jordan: Then we'll know a lot more by spring.
+
+Alex: We will. One last thing. This is research, not personal financial advice, and the scenarios are our own assumptions. Merry Christmas, everybody.
+
+Jordan: Merry Christmas.
