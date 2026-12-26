@@ -1,0 +1,317 @@
+MAYA: Welcome to the 2027 look ahead. I'm Maya.
+
+DANIEL: And I'm Daniel. Today is a two-part show. First the big picture: the economy, the Fed, artificial intelligence, politics, and where the opportunities and risks sit going into the new year. Then we open up one real portfolio, Cam's retirement portfolio, and ask what all of that means for the things he actually owns.
+
+MAYA: Two housekeeping items. This is analysis for discussion, not personal advice from a licensed advisor. And the script was drafted with Claude, which is made by Anthropic. Anthropic is one of the small holdings we'll mention, so weigh that part accordingly.
+
+DANIEL: Prices are as of the Christmas Eve close. So, Maya, set the scene. What kind of year was 2026?
+
+MAYA: A good year that ended nervously. The S and P 500 closed Christmas Eve at about seventy-four thirty. The fund that tracks it is up between eight and nine percent for the year, before dividends. But the index peaked on October sixth, a little above seventy-eight hundred, and by mid-December it had dropped more than ten percent.
+
+DANIEL: And then it bounced.
+
+MAYA: It recovered more than half of that. What I find more interesting is what happened underneath. If you own the same five hundred companies in equal amounts, instead of weighting them by size, you're up almost fourteen percent. The average stock beat the index.
+
+DANIEL: Which is the reverse of what we got used to. For years it was a handful of giants carrying everyone else.
+
+MAYA: Right. Technology fell about seventeen percent from its October high. Energy, meanwhile, is up almost forty percent on the year. So leadership is changing, and that's one of the most important facts to carry into 2027.
+
+DANIEL: So what drives the market from here?
+
+MAYA: I'd boil it down to three questions. Does inflation let the Fed stop raising rates? Does artificial intelligence spending keep growing, and start paying for itself? And do company earnings come through? Everything else feeds into one of those.
+
+DANIEL: Let's start with the Fed, because a lot of people still have rate cuts in their heads.
+
+MAYA: They need to update that. On December ninth the Fed raised rates by a quarter point, to a range of four to four and a quarter percent. The vote was unanimous. And the officials' own projections now point to about two more hikes in 2027. As recently as September, they were projecting none.
+
+DANIEL: So we're in a hiking cycle. What's the inflation number behind that?
+
+MAYA: Consumer prices were up three point seven percent in November from a year earlier. The measure the Fed prefers, with food and energy stripped out, was three point four percent, and it's been climbing. The target is two.
+
+DANIEL: And the causes?
+
+MAYA: Energy is the big one. The conflict with Iran pushed oil up sharply, and Brent crude is still around ninety-one dollars a barrel, against the low sixties a year ago. Then add tariffs, and the sheer demand coming from the data center buildout.
+
+DANIEL: Here's what I struggle with, though. The economy grew at better than a four percent annual pace in the third quarter. That's hot. But in November, employers actually cut six thousand jobs.
+
+MAYA: That's the puzzle of this economy. Growth is strong but narrow. A lot of it is investment and productivity, not hiring. Unemployment is only four percent, so nobody's calling it a recession. But if you're the Fed, you're raising rates into a job market that has stopped growing.
+
+DANIEL: Which is how policy mistakes happen.
+
+MAYA: It is. The Fed's forecast has headline inflation falling to about two point four percent by the end of next year, with almost no rise in unemployment. That would be a beautiful landing. It's also a lot to ask.
+
+DANIEL: Now connect that to stock prices. Why should an equity investor care about the ten-year Treasury?
+
+MAYA: Because it's the competition. The ten-year yield is about five percent. The S and P 500 was recently priced at roughly seventeen times expected earnings. Flip that over and you get an earnings yield just under six percent. So you're being paid less than one extra point to own stocks over government bonds.
+
+DANIEL: That's thin.
+
+MAYA: It's thin if earnings don't grow. If they grow the way analysts expect, it's fine. Which is why earnings matter so much. Profits are on track to rise something like thirty-four percent in 2026. The forecast for 2027 is about sixteen percent.
+
+DANIEL: Sixteen is still a terrific number.
+
+MAYA: It is, but markets react to the change in speed. Going from thirty-four to sixteen is a slowdown, even if it's a healthy one.
+
+DANIEL: And what's Wall Street saying about the index itself?
+
+MAYA: They're optimistic, as usual. One mid-December survey of strategists averaged about eighty-four hundred for the end of 2027. That's thirteen percent or so above today. The range tells you more. Deutsche Bank is at nine thousand. Stifel is down at seven thousand, and expects a peak in the first half followed by a fade.
+
+DANIEL: So the bull says up twenty percent, the bear says down six. And the bear isn't even calling for a crash.
+
+MAYA: True, and I'd be careful with that. Strategists rarely forecast a down year, so a narrow range of forecasts doesn't mean a narrow range of outcomes.
+
+DANIEL: Let's talk politics, briefly, and only where it touches markets.
+
+MAYA: Three things. First, Democrats won both chambers of Congress in November, so expect divided government. Several outlooks flag the debt ceiling as a source of volatility starting in the spring. Second, trade. The truce with China was just extended to July tenth, which removes a near-term worry and puts a date on the next one. Third, Congress passed tighter limits on selling advanced chips to China, and the president has said he'll sign it.
+
+DANIEL: And that hit the chip stocks right before the holiday.
+
+MAYA: It did. Which brings us to the main event.
+
+DANIEL: Artificial intelligence. Is this still the story in 2027?
+
+MAYA: Yes, but the question has changed. In 2025 and 2026 the question was, how much will they spend? In 2027 it's, what are they getting for it?
+
+DANIEL: Give me the scale.
+
+MAYA: Amazon, Microsoft, Alphabet and Meta together expect to put roughly seven hundred and thirty billion dollars into capital spending this year. That's up about seventy-five percent. Analysts have them somewhere around nine hundred and thirty-five billion next year.
+
+DANIEL: So another two hundred billion on top. But in growth terms that's a drop from seventy-five percent to something under thirty.
+
+MAYA: Exactly the point. And if you sell the equipment, your growth depends on the growth in that spending. The dollar total can hit a record while your order book slows down.
+
+DANIEL: Meanwhile the spenders are feeling it in their cash flow.
+
+MAYA: They are. Amazon's free cash flow over the last twelve months was negative by about forty-two billion dollars. Alphabet's has turned negative too. These used to be the greatest cash machines in the world. Now they're raising money to build.
+
+DANIEL: Make the case that it's worth it, though.
+
+MAYA: The demand is real. Google's cloud revenue doubled in the third quarter. Amazon's cloud business grew thirty-nine percent, its fastest in nearly five years, and management says it can grow more than forty percent in both 2027 and 2028. Broadcom's sales of artificial intelligence chips more than tripled. That isn't hype. Those are invoices.
+
+DANIEL: So where does it break?
+
+MAYA: Three places. Funding is one. More of this is being financed with debt, and with suppliers helping customers pay. Physical limits are another: power, transformers, turbines, skilled labor. And the third is local politics.
+
+DANIEL: The data center backlash.
+
+MAYA: It's bigger than people realize. In November, voters in more than thirty communities backed restrictions on data centers. New York has extended its construction moratorium through the end of 2027. The anger is about electric bills. I don't expect a national ban next year, but slower permits alone could push revenue out.
+
+DANIEL: All right, opportunities. Where would you be looking?
+
+MAYA: I'd group them into five. One, the cash-generating platform companies whose prices have fallen while the business kept growing. Alphabet is the clearest example. It's more than a quarter below its high.
+
+DANIEL: Two?
+
+MAYA: Smaller companies, especially profitable ones at cheap prices. A popular small-company index trades around fourteen times expected earnings, against seventeen for the S and P 500. RBC is among the firms that favor small over large, and value over growth.
+
+DANIEL: Let me push on that one. Small companies carry more debt, and more of it floats. If the Fed hikes twice, they're the first to feel it. Kiplinger's outlook makes that argument, and says stick with large.
+
+MAYA: It's a fair objection, and it's why I'd stress quality within small. Owning the profitable, cheap ones is a very different bet from owning every small company, including the ones losing money.
+
+DANIEL: Three?
+
+MAYA: Health care. It's seen as an early beneficiary of artificial intelligence outside of tech, and several of the big outlooks favor it. Four is electrical infrastructure, where the order books stretch out for years. Five is plain old income. With short-term Treasuries paying well over four percent, you finally get paid to be patient.
+
+DANIEL: And international?
+
+MAYA: I'd call it a diversifier more than a hot idea for next year. It lagged the U.S. in 2026. But if you're worried about American technology being too big a share of everything, owning the rest of the world is the direct answer.
+
+DANIEL: Now the risk list. Rank them for me.
+
+MAYA: At the top, a disappointment in artificial intelligence spending. Then inflation that won't come down and a Fed that has to go further than two hikes. Those two are connected, because higher rates make the buildout more expensive.
+
+DANIEL: Then oil?
+
+MAYA: Oil cuts both ways. Fighting in the Persian Gulf could send it back up. But some economists think a glut and a price slump is just as likely. After that, a job market that goes from flat to falling. And one that surprised me: in one year-end risk survey, what came out on top was a major cyberattack.
+
+DANIEL: So the summary for the market is what? Constructive but fragile?
+
+MAYA: I'd say earnings are strong, prices are fair, and the safety margin is small. You can make money in that kind of market. You just shouldn't have one bet that has to work.
+
+DANIEL: Which is the perfect moment to look at a real portfolio.
+
+MAYA: So, Cam's portfolio. Around forty holdings, a ten-year horizon, and a high tolerance for risk. The philosophy is quality at a reasonable price, held for a long time.
+
+DANIEL: And there's a core group he calls forever holds. Amazon, JPMorgan, Goldman Sachs, Apple and Mastercard. Those five are a third of the entire portfolio.
+
+MAYA: They earned that place. These were bought well and left alone, and that's most of what successful investing is. But it does mean the year ahead hangs on a small number of companies.
+
+DANIEL: Let me show you how I'd slice it. Forget the individual names and think about what drives them. Slice one, the big spenders on artificial intelligence: Amazon, Microsoft, Alphabet and Meta. About sixteen and a half percent.
+
+MAYA: Slice two?
+
+DANIEL: The companies that get paid by that spending. Broadcom, Taiwan Semiconductor, Nvidia, ASML, Dell, GE Vernova, Caterpillar, a power grid fund, and tiny positions in Palantir and Anthropic. That's another ten and a half percent.
+
+MAYA: So twenty-seven percent of the portfolio is leaning directly on one theme.
+
+DANIEL: Before you count what's inside the index funds. And slice three is financials and payments: JPMorgan, Goldman, American Express, Mastercard and Visa. Nearly twenty-three percent.
+
+MAYA: Put those together and half the portfolio rests on two ideas. Artificial intelligence spending continues, and the credit and spending cycle holds up.
+
+DANIEL: Let's do a stress test. Simple arithmetic, not a forecast. Suppose the suppliers drop forty percent. What does that cost?
+
+MAYA: About four percent of the portfolio. Now say the big spenders fall twenty-five percent. That's roughly another four percent. And a twenty percent fall in financials is about four and a half.
+
+DANIEL: And if all three happened together?
+
+MAYA: Close to thirteen percent, from those groups alone. Painful, but survivable with ten years ahead. And it could easily happen together, because higher rates would hurt all three.
+
+DANIEL: Okay, let's go through the core. Amazon first, the largest single stock at just over eight percent.
+
+MAYA: The strongest story in the group. Cloud growth is speeding up. The debate is all about cash. Management plans to spend meaningfully more next year than this year's two hundred and twenty billion. What I'd watch is whether cloud margins hold up as the depreciation from all those data centers arrives.
+
+DANIEL: One caution. The stock looks cheap on trailing earnings, but those earnings include gains on its Anthropic stake. That isn't the operating business.
+
+MAYA: Good catch. Next, Apple. Almost seven percent of the portfolio and up twenty-seven percent this year.
+
+DANIEL: This is the one that makes me nervous on price. It trades at about thirty-eight times trailing earnings, and analysts expect earnings to grow only about five percent in the current fiscal year. Memory chip costs are squeezing margins. Morningstar's fair value estimate is well below the current price.
+
+MAYA: The other side is that the new folding iPhone is selling as fast as they can make it, and Apple isn't burning cash on data centers. In a year when investors fear overspending, that restraint has value.
+
+DANIEL: Agreed. A wonderful company at a full price. That argues for holding, but not for adding.
+
+MAYA: Mastercard is similar. It closed Christmas Eve at its highest price of the year, around thirty-six times earnings. And then there's Visa, also at its high. Together they're about nine and a half percent.
+
+DANIEL: So here's a question for Cam. Does he need both? They're superb businesses, but they own the same risk. Same consumers, same regulators, same questions about stablecoins and shopping done by software agents.
+
+MAYA: Mastercard is on the forever list. Visa isn't. If he ever wants to raise money without touching the core, Visa is a logical place to look. The argument against is simple: you don't usually improve a portfolio by selling your best compounders.
+
+DANIEL: Now the banks. JPMorgan is down about three percent this year and fifteen percent off its high.
+
+MAYA: At thirteen times earnings. The issue is costs. The bank now expects expenses of a hundred and sixteen to a hundred and seventeen billion dollars next year, above its earlier estimate, while holding its interest income forecast steady. That's an investment choice more than a warning sign, but the January report has to justify it.
+
+DANIEL: And Goldman is down nearly thirty percent from its July peak.
+
+MAYA: That's the more cyclical one. It boomed on deal-making and on financing the artificial intelligence buildout, so it carries the same risk as the tech holdings, just wearing a suit. If the capital markets stay open, it's cheap at under twelve times earnings. If they shut, those earnings aren't really there.
+
+DANIEL: So Goldman isn't as much of a diversifier as it looks.
+
+MAYA: Exactly right. It belongs in the portfolio, but I'd count it as part of the artificial intelligence exposure when I'm thinking about risk.
+
+DANIEL: Outside the core, let's go to the places where there's a real argument. Nvidia.
+
+MAYA: What a strange year. Earnings are doubling, and the stock is down twenty-four percent. It trades at roughly eight and a half times what analysts expect it to earn in its next fiscal year.
+
+DANIEL: A price like that means the market doesn't believe the estimates.
+
+MAYA: Or doesn't trust the situation. The chief executive, Jensen Huang, resigned in November and was reinstated eleven days later. There are government investigations. The company has disclosed weaknesses in its financial controls. There's the China legislation. And the biggest customers are designing their own chips.
+
+DANIEL: It's only about half a percent of the portfolio, and it's a third below what Cam paid. His own research at one point said hold and monitor, while the trades said keep buying the dips.
+
+MAYA: So settle it on purpose. Write down what would have to be true to add, and what would make you stop. For me it's the investigations, and whether next year's orders hold up. A cheap price alone isn't a trigger.
+
+DANIEL: Broadcom is the other side of that coin. It makes the custom chips.
+
+MAYA: And it's five times the size of Nvidia here, at two point seven percent. The company just raised its forecast for artificial intelligence revenue to a hundred and twenty-five billion dollars for the new fiscal year. The risk is dependence on a few very large customers, and Broadcom is now helping to finance some of them.
+
+DANIEL: Then Taiwan Semiconductor, which makes chips for both of them.
+
+MAYA: That's why some investors prefer it. You don't have to pick the winner. What you do take on is the geography. No analyst can model that risk away.
+
+DANIEL: GE Vernova. This one's close to home for anyone who has spent a career around electric power.
+
+MAYA: The order book is remarkable. A hundred and ninety-seven billion dollars at the end of the third quarter, and management expects at least two hundred and fifty billion in 2027. That's more than five years of revenue. Yet the stock is about thirty percent below its June high.
+
+DANIEL: Because the data center backlash hit it.
+
+MAYA: Partly. The thing to track is price and margin on new orders, and whether customers start asking to delay. A backlog is only worth what gets built.
+
+DANIEL: And Southern Company is the other end of that wire.
+
+MAYA: Steady, regulated, and up eight percent. Its question is political. Someone has to pay for the new power plants, and regulators will be under pressure to make sure it isn't households. It also has to compete with a five percent Treasury.
+
+DANIEL: Alphabet. About two point eight percent across the share classes.
+
+MAYA: I think this is the most interesting disagreement in the portfolio. Cloud doubled, and the stock is down for the year, at about fifteen times trailing earnings. The market is worried about spending, and about whether artificial intelligence answers will earn less than traditional search ads.
+
+DANIEL: Is it wrong to worry?
+
+MAYA: No. Search growth did slow to twelve percent. But a lot of bad news is in that price already. The February report, with the 2027 spending plan, is the moment of truth.
+
+DANIEL: Quick ones. Netflix.
+
+MAYA: Down thirty percent. Growth has slowed to around eleven or twelve percent, and it's at about nineteen times earnings. It's no longer priced like a growth stock, and it still grows. January guidance matters a lot.
+
+DANIEL: UnitedHealth.
+
+MAYA: Looks like a genuine recovery. It guided to more than twenty-three fifty a share for next year, around thirteen percent growth. That's roughly fifteen times earnings. Medical costs are the swing factor.
+
+DANIEL: American Express.
+
+MAYA: Down seventeen percent, with write-offs edging up. It's a good early warning on whether higher-income consumers are starting to strain. There's also a political risk. The president and the incoming Congress both say they want to cap credit card interest rates, and American Express carries its own loans.
+
+DANIEL: Exxon.
+
+MAYA: The hedge that worked. Up a third this year. It protects against exactly the thing that would hurt everything else, which is an oil shock and more inflation. Just remember that oil can fall too.
+
+DANIEL: And Adobe, down forty percent.
+
+MAYA: That's the one I'd put on the clock. It's cheap, at eleven times earnings, but it's under half a percent of the portfolio, and the market thinks artificial intelligence is eating its lunch. His own latest technology review comes down on selling it. The same review would trim Dell, which has nearly tripled this year and grown past its size limit.
+
+DANIEL: Which brings us to the biggest gap of all. And it isn't a stock.
+
+MAYA: It's the plan. Cam has two building targets. International stocks, through the Vanguard fund, at ten percent. It's at two point four. And small-company value, through the Avantis fund, at five percent. It's at one point seven.
+
+DANIEL: So closing both gaps takes about eleven percent of the portfolio. How much is in cash?
+
+MAYA: Two and a half percent.
+
+DANIEL: So cash alone can't do it.
+
+MAYA: No. And that's the real decision for 2027. Either find the money, or admit the targets are aspirations and lower them. Both are respectable. Leaving a target on the page year after year isn't.
+
+DANIEL: Where could it come from?
+
+MAYA: I see three places. New contributions and dividends, which are the easiest. Second, tidying up. He owns two separate funds that both track the Russell 2000, about two and a half percent combined. If the accounts allow it, moving those into the value fund would lift it to more than four percent, most of the way to its target, without raising the total he has in small companies.
+
+DANIEL: That's clever. It's also a cleaner expression of the idea. You tilt toward the profitable, cheap companies and away from the ones losing money.
+
+MAYA: One caution. Some funds may sit in a workplace plan with a limited menu, so check that first. And the third source is the handful of tiny positions, plus the names where conviction has faded.
+
+DANIEL: On international, he may own more than it looks like, right?
+
+MAYA: Yes. His largest holding of all is a target-date fund, nearly nine percent, and those funds typically include foreign stocks and some bonds. So before chasing the international target, look through that fund and count what's already there.
+
+DANIEL: How about timing? Do you wait for a better price?
+
+MAYA: I'd rather have a schedule than a forecast. Say, equal steps each quarter, with permission to speed up if small companies fall sharply. That suits how he likes to build positions anyway, in layers.
+
+DANIEL: Let's bring it home. Three scenarios, and how this portfolio behaves in each.
+
+MAYA: The good one. Inflation eases, the Fed stops at two hikes or fewer, and artificial intelligence spending shows a return. Amazon, Alphabet and the chip names lead, and the banks join in. This portfolio does very well.
+
+DANIEL: The middle one.
+
+MAYA: Rates stay high, earnings grow at a decent pace, and leadership keeps spreading out. The index does fine, nothing more. Here the banks, health care, energy and small value do the work, and being short of the small value target actually costs you.
+
+DANIEL: And the bad one.
+
+MAYA: Inflation sticks, the Fed keeps going, and one of the big spenders cuts its budget. Technology and financials fall together. Exxon, the consumer staples and cash cushion it, but they're not large enough to offset it. The best defense is having decided beforehand what you'd buy.
+
+DANIEL: So what's on the calendar?
+
+MAYA: January fourteenth, JPMorgan and Taiwan Semiconductor on the same morning. That's your first read on both halves of the portfolio. UnitedHealth is the fifteenth, Goldman the nineteenth, Netflix the twenty-first.
+
+DANIEL: Then the avalanche.
+
+MAYA: The week of January twenty-fifth. GE Vernova and ASML on the twenty-seventh. Microsoft and Meta are expected that same evening. Mastercard, Visa and Apple are penciled in for the twenty-eighth, American Express the twenty-ninth. Alphabet is expected in early February. A few of those dates aren't confirmed yet.
+
+DANIEL: And after earnings?
+
+MAYA: March seventeenth, when the Fed publishes new projections. The debt ceiling in the spring. And July tenth, when the China truce runs out.
+
+DANIEL: If Cam only wrote down five things for the year, what would they be?
+
+MAYA: One. Know that about half the portfolio rides on artificial intelligence and financials, and be comfortable with it. Two. Decide how the small value and international targets get funded, or change them. Three. Set rules for the chip stocks in advance, so a red day isn't making the decision.
+
+DANIEL: Four?
+
+MAYA: Look hard at the overlaps. Two card networks, two Russell 2000 funds, and a tail of positions too small to matter. And five, watch what the big companies say about spending more than what the strategists say about the index.
+
+DANIEL: I'd add one. Don't let a careful outlook talk you out of a good process. The core of this portfolio was built by owning great companies for a very long time. Nothing we've said today argues against that.
+
+MAYA: No. It argues for making sure the next ten percent is as deliberate as the first third was.
+
+DANIEL: That's a good place to stop. I'm Daniel.
+
+MAYA: And I'm Maya. Thanks for listening, and here's to 2027.
