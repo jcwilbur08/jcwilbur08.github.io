@@ -3916,6 +3916,16 @@ function applyArchiveRules(){
 }
 applyArchiveRules();
 
+// ---- PODCAST TWINS ----
+// A report with an episode has two entries: the report and a podcast card that points to the same
+// file. In the All view the podcast card is hidden when its report is in the same list and the card
+// adds no separate recording (same audio, or none). The Podcasts filter still lists every episode,
+// and an entry with its own different audio always keeps its card.
+function hidePodcastTwins(list){
+  return list.filter(r => r.type !== 'podcast' ||
+    !list.some(o => o.type !== 'podcast' && o.file === r.file && (!r.audio || r.audio === o.audio)));
+}
+
 function fmtReportDate(d){
   const parts = d.split('-');
   const months = ['','January','February','March','April','May','June','July','August','September','October','November','December'];
@@ -3927,8 +3937,9 @@ function fmtReportDate(d){
 const typeLabel = {daily:'Daily', weekly:'Weekly', research:'Research', portfolio:'Portfolio', market:'Market', podcast:'Podcast'};
 const grid = document.getElementById('report-grid');
 function updateReportsTitle(){
-  const activeCount = reports.filter(r=>!r.archived).length;
-  const archivedCount = reports.length - activeCount;
+  const live = reports.filter(r=>!r.archived);
+  const activeCount = hidePodcastTwins(live).length;
+  const archivedCount = reports.length - live.length;
   document.getElementById('reports-title').textContent = 'Report Library — '+activeCount+' Reports'
     + (archivedCount ? ` · ${archivedCount} archived` : '');
 }
@@ -3939,7 +3950,7 @@ let reportsAssetTypeFilter = 'all';
 
 function renderReports(){
   const q = (document.getElementById('reports-search').value || '').trim().toLowerCase();
-  const filtered = reports.filter(r=>{
+  let filtered = reports.filter(r=>{
     const isArchived = !!r.archived;
     if(reportsTypeFilter === 'archived'){
       if(!isArchived) return false;
@@ -3950,6 +3961,7 @@ function renderReports(){
     }
     return !q || r.title.toLowerCase().includes(q) || r.date.toLowerCase().includes(q) || (r.ticker && r.ticker.toLowerCase()===q);
   });
+  if(reportsTypeFilter === 'all') filtered = hidePodcastTwins(filtered);
   if(reportsTypeFilter === 'archived') filtered.sort((a,b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a._idx - b._idx));
   grid.innerHTML = '';
   if(filtered.length === 0){
