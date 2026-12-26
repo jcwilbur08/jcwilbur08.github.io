@@ -1830,7 +1830,17 @@
    "summary": "Robinhood full update: Hold 5/10, $87 target cut from $95 (+13.5% from $76.64 Dec 24 close; 30x 2027E GAAP EPS $2.90), accumulate \u2264$65/add \u2264$55 recommendation only. Prediction-market legal binary caps conviction.",
    "target": 87,
    "ticker": "HOOD"
+  },
+  {
+   "date": "2026-12-26",
+   "file": "2027-market-outlook-december-2026.html",
+   "kind": "market",
+   "name": "2027 Market Outlook \u2014 December 2026",
+   "rating": "Buy the gate, not the headline",
+   "summary": "2027 outlook: macro, business conditions, tech trends, gate-first opportunities, risks, export-74 portfolio deep dive, 30/45/25 scenarios.",
+   "target": "",
+   "ticker": ""
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }
