@@ -1,0 +1,178 @@
+PORTFOLIO CONVERSATIONS
+Equity Research Conversations
+LPL Financial: The Advisor Platform at a Discount
+December 27, 2026 | Initiating coverage
+Hosts: Alex and Morgan
+Narration-ready transcript | Companion to the full LPLA underwriting
+Estimated runtime: 23–27 minutes, depending on delivery pace
+
+ALEX:
+Here is the question for today. If you could buy a large wealth-management platform that just reported record adjusted earnings, at less than nine times next year's projected adjusted profit, would you take the opportunity? Or would you first ask why the market is offering the discount?
+
+MORGAN:
+That is exactly the question with LPL Financial Holdings, ticker LPLA. This is not the same thing as buying a bank or a credit-card network. LPL connects thousands of financial advisors to the financial infrastructure needed to serve their clients. It has real scale, recurring economics, and a very interesting growth story. But it is also a company working through a large acquisition while competing aggressively for advisors and earning substantial income on client cash.
+
+ALEX:
+And this is an initiation of coverage, not an update to an existing LPL thesis. We have checked the December twenty-second canonical portfolio export, version seventy-four, and verified it against the authoritative manifest. There is no direct LPLA position. That means the decision is not whether to hold an existing position. It is whether LPL deserves to compete for new capital.
+
+MORGAN:
+Our research posture is Watch, with a conditional Add once the operating evidence is in place. Conviction seven out of ten. Let us make that distinction clear. We like the valuation enough to do serious work. We do not yet have enough evidence to recommend buying merely because the price has fallen.
+
+ALEX:
+The reference price is two hundred fifty-six dollars and forty-eight cents, the December twenty-four regular-session close, confirmed independently. LPL is approximately a twenty-billion-dollar company at that price. The analyst consensus for two thousand twenty-six adjusted EPS is twenty-three dollars and forty-one cents; for two thousand twenty-seven, twenty-eight dollars and ninety-eight cents. That is approximately eleven times this year's expected adjusted EPS and eight point eight five times next year's. The trailing GAAP ratio, by contrast, is around fourteen point seven.
+
+MORGAN:
+And that is our first lesson: know which earnings denominator you are buying. Adjusted and GAAP earnings are especially far apart after a major acquisition. We will return to that gap, because it matters more than the headline forward multiple.
+
+ALEX:
+Start with the business. Think of an independent financial advisor who wants to own the relationship with the client, but does not want to build a brokerage, trading infrastructure, custody business, compliance operation and investment platform from scratch. LPL provides those tools and services. The advisor provides the relationship and advice. The platform gets paid for the services, assets and transactions that flow through the system.
+
+MORGAN:
+This is an attractive model because the advisor's practice may be deeply integrated with LPL. Clients have accounts, records, recurring advisory fees, portfolio models and operational processes on the system. Switching is possible, but it is not frictionless. It can take training, paperwork, transfers, client communication and operational disruption. The more scale LPL has, the more technology and compliance expense it can spread across its network.
+
+ALEX:
+At the end of the third quarter, LPL reported thirty-two thousand five hundred ninety-seven advisors and approximately two point five six trillion dollars of client assets. That is client wealth, not money that LPL owns. The distinction matters. Advisory assets are a growing part of that total. By November, sixty-one percent of total client assets were advisory assets.
+
+MORGAN:
+You might assume all of those assets produce the same amount of earnings. They do not. Some are brokerage assets. Advisory fee arrangements typically produce recurring fees that change with market levels. Some cash balances earn LPL monetization revenue. Trading and commissions respond to activity. The advisor usually receives a substantial payout, so the revenue LPL reports is not the revenue left over for shareholders.
+
+ALEX:
+In the third quarter, total GAAP revenue was five point three four billion dollars. Advisory and commission revenue was about four point one two billion. But advisor production payouts were about three point six three billion. So the amount left from those fees and commissions was only about four hundred ninety-six million dollars.
+
+MORGAN:
+Exactly. Look at gross profit instead. LPL reported one point six six billion dollars of gross profit. This is a company-defined non-GAAP measure. The management presentation included roughly four hundred seventy-two million dollars from client cash, about twenty-eight percent of that gross profit. The combination of advisor fees after payout, cash income, sponsor and other asset-based revenues, service fees and transaction activity is where the economics emerge.
+
+ALEX:
+That is an important comparison with a company like Mastercard in the portfolio. LPL's billions of headline revenue include significant amounts passed through to advisors. Mastercard's revenue economics are different. You cannot compare headline sales margins and assume one is superior. The companies earn money in entirely different ways.
+
+MORGAN:
+The moat is strong, but it is not absolute. An advisor can move to Raymond James, Ameriprise, an independent registered investment advisor model supported by Schwab or Fidelity, or another independent broker-dealer. High-producing advisors have bargaining power. LPL uses transition assistance and recruitment incentives, and a higher payout rate can squeeze profitability. A lower take rate is the price of winning enough advisor business.
+
+ALEX:
+The secular opportunity is that more people need advice as retirement assets grow and practices change ownership. Advisors increasingly want independence and better tech. LPL can offer more affiliation choices, service, compliance and practice management. Its new AI agent, Cyan, may improve workflow productivity. But we are not assigning a premium valuation to Cyan today. It is an early rollout, not a demonstrated new earnings stream.
+
+MORGAN:
+Now let's look at the financial history. In twenty twenty-one, LPL earned seven dollars and two cents per share on an adjusted basis. That rose to eleven dollars and fifty-two cents in twenty twenty-two; fifteen seventy-two in twenty twenty-three; sixteen fifty-one in twenty twenty-four; and twenty oh nine in twenty twenty-five. A very impressive growth record.
+
+ALEX:
+But be skeptical about extrapolation. Revenue grew from seven point seven billion to nearly seventeen billion over that period. A large portion of the benefit came from scale, acquisitions and the rate environment. Those are different from a business growing organically at thirty percent forever. In fact, two thousand twenty-five GAAP earnings per share actually fell to ten dollars and ninety-two cents, from fourteen dollars and three cents the year before, even while adjusted earnings advanced.
+
+MORGAN:
+The reconciliation reveals why. In twenty twenty-five, acquisition costs were about seven hundred forty million dollars, and intangible amortization about two hundred thirty-seven million, before related tax adjustments. There are legitimate reasons to adjust certain one-time acquisition items. But a company that repeatedly buys businesses incurs genuine costs as part of its strategy. We must not call every integration expense irrelevant.
+
+ALEX:
+The same issue is visible this year, although the third quarter was strong. LPL reported three hundred fifty-seven million dollars of net income and four dollars and fifty-two cents of GAAP diluted EPS. Adjusted EPS was five dollars and ninety-seven cents, up fifteen percent year-over-year. Gross profit grew twelve percent and the adjusted pre-tax margin relative to gross profit was thirty-eight point six percent. This is meaningful performance.
+
+MORGAN:
+Two important risks showed up even in that strong quarter. Recruited assets fell twenty-six percent year-over-year to twenty-four point one billion dollars. Organic net new assets were twenty-nine billion, about five percent annualized. And by November, that organic net new asset rate was only three point three percent annualized.
+
+ALEX:
+November data showed overall client assets around two point five two trillion, down forty-two point two billion from October even though organic net new assets were positive seven billion dollars. That is the market-sensitive part of this company. It is possible to have healthy advisor business and still watch fee-bearing assets contract because the equity market goes down.
+
+MORGAN:
+Also notice that the mix improved: seven point six billion dollars of organic advisory inflows and a small brokerage outflow of six hundred million. That is favorable over time because advisory assets produce recurring fee streams. But we want to see the flow rate return toward five or six percent, not simply rely on a rising market.
+
+ALEX:
+That brings us to the Commonwealth acquisition. This is the biggest specific investment question. LPL closed the transaction in August twenty twenty-five for an upfront price of roughly two point seven billion dollars. Commonwealth brought approximately three thousand advisors and more than three hundred billion dollars in assets. LPL initially targeted ninety percent retention.
+
+MORGAN:
+In the October earnings release, expected retention was lowered to approximately eighty-three percent. That is a seven-percentage-point deterioration. Management also projected four hundred fifteen million dollars of run-rate EBITDA once fully integrated. Management describes the overall acquisition multiple as roughly eight times EBITDA. If you simply divide the upfront price by that projected EBITDA, you get about six and a half times, but the simple arithmetic leaves out other spending and implementation costs.
+
+ALEX:
+So even at eighty-three percent retention, it may prove attractive. But we cannot record four hundred fifteen million as cash already collected. The run-rate is a forward-looking estimate. Trade reporting indicated that the conversion took place in mid-November and that many advisors had mostly smooth early experiences, with some experiencing delays opening accounts or executing trades. We did not locate a primary post-conversion disclosure confirming final retention and actual synergies.
+
+MORGAN:
+The distinction between migration and retention is essential. You can migrate accounts today, yet lose advisors over subsequent quarters. Those advisors have choice. We want to see that service quality remains competitive after the Commonwealth team is on LPL's systems, that departures stabilize, and that earnings improve after integration costs. Do not treat a successful conversion day as a completed investment thesis.
+
+ALEX:
+Then there is cash sweep economics. At the end of November, clients held about fifty-eight point nine billion dollars in cash balances on the platform. LPL monetizes idle client cash in various deposit sweep products. The interest rate sensitivity depends on the arrangement, what is paid to clients, fixed-rate contracts, and bank fees.
+
+MORGAN:
+The September quarter had about fifty-four point eight billion of average overall client cash, with a reported realized total client-cash yield of three hundred forty-two basis points. Management said around sixty-five percent of the insured cash account portfolio was fixed rate. This dampens the immediate impact of rate changes. The Federal Reserve raised its target range on December ninth to four to four and one-quarter percent. This can help some cash economics, but it can also push valuation multiples down and hurt asset prices.
+
+ALEX:
+Suppose the realized yield dropped fifty basis points across fifty-four point eight billion of average total cash, with everything else unchanged. That's roughly two hundred seventy-four million dollars of annual pretax revenue. At an assumed twenty-five percent tax rate and seventy-nine million diluted shares, that translates to approximately two dollars and sixty cents of earnings per share. Those are sensitivities, not an actual forecast. LPL could reprice, hedge or make other changes.
+
+MORGAN:
+A second stress: suppose payouts to advisors increased half a percentage point on the annualized third-quarter advisory and commission revenue. That would be about eighty-two million dollars pretax or seventy-eight cents of EPS under similar tax and share assumptions. And remember that cash-sweep litigation is a real open item. The company disclosed a consolidated putative class action related to the sweep program. We have not assumed either a favorable or adverse outcome.
+
+ALEX:
+Capital allocation is another critical factor. At September thirtieth, LPL reported roughly seven point eight four billion dollars in gross debt and five hundred sixty-three million dollars of corporate cash. Credit-agreement net debt was seven point two seven billion, and credit-agreement EBITDA was about three point seven seven billion. Leverage was one point nine three times.
+
+MORGAN:
+That is within management's range, but the credit agreement can include projected savings and other permissible adjustments. There is a meaningful difference between covenant compliance and actual cash available to repay debt. LPL also had approximately nine hundred million dollars of fixed-rate notes maturing in two thousand twenty-seven.
+
+ALEX:
+In the third quarter it repurchased three hundred one million dollars of stock, paid just under twenty-four million dollars in dividends, and expected another three hundred million in buybacks for the fourth quarter. The annualized dividend is only one dollar and twenty cents a share, or about zero point four seven percent at our reference price. So this is not a dividend income candidate in the way that a utility or consumer staple might be.
+
+MORGAN:
+The buyback is potentially powerful if the stock is undervalued, but it is not an automatic return. Twenty twenty-five equity issuance was approximately one point six eight billion dollars. A share count that rose to fund the acquisition has since been coming down. We want to see economic value created per share, not simply a buyback headline funded with more debt.
+
+ALEX:
+Cash flow is where our skepticism is most visible. In the first nine months of twenty twenty-six, operating cash flow was approximately nine hundred eighty-nine million dollars, and cash capital expenditures about five hundred ninety-five million. The simple free cash flow proxy was only about three hundred ninety-five million. For the trailing twelve months it was roughly one billion dollars. That is about a five percent trailing cash flow yield, quite different from the apparent eleven percent earnings yield on next year's adjusted consensus.
+
+MORGAN:
+It's a financial platform, so these cash flow numbers can be distorted by client settlement balances, advisor loans, and other operating working capital. Advisor loans themselves were almost four billion. That is an investment in attracting and retaining professionals. There are also regulated balances the company cannot treat as freely available cash. We do not use conventional industrial free cash flow or enterprise-value calculations without qualifications, and we do not double-subtract debt from an already interest-adjusted equity cash flow.
+
+ALEX:
+This is why the valuation model uses both an earnings multiple and a discounted equity cash flow proxy. It starts with explicit assumptions and asks what they imply.
+
+MORGAN:
+The bear case assumes twenty-one billion dollars of fiscal twenty-seven revenue, a seven and a half percent adjusted net income margin, and seventy-eight million diluted shares. That gives twenty dollars and nineteen cents of adjusted EPS. At nine times earnings, the target is approximately one hundred eighty-two dollars. With the annual dividend, total return from the current price is about negative twenty-nine percent. It is not a worst-case loss.
+
+ALEX:
+The base case assumes twenty-two point nine billion dollars in revenue, a nine point six percent adjusted net income margin, and seventy-seven million diluted shares. That gives twenty-eight dollars and fifty-five cents of adjusted EPS, a touch below the analyst consensus. We use twelve times earnings, which results in roughly three hundred forty-three dollars. Including one dollar and twenty cents in dividends, that's about thirty-four percent potential total return over twelve months.
+
+MORGAN:
+The bull case assumes twenty-four and a half billion dollars of revenue, a ten percent net margin, and seventy-six million diluted shares. EPS is thirty-two dollars and twenty-four cents. At fifteen times earnings the target is about four hundred eighty-four dollars. Including dividends, about eighty-nine percent upside. We assign twenty-five percent to bear, fifty percent to base, and twenty-five percent to bull. The probability-weighted price is about three hundred thirty-eight dollars. These are subjective underwriting assumptions, not guarantees.
+
+ALEX:
+And the five-year perspective? In the base case, after twenty twenty-seven we assume eight percent annual revenue growth, no margin expansion above nine point six percent, and a one and a half percent annual reduction in diluted shares. By twenty thirty-one, earnings reach about forty-one dollars and twenty-six cents per share. At twelve times earnings, the exit price is approximately four hundred ninety-five dollars. Including five years of assumed cash dividends, no reinvestment, that's a fourteen point three percent hypothetical annualized total return. Bear is negative three point one percent annualized and bull roughly twenty-four point seven percent.
+
+MORGAN:
+Yet we intentionally run a more conservative cash flow analysis. The base case assumes seventy-two percent of adjusted net income ultimately represents distributable equity cash after necessary reinvestment and capital needs. We use an eleven percent cost of equity and two and a half percent terminal growth. For the cash-flow valuation we keep the initial share denominator fixed, so we do not count buybacks twice. That produces a base value of approximately two hundred eighty-eight dollars per share, below the three hundred forty-three earnings-multiple target. Bear is approximately one hundred fifty; bull approximately three hundred eighty-four. The conversion percentage is a modeling assumption, not an observed result.
+
+ALEX:
+Our reverse calculation asks what the price implies. Using expected twenty twenty-six EPS of twenty-three dollars and forty-one cents and seventy-two percent cash conversion, the normalized starting cash proxy is about sixteen dollars and eighty-six cents a share. To equal today's price at the same discount and terminal assumptions, cash proxy growth over the next five years must be about eight point two percent. This is not a zero-growth valuation. If cash conversion disappoints, much more growth is required.
+
+MORGAN:
+And that tells me something important. Investors who compare LPL with Raymond James, Ameriprise and Schwab will find that LPL's vendor forward multiple is lower, but not all financial stocks are expensive. A similar provider quotes Raymond James at approximately ten point nine times and Ameriprise at nine point four. Schwab is around twelve point nine on another provider's forward definition. We have to consider differences in their businesses, fiscal years, deposits, leverage and recurring earnings. A cheap relative multiple does not mean a company is automatically safe.
+
+ALEX:
+How does it fit the portfolio? Version seventy-four shows no direct LPLA, about one point seven million dollars in total snapshot holdings including forty-three thousand dollars of cash. Existing exposure to JPMorgan, Goldman Sachs, Mastercard, Visa and American Express adds up to roughly twenty-two point six percent before funds' underlying holdings. LPL offers differentiated advisory-platform exposure, but it would still add market-sensitive financial exposure.
+
+MORGAN:
+The portfolio does not need to chase this trade. An initial position of a quarter to a half percent would represent roughly four thousand two hundred fifty to eight thousand five hundred dollars using the export snapshot. That would be a potential research sizing framework only after the evidence gates are met, not a recommendation to execute today. And the long-term pension and retirement horizon are reasons to be patient, not a reason to ignore downside.
+
+ALEX:
+Our preferred entry range is two hundred thirty-five to two hundred sixty dollars, conditional on business evidence. Below two hundred thirty-five, we would ask why it is down before adding. Above three hundred dollars we would generally wait unless cash-convertible earnings improved. No automatic averaging down.
+
+MORGAN:
+What specifically changes Watch to Add? First, actual Commonwealth retention at least in line with the eighty-three percent expectation, and convincing evidence that the run-rate EBITDA is on track. Second, organic net new asset growth returning to five percent or better on a sustained basis. Third, leverage moving toward two times or below and improving economic cash conversion. Fourth, a credible path to at least twenty-six dollars of adjusted EPS in fiscal twenty-seven without relying on repeated charges as if they were costless.
+
+ALEX:
+And what breaks the thesis? Retention materially below eighty percent or a sustained run-rate EBITDA below three hundred twenty-five million. Negative organic net new assets for two consecutive quarters. An adverse sweep outcome that permanently changes the economics, persistent cash yields down more than fifty basis points, a meaningful capital restriction, major technology disruptions or debt-funded buybacks despite leverage above two and a half times. These are events to re-underwrite, not opportunities to automatically buy the dip.
+
+MORGAN:
+The next checkpoints are the December client-activity numbers, likely around mid-January, and the fourth-quarter earnings release, currently estimated for January twenty-eighth, subject to company confirmation. That is when we hope to see actual Commonwealth retention, cost realization, net new assets, cash balances, yield, payout and capital allocation. Then we monitor quarterly.
+
+ALEX:
+So, to summarize. A growing independent-advisor platform with switching costs, technology scale, recurring fees and a large network. Strong third-quarter adjusted profitability. An attractive headline eight point eight five times next-year adjusted earnings multiple. A base price target of roughly three hundred forty-three, but a more cautious cash-flow proxy around two hundred eighty-eight.
+
+MORGAN:
+Against that, a complex acquisition, an eighty-three percent retention expectation that is below the original target, organic flows that have recently slowed, cash sweep uncertainty, and material costs of acquiring growth. The right answer is not to ignore the opportunity. It is to demand the evidence.
+
+ALEX:
+Research conclusion: Watch, seven out of ten conviction, with conditional Add at disciplined prices if the gates clear. Company quality eight out of ten. Valuation attractiveness seven. Portfolio fit five because existing financial exposure is already substantial. Those are research scores, not an authoritative portfolio committee decision.
+
+MORGAN:
+And we will leave listeners with the question we started with. If the market offers a company at eight or nine times expected adjusted earnings, is that an invitation to buy, or an invitation to investigate the earnings themselves?
+
+ALEX:
+For LPL today, it is the latter. The investigation has made it a compelling candidate. The next few disclosures will tell us whether that candidate deserves actual capital.
+
+MORGAN:
+Thanks for listening to Portfolio Conversations.
+
+END
+Source basis: LPL FY2025 10-K, FY2024 annual report, Q3 2026 release, 10-Q and prepared remarks, December 15 November monthly metrics, acquisition announcement/closing release, November trade reporting, December 9 Fed statement, December 24 market data/consensus and verified canonical portfolio export. Full citations and assumption definitions in the companion report.
