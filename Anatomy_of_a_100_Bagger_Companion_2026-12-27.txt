@@ -1,0 +1,105 @@
+PORTFOLIO CONVERSATIONS — THE LONG-TERM COMPOUNDER
+The Anatomy of a 100-Bagger
+December 27, 2026 | Alex and Morgan
+
+Alex: Welcome to Portfolio Conversations. Today we're exploring one of the most seductive ideas in investing: the hundred-bagger. What does it actually take for a business to turn one dollar of shareholder capital into a hundred? And more importantly, how do we distinguish the economics that make that possible from a story that merely sounds plausible?
+
+Morgan: I want to start by separating the outcome from the process. A hundred-bagger is an observed result, not an investable category. If we begin with today's winners and work backward, we risk finding characteristics that were equally common among businesses that failed. The useful question is what evidence would have justified ownership before the outcome was known.
+
+Alex: Exactly. And let's define our terms. A hundredfold price increase is different from a hundredfold total return with dividends reinvested. We need to specify which measure we're using. Today our illustrative calculations focus on price appreciation, with dividends discussed separately.
+
+Morgan: The mathematics are surprisingly demanding. At fifteen percent annualized, a hundredfold gain takes approximately thirty-three years. At twenty percent, it takes just over twenty-five years. At twenty-five percent, roughly twenty-one years. The point isn't to forecast those returns. It's to appreciate how much duration matters.
+
+Alex: And a business can grow impressively without delivering that result to shareholders. Suppose earnings per share compound at twenty percent for twenty-five years. That's roughly ninety-five times the original earnings. But if the valuation falls from forty times earnings to twenty times, the stock appreciates only about forty-eightfold, before dividends.
+
+Morgan: Which is still exceptional. But it demonstrates why the entry price is not a footnote. Conversely, if the multiple doubles, a business can produce a hundredfold stock return with much less fundamental growth. We shouldn't confuse that valuation tailwind with a repeatable operating advantage.
+
+Alex: Let's talk about the engine: return on incremental invested capital. Investors often screen for high historical ROIC. But that tells us what the existing business earns on the capital already deployed. The more consequential question is what it can earn on the next dollar.
+
+Morgan: Imagine two businesses. Both earn twenty-five percent on existing capital. One can reinvest sixty percent of its operating profit at that same incremental return. The other can reinvest only ten percent. Under simplified steady-state assumptions, their internally funded operating profit growth rates are fifteen percent and two and a half percent, respectively.
+
+Alex: The second business may be an excellent cash generator. It could distribute the remaining capital to shareholders. But the first has a much longer internal compounding runway, assuming those returns survive competition.
+
+Morgan: And the assumptions matter. The relationship between reinvestment and growth is not a law that works mechanically every year. Acquisitions, leverage, working capital, expensed research, and changes in margins can all distort the calculation. I prefer to examine incremental after-tax operating profit over several years relative to the capital invested over the same period, with appropriate adjustments.
+
+Alex: That brings us to Mastercard. A payment network is a useful illustration of a business whose transaction volume can grow without requiring a proportional increase in physical capital. Its network connects issuers, acquirers, merchants and consumers. The economic advantage is not merely the brand. It's the value of broad acceptance and reliable connectivity.
+
+Morgan: But high returns on tangible capital can be misleading if you ignore the investments that appear as expenses. Technology, security, incentives and customer relationships require real spending. Regulation and alternative payment rails can also change the economics. The question is whether incremental transaction growth continues to generate attractive incremental cash flow after those costs.
+
+Alex: Costco offers a different model. The membership structure, purchasing scale, limited assortment and operating discipline support a value proposition that customers can recognize. The business deliberately avoids maximizing merchandise margins in the short run.
+
+Morgan: Which is a wonderful example of a moat reinforced by capital allocation and customer trust. Yet a warehouse requires capital, and expansion into new markets isn't automatically as profitable as the established footprint. We need to track mature-store productivity, renewal behavior, new warehouse economics and the price investors pay for that durability.
+
+Alex: Microsoft illustrates another route. A mature franchise can fund adjacent opportunities. Enterprise software relationships and switching costs provide a distribution advantage, but cloud infrastructure changes the capital intensity of the business.
+
+Morgan: That's a particularly important distinction for the AI era. Revenue growth alone won't tell us whether the new investment cycle creates value. We need to see utilization, incremental margins, depreciation, replacement spending and the cash generated over the life of the infrastructure. A company can have a wonderful legacy franchise and still overinvest in its next growth initiative.
+
+Alex: Amazon is an interesting counterpoint because reported earnings have historically been affected by substantial reinvestment. Investors have to distinguish spending that sustains the existing business from spending that expands future earning power.
+
+Morgan: And that distinction is difficult. Calling every expense a growth investment is an invitation to rationalize poor profitability. A credible underwriting needs observable milestones: unit economics, customer retention, contribution margins and evidence that mature investments produce cash. Otherwise, the promised operating leverage can remain permanently in the future.
+
+Alex: Let's turn to Berkshire Hathaway and Constellation Software. Both are useful examples of capital allocation as an organizational capability rather than simply an operating-company characteristic.
+
+Morgan: Berkshire's insurance float can provide funding, but it isn't free capital by definition. Underwriting results and the duration of liabilities matter. The challenge for a large capital allocator is finding opportunities substantial enough to move the needle without sacrificing discipline.
+
+Alex: Constellation Software illustrates a different acquisition model, focused on vertical-market software. The attraction is that numerous relatively small businesses may provide a broad acquisition opportunity set.
+
+Morgan: But acquisition-driven compounding requires particular scrutiny. Organic growth, acquisition multiples, retention, integration costs and the returns on acquired capital all matter. A roll-up can look impressive while acquisition spending consumes the very cash flow shareholders think they own. We should evaluate cash flow after the reinvestment needed to sustain the strategy.
+
+Alex: Let's build a framework for identifying a candidate. I would start with the customer. What problem is the business solving, and why does the customer keep paying?
+
+Morgan: Then ask whether growth makes the competitive advantage stronger. Network effects, scale economies and accumulated workflow integration can do that. But size alone is not a moat. A large company with declining customer satisfaction and increasing complexity can become less competitive as it grows.
+
+Alex: Next is the runway. A large total addressable market sounds attractive, but the relevant market is the portion the business can serve profitably. I want to understand penetration, geographic expansion, adjacent products and the cost of acquiring the next customer.
+
+Morgan: And I want to know what happens when the runway shortens. Management may be tempted to enter unrelated markets or pursue expensive acquisitions rather than return capital. A great capital allocator recognizes when the next dollar is worth more in shareholders' hands.
+
+Alex: The fourth dimension is per-share economics. Revenue can grow while the shareholder's claim barely improves. Stock-based compensation, equity issuance and debt-funded acquisitions can all obscure the result.
+
+Morgan: Absolutely. Suppose aggregate earnings rise twenty percent but diluted share count rises five percent. Earnings per share grow only about fourteen point three percent. Over decades, that gap is enormous. Buybacks can help, but repurchasing overpriced shares can destroy value even when reported EPS improves.
+
+Alex: The fifth dimension is financial resilience. The longer our intended holding period, the more likely we are to encounter recessions, technological transitions and periods of expensive financing.
+
+Morgan: A company that requires favorable capital markets to survive is a very different proposition from one that can finance its own growth. Look at debt maturities, interest coverage, liquidity and the cash conversion cycle. The objective is not zero leverage in every industry. It's avoiding a financing structure that can permanently impair equity ownership during a temporary operating setback.
+
+Alex: Finally, valuation. I like reverse discounted cash flow analysis because it forces us to identify the growth and profitability assumptions embedded in the price.
+
+Morgan: Start with normalized cash flow, not a peak-year number. Then model how long above-average growth lasts, how margins evolve, how much reinvestment is required, and what happens when returns converge toward a mature level. If the price already assumes exceptional execution for twenty years, the business can succeed while the investment disappoints.
+
+Alex: Let's make that concrete. Imagine a hypothetical company with one dollar of earnings per share, purchased at thirty times earnings. In a base scenario, EPS grows fifteen percent for twenty years and the terminal multiple is twenty-five. The ending price is about four hundred and nine dollars, or thirteen point six times the initial price.
+
+Morgan: In a stronger scenario, EPS compounds at twenty-five percent for twenty years and the terminal multiple is thirty. That's approximately eighty-seven times the original price. In a weaker scenario, EPS grows eight percent and the multiple falls to fifteen. The investment ends at roughly two point three times the original price. Those outcomes imply annualized price returns of about fourteen, twenty-five and four point three percent respectively, excluding distributions.
+
+Alex: The difference between a good investment and a spectacular one is often not the first three years. It's how long the exceptional economics persist. And the longer the forecast, the less confidence we should have in any precise number.
+
+Morgan: Which is why I would use scenarios as a map of assumptions, not as a target price with twenty-year precision. We should identify which operating metrics would cause us to update the probabilities. For a network, that might be transaction growth and take rates. For a retailer, renewal and unit productivity. For software, retention, organic growth and incremental cash margins.
+
+Alex: Let's discuss the behavioral problem. A hundredfold return requires not just identifying the business, but remaining an owner through periods when the market doubts it.
+
+Morgan: Yet patience can become an excuse for ignoring evidence. There is a difference between volatility and impairment. A falling share price is not automatically a thesis break. But sustained customer losses, declining incremental returns, accounting irregularities or a deteriorating balance sheet may be.
+
+Alex: So we need a written thesis that distinguishes the variables we expect to fluctuate from the conditions that invalidate our reasoning. If we bought a business for its pricing power, and customers start leaving after price increases, that's evidence worth investigating. If the stock falls because interest rates rise while the business performs as expected, that is a different issue.
+
+Morgan: Position sizing matters here too. A business that compounds dramatically can become a dominant portfolio exposure. The decision to trim is not necessarily a judgment that the company has become poor. It may reflect the consequences of a single adverse outcome for the entire portfolio.
+
+Alex: And we shouldn't ignore taxes and opportunity cost. Selling an appreciated position can create a tax liability in a taxable account. But taxes are not a sufficient reason to retain a broken thesis. The comparison is between prospective after-tax outcomes, not the original purchase price.
+
+Morgan: Let's address survivorship bias directly. For every celebrated winner, there were businesses with plausible growth narratives that encountered competition, dilution, fraud, disruption or simply a smaller market than expected. A retrospective study needs a denominator: the universe of companies available at the time, including those that disappeared.
+
+Alex: A useful research exercise is to reconstruct an investment decision using only the information available on the original date. Read the old annual reports, examine the original valuation, identify competitors and write down the risks. Then compare the subsequent outcomes, including failures.
+
+Morgan: That approach also reveals something uncomfortable: even a correct investment thesis can take a long time to be reflected in the share price. And an incorrect thesis can be rewarded temporarily by multiple expansion. We need to judge the quality of the process independently of the short-term result.
+
+Alex: Before we close, let's summarize the practical underwriting questions. Does the business have a durable customer advantage? Can it reinvest meaningful capital at attractive incremental returns? Is there a long profitable runway? Does the growth translate into cash flow per diluted share? Can the balance sheet survive adverse conditions? And does the entry valuation leave room for a less-than-perfect outcome?
+
+Morgan: I would add management incentives and intellectual honesty. Are executives rewarded for per-share value creation or simply for increasing the size of the enterprise? Do they acknowledge failed investments? Do they disclose enough information for owners to evaluate returns on new capital?
+
+Alex: The objective isn't to demand that every investment become a hundred-bagger. A portfolio of businesses producing attractive, durable returns can achieve excellent outcomes without a single spectacular winner.
+
+Morgan: And the most important lesson may be that compounding is a process, not a promise. We can control the quality of our research, the assumptions we make, the price we are willing to pay and the discipline with which we reassess evidence. We cannot control whether a particular business delivers an extraordinary outcome.
+
+Alex: That's a fitting conclusion. The hundred-bagger is not a stock screen. It's the intersection of business economics, reinvestment, time, valuation and ownership discipline.
+
+Morgan: And the best question to carry forward is not how high the stock could go. It's what the next dollar of capital can earn, how many times that opportunity can be repeated, and how much of that value ultimately belongs to each share.
+
+Alex: Thanks for joining us on Portfolio Conversations. Until next time, keep the focus on the business, the evidence and the long term.
