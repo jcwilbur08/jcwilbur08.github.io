@@ -1,0 +1,80 @@
+PORTFOLIO CONVERSATIONS
+Equity Research Conversations | S&P Global | December 27, 2026
+
+Alex: Would you pay four hundred and seventy dollars for a share of S&P Global if you could buy the same earnings more cheaply than Moody’s, but you needed cash flow to grow almost thirteen percent a year to make the math work?
+
+Morgan: I’d want to know which cash flow number you used. Because I pulled up the stock, saw almost five point seven billion dollars in trailing free cash flow, and came away thinking the price looked quite reasonable.
+
+Alex: Keep that number handy. It’s the strongest challenge to our Watch call. Today we’re initiating coverage of S&P Global, ticker S P G I. Our reference is the December twenty-fourth close of four hundred seventy dollars and fifteen cents. We’ve got a business we rate nine out of ten, and a stock that scores five on valuation.
+
+Morgan: Let’s start with a customer. Imagine a utility preparing a bond offering to finance a transmission project. It needs to tell investors about the regulatory environment, construction costs and how quickly those costs can go into rates. An AI assistant can help draft that presentation. Can it give the bond a rating?
+
+Alex: It can produce an opinion. The harder part is getting hundreds of institutions to accept that opinion as a common reference point. That’s where S&P earns its money. There’s a similar dynamic when a fund tracks an index. Changing the benchmark means explaining to investors why the fund they bought is about to behave differently.
+
+Morgan: So where’s the vulnerability?
+
+Alex: Take that same utility. An analyst opens Capital IQ to compare its leverage with five peers. Tomorrow the analyst asks an assistant for the comparison. Somebody still has to supply reliable numbers. But does the employer still pay for a desktop subscription for every analyst?
+
+Morgan: And if the assistant runs a hundred queries for every one the analyst used to run, the data supplier could make more.
+
+Alex: Exactly. I want to know who owns the distribution agreement and whether the customer pays by usage or has unlimited access. The latest quarter gives the optimists some evidence. Market Intelligence subscription sales grew six percent. There’s no obvious collapse there.
+
+Morgan: There’s also no clean read on Capital IQ by itself. Management opened a strategic review in October. By the December conference discussion, the outcome was still uncertain. Why wouldn’t a separation automatically help shareholders? You’d be left with a company that looks more like a combination of Moody’s and MSCI.
+
+Alex: Picture selling a division and keeping its office leases, shared systems and part of the engineering budget. A hundred million dollars of annual costs left behind could take about twenty-seven cents off earnings per share. At twenty-five times earnings, that’s nearly seven dollars a share. That’s an illustration. We don’t know the actual costs. Then there’s the question of which business gets the people who build the next generation of products.
+
+Morgan: So no bonus in the model for a deal. Fair enough. Now I want to talk about the quarter. Adjusted earnings per share grew nine percent. Why are you reluctant to give them credit for that?
+
+Alex: Adjusted net income grew four percent. The diluted share count fell about four percent. Imagine a pie that gets a little bigger while the number of slices falls. Each slice grows faster than the pie. That’s great if the company can afford to keep buying shares at sensible prices.
+
+Morgan: Could it?
+
+Alex: Through September they’d bought back more than four billion dollars of stock. Continuing free cash flow over those nine months was about three point three billion. They’d also talked about spending more than seven billion on buybacks for the full year. A company can do that temporarily after a separation. I wouldn’t build a retirement investment around that happening every year.
+
+Morgan: The other surprise for me was where the growth came from. Ratings is the business everyone talks about. It grew just two percent in the quarter. Indices grew twenty.
+
+Alex: And almost forty cents of every dollar of consolidated revenue growth came from Indices. That’s impressive, but it creates a risk. If the average value of assets linked to those benchmarks falls fifteen percent, at flat fee rates that’s roughly fifty-six million dollars of quarterly revenue at risk. New money coming in could cushion the hit.
+
+Morgan: Now combine that with a rough credit market. A corporate treasurer can delay issuing debt for a quarter, particularly if the company already has cash. In December, Martina Cheung talked about softer issuance in October and November. That’s where the diversification argument gets weaker.
+
+Alex: Right. Although there’s a good counterargument. Management sees about eleven trillion dollars of refinancing over five years. Companies can wait for a better window. Eventually many of them have to come back.
+
+Morgan: And there’s the financing of data centers. If you want an investment that benefits from the buildout without picking a chip supplier, you could get paid to rate the debt.
+
+Alex: You could, but don’t count every dollar spent on a data center as new debt. Management put hyperscalers at a mid-single-digit share of billed issuance through September. The other angle is Energy. A developer can have a land option and a customer and still be years away from getting power. The data that helps distinguish a workable site from a speculative one has real value.
+
+Morgan: Let’s settle the cash flow question. I started with five point seven billion. Where did you start?
+
+Alex: With the continuing businesses after Mobility. For the first nine months, take three billion six hundred sixty-one million dollars of operating cash. Subtract ninety-three million of capital spending and another two hundred sixty-nine million paid to minority owners. That leaves three billion two hundred ninety-nine million for common shareholders on the company’s definition.
+
+Morgan: And you still need a fourth quarter.
+
+Alex: I’m assuming almost a billion and a half in the fourth quarter. That brings us to about sixteen dollars and fifty cents per share for a normalized year. Grow that nine percent for five years, discount it at eight and a half percent, and assume three percent growth after that. The result is just under four hundred dollars.
+
+Morgan: Here’s why I’m less cautious. Use the trailing number I found, divide by the current shares, and you get about nineteen dollars and sixty cents. Leave everything else alone and the valuation goes to roughly four hundred and seventy-five dollars. That’s the whole argument in one input.
+
+Alex: Which makes February particularly useful. The trailing period crosses the Mobility separation, and the minority payments matter. If continuing operations can really generate nineteen dollars and forty cents a share sustainably, I’d revisit the call even if the price hasn’t moved.
+
+Morgan: Otherwise you need that thirteen percent growth we opened with.
+
+Alex: Just under it. And that’s five consecutive years of compounding, taking annual cash per share above thirty dollars. Possible, but it demands a lot from issuance, pricing and repurchases.
+
+Morgan: What about the more conventional earnings target?
+
+Alex: Our middle case is twenty dollars of adjusted earnings in twenty twenty-seven, very close to consensus. At twenty-five times, that’s five hundred dollars. If refinancing stalls and the market loses confidence in desktop revenue, eighteen dollars at twenty-one times gives three seventy-eight. A strong issuance recovery and healthy index flows could get us to twenty-two dollars at twenty-eight times, or six sixteen.
+
+Morgan: Half the weight on the middle and a quarter on each side gives four hundred ninety-eight dollars and fifty cents. Include the current annual dividend and the expected return is about six point nine percent. I understand the hesitation. But if we’re holding for a decade, why insist on a twelve percent first-year hurdle?
+
+Alex: Because there are already several ways this portfolio benefits from healthy capital markets. The latest workbook has no direct S&P Global position. It does have a little over twenty-two percent in Mastercard, Visa, JPMorgan, Goldman Sachs and American Express combined. The businesses differ, but a slowdown in deals can hit Goldman and the ratings business together. We can afford to wait.
+
+Morgan: Give me a decision I can actually use on a bad market day.
+
+Alex: At four hundred to four hundred twenty-five dollars, consider a half-percent starter. At the top of that range, twenty shares cost eighty-five hundred dollars and leave thirty-four thousand five hundred in cash against the workbook balance. First check subscription growth of at least five percent, debt below twice EBITDA and a believable path to twenty dollars in earnings.
+
+Morgan: And what makes you walk away even at four hundred?
+
+Alex: Two quarters of subscription growth below three percent alongside deteriorating retention would make me stop. So would losing a major benchmark mandate or regulatory recognition. And if leverage moves above two and a half times for two quarters while distributions outrun cash, I want a new capital allocation plan.
+
+Morgan: So in February I’m looking for three things. How much cash belongs to continuing shareholders? Did issuers come back? And what will Capital IQ customers pay for when they no longer need to open the desktop?
+
+Alex: Those are the questions. For December twenty-seventh, the research call is Watch, seven out of ten conviction. The number I’d write down next to the share price is nineteen dollars and forty cents. Show me that much sustainable annual cash per share and we can have a very different conversation.
