@@ -111,4 +111,106 @@ o.innerHTML='<p><b>Fixed income at 90% confidence: '+m(so(.9))+'</b> a year. At 
 <div class="src"><p>Projections are hypothetical and are not forecasts or guarantees. Contributions are added at year end, and withdrawals are taken at the start of each year. Median portfolio values and incomes in today's dollars are adjusted for simulated inflation. The model excludes fees, state tax, long-term care, Medicare surcharges and any estate goal. Tax estimates use 2027 brackets for a married couple filing jointly. December 24 values reprice exchange-traded holdings only; the four mutual funds keep their December 22 prices.</p>
 <p>This report was prepared by Claude, made by Anthropic. Anthropic (ANT) is a holding ($4,092). It is analysis for your own decision-making, not personalized financial, tax or legal advice. Have a fiduciary planner or CPA check the pension election and withdrawal plan before you give notice.</p>
 <p><b>Portfolio:</b> retirement-portfolio-74.xlsx (Morningstar export, saved December 22, 2026), compared with the July 22, December 15 and December 16 exports in the project<br><b>December 24 closing prices, declared dividends, earnings dates:</b> Robinhood market data<br><b>House research:</b> IT sector underwriting summary, December 24, 2026<br><b>Vanguard 10-year return forecasts:</b> <a href="https://www.bankeronwheels.com/vanguards-10-year-asset-class-returns-blackrock-to-launch-hedge-fund-etfs-best-xmas-book-presents-in-27-languages/">Banker on Wheels, December 17, 2026</a><br><b>Vanguard 2027 outlook:</b> <a href="https://corporate.vanguard.com/content/dam/corp/research/pdf/isg_vemo_2027.pdf">Vanguard</a><br><b>Morningstar safe withdrawal rates:</b> <a href="https://www.retirementroadmapexperts.com/blog/safe-withdrawal-rate-retirement/">Retirement Roadmap Experts, December 2026</a><br><b>Social Security average couple benefit:</b> <a href="https://financebuzz.com/average-retired-couple-social-security-2027">FinanceBuzz, citing the SSA 2027 fact sheet</a><br><b>Trust fund projection:</b> <a href="https://walnutinvest.com/stats/social-security-statistics">Walnut, citing the 2026 Trustees Report</a><br><b>Health premiums at 60:</b> <a href="https://www.crowdfundedwealth.com/articles/early-retirement-health-insurance-2027-cobra-vs-marketplace-cost-before-65">Crowdfunded Wealth, arithmetic on KFF data</a><br><b>Rule of 55:</b> <a href="https://investor.vanguard.com/investor-resources-education/retirement/rule-of-55">Vanguard</a><br><b>2027 plan limits:</b> <a href="https://thebostonreport.com/business-finance/401k-ira-limits-2027/">The Boston Report</a><br><b>2027 tax brackets:</b> <a href="https://calcbee.com/blog/2027-irs-contribution-limits-and-tax-brackets-cheat-sheet/">CalcBee</a><br><b>Inflation:</b> <a href="https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html">CNBC, December 10, 2026</a><br><b>TLXIX stock and bond mix:</b> <a href="https://ycharts.com/mutual_funds/M:TLXIX/allocations">YCharts, March 31, 2026</a></p></div>
-<footer>Year-End Portfolio Review and Retirement Outlook. December 27, 2026. Prepared for James Wilbur.</footer></main></body></html>
+<footer>Year-End Portfolio Review and Retirement Outlook. December 27, 2026. Prepared for James Wilbur.</footer></main>
+<!-- PCC-NARRATE:START -- universal narration widget, injected by scripts/inject_narration.py.
+     Reads the page aloud via the browser's built-in Web Speech API. Idempotent: this script
+     will not inject a second copy into a file that already references speechSynthesis. -->
+<style>
+  #pcc-narrate-bar{
+    position:fixed; bottom:18px; right:18px; z-index:2147483000;
+    display:flex; align-items:center; gap:6px;
+    background:#12395B; color:#fff; border-radius:999px; padding:8px 8px;
+    box-shadow:0 8px 24px rgba(10,22,40,.35);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  #pcc-narrate-bar button{
+    background:rgba(255,255,255,.10); border:1px solid rgba(255,255,255,.20); color:#fff;
+    border-radius:999px; padding:7px 12px; font-size:12px; font-weight:700; cursor:pointer;
+    display:flex; align-items:center; gap:5px; line-height:1;
+  }
+  #pcc-narrate-bar button:hover{background:rgba(255,255,255,.20);}
+  #pcc-narrate-bar button:disabled{opacity:.4; cursor:default;}
+  #pcc-narrate-bar .pcc-narrate-speed{min-width:40px; justify-content:center;}
+  #pcc-narrate-bar .pcc-narrate-label{font-size:11px; color:#bcd0ea; padding:0 4px 0 6px; white-space:nowrap;}
+  .pcc-narrate-highlight{
+    background:rgba(59,130,246,.18) !important; outline:2px solid rgba(59,130,246,.35);
+    border-radius:6px; transition:background .15s ease;
+  }
+  @media print{ #pcc-narrate-bar{display:none !important;} }
+</style>
+<div id="pcc-narrate-bar" style="display:none">
+  <button type="button" id="pcc-narrate-play" aria-label="Play">&#9654; Listen</button>
+  <button type="button" id="pcc-narrate-stop" disabled aria-label="Stop">&#9632;</button>
+  <button type="button" id="pcc-narrate-speed" class="pcc-narrate-speed" disabled aria-label="Playback speed">1x</button>
+  <span class="pcc-narrate-label" id="pcc-narrate-status"></span>
+</div>
+<script>
+(function(){
+  if (!('speechSynthesis' in window)) return;
+  var SEL = 'h1,h2,h3,h4,h5,p,li';
+  var EXCLUDE_ANCESTOR = 'table';
+  var RATES = [1, 1.25, 1.5, 0.85];
+  var bar = document.getElementById('pcc-narrate-bar');
+  var playBtn = document.getElementById('pcc-narrate-play');
+  var stopBtn = document.getElementById('pcc-narrate-stop');
+  var speedBtn = document.getElementById('pcc-narrate-speed');
+  var statusEl = document.getElementById('pcc-narrate-status');
+  var nodes = [], idx = 0, rateIdx = 0, playing = false;
+
+  function collect(){
+    var all = Array.prototype.slice.call(document.querySelectorAll(SEL));
+    var seen = [];
+    return all.filter(function(el){
+      if (el.closest(EXCLUDE_ANCESTOR)) return false;
+      if (el.closest('#pcc-narrate-bar')) return false;
+      var text = (el.innerText || '').trim();
+      if (!text) return false;
+      var prev = seen[seen.length - 1];
+      if (prev && prev.contains(el)) return false;
+      seen.push(el);
+      return true;
+    });
+  }
+  function clearHighlight(){
+    var h = document.querySelector('.pcc-narrate-highlight');
+    if (h) h.classList.remove('pcc-narrate-highlight');
+  }
+  function setStatus(){ statusEl.textContent = nodes.length ? (idx + 1) + ' / ' + nodes.length : ''; }
+  function speakNext(){
+    if (idx >= nodes.length) { stopAll(); return; }
+    var el = nodes[idx];
+    var text = el.innerText.trim();
+    clearHighlight();
+    el.classList.add('pcc-narrate-highlight');
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    setStatus();
+    var u = new SpeechSynthesisUtterance(text);
+    u.rate = RATES[rateIdx];
+    u.onend = function(){ if (playing) { idx++; speakNext(); } };
+    window.speechSynthesis.speak(u);
+  }
+  function play(){
+    if (!nodes.length) nodes = collect();
+    if (!nodes.length) return;
+    playing = true;
+    playBtn.innerHTML = '&#9208; Pause';
+    stopBtn.disabled = false;
+    speedBtn.disabled = false;
+    if (!window.speechSynthesis.speaking) speakNext();
+    else window.speechSynthesis.resume();
+  }
+  function pause(){ playing = false; window.speechSynthesis.pause(); playBtn.innerHTML = '&#9654; Resume'; }
+  function stopAll(){
+    playing = false; window.speechSynthesis.cancel(); idx = 0; clearHighlight();
+    playBtn.innerHTML = '&#9654; Listen'; stopBtn.disabled = true; speedBtn.disabled = true; statusEl.textContent = '';
+  }
+  playBtn.addEventListener('click', function(){ if (playing) pause(); else play(); });
+  stopBtn.addEventListener('click', stopAll);
+  speedBtn.addEventListener('click', function(){ rateIdx = (rateIdx + 1) % RATES.length; speedBtn.textContent = RATES[rateIdx] + 'x'; });
+  window.addEventListener('beforeunload', function(){ window.speechSynthesis.cancel(); });
+  bar.style.display = 'flex';
+})();
+</script>
+<!-- PCC-NARRATE:END -->
+
+</body></html>
