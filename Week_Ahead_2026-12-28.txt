@@ -1,0 +1,91 @@
+ALEX: Welcome to Portfolio Intelligence, The Week Ahead. I'm Alex. It's Sunday, December twenty-seventh, and Morgan and I have four trading days left to make sense of a surprisingly awkward question. If you checked the broad market last week, you probably felt pretty good. If you checked a basket of semiconductor stocks, you probably wondered what broke. Can those two readings possibly belong to the same market?
+
+MORGAN: They can, and I think the interesting part is what happened in between. Take Amazon and Alphabet. Both gained more than three and a half percent on the prices we looked at. These are two of the companies writing the checks for the infrastructure that the semiconductor companies sell. So if your explanation is that investors suddenly gave up on artificial intelligence, you have to explain why the buyers of all that equipment had such a good week.
+
+ALEX: Or maybe investors liked the idea that the buyers might spend less. That's a very different explanation. If Amazon gets to keep more cash, it could be good for Amazon and lousy for somebody waiting on a purchase order.
+
+MORGAN: Exactly. Let's keep that possibility alive. We have prices. We don't have a purchase order in front of us. There's a temptation in a quiet week to turn every move into a story because there isn't a lot of fresh information competing with it. I want to start with what we actually measured.
+
+ALEX: Give me the scorecard. And tell me where the numbers come from, because Christmas Eve was a short session.
+
+MORGAN: We used Alpaca's IEX daily bars, from the close on Friday the eighteenth through Thursday the twenty-fourth. These are price changes on one venue, so you can get slightly different numbers from an official closing auction. We're also leaving distributions out. That matters in December. The S and P five hundred fund, SPY, gained about one and three quarters percent. The equal weight fund gained about one and a third. The small company fund gained just under half a percent.
+
+ALEX: So a decent number of stocks came along, but the smaller companies didn't exactly lead the parade.
+
+MORGAN: Right, with one qualification. Equal weight tells you how a different weighting scheme performed. It doesn't count how many stocks went up. If you want to say four hundred stocks advanced, you need to go count them. What we can say is that taking some of the influence away from the largest companies still left you with a positive result.
+
+ALEX: Now the really strange pair. Financials gained a little over two percent. The semiconductor fund lost about four and a half. That's almost seven percentage points between them over four sessions. Is that big enough to start moving money?
+
+MORGAN: It's big enough to start asking better questions. Imagine you sold a chip company on Thursday because you thought the whole industry was rolling over. What if the company you sold was Broadcom? It actually gained about one point eight percent. Nvidia edged higher too. Taiwan Semiconductor went the other way, down nearly two percent. The fund was weaker than all three.
+
+ALEX: That one surprised me. How do you get comfortable using the fund as a signal if it misses the experience of the individual stocks by that much?
+
+MORGAN: By giving it a smaller job. The fund is a starting point for investigating what's happening across the group. You'd want the holdings, the weights at the start of the period, the distributions, and the individual returns to explain the whole move. Without those, saying one company caused it would be a guess. For a decision on Broadcom I'd go back to customer commitments, delivery schedules and the margin on what actually ships.
+
+ALEX: Let's take that all the way through. Say a cloud company says it's getting twice as much computing work out of the same equipment. I can hear two perfectly reasonable arguments. One person says you need half as many chips. The other says the price of doing the work just fell and now everybody wants to do more of it. Who wins?
+
+MORGAN: Ask how much new work becomes economic at the lower cost. Suppose a service costs a dollar each time a customer uses it. The customer uses it a hundred times. Now the price drops to fifty cents. If usage rises to a hundred and fifty, the customer loves the savings, but revenue fell from a hundred dollars to seventy-five. You need two hundred uses just to get back to the same revenue.
+
+ALEX: And even then we know nothing about the profit.
+
+MORGAN: Exactly. Did the cost of serving those two hundred requests fall as quickly as the price? Is the equipment running all day, or are you carrying spare capacity for the busiest hour? When I look at Microsoft, Amazon and Alphabet, those are the questions behind the cloud growth number. For Meta I'd ask whether better recommendations are producing measurable improvements in ad revenue relative to the added computing expense.
+
+ALEX: That's a nice distinction. You can sell computing by the hour or use it inside your own business to sell a better ad. The payment shows up in a different place. Where does Taiwan Semiconductor fit in your example?
+
+MORGAN: Further upstream. I'd look for the mix of advanced production, utilization and the economics of new factories. A chip designer can win an order, the foundry can fill it, and the foundry's margin can still disappoint if the cost of bringing new capacity online is higher than expected. The three businesses can be connected and still deliver three different investment outcomes.
+
+ALEX: Let's put a date on the next thing that could change what people are willing to pay for those outcomes. Wednesday, December thirtieth, two in the afternoon Eastern. The Federal Reserve releases the minutes from the December eighth and ninth meeting. What page do you go to first?
+
+MORGAN: I go looking for the discussion of risks. What evidence would make participants more worried about inflation? How much weight are they putting on a slowdown in employment? And I'm listening for the difference between a concern that came up in discussion and a concern that would actually change somebody's vote. It's a record of a meeting that happened three weeks earlier. A lot can change in three weeks.
+
+ALEX: Suppose the first headline sounds tough on inflation, the ten year yield jumps, and technology sells off. You're sitting there at two oh five. What's the first thing you write down?
+
+MORGAN: Where the two year and ten year yields were just before the release. Then where they are now. The shorter maturity can give us a clue about expectations for policy. The longer one also reflects things like inflation risk and the return investors demand for tying up money. If only the long end moves, I'm less confident that the market just changed its mind about the next Fed meeting.
+
+ALEX: Would you buy that first decline if you liked the companies going in?
+
+MORGAN: I'd want to know what price I had already decided was attractive. Five percent off a price that was twenty percent too high still leaves you paying too much. Here's a way to make that concrete. Imagine a business earning ten dollars a share and trading at twenty times earnings. That's a two hundred dollar stock. A year later it earns eleven dollars. Great result. But investors are willing to pay eighteen times those earnings. Now it's worth a hundred and ninety-eight.
+
+ALEX: You got the earnings right and lost two dollars. What would it have taken just to stand still?
+
+MORGAN: Divide two hundred by eighteen. You need about eleven dollars and eleven cents, or a little more than eleven percent growth, before dividends. That's why I want the earnings estimate and the price I'm willing to pay for each dollar of it written on separate lines. If I change both at once I can talk myself into almost any valuation.
+
+ALEX: We've been talking about yields going up. What if they fall? A lot of people would call that an automatic green light for growth stocks.
+
+MORGAN: I'd ask why they fell. If yields ease and equal weight firms up alongside technology, that's a more encouraging combination. If yields fall while small companies and banks get hit, I'd worry that people are cutting their expectations for demand. A cheaper discount rate doesn't help much if the cash flows you're discounting are shrinking faster.
+
+ALEX: Let's spend a minute on the banks because last week's financial sector number looks so reassuring. JPMorgan gained about two point four percent. Goldman slipped a little more than half a percent. How do you read that?
+
+MORGAN: As a reminder to look at how the firms make money. For JPMorgan I'd start with what it costs to keep deposits, how loans are repricing and whether customers are falling behind. For Goldman I'd spend more time on deals moving from announcements to completed transactions, underwriting fees and trading activity. A steepening yield curve doesn't close a merger. And higher lending rates don't guarantee a better spread if depositors want more interest too.
+
+ALEX: So Monday morning, before we get anywhere near the Fed minutes, what goes on the screen?
+
+MORGAN: Start with three pairs. Equal weight against SPY. Semiconductors against the Nasdaq hundred fund. Financials against the broad market. Record the starting prices and check for distributions so you don't mistake money paid out to a shareholder for a loss of economic value. Then leave the screen alone long enough to think about what would actually change your mind.
+
+ALEX: Tuesday is where I tend to get impatient. What would you do with that time?
+
+MORGAN: Run a little exercise. Imagine a large cloud provider delays a new data center by six months because the power connection isn't ready. Write down who gets paid later, who could lose the sale entirely, and who might actually keep cash a little longer. A delay can push revenue into another quarter. A cancellation can leave a supplier with inventory it can't sell. Those deserve very different changes to an earnings model.
+
+ALEX: And if the equipment simply goes to another customer?
+
+MORGAN: Then the supplier might be fine and the original buyer could be the one losing business because it can't serve demand. That's why I want a second piece of evidence before treating a construction headline as a reason to sell a chip stock. Look for a change in delivery guidance, customer commitments or the terms of an order.
+
+ALEX: How would you measure that risk if you own both the customers and the suppliers?
+
+MORGAN: Try a hypothetical. Put three hundred dollars in customers and a hundred in suppliers. Customers gain two percent, suppliers lose five. The six dollar gain offsets the five dollar loss with a dollar to spare. Take both groups down five percent instead and you lose twenty dollars. Owning opposite sides of a transaction can cushion a disagreement over who gets the profit. It offers much less protection when investors decide to pay less for both businesses.
+
+ALEX: Thursday is New Year's Eve. If the market closes strong, how much of that do you carry into January?
+
+MORGAN: I carry the observation forward and leave the explanation open. Think of a pension fund with a fixed target for stocks and bonds. If stocks outperform, it may need to sell shares to get back to target. That order tells you something about the fund's rules and almost nothing about the prospects for the company it sold. The same logic works in reverse. We can't see the motive behind every order in the closing auction.
+
+ALEX: So we get a final print on Thursday, the New York Stock Exchange is closed Friday for New Year's Day, and then we have to wait until Monday, January fourth, to see what survives. Give me two different endings to this story.
+
+MORGAN: In the constructive one, equal weight keeps participating, the semiconductor fund starts keeping up with the Nasdaq fund, and longer yields settle down. I'd reopen the valuation work on the strongest businesses first. In the more difficult one, yields keep climbing, equal weight fades and the cloud companies start falling alongside their suppliers. Then I'd spend my time checking how much of the portfolio depends on the same optimistic spending assumption.
+
+ALEX: And the entirely plausible third ending is that none of those signals line up.
+
+MORGAN: Then you have your answer for the week. You can leave the portfolio alone. The deadline for a calendar year is real. The deadline to have a brand new investment idea by Thursday afternoon is something we made up.
+
+ALEX: That's a good place to leave it. Write down the starting point, read the minutes on Wednesday, and check the conclusion again when people are back at their desks in January. I'm Alex.
+
+MORGAN: And I'm Morgan. Thanks for joining us on Portfolio Intelligence. Have a happy New Year.
