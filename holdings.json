@@ -1,7 +1,7 @@
 {
- "asOf": "2026-12-22",
+ "asOf": "2026-12-28",
  "cash": 43000,
- "source": "retirement-portfolio-74.xlsx",
+ "source": "retirement-portfolio-76.xlsx",
  "holdings": [
   {
    "ticker": "TLXIX",
@@ -12,12 +12,12 @@
    "costBasis": 60695.1548,
    "fairValue": null,
    "fwdYield": null,
-   "fallbackPrice": 36.44,
+   "fallbackPrice": 36.73,
    "finnhub": false,
    "dps": 0.88627,
    "divSched": null,
    "divFreq": "Annually",
-   "lastPrice": 36.44
+   "lastPrice": 36.73
   },
   {
    "ticker": "AMZN",
@@ -28,28 +28,12 @@
    "costBasis": 7935.2,
    "fairValue": 280,
    "fwdYield": 0,
-   "fallbackPrice": 271.85,
+   "fallbackPrice": 272.95,
    "finnhub": true,
    "dps": 0,
    "divSched": null,
    "divFreq": null,
-   "lastPrice": 271.85
-  },
-  {
-   "ticker": "AAPL",
-   "name": "Apple Inc",
-   "qty": 340,
-   "sector": "Technology",
-   "stars": "★★",
-   "costBasis": 7480,
-   "fairValue": 290,
-   "fwdYield": 0.3158,
-   "fallbackPrice": 341.39,
-   "finnhub": true,
-   "dps": 1.07,
-   "divSched": "Feb, May, Aug, Nov",
-   "divFreq": "Quarterly",
-   "lastPrice": 341.39
+   "lastPrice": 272.95
   },
   {
    "ticker": "MA",
@@ -59,13 +43,29 @@
    "stars": "★★",
    "costBasis": 12953.7716049,
    "fairValue": 570,
-   "fwdYield": 0.607,
-   "fallbackPrice": 667.84,
+   "fwdYield": 0.5835,
+   "fallbackPrice": 683.7,
    "finnhub": true,
    "dps": 3.48,
    "divSched": "Feb, May, Aug, Nov",
    "divFreq": "Quarterly",
-   "lastPrice": 667.84
+   "lastPrice": 683.7
+  },
+  {
+   "ticker": "AAPL",
+   "name": "Apple Inc",
+   "qty": 340,
+   "sector": "Technology",
+   "stars": "★★",
+   "costBasis": 7480,
+   "fairValue": 290,
+   "fwdYield": 0.3124,
+   "fallbackPrice": 343.82,
+   "finnhub": true,
+   "dps": 1.07,
+   "divSched": "Feb, May, Aug, Nov",
+   "divFreq": "Quarterly",
+   "lastPrice": 343.82
   },
   {
    "ticker": "JPM",
@@ -75,13 +75,13 @@
    "stars": "★★★",
    "costBasis": 20626.53164,
    "fairValue": 330,
-   "fwdYield": 2.1574,
-   "fallbackPrice": 306.88,
+   "fwdYield": 2.1188,
+   "fallbackPrice": 311.16,
    "finnhub": true,
    "dps": 6.15,
    "divSched": "Jan, Apr, Jul, Oct",
    "divFreq": "Quarterly",
-   "lastPrice": 306.88
+   "lastPrice": 311.16
   },
   {
    "ticker": "GS",
@@ -91,13 +91,13 @@
    "stars": "★★★",
    "costBasis": 18483.15,
    "fairValue": 730,
-   "fwdYield": 2.4368999999999996,
-   "fallbackPrice": 810.06,
+   "fwdYield": 2.4414000000000002,
+   "fallbackPrice": 815.72,
    "finnhub": true,
    "dps": 19,
    "divSched": "Mar, Jun, Sep, Dec",
    "divFreq": "Quarterly",
-   "lastPrice": 810.06
+   "lastPrice": 815.72
   },
   {
    "ticker": "XOM",
@@ -107,13 +107,13 @@
    "stars": "★★★",
    "costBasis": 22876.575243799998,
    "fairValue": 162,
-   "fwdYield": 2.7453000000000003,
-   "fallbackPrice": 158.76,
+   "fwdYield": 2.6723,
+   "fallbackPrice": 160.71,
    "finnhub": true,
    "dps": 4.16,
    "divSched": "Mar, Jun, Sep, Dec",
    "divFreq": "Quarterly",
-   "lastPrice": 158.76
+   "lastPrice": 160.71
   },
   {
    "ticker": "AMT",
@@ -123,45 +123,13 @@
    "stars": "★★★★",
    "costBasis": 29934.5940082,
    "fairValue": 225,
-   "fwdYield": 3.5967,
-   "fallbackPrice": 199.9,
+   "fwdYield": 3.5048000000000004,
+   "fallbackPrice": 205.13,
    "finnhub": true,
    "dps": 7.07,
    "divSched": "Feb, Apr, Jul, Oct",
    "divFreq": "Quarterly",
-   "lastPrice": 199.9
-  },
-  {
-   "ticker": "META",
-   "name": "Meta Platforms Inc Class A",
-   "qty": 63,
-   "sector": "Comms",
-   "stars": "★★★★",
-   "costBasis": 20599.803,
-   "fairValue": 850,
-   "fwdYield": 0.29069999999999996,
-   "fallbackPrice": 732.3,
-   "finnhub": true,
-   "dps": 2.1,
-   "divSched": "Mar, Jun, Sep, Dec",
-   "divFreq": "Quarterly",
-   "lastPrice": 732.3
-  },
-  {
-   "ticker": "MSFT",
-   "name": "Microsoft Corp",
-   "qty": 100,
-   "sector": "Technology",
-   "stars": "★★★★",
-   "costBasis": 32427.440000000002,
-   "fairValue": 600,
-   "fwdYield": 0.8545,
-   "fallbackPrice": 456.97,
-   "finnhub": true,
-   "dps": 3.71,
-   "divSched": "Mar, Jun, Sep, Dec",
-   "divFreq": "Quarterly",
-   "lastPrice": 456.97
+   "lastPrice": 205.13
   },
   {
    "ticker": "AVGO",
@@ -171,13 +139,45 @@
    "stars": "★★★★",
    "costBasis": 43750.395,
    "fairValue": 625,
-   "fwdYield": 0.7204,
-   "fallbackPrice": 387.84,
+   "fwdYield": 0.7229,
+   "fallbackPrice": 397.02,
    "finnhub": true,
    "dps": 2.67,
    "divSched": "Mar, Jun, Sep, Dec",
    "divFreq": "Quarterly",
-   "lastPrice": 387.84
+   "lastPrice": 397.02
+  },
+  {
+   "ticker": "MSFT",
+   "name": "Microsoft Corp",
+   "qty": 100,
+   "sector": "Technology",
+   "stars": "★★★★",
+   "costBasis": 32427.440000000002,
+   "fairValue": 600,
+   "fwdYield": 0.8401000000000001,
+   "fallbackPrice": 463.41,
+   "finnhub": true,
+   "dps": 3.71,
+   "divSched": "Mar, Jun, Sep, Dec",
+   "divFreq": "Quarterly",
+   "lastPrice": 463.41
+  },
+  {
+   "ticker": "META",
+   "name": "Meta Platforms Inc Class A",
+   "qty": 63,
+   "sector": "Comms",
+   "stars": "★★★★",
+   "costBasis": 20599.803,
+   "fairValue": 850,
+   "fwdYield": 0.28500000000000003,
+   "fallbackPrice": 725,
+   "finnhub": true,
+   "dps": 2.1,
+   "divSched": "Mar, Jun, Sep, Dec",
+   "divFreq": "Quarterly",
+   "lastPrice": 725
   },
   {
    "ticker": "V",
@@ -187,13 +187,13 @@
    "stars": "★★",
    "costBasis": 13650,
    "fairValue": 358,
-   "fwdYield": 0.7211000000000001,
-   "fallbackPrice": 437.46,
+   "fwdYield": 0.6973,
+   "fallbackPrice": 447.85,
    "finnhub": true,
    "dps": 2.79,
    "divSched": "Mar, Jun, Sep, Dec",
    "divFreq": "Quarterly",
-   "lastPrice": 437.46
+   "lastPrice": 447.85
   },
   {
    "ticker": "GOOGL",
@@ -203,13 +203,13 @@
    "stars": "★★★★★",
    "costBasis": 9285.597,
    "fairValue": 450,
-   "fwdYield": 0.3033,
-   "fallbackPrice": 289.13,
+   "fwdYield": 0.3004,
+   "fallbackPrice": 288.21,
    "finnhub": true,
    "dps": 0.87,
    "divSched": "Mar, Jun, Sep, Dec",
    "divFreq": "Quarterly",
-   "lastPrice": 289.13
+   "lastPrice": 288.21
   },
   {
    "ticker": "VXUS",
@@ -220,12 +220,12 @@
    "costBasis": 44763.9384,
    "fairValue": null,
    "fwdYield": null,
-   "fallbackPrice": 77.375,
+   "fallbackPrice": 77.855,
    "finnhub": true,
    "dps": 1.984902,
    "divSched": null,
    "divFreq": "Quarterly",
-   "lastPrice": 77.375
+   "lastPrice": 77.855
   },
   {
    "ticker": "VFFSX",
@@ -236,12 +236,12 @@
    "costBasis": 5000,
    "fairValue": null,
    "fwdYield": null,
-   "fallbackPrice": 359.42,
+   "fallbackPrice": 363.44,
    "finnhub": false,
    "dps": 4.0331,
    "divSched": null,
    "divFreq": "Quarterly",
-   "lastPrice": 359.42
+   "lastPrice": 363.44
   },
   {
    "ticker": "SO",
@@ -251,13 +251,13 @@
    "stars": "★★",
    "costBasis": 3188.5039999999995,
    "fairValue": 85,
-   "fwdYield": 3.2993,
-   "fallbackPrice": 92.67,
+   "fwdYield": 3.221,
+   "fallbackPrice": 94.83,
    "finnhub": true,
    "dps": 3.02,
    "divSched": "Mar, Jun, Sep, Dec",
    "divFreq": "Quarterly",
-   "lastPrice": 92.67
+   "lastPrice": 94.83
   },
   {
    "ticker": "PM",
@@ -267,13 +267,29 @@
    "stars": "★★★",
    "costBasis": 15197.7983731,
    "fairValue": 190,
-   "fwdYield": 3.5422000000000002,
-   "fallbackPrice": 182.16,
+   "fwdYield": 3.4713000000000003,
+   "fallbackPrice": 185.49,
    "finnhub": true,
-   "dps": 6.01,
+   "dps": 6.14,
    "divSched": "Jan, Apr, Jul, Oct",
    "divFreq": "Quarterly",
-   "lastPrice": 182.16
+   "lastPrice": 185.49
+  },
+  {
+   "ticker": "GEV",
+   "name": "GE Vernova Inc",
+   "qty": 42,
+   "sector": "Industrials",
+   "stars": "★★★★",
+   "costBasis": 39187.0248,
+   "fairValue": 1080,
+   "fwdYield": 0.49160000000000004,
+   "fallbackPrice": 806.66,
+   "finnhub": true,
+   "dps": 2,
+   "divSched": "Feb, Apr, Jul, Nov",
+   "divFreq": "Quarterly",
+   "lastPrice": 806.66
   },
   {
    "ticker": "NFLX",
@@ -284,28 +300,12 @@
    "costBasis": 4715,
    "fairValue": 80,
    "fwdYield": 0,
-   "fallbackPrice": 63.31,
+   "fallbackPrice": 64.58,
    "finnhub": true,
    "dps": 0,
    "divSched": null,
    "divFreq": null,
-   "lastPrice": 63.31
-  },
-  {
-   "ticker": "GEV",
-   "name": "GE Vernova Inc",
-   "qty": 39,
-   "sector": "Industrials",
-   "stars": "★★★★",
-   "costBasis": 36745.8039,
-   "fairValue": 1080,
-   "fwdYield": 0.48650000000000004,
-   "fallbackPrice": 796.8,
-   "finnhub": true,
-   "dps": 2,
-   "divSched": "Feb, Apr, Jul, Nov",
-   "divFreq": "Quarterly",
-   "lastPrice": 796.8
+   "lastPrice": 64.58
   },
   {
    "ticker": "AXP",
@@ -315,29 +315,13 @@
    "stars": "★★★★",
    "costBasis": 7680,
    "fairValue": 338,
-   "fwdYield": 1.2687,
-   "fallbackPrice": 299.61,
+   "fwdYield": 1.2392,
+   "fallbackPrice": 306.8,
    "finnhub": true,
    "dps": 3.67,
    "divSched": "Feb, May, Aug, Nov",
    "divFreq": "Quarterly",
-   "lastPrice": 299.61
-  },
-  {
-   "ticker": "FSSNX",
-   "name": "Fidelity Small Cap Index Fund",
-   "qty": 891.84,
-   "sector": "US Small Cap",
-   "stars": "★★★f",
-   "costBasis": 25560.937056000002,
-   "fairValue": null,
-   "fwdYield": null,
-   "fallbackPrice": 33.1,
-   "finnhub": false,
-   "dps": 0.388,
-   "divSched": null,
-   "divFreq": "Semi-Annually",
-   "lastPrice": 33.1
+   "lastPrice": 306.8
   },
   {
    "ticker": "FSMDX",
@@ -348,12 +332,28 @@
    "costBasis": 28154.942604000003,
    "fairValue": null,
    "fwdYield": null,
-   "fallbackPrice": 39.37,
+   "fallbackPrice": 39.84,
    "finnhub": false,
    "dps": 0.322,
    "divSched": null,
    "divFreq": "Semi-Annually",
-   "lastPrice": 39.37
+   "lastPrice": 39.84
+  },
+  {
+   "ticker": "FSSNX",
+   "name": "Fidelity Small Cap Index Fund",
+   "qty": 891.84,
+   "sector": "US Small Cap",
+   "stars": "★★★f",
+   "costBasis": 25560.937056000002,
+   "fairValue": null,
+   "fwdYield": null,
+   "fallbackPrice": 33.18,
+   "finnhub": false,
+   "dps": 0.388,
+   "divSched": null,
+   "divFreq": "Semi-Annually",
+   "lastPrice": 33.18
   },
   {
    "ticker": "AVUV",
@@ -364,28 +364,12 @@
    "costBasis": 32182.0709,
    "fairValue": null,
    "fwdYield": null,
-   "fallbackPrice": 111.82,
+   "fallbackPrice": 113.35,
    "finnhub": true,
    "dps": 1.5184,
    "divSched": null,
    "divFreq": "Irregular",
-   "lastPrice": 111.82
-  },
-  {
-   "ticker": "TSM",
-   "name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
-   "qty": 81,
-   "sector": "Technology",
-   "stars": "★★★★★",
-   "costBasis": 31363.572600000003,
-   "fairValue": 534,
-   "fwdYield": 1.1269,
-   "fallbackPrice": 345.23,
-   "finnhub": true,
-   "dps": 4.034672,
-   "divSched": "Jan, Apr, Jul, Oct",
-   "divFreq": "Quarterly",
-   "lastPrice": 345.23
+   "lastPrice": 113.35
   },
   {
    "ticker": "KO",
@@ -395,13 +379,29 @@
    "stars": "★★",
    "costBasis": 12492.9687938,
    "fairValue": 90,
-   "fwdYield": 2.2849999999999997,
-   "fallbackPrice": 93.39,
+   "fwdYield": 2.2536,
+   "fallbackPrice": 95.05,
    "finnhub": true,
    "dps": 2.12,
    "divSched": "Apr, Jul, Oct, Dec",
    "divFreq": "Quarterly",
-   "lastPrice": 93.39
+   "lastPrice": 95.05
+  },
+  {
+   "ticker": "TSM",
+   "name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
+   "qty": 81,
+   "sector": "Technology",
+   "stars": "★★★★★",
+   "costBasis": 31363.572600000003,
+   "fairValue": 534,
+   "fwdYield": 1.159,
+   "fallbackPrice": 343.76,
+   "finnhub": true,
+   "dps": 4.034672,
+   "divSched": "Jan, Apr, Jul, Oct",
+   "divFreq": "Quarterly",
+   "lastPrice": 343.76
   },
   {
    "ticker": "DIS",
@@ -411,13 +411,13 @@
    "stars": "★★★",
    "costBasis": 15770.1063,
    "fairValue": 125,
-   "fwdYield": 1.5299,
-   "fallbackPrice": 132.05,
+   "fwdYield": 1.4677,
+   "fallbackPrice": 135.15,
    "finnhub": true,
    "dps": 1.75,
    "divSched": "Jan, Jul",
    "divFreq": "Semi-Annually",
-   "lastPrice": 132.05
+   "lastPrice": 135.15
   },
   {
    "ticker": "DELL",
@@ -427,13 +427,13 @@
    "stars": "★★★",
    "costBasis": 23050.740999999998,
    "fairValue": 400,
-   "fwdYield": 0.7085,
-   "fallbackPrice": 344.91,
+   "fwdYield": 0.6816,
+   "fallbackPrice": 352.47,
    "finnhub": true,
    "dps": 2.415,
    "divSched": "Jan, May, Jul, Oct",
    "divFreq": "Quarterly",
-   "lastPrice": 344.91
+   "lastPrice": 352.47
   },
   {
    "ticker": "PEP",
@@ -443,13 +443,13 @@
    "stars": "★★★★",
    "costBasis": 22521.344999999998,
    "fairValue": 162,
-   "fwdYield": 4.326499999999999,
-   "fallbackPrice": 138.74,
+   "fwdYield": 4.1711,
+   "fallbackPrice": 142.33,
    "finnhub": true,
    "dps": 5.8625,
    "divSched": "Jan, Mar, Jun, Sep",
    "divFreq": "Quarterly",
-   "lastPrice": 138.74
+   "lastPrice": 142.33
   },
   {
    "ticker": "SCHD",
@@ -460,12 +460,12 @@
    "costBasis": 20621.7792,
    "fairValue": null,
    "fwdYield": null,
-   "fallbackPrice": 34.295,
+   "fallbackPrice": 34.9,
    "finnhub": true,
    "dps": 1.0541,
    "divSched": null,
    "divFreq": "Quarterly",
-   "lastPrice": 34.295
+   "lastPrice": 34.9
   },
   {
    "ticker": "UNH",
@@ -475,13 +475,13 @@
    "stars": "★★★★",
    "costBasis": 15389.738892000001,
    "fairValue": 475,
-   "fwdYield": 2.6611,
-   "fallbackPrice": 345.58,
+   "fwdYield": 2.6488,
+   "fallbackPrice": 352.16,
    "finnhub": true,
    "dps": 9.17,
    "divSched": "Mar, Jun, Sep, Dec",
    "divFreq": "Quarterly",
-   "lastPrice": 345.58
+   "lastPrice": 352.16
   },
   {
    "ticker": "IJH",
@@ -492,12 +492,12 @@
    "costBasis": 4646.4752568,
    "fairValue": null,
    "fwdYield": null,
-   "fallbackPrice": 71.025,
+   "fallbackPrice": 71.86,
    "finnhub": true,
    "dps": 0.902177,
    "divSched": null,
    "divFreq": "Quarterly",
-   "lastPrice": 71.025
+   "lastPrice": 71.86
   },
   {
    "ticker": "BMY",
@@ -507,13 +507,29 @@
    "stars": "★★★★",
    "costBasis": 17974.4,
    "fairValue": 70,
-   "fwdYield": 4.5561,
-   "fallbackPrice": 56.19,
+   "fwdYield": 4.4932,
+   "fallbackPrice": 56.55,
    "finnhub": true,
    "dps": 2.52,
    "divSched": "Feb, May, Aug, Nov",
    "divFreq": "Quarterly",
-   "lastPrice": 56.19
+   "lastPrice": 56.55
+  },
+  {
+   "ticker": "CAT",
+   "name": "Caterpillar Inc",
+   "qty": 30,
+   "sector": "Industrials",
+   "stars": "★★★★",
+   "costBasis": 17162.601,
+   "fairValue": 760,
+   "fwdYield": 1.1074000000000002,
+   "fallbackPrice": 584.49,
+   "finnhub": true,
+   "dps": 6.28,
+   "divSched": "Feb, May, Aug, Nov",
+   "divFreq": "Quarterly",
+   "lastPrice": 584.49
   },
   {
    "ticker": "VTWO",
@@ -524,28 +540,12 @@
    "costBasis": 3528,
    "fairValue": null,
    "fwdYield": null,
-   "fallbackPrice": 107.24,
+   "fallbackPrice": 108.07,
    "finnhub": true,
    "dps": 1.3574,
    "divSched": null,
    "divFreq": "Quarterly",
-   "lastPrice": 107.24
-  },
-  {
-   "ticker": "CAT",
-   "name": "Caterpillar Inc",
-   "qty": 21,
-   "sector": "Industrials",
-   "stars": "★★★★",
-   "costBasis": 11993.31,
-   "fairValue": 760,
-   "fwdYield": 1.1214,
-   "fallbackPrice": 572.74,
-   "finnhub": true,
-   "dps": 6.28,
-   "divSched": "Feb, May, Aug, Nov",
-   "divFreq": "Quarterly",
-   "lastPrice": 572.74
+   "lastPrice": 108.07
   },
   {
    "ticker": "ASML",
@@ -555,13 +555,13 @@
    "stars": "★★★★",
    "costBasis": 13787.7,
    "fairValue": 2050,
-   "fwdYield": 0.6608,
-   "fallbackPrice": 1344.26,
+   "fwdYield": 0.6923,
+   "fallbackPrice": 1377.8,
    "finnhub": true,
    "dps": 9.308422,
    "divSched": "Feb, May, Aug, Nov",
    "divFreq": "Quarterly",
-   "lastPrice": 1344.26
+   "lastPrice": 1377.8
   },
   {
    "ticker": "GRID",
@@ -572,28 +572,44 @@
    "costBasis": 11269.9086,
    "fairValue": null,
    "fwdYield": null,
-   "fallbackPrice": 158.355,
+   "fallbackPrice": 160.31,
    "finnhub": true,
    "dps": 1.5473,
    "divSched": null,
    "divFreq": "Quarterly",
-   "lastPrice": 158.355
+   "lastPrice": 160.31
   },
   {
    "ticker": "NVDA",
    "name": "NVIDIA Corp",
-   "qty": 66,
+   "qty": 67,
    "sector": "Technology",
    "stars": "★★★★",
-   "costBasis": 14244.0408,
+   "costBasis": 14384.9,
    "fairValue": 250,
-   "fwdYield": 0.707,
-   "fallbackPrice": 135.07,
+   "fwdYield": 0.7051,
+   "fallbackPrice": 139.84,
    "finnhub": true,
    "dps": 0.76,
    "divSched": "Apr, Jun, Oct, Dec",
    "divFreq": "Quarterly",
-   "lastPrice": 135.07
+   "lastPrice": 139.84
+  },
+  {
+   "ticker": "GOOG",
+   "name": "Alphabet Inc Class C",
+   "qty": 29,
+   "sector": "Comms",
+   "stars": "★★★★★",
+   "costBasis": 7678.048699999999,
+   "fairValue": 450,
+   "fwdYield": 0.3043,
+   "fallbackPrice": 284.11,
+   "finnhub": true,
+   "dps": 0.87,
+   "divSched": "Mar, Jun, Sep, Dec",
+   "divFreq": "Quarterly",
+   "lastPrice": 284.11
   },
   {
    "ticker": "ADBE",
@@ -604,28 +620,12 @@
    "costBasis": 9149.598899999999,
    "fairValue": 295,
    "fwdYield": 0,
-   "fallbackPrice": 204.7,
+   "fallbackPrice": 207.78,
    "finnhub": true,
    "dps": 0,
    "divSched": null,
    "divFreq": "Quarterly",
-   "lastPrice": 204.7
-  },
-  {
-   "ticker": "GOOG",
-   "name": "Alphabet Inc Class C",
-   "qty": 20,
-   "sector": "Comms",
-   "stars": "★★★★★",
-   "costBasis": 5240,
-   "fairValue": 450,
-   "fwdYield": 0.3078,
-   "fallbackPrice": 285.41,
-   "finnhub": true,
-   "dps": 0.87,
-   "divSched": "Mar, Jun, Sep, Dec",
-   "divFreq": "Quarterly",
-   "lastPrice": 285.41
+   "lastPrice": 207.78
   },
   {
    "ticker": "ANT",
@@ -636,12 +636,12 @@
    "costBasis": 3975.9,
    "fairValue": 92,
    "fwdYield": 0,
-   "fallbackPrice": 136.4,
+   "fallbackPrice": 155.13,
    "finnhub": true,
    "dps": 0,
    "divSched": null,
    "divFreq": null,
-   "lastPrice": 136.4
+   "lastPrice": 155.13
   },
   {
    "ticker": "BATRA",
@@ -652,12 +652,12 @@
    "costBasis": 1314,
    "fairValue": 49.383873,
    "fwdYield": 0,
-   "fallbackPrice": 62.34,
+   "fallbackPrice": 63.82,
    "finnhub": true,
    "dps": 0,
    "divSched": null,
    "divFreq": null,
-   "lastPrice": 62.34
+   "lastPrice": 63.82
   },
   {
    "ticker": "PLTR",
@@ -668,28 +668,28 @@
    "costBasis": 879.1200000000001,
    "fairValue": 156,
    "fwdYield": 0,
-   "fallbackPrice": 204.27,
+   "fallbackPrice": 205.54,
    "finnhub": true,
    "dps": 0,
    "divSched": null,
    "divFreq": null,
-   "lastPrice": 204.27
+   "lastPrice": 205.54
   },
   {
    "ticker": "GOOGN",
    "name": "Alphabet Inc Pref Share",
-   "qty": 7,
+   "qty": 10,
    "sector": "Comms",
    "stars": "",
-   "costBasis": 287.6902,
+   "costBasis": 415.71,
    "fairValue": null,
-   "fwdYield": 7.315099999999999,
-   "fallbackPrice": 42.63,
+   "fwdYield": 7.255599999999999,
+   "fallbackPrice": 42.58,
    "finnhub": true,
    "dps": 1.38885,
    "divSched": "Aug, Nov",
    "divFreq": "Quarterly",
-   "lastPrice": 42.63
+   "lastPrice": 42.58
   }
  ]
 }
