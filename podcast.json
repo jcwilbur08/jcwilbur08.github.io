@@ -1,6 +1,30 @@
 {
  "episodes": [
   {
+   "title": "Retire at Fifty-Seven? The Pension, the Portfolio and the Missing Number",
+   "date": "2026-12-27",
+   "duration": "22:31",
+   "hosts": "Alex & Morgan",
+   "file": "podcasts/portfolio-conversations-retire-at-57-2026-12-27.mp3",
+   "summary": "Can this household retire at 57? Supported income ~$138K flexible / $114K inflexible on an $80K flat pension; the spending target is the missing number."
+  },
+  {
+   "title": "The Floor Is Funded \u2014 A Retirement Planning Discussion",
+   "date": "2026-12-27",
+   "duration": "17:51",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-retirement-planning-2026-12-27.mp3",
+   "summary": "Desk retirement review: pension-funded floor, ~47% true equity share, base case $3.64M in 10 years, ~$200K/yr supported income, bridge-bucket glidepath."
+  },
+  {
+   "title": "The Week Ahead: December 28, 2026\u2013January 1, 2027",
+   "date": "2026-12-27",
+   "duration": "22:57",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-2026-12-28.mp3",
+   "summary": "Four sessions, Fed minutes Wednesday, claims Thursday, the chip-bill and fab-licence deadlines, and only GEV and CAT in gate zone."
+  },
+  {
    "title": "2027 Market Outlook: Buy the Gate, Not the Headline",
    "date": "2026-12-26",
    "duration": "19:11",

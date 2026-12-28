@@ -1840,7 +1840,27 @@
    "summary": "2027 outlook: macro, business conditions, tech trends, gate-first opportunities, risks, export-74 portfolio deep dive, 30/45/25 scenarios.",
    "target": "",
    "ticker": ""
+  },
+  {
+   "date": "2026-12-27",
+   "file": "retirement-wealth-review-2026-12-27.html",
+   "kind": "thematic",
+   "name": "Retirement Wealth Review \u2014 December 2026",
+   "rating": "Floor funded",
+   "summary": "Wealth management review: $1.72M portfolio (Dec 24 close, export 74), $30K/yr contributions, ~$90K pension + retiree medical, ~$500K home equity. Base case $3.64M in 10 years; supported income ~$200K/yr in today's dollars at 3.5% withdrawal; true equity share ~47% on the economic balance sheet.",
+   "target": "",
+   "ticker": ""
+  },
+  {
+   "date": "2026-12-27",
+   "file": "retire-at-57-retirement-outlook-2026-12-27.html",
+   "kind": "thematic",
+   "name": "Retire at Fifty-Seven? \u2014 Retirement Outlook",
+   "rating": "$138K flexible",
+   "summary": "Investment Committee companion transcript: Monte Carlo to age 95 supports ~$138K/yr flexible / $114K inflexible before tax in today's dollars on an $80K flat pension; spending target and pension COLA/survivor schedule are the missing numbers.",
+   "target": "",
+   "ticker": ""
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }
