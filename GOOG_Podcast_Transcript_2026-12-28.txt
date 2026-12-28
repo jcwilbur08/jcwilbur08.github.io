@@ -1,0 +1,93 @@
+Alphabet Inc. (GOOG): Full Underwriting and Share-Class Ranking
+Alex and Morgan podcast transcript
+December 28, 2026.
+
+Alex: Alphabet is down 29 percent from its May high, and its cloud business just doubled. Isn't this the moment to buy?
+
+Morgan: It's close, but not quite. We'd hold. GOOG closed today at 285 dollars and 76 cents. We'd want 265 dollars and 5 cents or less before adding.
+
+Alex: That's only about 7 percent lower. Why be so picky?
+
+Morgan: Because at today's price our weighted return is 9.6 percent a year. An index fund is assumed to earn 9.25. You'd be taking single-company risk for almost nothing extra. Our rule asks for 11.25.
+
+Alex: Before we go on, there's a disclosure, right?
+
+Morgan: Yes, and it matters. This research was prepared by Claude, which is made by Anthropic. Alphabet owns about 13 percent of Anthropic, sells it computing power, and competes with it. Weigh what we say about AI with that in mind.
+
+Alex: Okay. What's going well?
+
+Morgan: Cloud. Third-quarter revenue was 30.7 billion dollars, up 103 percent, and the margin was 36 percent. A year ago it was 24. Search grew 12 percent. Total operating profit was 40.6 billion.
+
+Alex: And the catch?
+
+Morgan: Cash. Alphabet brought in about 180 billion dollars of operating cash over the past year. After capital spending, 19.7 billion was left. In the third quarter it was negative.
+
+Alex: And next year they spend even more.
+
+Morgan: Management says significantly more. Analysts expect about 323 billion dollars in 2027. We use 300. Over five years our base case has almost 1.5 trillion.
+
+Alex: Does that pay off?
+
+Morgan: That's the whole question. In our base case the new money earns 18 percent. In the bear case it earns 8. Nobody has the evidence yet.
+
+Alex: So what's a share worth?
+
+Morgan: About 261 dollars in the base case. The bear case is 124, and the bull case is 392.
+
+Alex: Alphabet also owns big pieces of Anthropic and SpaceX. Did you count those?
+
+Morgan: We did, and the last report didn't. At market prices they're worth about 359 billion dollars, or 29 dollars a share before tax. We credit 65 percent of that in the base case. They're volatile, and they could fall at the same moment Cloud does.
+
+Alex: Now the fun part. There are four Alphabet tickers. Which one do I buy?
+
+Morgan: GOOGN first. GOOG second. Then GOOGM, then GOOGL. But at these prices, none of them passes our test.
+
+Alex: Remind me what GOOGN is.
+
+Morgan: It's a preferred share. It pays about 78 cents a quarter, which is 7.3 percent a year at today's price. In May 2029 it turns into GOOG shares, whether you like it or not.
+
+Alex: So it's a bond with a kicker?
+
+Morgan: No, and that's the mistake to avoid. There's no 50 dollar floor. If GOOG falls, you get shares that have fallen. The dividends just cushion it.
+
+Alex: Then why does it rank first?
+
+Morgan: Over five years, GOOGN and GOOG have almost the same weighted return, 9.6 percent. But in the bear case GOOGN loses 2.3 percent a year and GOOG loses 5.3. When the return is a tie, we take the smaller loss.
+
+Alex: What do I give up?
+
+Morgan: Upside. If GOOG lands between 352 and 440 dollars in 2029, GOOGN is worth 50 dollars, full stop. GOOG wins if it's above about 394 dollars by then. That's a 38 percent gain.
+
+Alex: So if I'm a real believer, I buy GOOG.
+
+Morgan: Exactly. GOOGN is for someone who wants to own Alphabet but isn't sure the spending pays off.
+
+Alex: What price for GOOGN?
+
+Morgan: 39 dollars and 96 cents or less. It closed at 42.69. The last GOOGN report said about 40 too, so the two agree.
+
+Alex: And the last two?
+
+Morgan: GOOGM is the same idea as GOOGN, but it costs 68 cents more and gives you slightly fewer shares. GOOGL costs 1.5 percent more than GOOG for a vote that can't change anything. The founders hold 52.7 percent of the votes. That premium is the widest in five years.
+
+Alex: Let me push back. Wall Street expects 15.47 a share for 2027. You're at 13.81. What if they're right?
+
+Morgan: Then we're too cautious. On their number, GOOG would pass our test up to 295 dollars, and GOOGN up to 42.81. Today's prices would both work.
+
+Alex: That's a big admission.
+
+Morgan: It's why conviction is only 6 out of 10. But the other side counts too. If the P/E falls to 18, the GOOG price we'd pay drops to 231.
+
+Alex: What settles it?
+
+Morgan: The fourth-quarter report, probably in early February. Watch the 2027 spending number. We'd like 325 billion or less, a Cloud margin of at least 33 percent, and Search growing 8 percent or more.
+
+Alex: And what would make you give up on it?
+
+Morgan: Search revenue shrinking for two quarters in a row. Or free cash flow still negative in 2029. At that point the build has failed.
+
+Alex: So the bottom line?
+
+Morgan: Great business, near a fair price. Hold what you own. Buy GOOGN at 40 or GOOG at 265, and let February do some of the work.
+
+Alex: This was research, not personal advice or an order. The full report has the sources and the live models.
