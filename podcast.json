@@ -1,6 +1,38 @@
 {
  "episodes": [
   {
+   "title": "The Midday Update: Tuesday, December 29, 2026",
+   "date": "2026-12-29",
+   "duration": "06:58",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-midday-2026-12-29.mp3",
+   "summary": "Morning setup held and worsened: soft 7-year auction tailed with the 10-year near 5.10%, Alphabet fell on the Gemini code theft, chips slid, and only GEV and CAT gates sat in zone."
+  },
+  {
+   "title": "The Morning Brief: Tuesday, December 29, 2026",
+   "date": "2026-12-29",
+   "duration": "08:35",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-morning-2026-12-29.mp3",
+   "summary": "Yields near 5.10% set the open as Brent held near $91 on Hormuz strikes, Asia rebounded, and only the GEV and CAT gates sat in zone ahead of the $44B 7-year auction."
+  },
+  {
+   "title": "The Daily Close: Monday, December 28, 2026",
+   "date": "2026-12-28",
+   "duration": "12:16",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-daily-2026-12-28.mp3",
+   "summary": "Contained tech-led dip as semis reversed green and ASML jumped 4.3%; Dell dragged on a reported OpenAI shortfall, book down ~0.13% calculated, only GEV and CAT gates in zone."
+  },
+  {
+   "title": "The Midday Update: Monday, December 28, 2026",
+   "date": "2026-12-28",
+   "duration": "8:08",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-midday-2026-12-28.mp3",
+   "summary": "Morning setup held: contained tech-led dip, Dell hit by reported OpenAI shortfall, soggy $139B auctions absorbed, GEV and CAT gates still in zone."
+  },
+  {
    "title": "The Morning Brief: Monday, December 28, 2026",
    "date": "2026-12-28",
    "duration": "7:44",
