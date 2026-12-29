@@ -1,0 +1,115 @@
+Microsoft (MSFT): Refresh and Re-underwrite
+Alex and Morgan podcast transcript
+December 28, 2026.
+
+Alex: Microsoft's cloud business grew 48 percent last quarter. It has 677 billion dollars of signed contracts. Morgan, please tell me this one is easy.
+
+Morgan: The business is easy to like. The price is harder. The shares closed at 463 dollars and 73 cents, and we would add at 374 dollars or less. That's 19 percent lower.
+
+Alex: So what's holding you back?
+
+Morgan: The bill. A year ago, Microsoft spent 19 billion dollars in a quarter on buildings and equipment. Last quarter it was 39 billion. The cash coming in rose 29 percent. The cash going out doubled.
+
+Alex: But that's investment. They're building because customers are waiting in line.
+
+Morgan: They are, and I don't doubt the demand. About 90 percent of last year's cloud sales came from customers who aren't the big AI labs. My question is what the new capacity earns once it's fully paid for in the accounts.
+
+Alex: Explain that part. What do you mean, in the accounts?
+
+Morgan: When you buy a server, the cost doesn't hit profit that day. It's spread over about six years. So today's profit carries only a small part of today's spending. Last year depreciation was 10 percent of sales. We think it gets to about 21 percent in five years.
+
+Alex: Ouch. And that comes straight out of the margin?
+
+Morgan: Some of it does. Microsoft can offset a lot by keeping other costs down. It earned almost 47 cents of operating profit on each dollar of sales last year. We have that going to 42.
+
+Alex: Forty-two is still incredible.
+
+Morgan: It is. That's why this is a Hold and not something worse. It's a great business. We give it 9 out of 10 for quality.
+
+Alex: Okay, what's it worth?
+
+Morgan: About 388 dollars in the base case, 192 in the bear case, and 576 in the bull case.
+
+Alex: And the returns from here?
+
+Morgan: The base case earns 8.0 percent a year for five years. The bull case earns 16.5. The bear case loses 6.6 percent a year. We give the bear and the bull one chance in four each. Put together, that's 6.5 percent a year.
+
+Alex: And an index fund?
+
+Morgan: We assume nine and a quarter. A Treasury bond pays about 5. So you're paid more than a bond, and less than we'd expect from simply owning the market.
+
+Alex: Let's talk about OpenAI. Everybody wants to know.
+
+Morgan: They should. OpenAI is four things to Microsoft. It's a customer, about 11 percent of last quarter's sales. It owes Microsoft 7 billion dollars. It was about 45 percent of the backlog a year ago. And Microsoft owns about 24 percent of it.
+
+Alex: That's a lot of eggs from one hen.
+
+Morgan: And the hen is losing money. Press reports say OpenAI will burn about 45 billion dollars this year, and that its latest funding round has been hard to close. It's also reported to have more than 100 billion in cash. So I don't expect a crisis next month. I'd watch 2027.
+
+Alex: What happens to your numbers if OpenAI cuts back?
+
+Morgan: We tested it. Cut its purchases in half and mark the stake down hard, and our buying price goes from 374 to about 360. It hurts, but it doesn't break Microsoft.
+
+Alex: Was there anything in there that surprised you?
+
+Morgan: Two things. OpenAI pays Microsoft a slice of its revenue, reported at 20 percent. We think that's about 4 percent of Microsoft's operating profit. But it stops by 2030, and there's a total cap, reported at 38 billion dollars. We think it runs out before our five years are up. So we don't count on it at the end.
+
+Alex: And the second?
+
+Morgan: Leases. Microsoft has signed 365 billion dollars of leases that haven't started yet. A year ago it was 155 billion. They're in the footnotes, not on the balance sheet.
+
+Alex: Wait. Didn't they just cut their spending plan?
+
+Morgan: They did, from 190 billion for the calendar year to about 170. But part of that is an accounting change. They now assume buildings last 25 years, up from 15. That means more leases fall outside the spending number they talk about. The promise to pay is still there.
+
+Alex: That's worth knowing.
+
+Morgan: Here's something else worth knowing. This research was prepared by Claude, which is made by Anthropic. Microsoft owns shares in Anthropic, rents computing power to it, and competes with it. We used only public sources, but weigh what we say about AI with that in mind.
+
+Alex: Thank you. Now argue the other side. Where could you be wrong?
+
+Morgan: The multiple. We assume that in five years the market pays 18 and a half times earnings. The cash flows in our own model support about 15. But investors have paid a lot more for Microsoft, 29 times on average over the last five years, looking a year ahead.
+
+Alex: So if people stay generous, you've missed it.
+
+Morgan: We could. Add two and a half turns in every case, and our buying price goes to about 419. Add faster growth as well, and it's about 435. That's still below today's price, but not by much. And if I give no credit for generosity at all, it drops to about 319.
+
+Alex: So that one guess moves it by a hundred dollars.
+
+Morgan: Yes. I'd rather say that out loud. Our first draft used higher multiples and gave 431. We couldn't defend them with the cash flows, so we cut them.
+
+Alex: What does today's price assume?
+
+Morgan: With our margins, sales have to grow 14.8 percent a year for ten years. That's the same pace as the last five years, done twice, from a much bigger base. Or, with our growth, the long-run margin has to be about 48.9 percent. That's higher than any full year so far.
+
+Alex: What's changed since the last report on December 14?
+
+Morgan: The price is up 8 percent. And there's a report that Copilot, the AI assistant, has about 38 million paid seats, with growth slowing. Microsoft stopped publishing the number in October. When a company stops telling you a number, you notice.
+
+Alex: Give me the scorecard.
+
+Morgan: Quality 9. Valuation 4. Fit 6. Conviction 6. The total is 69 out of 100.
+
+Alex: If I bought at your price, and the bear case came true?
+
+Morgan: You'd be down about 11 percent in total after five years, with dividends. And your price would still be 34 percent above our cautious value of 279. A strong add would be about 209.
+
+Alex: Down 11 percent, for the bad case. That doesn't sound terrible.
+
+Morgan: That's what quality buys you, if you pay the right price.
+
+Alex: So what should people watch?
+
+Morgan: The next report, expected in late January. The date isn't confirmed. We want Azure growing 49 percent or more, and cloud gross margin near 65 percent. And if there's a big gain on Anthropic shares, take it out before you look at earnings.
+
+Alex: And if it's a great report?
+
+Morgan: Then the bull case deserves better odds, and our price could rise to about 415. If Azure slows sharply or OpenAI pulls back, it could fall to about 335.
+
+Alex: What would make you sell?
+
+Morgan: Azure growth under 35 percent with cloud margins under 62, for two quarters in a row. A full year of negative cash flow while orders slow. Or big customers leaving over security. None of that has happened.
+
+Alex: So keep it, but don't chase it.
+
+Morgan: That's it. A great business with a big bill, and a price that already expects it to work. This is research, not an order. The portfolio owner decides.
