@@ -1,0 +1,153 @@
+GE Vernova Inc. (GEV): Refresh and Re-underwrite
+Alex and Morgan podcast transcript
+December 29, 2026.
+
+Alex: If a company has sold almost everything it can make into the early 2030s, how can the stock not be a buy?
+
+Morgan: Because everybody knows it's sold out. That's GE Vernova. It makes the gas turbines and grid equipment that power companies are fighting over. The shares closed at 816 dollars and 9 cents, and we would only add at 599 dollars or less.
+
+Alex: That's a long way down.
+
+Morgan: 27 percent lower. And before you call it crazy, the stock closed under 685 dollars less than three weeks ago.
+
+Alex: Okay. Let's start with the good part. How busy are they?
+
+Morgan: Very. Last quarter they took in 29 billion dollars of orders and delivered about 12 and a half billion of work. The backlog is 197 billion. They have 122 gigawatts of gas turbines under contract, and they ship about 20 a year.
+
+Alex: So six years of work.
+
+Morgan: Roughly. But nearly half of that is reservations. A customer pays to hold a place in line. The company's own annual report says some of those customers may never place the order.
+
+Alex: Has anyone backed out?
+
+Morgan: Management says no one has asked to. What we couldn't find is what happens to the deposit if they do. That's an open question in our report.
+
+Alex: And I assume it's all AI data centers.
+
+Morgan: That surprised me. It's about 20 percent. The other 80 percent is ordinary utilities and power companies.
+
+Alex: Then why does the stock trade like a chip company?
+
+Morgan: Because the last 20 percent sets the mood. When AI stocks fell in December, this one fell with them.
+
+Alex: They're also making a mountain of cash. I saw 16 to 17 billion dollars of free cash flow for this year.
+
+Morgan: That's the number I'd be most careful with. Most of it isn't profit. It's deposits. Customers have paid almost 46 billion dollars for work that hasn't been delivered. That went up by nearly 20 billion in nine months.
+
+Alex: But it's real money in the bank.
+
+Morgan: It's real money with a job to do. If you take the deposits out, we think the business made around 3 billion dollars of free cash this year. On a company worth 216 billion, that's a yield of about 1.4 percent.
+
+Alex: Ouch. What about earnings? The screen says 21 times.
+
+Morgan: The screen counts a big one-time gain and a tax benefit. Without those, it's about 52 times this year's earnings.
+
+Alex: So you're bearish.
+
+Morgan: No, I'm not. Our base case has earnings going from about 16 dollars a share to about 60 in five years.
+
+Alex: Wait, 60? That's almost four times as much. And you still don't want to buy it?
+
+Morgan: Right, and that's the heart of it. By 2031 those would be very good earnings, maybe close to the best they get. The question is what someone would pay for them. We say 17 and a half times. That gives you a stock price of about 1,127 dollars in five years, and a return of 7.2 percent a year.
+
+Alex: And the other cases?
+
+Morgan: The bull case earns 19.8 percent a year. The bear case loses 16.2 percent a year. Weighted together, it's 4.5 percent.
+
+Alex: A Treasury bond pays about 5.
+
+Morgan: Exactly. We'd be taking all this risk for less than a government bond.
+
+Alex: Let me push back. You picked 17 and a half. Other electrical companies trade at 25 or 30 times earnings.
+
+Morgan: That's the best argument against us. In our December 17 report we used 17, 24 and 28 times in the three cases. Put those in today's model, and our buying price jumps to about 794 dollars. That's close to today's price.
+
+Alex: So the whole call comes down to that one number?
+
+Morgan: It's the biggest one, yes. I'd rather say that out loud. We think 24 times is too much for turbine profits near a peak, because we've seen this movie.
+
+Alex: When?
+
+Morgan: 2002. Same business, back when it was part of General Electric. There was a power plant boom, and the energy unit made 6.3 billion dollars. Two years later it made 2.8 billion. Turbine sales went from 323 to 122.
+
+Alex: What went wrong?
+
+Morgan: Customers had ordered enough. That's all it takes. And today, all the big makers are adding factories. BloombergNEF thinks world output could reach 102 gigawatts a year by 2030, up by more than half.
+
+Alex: But Siemens Energy says demand will be 130 to 150.
+
+Morgan: It does. If that's right, there's still a shortage in 2030, and we're too careful. If orders drop to half of that, there's a glut. Nobody can know yet. I don't think the price allows for that.
+
+Alex: What does the price need?
+
+Morgan: A long-run operating margin of about 26.7 percent. This year is about eleven and a half. General Electric's unit got to 26.6 once, in 2002, and it didn't last.
+
+Alex: Tell me about the rest of the company. It isn't only turbines.
+
+Morgan: The grid business is excellent. Transformers, switchgear, that kind of thing. Margins went from 15 to 19 percent in a year. They're buying a company called Trench for 9 billion dollars to do more of it.
+
+Alex: Good deal?
+
+Morgan: Good company, full price. About 13 times what it should earn in 2028. It closes late next year. Then there's wind, which has lost money every year. The bad offshore contracts should be done by the end of 2027.
+
+Alex: What are the pieces worth, if you add them up?
+
+Morgan: About 610 dollars a share in the middle. Our main model says 630 in the base case, 202 in the bear, and 1,034 in the bull.
+
+Alex: That's a huge range.
+
+Morgan: It is. That's what a cyclical company looks like when the answer depends on the next decade.
+
+Alex: How about management?
+
+Morgan: They've done well. They bought back almost 10 billion dollars of stock at around 635 a share, and they've raised their targets again and again. Two things bother me. The bonus plan rewards free cash flow, and deposits count. And on January 1 the chief executive also becomes chair, so there's a little less oversight.
+
+Alex: Did any insiders buy when it fell?
+
+Morgan: One director did. Steve Angel bought 1,500 shares on December 11, at 695 dollars.
+
+Alex: Not at 816.
+
+Morgan: Not at 816.
+
+Alex: So what's the call?
+
+Morgan: Hold. If you own it, the business is getting better and nothing in the thesis has broken. But we wouldn't put new money in, and if you needed cash for a better idea, this would be a fair place to find it.
+
+Alex: And the scores?
+
+Morgan: Quality 7 out of 10. Valuation 3. Fit 5. Conviction 6. The total is 62 out of 100. Take price away, and it would be a lot higher.
+
+Alex: Say I'm patient, I buy at 599, and then the bear case happens anyway.
+
+Morgan: You'd lose about 43 percent in total over five years, even with dividends.
+
+Alex: At the price you like?
+
+Morgan: Yes. So 599 is not a safe price. It's a price where the odds pay you fairly. It's still 58 percent above our cautious value of 380. A strong add would be about 247.
+
+Alex: You're never getting 247.
+
+Morgan: Probably not. I'm fine with that.
+
+Alex: What if things go better than you expect? Say, margins three points higher in every case.
+
+Morgan: Then the buying price is about 690. Add two more points on the multiple, and it's about 765. You're still under today's price.
+
+Alex: What should people watch?
+
+Morgan: January 27. Fourth-quarter results, and the first guidance for 2027. I want to see at least 130 gigawatts under contract and sales guidance near 54 billion dollars. And I want to see the profit margin inside the backlog.
+
+Alex: And the deposits?
+
+Morgan: Every quarter. If that pile starts shrinking while orders fall below sales, that's the warning light. We've proposed adding it to the list of thesis breaks.
+
+Alex: Could anything raise your price?
+
+Morgan: Sure. There's an investor day in the spring. If they show margins well above ours and the rivals slow down, our price could go to about 708. If reservations start getting cancelled, it could go to about 504.
+
+Alex: Sold out for years.
+
+Morgan: And priced for longer than that. This is research, not an order. The portfolio owner decides.
+
+This research was prepared by Claude, an AI model made by Anthropic. Anthropic buys computing capacity in data centers, which are customers of GE Vernova's industry.
