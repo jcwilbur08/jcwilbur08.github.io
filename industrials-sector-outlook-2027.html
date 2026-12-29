@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en" data-theme="light"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark"><link rel="icon" href="data:,">
+<title>Industrials Sector Outlook 2027 — Own the bottleneck, rent the cycle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,700;8..60,900&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f2ec;--paper:#fffdf8;--ink:#17202b;--mut:#5c6773;--line:#ddd6c7;--navy:#0b2239;--teal:#0e7c7b;--gold:#a87f24;--red:#b3402e;--green:#1d7a4f;--soft:#ece7da;--soft2:#e3ecea;--shadow:0 18px 50px rgba(11,34,57,.14)}
+html[data-theme="dark"]{--bg:#0d141d;--paper:#141e2a;--ink:#e9eef4;--mut:#a7b3c0;--line:#2b3a4b;--navy:#0a1f33;--teal:#35b8b2;--gold:#d9b45c;--red:#e07a63;--green:#5cc98d;--soft:#1b2838;--soft2:#17302f;--shadow:0 18px 50px rgba(0,0,0,.4)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,sans-serif;line-height:1.62;font-size:16.5px;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:var(--teal)}button{font:inherit;cursor:pointer;min-height:40px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px 70px}
+.cover{margin:0 -20px;padding:54px 34px 46px;color:#f5f1e6;background:linear-gradient(135deg,#071a2e 0%,#0b3552 52%,#0e7c7b 130%);border-radius:0 0 28px 28px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.cover:after{content:"";position:absolute;right:-90px;top:-90px;width:340px;height:340px;border:1px solid rgba(255,255,255,.22);border-radius:50%;box-shadow:0 0 0 42px rgba(255,255,255,.04),0 0 0 92px rgba(255,255,255,.03)}
+.eyebrow{letter-spacing:.16em;text-transform:uppercase;font-size:.72rem;font-weight:700;color:#e8c877}
+h1{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(2.2rem,6vw,4rem);line-height:1.02;margin:.35em 0 .25em;max-width:15ch}
+.dek{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(1.25rem,3vw,1.7rem);font-style:italic;color:#d9ecdf;max-width:34ch;margin:0 0 18px}
+.cover p.meta{color:#c7d6e2;max-width:68ch;margin:0;position:relative;z-index:2}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px;position:relative;z-index:2}
+.btn{border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.1);color:#fff;border-radius:999px;padding:9px 16px;font-weight:600}
+.stance{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:-24px 6px 8px;position:relative;z-index:3}
+.stance div{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:14px;padding:16px;box-shadow:var(--shadow)}
+.stance b{display:block;font-family:"Source Serif 4",serif;font-size:1.3rem;line-height:1.15}
+.stance span{color:var(--mut);font-size:.86rem}
+section{padding-top:42px}
+h2{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(1.7rem,4vw,2.45rem);line-height:1.12;margin:.15em 0 .45em}
+h3{font-family:"Source Serif 4",Georgia,serif;font-size:1.35rem;margin:1.5em 0 .4em}
+.kicker{color:var(--teal);font-weight:700;letter-spacing:.13em;text-transform:uppercase;font-size:.72rem}
+.lede{font-size:1.12rem;color:var(--mut);max-width:72ch}
+.toc{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px 26px;margin-top:34px}
+.toc h2{font-size:1.4rem;margin:0 0 10px}.toc ol{margin:0;padding-left:22px;columns:2;column-gap:44px}.toc li{margin:7px 0;break-inside:avoid}.toc a{text-decoration:none;color:var(--ink);font-weight:500;padding:5px 0;display:inline-block}
+.callout{background:var(--soft2);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:24px 0}
+.callout.warn{background:var(--soft)}.callout h3{margin-top:0}
+.verdict{background:var(--navy);color:#eef3f7;border-radius:18px;padding:26px;margin:26px 0}
+.verdict h3{color:#e8c877;margin-top:0}
+table{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line);font-size:.92rem;margin:18px 0}
+caption{text-align:left;font-weight:700;padding:12px 14px 4px}
+th,td{padding:11px 13px;text-align:left;border-top:1px solid var(--line);vertical-align:top}
+th{background:var(--soft);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase}
+td.num,th.num{text-align:right;font-family:"IBM Plex Mono",monospace;white-space:nowrap}
+.pos{color:var(--green);font-weight:600}.neg{color:var(--red);font-weight:600}.flag{color:var(--red);font-size:.85em;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card h3{margin-top:0}.card .big{font-family:"Source Serif 4",serif;font-size:1.9rem;line-height:1}
+.rings{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0}
+.ring{border-radius:16px;padding:20px;color:#fff}.ring:nth-child(1){background:#0b3552}.ring:nth-child(2){background:#0e6b6a}.ring:nth-child(3){background:#7a5a16}
+.ring b{font-family:"Source Serif 4",serif;font-size:1.25rem;display:block}.ring p{margin:.4em 0 0;color:#e8eef2;font-size:.94rem}
+.chart{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px;margin:20px 0}
+.chart h3{margin-top:0}.note{color:var(--mut);font-size:.88rem}
+.bar-row{display:grid;grid-template-columns:58px 1fr 92px;gap:10px;align-items:center;margin:9px 0;font-size:.9rem}
+.bar{height:16px;background:var(--soft);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),#c39a3b);border-radius:99px}
+.scen{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.scen .card{border-top:5px solid var(--teal)}.scen .card:nth-child(2){border-top-color:#c39a3b}.scen .card:nth-child(3){border-top-color:var(--red)}
+.pct{font-family:"Source Serif 4",serif;font-size:2.4rem;line-height:1}
+.transcript{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:26px;margin-top:18px}
+.transcript p{margin:0 0 14px}.who{font-weight:700;color:var(--teal)}.who.alex{color:var(--gold)}
+.tbtns{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.tbtn{border:1px solid var(--teal);color:var(--teal);background:transparent;border-radius:999px;padding:9px 16px;font-weight:600}
+.sources{font-size:.92rem;color:var(--mut)}.sources li{margin:7px 0}
+footer{margin-top:50px;border-top:1px solid var(--line);padding-top:20px;color:var(--mut);font-size:.9rem}
+@media(max-width:760px){.stance{grid-template-columns:1fr 1fr}.grid,.grid2,.rings,.scen{grid-template-columns:1fr}.toc ol{columns:1}.cover{padding:40px 22px 40px}body{font-size:16px}
+table,thead,tbody,tr,td{display:block}thead{display:none}tr{border-top:2px solid var(--line);padding:8px 0}td{border:0;padding:6px 14px;display:flex;justify-content:space-between;gap:18px;text-align:right}td:before{content:attr(data-l);font-weight:700;text-align:left;color:var(--mut);font-size:.78rem;text-transform:uppercase}td.num{text-align:right}}
+@media print{.toolbar,.tbtns{display:none}body{background:#fff}}
+
+@media print{.toolbar{display:none}body{font-size:11pt}.cover{border-radius:0}section{page-break-inside:avoid}}
+</style></head><body>
+<div class="wrap">
+<header class="cover">
+<div class="eyebrow">Portfolio Intelligence · Sector Outlook · 29 December 2026 · Entry 203</div>
+<h1>Industrials Sector Outlook 2027</h1>
+<p class="dek">Own the bottleneck, rent the cycle.</p>
+<p class="meta">Direct industrials are only 3.6% of the portfolio — GEV, CAT and GRID — and both single-name gates sit in zone. The real industrial bet is indirect: a data-centre capex chain, hyperscaler demand drivers and fund look-through that take true sector exposure to roughly 5–6%, with far larger earnings sensitivity to the same power-and-capex cycle. That distinction — small direct weight, large correlated torque — is the whole 2027 question. Prices are 28 December 2026 closes unless stated; holdings are Morningstar export 76 (28 December, intraday) with cash flagged possibly stale. Reported, calculated, estimated and opinion figures are labelled as such.</p>
+<div class="toolbar"><button class="btn" id="themeBtn" type="button">Dark / light</button><button class="btn" id="dlBtn" type="button">Download HTML</button></div>
+</header>
+<div class="stance">
+<div><b>Selective build · 6/10</b><span>Sector stance (opinion). Overweight time-to-power, market-weight the rest, underweight late-cycle machinery at full multiples.</span></div>
+<div><b>3.6% direct</b><span>Calculated: GEV $34,276 + CAT $17,589 + GRID ~$9,779 = ~$61,644 on $1,731,415 incl. $43,000 cash flagged stale.</span></div>
+<div><b>~5.8% true sector</b><span>Estimated incl. fund look-through ~2.2% (method below; range 5.2–6.4%). Still below a broad-market industrial weight.</span></div>
+<div><b>Both gates in zone</b><span>GEV $816.09 vs ≤$875 gate; CAT $586.31 vs ≤$670 gate (28 Dec closes, reported). No new gates created here.</span></div>
+</div>
+
+<nav class="toc"><h2>Report map</h2><ol>
+<li><a href="#verdict">The verdict in one page</a></li>
+<li><a href="#rings">Three rings: direct, indirect, macro</a></li>
+<li><a href="#direct">Ring 1 — direct holdings</a></li>
+<li><a href="#indirect">The indirect book: look-through and torque</a></li>
+<li><a href="#sector">Ring 2 — the wider sector</a></li>
+<li><a href="#macro">Ring 3 — macro, rates and policy</a></li>
+<li><a href="#scenarios">Scenarios 30 / 45 / 25</a></li>
+<li><a href="#portfolio">What this means for the portfolio</a></li>
+<li><a href="#checkpoints">Checkpoints and thesis-breaks</a></li>
+<li><a href="#sources">Sources &amp; open questions</a></li>
+</ol></nav>
+
+<section id="verdict"><div class="kicker">Verdict</div><h2>Buy the queue, not the cycle</h2>
+<p class="lede">Industrials in 2027 are two trades wearing one sector label. The first is a scarcity trade — turbines, transformers, switchgear, generators and the crews that connect them — where backlogs run years ahead of revenue and pricing power is real. The second is a late-cycle trade — construction, trucks, farm and general machinery — where a hiking Fed, a 5%-plus 10-year and tariff costs meet full multiples. The desk owns the first trade directly and rents the second through CAT and the funds. That is the right shape. The work in 2027 is sizing it, not discovering it.</p>
+<div class="callout"><h3>The one-sentence underwrite</h3><p>GEV (Buy 7/10, $1,200) and CAT (Buy 6/10, $700) both sit inside their installed gates with 47% and 19% calculated upside to desk targets respectively, GRID (Buy 6/10) is the diversified grid sleeve still short of its ~1% accumulate marker, and everything else industrial in the book is either coverage (CTAS Hold 6/10, $216, not held; BE Hold 5/10, $240, not held) or indirect torque that must not be double-counted as diversification.</p></div>
+<p>Three facts discipline the stance. First, valuation has already de-rated: the sector ETF XLI closed 29 December at $169.13 (Finnhub, reported), about 10% below its August 2026 high of $188.19, and the AI-power basket corrected 30–50% from mid-2026 peaks even as orders accelerated. Second, demand has not de-rated: ISM manufacturing printed 55.4 in November, an eleventh straight expansion month, with new orders at 56.9 (ISM, reported). Third, financing has tightened: the Fed funds range is 4.00–4.25% after December's hike, January hike odds were priced near 83% on 29 December, and the 10-year traded 5.04–5.10% (reported market pricing). A sector that sells long-lived capital goods into a rising-rate, record-backlog tape rewards backlog quality and punishes backlog financed by somebody else's balance sheet. Hence conviction 6/10 for the sector, 7/10 for the bottleneck within it.</p>
+</section>
+
+<section id="rings"><div class="kicker">Framework</div><h2>Three rings: direct, indirect, macro</h2>
+<div class="rings">
+<div class="ring"><b>Ring 1 · Direct</b><p>GEV 42 sh, CAT 30 sh, GRID 61 sh. CTAS and BE are coverage only, not held. This ring has desk ratings, targets and installed gates.</p></div>
+<div class="ring"><b>Ring 2 · Indirect</b><p>Fund look-through (~2.2% estimated), the DELL/NVDA/AVGO/TSM/ASML capex chain (6.9% of portfolio, calculated), XOM/SO/AMZN capex and logistics, and hyperscaler spend as the demand driver. Sensitivity, not sector weight.</p></div>
+<div class="ring"><b>Ring 3 · Macro</b><p>Hiking Fed, ISM expansion, tariffs, reshoring, interconnection queues, government funding through 19 March 2027, and the S.6088 export-control clock from ~1 January.</p></div>
+</div>
+<p class="note">Method note (estimated figures): fund industrial weights are desk estimates from index composition norms — large-cap ~8.5%, mid-cap ~14%, small-cap/value ~15–16%, international ~11%, dividend equity ~12%, and the 2045 target-date fund ~6.8% of fund value (equity share × industrial share). They are not reported holdings. The range, not the point estimate, is the deliverable.</p>
+</section>
+
+<section id="direct"><div class="kicker">Ring 1</div><h2>Direct holdings: two gates in zone, one sleeve short of target</h2>
+<table><caption>Direct industrial holdings — export 76, 28 December 2026 closes (reported prices; weights calculated)</caption>
+<tr><th>Name</th><th class="num">Shares</th><th class="num">28 Dec close</th><th class="num">Value</th><th class="num">Weight</th><th>Desk view</th><th>Gate / level</th></tr>
+<tr><td><b>GEV</b> GE Vernova</td><td class="num">42</td><td class="num">$816.09</td><td class="num">$34,276</td><td class="num">2.0%</td><td>Buy 7/10, $1,200 (+47.0% calc.)</td><td>≤$875 — <span class="pos">in zone</span></td></tr>
+<tr><td><b>CAT</b> Caterpillar</td><td class="num">30</td><td class="num">$586.31</td><td class="num">$17,589</td><td class="num">1.0%</td><td>Buy 6/10, $700 (+19.4% calc.)</td><td>≤$670 — <span class="pos">in zone</span></td></tr>
+<tr><td><b>GRID</b> Smart Grid ETF</td><td class="num">61</td><td class="num">~$160.31*</td><td class="num">~$9,779</td><td class="num">0.6%</td><td>Buy 6/10, accumulate to ~1%</td><td>≤$169 gate removed 6 Oct</td></tr>
+<tr><td><b>CTAS</b> Cintas</td><td class="num">—</td><td class="num">$229.50</td><td class="num">—</td><td class="num">0%</td><td>Hold 6/10, $216 (coverage)</td><td>None; price above target</td></tr>
+<tr><td><b>BE</b> Bloom Energy</td><td class="num">—</td><td class="num">$214.14</td><td class="num">—</td><td class="num">0%</td><td>Hold 5/10, $240 (coverage)</td><td>Rec. only: ≤$160 / ≤$130</td></tr>
+</table>
+<p class="note">*GRID value uses the export-76 intraday price in holdings.json; a locked 28 December GRID close was not separately verified for this report and is flagged in the appendix. CTAS confirmed not held in holdings.json. BE 28 December close $214.14 and CTAS $229.50 are Finnhub-reported; BE closed 29 December at $208.51, CTAS at $231.82.</p>
+
+<h3>GEV — the bottleneck, owned (Buy 7/10, $1,200)</h3>
+<p>GE Vernova is the cleanest expression of time-to-power in the book. Backlog reached $197 billion at the end of Q3 2026, and management said on 3 December it expects total backlog of at least $250 billion by end-2027 at expanded margins, with at least 150 GW of gas equipment on contract and at least 90 GW of that in firm backlog (company statements, reported). Q3 orders rose 96% organically. The dividend doubled to $1.00 per quarter, payable 9 February 2027 to holders of record 12 January, and Scott Strazik becomes board chair on 1 January 2027 (company announcement, reported). Calculated upside to the $1,200 desk target from $816.09 is 47.0% — the largest of any gated name — which is precisely why conviction stays at 7, not 8: the January outlook must convert slot reservations into firm, margin-accretive backlog and give formal 2027 guidance. Street targets bracket the desk (BofA $1,310 and Morgan Stanley $1,250 above; Citi $988 and JPMorgan $950 below — provider figures as recorded on the desk, never averaged). Verdict: first industrial dollar, gate in zone, add discipline is Cam's execution call.</p>
+
+<h3>CAT — buy the backlog, respect the margin question (Buy 6/10, $700)</h3>
+<p>Caterpillar (entry 198, 29 December) is half bottleneck, half cycle. Q3 sales were a record $20.7 billion (+17%), backlog a record $78.1 billion (+96% year on year, ~58% due within 12 months), and power-generation sales rose 30% on data-centre demand (reported). Against that: roughly $2.2 billion of 2026 tariff costs, dealer inventories, and the Monarch/Nscale pause — a 2 GW generator order (Baird estimates $1.2–1.4 billion, under 2% of backlog; Wells Fargo $1.5–2.5 billion — provider estimates, kept separate) whose financing is expected to close in Q1 2027, with no cancellation reported. The proposed Hutto securities class action is unproven and changes nothing on the desk. Arithmetic check: $700 is 21.5× FY27E EPS of ~$32.5 (21.5 × 32.5 = $698.75, calculated); at $586.31 the stock trades at 18.0× that EPS. Bear $450–520, base $580–645, bull $850. The 2 February 2027 Q4 call and first 2027 margin guide are the catalyst; conviction is capped at 6 until margin is guided. Verdict: second industrial dollar, gate in zone, sized at ~1.0%.</p>
+
+<h3>GRID — the diversified sleeve (Buy 6/10)</h3>
+<p>GRID at 61 shares (~0.6%) is the basket version of the bottleneck: grid equipment, utilities-adjacent infrastructure and electrical names without single-name slot-reservation risk. The desk stance remains accumulate toward ~1% — roughly $7,500 of additional exposure at current portfolio value (calculated) — with no price gate since the ≤$169 gate was removed on 6 October at Cam's choice. In a year when the binding constraint is connection rather than generation, a grid basket is the hedge against picking the wrong turbine. Verdict: complete the sleeve opportunistically; it is the lowest-regret industrial add.</p>
+
+<h3>Coverage only: CTAS and BE</h3>
+<p><b>CTAS Hold 6/10, $216</b> — not held, and at $229.50 (28 Dec) / $231.82 (29 Dec) the price sits above the desk target. Cintas is the quality compounder of commercial services; 2027 asks it to grow into a mid-40s trailing multiple (Finnhub-reported ~44×) while small-business formation faces 5% money. No action; coverage stands. <b>BE Hold 5/10, $240</b> — not held. Bloom closed 28 December at $214.14, up ~146% in 2026 on raised guidance (2026 revenue $4.4–4.6 billion; adjusted EPS $3.10–3.40, company guide reported), with 2027 consensus revenue ~$7.26 billion and EPS ~$5.38 (provider consensus as reported, not desk estimates) — roughly 40× that EPS at the close (calculated). The Brookfield $25 billion is a financing framework, not an order; headline gigawatts (including a reported 4.3 GW SpaceX permit filing) are not backlog. Desk levels remain accumulate ≤$160 / add ≤$130, recommendation only, no gate, no starter. Industrials ranking stands: <b>GEV &gt; CAT &gt; VIS &gt; BE</b>.</p>
+</section>
+
+<section id="indirect"><div class="kicker">Ring 1½</div><h2>The indirect book: look-through and torque</h2>
+<p class="lede">Counted properly, the portfolio is not underweight the industrial cycle. It is underweight the industrial <i>label</i> and overweight the industrial <i>driver</i>.</p>
+<table><caption>Indirect industrial exposure — export 76 values (calculated) and look-through (estimated)</caption>
+<tr><th>Channel</th><th>Holdings</th><th class="num">Value</th><th class="num">% of portfolio</th><th>How to count it</th></tr>
+<tr><td>Fund look-through</td><td>TLXIX, VFFSX, FSMDX, FSSNX, AVUV, IJH, VTWO, VXUS, SCHD</td><td class="num">~$38,600 est.</td><td class="num">~2.2% est.</td><td>True sector weight. Add to direct 3.6% → ~5.8% (range 5.2–6.4%).</td></tr>
+<tr><td>Data-centre capex chain</td><td>DELL 70, NVDA 67, AVGO 117, TSM 81, ASML 8</td><td class="num">~$119,400</td><td class="num">6.9%</td><td>Earnings sensitivity to the same capex GEV/CAT sell into. Not sector weight.</td></tr>
+<tr><td>Energy &amp; utility capex</td><td>XOM 379.363 sh, SO 381.4 sh</td><td class="num">~$97,100</td><td class="num">5.6%</td><td>Customers and counterparties of industrials; rate-base and upstream spend.</td></tr>
+<tr><td>Logistics &amp; fulfilment</td><td>AMZN 520 sh</td><td class="num">~$141,900</td><td class="num">8.2%</td><td>Warehouse, fleet and power procurement; also a hyperscaler (below).</td></tr>
+<tr><td>Hyperscaler demand drivers</td><td>META 63, GOOGL 145 + GOOG 29, MSFT 100, AMZN 520</td><td class="num">~$284,000</td><td class="num">16.4%</td><td>The buyers of the bottleneck. Their capex guides are industrial order books in disguise.</td></tr>
+</table>
+<p>These rows overlap and must never be summed into a single “industrial exposure” number — AMZN appears twice by design, and the capex chain sells to the hyperscalers. The honest statement is two numbers: <b>true sector weight ~5.8% estimated</b> (direct plus look-through), and <b>cycle sensitivity far larger</b>, because roughly a quarter of the portfolio's earnings power rises or falls with the same AI-capex-and-power complex that fills GEV's and CAT's backlogs. That correlation is the risk the sector stance is actually managing. A Monarch-style financing pause does not stay inside CAT; December proved it travels through DELL, NVDA, AVGO and the electrical basket in a day. Diversification claims should be made against that fact, not against the sector label.</p>
+<div class="callout warn"><h3>Double-counting warning</h3><p>Adding GEV/CAT/GRID to a full hyperscaler-plus-chain book does not diversify the AI-capex factor; it levers it with better backlog visibility. The case for adding is valuation and gate discipline, not correlation. Size accordingly.</p></div>
+</section>
+
+<section id="sector"><div class="kicker">Ring 2</div><h2>The wider sector: electrical first, machinery second, defence as ballast</h2>
+<p class="note">Names below are sector opinion only. No desk ratings are created or implied for uncovered names.</p>
+<h3>Electrical and grid — the bottleneck basket</h3>
+<p>Eaton, Vertiv, Emerson, Parker-Hannifin, Honeywell and Quanta are the listed plumbing of time-to-power. The reported Q3 picture: Vertiv sales +61% with organic orders more than doubling; Eaton Electrical Americas organic growth +22% at 29.8% segment margin with backlog +33% year on year; Quanta backlog $63.7 billion (company reports as covered in December research). Backlog coverage runs from ~0.5× sales (enclosures) to ~1.1× (Vertiv) to multiple years for grid contractors. Valuations de-rated hard into December — forward multiples in the low-20s for names growing 20–40% (provider figures, 18 December snapshot) — which is why the basket, via GRID, earns its place ahead of any single new name. Opinion: constructive, buy weakness, prefer backlog with deposits and service attach over backlog that is a reservation.</p>
+<h3>Machinery — CAT is the tell</h3>
+<p>Deere and PACCAR carry the farm and truck cycles into 5% money and tariff pass-through. CAT's own split — power generation +30% versus construction and resource margins absorbing freight, material and tariff costs — is the sector in miniature. Opinion: neutral-to-cautious; the cycle leg needs a margin guide or a lower multiple, and February supplies the first test.</p>
+<h3>Aero and defence — ballast with a budget clock</h3>
+<p>GE Aerospace, RTX and Lockheed Martin offer aftermarket and programme visibility that the capex cycle cannot. Government funding is signed through 19 March 2027 (reported), which removes shutdown noise from Q1 but makes the spring appropriations fight a dated checkpoint. Opinion: ballast, not torque; useful if the risk scenario materialises, dilutive if the bottleneck runs.</p>
+<h3>Rails, transports and waste — pricing-power compounders</h3>
+<p>Rails and waste (WM, RSG) are the sector's toll roads: contractual pricing, route density, landfill scarcity. They rhyme with the Financials report's toll-road logic and with CTAS coverage. Opinion: own quality on weakness; none displaces GEV/CAT/GRID for the next industrial dollar at current prices.</p>
+<h3>Time-to-power as an asset class</h3>
+<p>The physical facts (reported, December 2026): US transformer lead times around 128–162 weeks depending on class and source; heavy-frame gas turbines allocated years out; PJM's December capacity auction cleared at its cap roughly 16.3 GW short; ERCOT large-load requests in the hundreds of gigawatts, with a large speculative share; interconnection queues measured in years, not months. Forecasts agree data-centre demand roughly doubles by 2030 (IEA central case ~945–1,000 TWh). Scarcity that physical does not clear in one budget cycle — which is the fundamental case under GEV, CAT power, GRID and BE's option value, and also the reason headline gigawatts must be haircut for phantom load. Opinion: the bottleneck persists through 2027; the equity question is who converts queue position into cash margin.</p>
+</section>
+
+<section id="macro"><div class="kicker">Ring 3</div><h2>Macro 2027: expansion with a hiking Fed</h2>
+<p>Manufacturing enters 2027 expanding, not recovering: ISM PMI 55.4 in November (11th straight month above 50), new orders 56.9, production 54.8, prices paid easing to 70.2 from higher levels (ISM, reported). ISM's December year-ahead survey has manufacturers expecting 2027 revenue +4.7%, capex +4.7% and raw-material prices +5.2% (reported). December ISM prints 5 January 2027. That is a capex backdrop industrials can sell into — provided financing cooperates.</p>
+<p>Financing is the constraint. The Fed hiked in December to 4.00–4.25% and signalled at least two more hikes in 2027; January hike pricing near 83% and a 10-year at 5.04–5.10% on 29 December (reported) set the discount rate for every backlog multiple in this report. Core PCE at 3.4% year on year (reported) is why. Tariffs are a margin line, not a headline: CAT's ~$2.2 billion 2026 cost is the quantified example, and reshoring capex is the offsetting order flow for electrical, automation and construction. Policy clocks: government funding through 19 March 2027; S.6088 becomes law without signature around 1 January 2027, starting the 150-day MATCH clock for allied export-control alignment — a servicing and know-how risk for ASML in the indirect book, and a China-demand cap for the chip chain, not a direct industrial thesis-break. Rare-earth and tariff countermeasures remain the unpriced tail.</p>
+</section>
+
+<section id="scenarios"><div class="kicker">Scenarios</div><h2>30 / 45 / 25 — aligned with the 2027 Market Outlook</h2>
+<div class="scen">
+<div class="card"><h3>Constructive · 30%</h3><p>Fed hikes once or twice then pauses as prices-paid cools; ISM holds 54–57; hyperscaler capex guides rise with revenue cover; GEV converts reservations, CAT guides margin recovery, Monarch financing closes Q1. Winners: GEV, GRID basket, electrical, CAT power. Desk targets met or raised.</p></div>
+<div class="card"><h3>Middle · 45%</h3><p>Two-plus hikes, 10-year 5–5.5%, ISM 52–55, capex grows but project financing stays selective; backlogs hold, multiples do not expand. Winners: backlog quality and service attach; machinery treads water. Gates, not headlines, set entry — the entry-195 doctrine.</p></div>
+<div class="card"><h3>Risk · 25%</h3><p>Inflation re-accelerates or a financing accident (Monarch writ large) freezes project debt; ISM slips toward 50; tariff escalation hits margins; phantom load evaporates from queues. Losers: reservation-heavy backlogs, BE-type torque, machinery at full multiples. Defence, waste and rails ballast the sector.</p></div>
+</div>
+<p>Probabilities are desk opinion, tied to entry 195 (2027 Market Outlook) and consistent with Financials (201) and Healthcare (202). The industrial twist: in the risk scenario the direct book (3.6%) loses less than the indirect book feels — correlation, again, is the position.</p>
+</section>
+
+<section id="portfolio"><div class="kicker">Portfolio</div><h2>What this means for the portfolio</h2>
+<div class="verdict"><h3>Desk stance</h3><p>Selective build, conviction 6/10. GEV first, CAT second, GRID to ~1% third — all inside existing discipline, no new gates, no new ratings. BE stays a watched option at ≤$160; CTAS stays coverage above target. True industrial weight ~5.8% estimated can rise toward market weight through the gated names alone; beyond that, every additional industrial dollar is a deliberate lever on a factor the book already owns through the capex chain and hyperscalers.</p></div>
+<p>Sizing honesty: at 2.0% GEV is already a full position by this book's standards; CAT at 1.0% has room the gate invites; GRID at 0.6% is the unfinished sleeve. Sequencing between the two in-zone gates remains Cam's call, as does execution of any add. Cash of $43,000 is flagged possibly stale in export 76 and the reserve framework from the capital-allocation edition still governs what is deployable — this report creates no deployment instruction.</p>
+</section>
+
+<section id="checkpoints"><div class="kicker">Checkpoints</div><h2>Q1 checkpoints and thesis-breaks</h2>
+<table><caption>Dated checkpoints (reported / company-stated unless flagged)</caption>
+<tr><th>Date</th><th>Event</th><th>What would change the desk view</th></tr>
+<tr><td>~1 Jan 2027</td><td>S.6088 law; MATCH 150-day clock; Strazik chair at GEV</td><td>Chinese countermeasures hitting rare earths or servicing</td></tr>
+<tr><td>5 Jan 2027</td><td>ISM December manufacturing PMI</td><td>New orders below 52 — capex backdrop cracks</td></tr>
+<tr><td>12 Jan / 9 Feb 2027</td><td>GEV dividend record / payment ($1.00/qtr)</td><td>—</td></tr>
+<tr><td>27 Jan 2027</td><td>GEV Q4 results and 2027 outlook (company-confirmed per coverage)</td><td>Backlog path below ≥$250B guide, margin dilution, reservation slippage</td></tr>
+<tr><td>27 Jan 2027</td><td>FOMC decision (January hike ~83% priced 29 Dec)</td><td>Three-hike signalling — multiple compression across backlog names</td></tr>
+<tr><td>2 Feb 2027</td><td>CAT Q4 call, first 2027 margin guide</td><td>Margin guided down with tariffs unrecovered; Monarch cancellation</td></tr>
+<tr><td>Feb 2027 (est.)</td><td>BE Q4 and first 2027 guidance (date estimated, not confirmed)</td><td>Order conversion vs framework headlines; cash burn</td></tr>
+<tr><td>Q1 2027</td><td>Monarch/Nscale financing expected close</td><td>Failure or indefinite pause — backlog-quality repricing</td></tr>
+<tr><td>19 Mar 2027</td><td>Government funding expiry</td><td>Shutdown brinkmanship hitting defence/programme names</td></tr>
+</table>
+<p><b>Thesis-breaks (opinion):</b> GEV — backlog guide withdrawn or margins guided down on conversion; CAT — Monarch cancelled plus margin guide below base-case EPS path; sector — ISM new orders in contraction for two straight months, or a project-financing freeze spreading beyond one campus. Price alone through a gate is not a break; it is the gate working.</p>
+</section>
+
+<section id="sources"><div class="kicker">Appendix</div><h2>Sources &amp; open questions</h2>
+<p>Holdings, shares and cash: Morningstar export 76 via holdings.json (28 December 2026, intraday; cash $43,000 flagged possibly stale). Desk ratings, targets, gates and ranking: analyst cards and entries 184 (GEV), 191/198 (CAT), 193 (BE), 195 (2027 Outlook), 201 (Financials), 202 (Healthcare). GEV backlog, ≥$250B end-2027 expectation, dividend and chair: GE Vernova 3 December 2026 Goldman Sachs conference transcript and 15 December company announcement as reported. CAT Q3, backlog, Monarch pause and estimates: company Q3 reporting and December coverage, with Baird and Wells Fargo Monarch estimates kept separate and unaveraged; tariff cost ~$2.2B as recorded on the desk. BE guidance, Brookfield framework and consensus: company guidance and December coverage; consensus provider figures labelled as reported, not desk estimates. CTAS/BE/XLI prices: Finnhub 28–29 December 2026. ISM: November 2026 Manufacturing PMI report (1 December) and December year-ahead survey as reported. Rates and hike pricing: 29 December 2026 market reporting (10-year 5.04–5.10%, January hike ~83%). Grid queues and lead times: December 2026 industry reporting synthesising IEA, PJM, ERCOT, LBNL and Wood Mackenzie figures — ranges given where sources differ.</p>
+<p><b>Unverified / estimated, flagged:</b> GRID locked 28 December close (export intraday price used); fund industrial look-through weights (desk estimates, range provided); BE Q4 date (February estimate); CAT 2 February call per company deck as recorded on the desk (some third-party calendars estimate late January — desk date retained); XLI sector weight comparison is approximate. No figures were averaged across consensus providers. This report is research and opinion, not investment advice or an order — Cam decides and executes.</p>
+</section>
+<footer><p class="note">Industrials Sector Outlook 2027 — entry 203. Stance Selective build 6/10. GEV Buy 7/10 $1,200, CAT Buy 6/10 $700, GRID Buy 6/10 maintained; CTAS Hold 6/10 $216 and BE Hold 5/10 $240 coverage only. No new ratings or gates created.</p></footer>
+</div>
+
+<script>
+(function(){var root=document.documentElement;
+try{if(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches){root.setAttribute("data-theme","dark");}}catch(e){}
+document.getElementById("themeBtn").addEventListener("click",function(){root.setAttribute("data-theme",root.getAttribute("data-theme")==="dark"?"light":"dark");});
+document.getElementById("dlBtn").addEventListener("click",function(){var b=new Blob(["<!doctype html>\n"+document.documentElement.outerHTML],{type:"text/html"});var u=URL.createObjectURL(b);var a=document.createElement("a");a.href=u;a.download="industrials-sector-outlook-2027.html";document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},2000);});
+})();
+</script></body></html>
