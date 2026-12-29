@@ -74,12 +74,12 @@
   },
   {
    "ticker": "UNH",
-   "type": "weight",
-   "action": "ACCUMULATE",
-   "level": 2.0,
-   "dir": "toward",
-   "note": "Buy 6/10, $420 (entry 174) \u00b7 accumulate toward ~2% of portfolio \u00b7 ADDS PAUSED pending CRUSH exposure quantification"
+   "type": "price",
+   "action": "ADD",
+   "level": 337.35,
+   "dir": "at_or_below",
+   "note": "Hold 6/10, add only at $337.35 or below"
   }
  ],
- "updated": "2026-12-18"
+ "updated": "2026-12-29"
 }
