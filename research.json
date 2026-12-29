@@ -1870,6 +1870,26 @@
    "summary": "Buy 6/10, $700 maintained (+19.4% from Dec 28 close $586.31; 21.5x FY27E EPS ~$32.5). Nothing since Dec 21 breaks the thesis: no new guidance or analyst action, Monarch uncancelled with financing expected Q1 2027, Hutto class action unproven. Gate \u2264$670 in zone; 30 sh held ~1.0%. Feb 2 Q4 call and first 2027 margin guide are the catalyst.",
    "target": "$700",
    "ticker": "CAT"
+  },
+  {
+   "date": "2026-12-29",
+   "file": "kmb-full-underwrite-december-2026.html",
+   "kind": "company",
+   "name": "Kimberly-Clark (KMB) Full Underwrite \u2014 December 2026",
+   "rating": "Watch 4/10 (supplied report)",
+   "summary": "Supplied full underwrite: Kenvue acquisition, base value $127.36 vs $102.89 close, buy at or below $85.49. Desk view remains Hold 5/10, $115.",
+   "target": 127.36,
+   "ticker": "KMB"
+  },
+  {
+   "date": "2026-12-29",
+   "file": "clx-refresh-re-underwrite-december-2026.html",
+   "kind": "company",
+   "name": "Clorox (CLX) Refresh and Re-underwrite \u2014 December 2026",
+   "rating": "Watch 5/10 (supplied report)",
+   "summary": "Supplied refresh: headline +33% sales is Purell + easy comparison, base value $113.64 vs $103.88 close, buy at or below $87.92. No desk rating.",
+   "target": 113.64,
+   "ticker": "CLX"
   }
  ],
  "updated": "2026-12-29"
