@@ -1,0 +1,331 @@
+{
+  "series": "The Big Investment Themes",
+  "course": "The Great AI Buildout",
+  "asOf": "2026-12-29",
+  "readingRateWordsPerMinute": 145,
+  "note": "Runtime estimates exclude production pauses, introductions or music. Supplemental deep dives incorporate relevant technical explanations and additional case exercises. Audio not produced.",
+  "episodes": [
+    {
+      "episode": 0,
+      "title": "The Great AI Buildout \u2014 Flagship extended discussion",
+      "file": "podcast-transcript.txt",
+      "words": 13124,
+      "estimatedMinutes": 91,
+      "chapterMarkers": [
+        {
+          "chapter": 1,
+          "title": "The investment committee verdict",
+          "estimatedStart": "00:10"
+        },
+        {
+          "chapter": 2,
+          "title": "What changed since prior research?",
+          "estimatedStart": "03:56"
+        },
+        {
+          "chapter": 3,
+          "title": "AI as a general-purpose technology",
+          "estimatedStart": "07:17"
+        },
+        {
+          "chapter": 4,
+          "title": "Train, infer, reason and act",
+          "estimatedStart": "10:36"
+        },
+        {
+          "chapter": 5,
+          "title": "Historical supercycles: useful analogies and their limits",
+          "estimatedStart": "13:47"
+        },
+        {
+          "chapter": 6,
+          "title": "The industrial ecosystem and its economic linkage",
+          "estimatedStart": "16:43"
+        },
+        {
+          "chapter": 7,
+          "title": "Semiconductor design: GPUs, ASICs and CPU ecosystems",
+          "estimatedStart": "19:40"
+        },
+        {
+          "chapter": 8,
+          "title": "Foundry, manufacturing equipment and process technology",
+          "estimatedStart": "22:53"
+        },
+        {
+          "chapter": 9,
+          "title": "Packaging, high-bandwidth memory and storage",
+          "estimatedStart": "25:55"
+        },
+        {
+          "chapter": 10,
+          "title": "Networking and optical interconnects",
+          "estimatedStart": "28:44"
+        },
+        {
+          "chapter": 11,
+          "title": "From chips to AI factories",
+          "estimatedStart": "31:45"
+        },
+        {
+          "chapter": 12,
+          "title": "Cooling, power distribution and facility economics",
+          "estimatedStart": "34:40"
+        },
+        {
+          "chapter": 13,
+          "title": "Electricity: the binding physical constraint",
+          "estimatedStart": "37:48"
+        },
+        {
+          "chapter": 14,
+          "title": "Utility economics and grid planning",
+          "estimatedStart": "41:10"
+        },
+        {
+          "chapter": 15,
+          "title": "Generation technologies and the electrical equipment cycle",
+          "estimatedStart": "44:32"
+        },
+        {
+          "chapter": 16,
+          "title": "Hyperscaler capital allocation and the arms race",
+          "estimatedStart": "47:49"
+        },
+        {
+          "chapter": 17,
+          "title": "Frontier model providers and the price of intelligence",
+          "estimatedStart": "51:15"
+        },
+        {
+          "chapter": 18,
+          "title": "Enterprise monetization and software business models",
+          "estimatedStart": "54:05"
+        },
+        {
+          "chapter": 19,
+          "title": "Consumer applications, robotics and physical AI",
+          "estimatedStart": "57:08"
+        },
+        {
+          "chapter": 20,
+          "title": "Financial architecture: who funds the build?",
+          "estimatedStart": "60:01"
+        },
+        {
+          "chapter": 21,
+          "title": "Capital spending model: scopes rather than headlines",
+          "estimatedStart": "63:12"
+        },
+        {
+          "chapter": 22,
+          "title": "Return on incremental capital and economic monetization",
+          "estimatedStart": "66:36"
+        },
+        {
+          "chapter": 23,
+          "title": "Scenario analysis and the strongest bear case",
+          "estimatedStart": "70:19"
+        },
+        {
+          "chapter": 24,
+          "title": "Investment philosophies: eight lenses",
+          "estimatedStart": "73:42"
+        },
+        {
+          "chapter": 25,
+          "title": "Valuation and capital-allocation gates",
+          "estimatedStart": "77:09"
+        },
+        {
+          "chapter": 26,
+          "title": "Portfolio construction: one theme, many securities",
+          "estimatedStart": "81:01"
+        },
+        {
+          "chapter": 27,
+          "title": "Monitoring and thesis-break conditions",
+          "estimatedStart": "84:08"
+        },
+        {
+          "chapter": 28,
+          "title": "Open questions and what would change the conclusion",
+          "estimatedStart": "87:03"
+        }
+      ],
+      "audioStatus": "awaiting owner upload"
+    },
+    {
+      "episode": 1,
+      "title": "The Semiconductor Foundations",
+      "file": "episode-01-the-semiconductor-foundations.txt",
+      "words": 2554,
+      "estimatedMinutes": 18,
+      "chapterMarkers": [
+        {
+          "title": "AI as a general-purpose technology",
+          "estimatedStart": "00:37"
+        },
+        {
+          "title": "Train, infer, reason and act",
+          "estimatedStart": "04:10"
+        },
+        {
+          "title": "Semiconductor design: GPUs, ASICs and CPU ecosystems",
+          "estimatedStart": "07:39"
+        },
+        {
+          "title": "Foundry, manufacturing equipment and process technology",
+          "estimatedStart": "11:00"
+        },
+        {
+          "title": "Packaging, high-bandwidth memory and storage",
+          "estimatedStart": "14:19"
+        }
+      ],
+      "audioStatus": "awaiting owner upload"
+    },
+    {
+      "episode": 2,
+      "title": "The Factories of Intelligence",
+      "file": "episode-02-the-factories-of-intelligence.txt",
+      "words": 1618,
+      "estimatedMinutes": 11,
+      "chapterMarkers": [
+        {
+          "title": "Networking and optical interconnects",
+          "estimatedStart": "00:38"
+        },
+        {
+          "title": "From chips to AI factories",
+          "estimatedStart": "03:52"
+        },
+        {
+          "title": "Cooling, power distribution and facility economics",
+          "estimatedStart": "06:56"
+        }
+      ],
+      "audioStatus": "awaiting owner upload"
+    },
+    {
+      "episode": 3,
+      "title": "Powering the Intelligence Revolution",
+      "file": "episode-03-powering-the-intelligence-revolution.txt",
+      "words": 1826,
+      "estimatedMinutes": 13,
+      "chapterMarkers": [
+        {
+          "title": "Electricity: the binding physical constraint",
+          "estimatedStart": "00:38"
+        },
+        {
+          "title": "Utility economics and grid planning",
+          "estimatedStart": "04:04"
+        },
+        {
+          "title": "Generation technologies and the electrical equipment cycle",
+          "estimatedStart": "07:36"
+        }
+      ],
+      "audioStatus": "awaiting owner upload"
+    },
+    {
+      "episode": 4,
+      "title": "The Trillion-Dollar Arms Race",
+      "file": "episode-04-the-trillion-dollar-arms-race.txt",
+      "words": 2577,
+      "estimatedMinutes": 18,
+      "chapterMarkers": [
+        {
+          "title": "Hyperscaler capital allocation and the arms race",
+          "estimatedStart": "00:38"
+        },
+        {
+          "title": "Frontier model providers and the price of intelligence",
+          "estimatedStart": "04:10"
+        },
+        {
+          "title": "Financial architecture: who funds the build?",
+          "estimatedStart": "07:08"
+        },
+        {
+          "title": "Capital spending model: scopes rather than headlines",
+          "estimatedStart": "10:24"
+        },
+        {
+          "title": "Return on incremental capital and economic monetization",
+          "estimatedStart": "13:48"
+        }
+      ],
+      "audioStatus": "awaiting owner upload"
+    },
+    {
+      "episode": 5,
+      "title": "Monetizing Intelligence",
+      "file": "episode-05-monetizing-intelligence.txt",
+      "words": 2010,
+      "estimatedMinutes": 14,
+      "chapterMarkers": [
+        {
+          "title": "Train, infer, reason and act",
+          "estimatedStart": "00:36"
+        },
+        {
+          "title": "Frontier model providers and the price of intelligence",
+          "estimatedStart": "03:58"
+        },
+        {
+          "title": "Enterprise monetization and software business models",
+          "estimatedStart": "06:50"
+        },
+        {
+          "title": "Consumer applications, robotics and physical AI",
+          "estimatedStart": "09:55"
+        }
+      ],
+      "audioStatus": "awaiting owner upload"
+    },
+    {
+      "episode": 6,
+      "title": "The AI Investment Committee",
+      "file": "episode-06-the-ai-investment-committee.txt",
+      "words": 4030,
+      "estimatedMinutes": 28,
+      "chapterMarkers": [
+        {
+          "title": "The investment committee verdict",
+          "estimatedStart": "00:38"
+        },
+        {
+          "title": "Historical supercycles: useful analogies and their limits",
+          "estimatedStart": "04:20"
+        },
+        {
+          "title": "Scenario analysis and the strongest bear case",
+          "estimatedStart": "07:19"
+        },
+        {
+          "title": "Investment philosophies: eight lenses",
+          "estimatedStart": "10:57"
+        },
+        {
+          "title": "Valuation and capital-allocation gates",
+          "estimatedStart": "14:21"
+        },
+        {
+          "title": "Portfolio construction: one theme, many securities",
+          "estimatedStart": "18:09"
+        },
+        {
+          "title": "Monitoring and thesis-break conditions",
+          "estimatedStart": "21:16"
+        },
+        {
+          "title": "Open questions and what would change the conclusion",
+          "estimatedStart": "24:11"
+        }
+      ],
+      "audioStatus": "awaiting owner upload"
+    }
+  ]
+}

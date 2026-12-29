@@ -1,0 +1,89 @@
+PORTFOLIO CONVERSATIONS — THE BIG INVESTMENT THEMES
+THE GREAT AI BUILDOUT | DEEP DIVE 05
+MONETIZING INTELLIGENCE
+December 29, 2026 | Alex and Morgan | Narration-ready draft
+
+Alex: Welcome to this dedicated episode on monetizing intelligence. Today we will work through the economics with examples and questions an investor can use in a company underwriting.
+
+Morgan: Our task is to distinguish current operating evidence from analyst assumptions, and to understand which facts would change an investment conclusion. The companion research report provides the evidence and a live model for the scenarios.
+
+SEGMENT 1 — TRAIN, INFER, REASON AND ACT
+
+Alex: Imagine one model provider improves inference cost by half. Do NVIDIA and Broadcom lose?
+
+Morgan: Not necessarily. If the cost of a useful task halves, applications that previously did not make economic sense become viable. But that is a demand-elasticity question, not a law of nature. Think about a business with a ten-dollar cost per job, and only five dollars of value. It won't adopt. If the cost falls to two dollars, the adoption picture changes. The infrastructure revenue depends on volume, unit price and architecture, rather than on efficiency alone.
+
+Alex: A training cluster needs fast collective communication between accelerators, large amounts of memory, high availability and efficient checkpointing. Training jobs can lose hours or days of useful work when a network or power fault interrupts a synchronized run. Inference economics instead depend on how many requests can be batched, how much model state is held in memory, how fast responses arrive and what fraction of capacity is allocated to paying traffic. Peak throughput is rarely the same as delivered throughput.
+
+Morgan: The inference stack has two stages. Processing the prompt (prefill) performs parallel computation; generating subsequent tokens (decode) often places heavier demands on memory bandwidth and cache. The key-value cache grows with sequence length and concurrent users. Context management, compression and routing to smaller models can reduce costs. Reasoning models may use multiple attempts, verification or tool calls, making effective cost per outcome higher than the advertised token rate.
+
+Alex: An agent performs a workflow through planning, tool use, retrieval, evaluation and correction. Its economic value depends on the proportion of tasks completed without human intervention and the remediation costs for mistakes. A company buying AI for customer support should compare fully loaded cost per resolved case, escalation rate, satisfaction, error rate and employee time redeployed. A faster model that increases rework may destroy value.
+
+Morgan: A simple sensitivity: one million tasks per month at $0.10 variable cost costs $100,000. If agentic workflows require four calls and cost $0.12 per completed task, adoption must generate more than $120,000 of monthly gross benefit plus implementation and monitoring costs. If efficiency halves variable cost but triples task volume, aggregate cost becomes 1.5 times the original. This is illustrative, not actual API pricing. The model providers' observable unit price is only part of the customer economics.
+
+Alex: Imagine a company purchases AI to automate a legal document review. What is the difference between technical success and economic success?
+
+Morgan: Technical success could mean accurate summaries. Economic success means a reliable completed task that costs less, creates more value or reduces risk relative to the alternative. Include human review, implementation, data governance, monitoring, errors and exception handling. If the model is one cent per document and people must spend five minutes reviewing each answer, the cost of the model is not the dominant expense. Compare total workflow economics.
+
+SEGMENT 2 — FRONTIER MODEL PROVIDERS AND THE PRICE OF INTELLIGENCE
+
+Alex: OpenAI, Anthropic and the others are building increasingly capable systems. Where is the economic moat in a model provider?
+
+Morgan: The moat may be reliability, distribution, integration with developers, unique data access, tooling, customer contracts or exceptional model capability. But many of these advantages can erode as open-weight models and proprietary rivals improve. A frontier model might be technically best yet earn limited profit if the price customers are willing to pay falls rapidly. We also need to know the cost of serving those customers.
+
+Alex: OpenAI, Anthropic, Google DeepMind, Meta's model efforts, xAI, Mistral and DeepSeek compete through model capability, cost, distribution and developer ecosystems. Private providers often disclose incomplete revenue, infrastructure commitments or margin data. Their announced financing, model benchmark performance and contract totals should not be treated as equivalent to audited recurring revenue or positive unit economics.
+
+Morgan: Model economics include training, research and development, inference, evaluation and safety, customer support and payments to infrastructure providers. Revenue includes subscriptions, usage-based APIs, enterprise licenses and potential profit-share or distribution arrangements. A model may sell incremental inference above its variable cost while failing to cover the training and platform overhead needed to compete. On the other hand, improved utilization of a trained model can lower average cost as paid usage expands.
+
+Alex: A price war can benefit the consumer and applications while taking profit from model developers. Open-weight models can reduce switching costs and enable deployment on private infrastructure. Proprietary models can remain differentiated by reliability, latency, tool integration, security, developer support and distribution. Licenses and weights differ; do not assume open-weight means free in production.
+
+Morgan: Evaluate customer cohorts: new users, paid conversion, stable recurring consumption, net retention, price per useful task and contribution after cloud expense. Require evidence of independent end-user demand, not merely capacity reserved or contracted by affiliated investors. Stanford's 2026 AI Index notes rising model-company revenues alongside sharply growing compute costs. That combination is the thesis question, not its resolution.
+
+Alex: How can a software company monetize an agent without cannibalizing its base seats?
+
+Morgan: It might charge per completed action, use consumption-based pricing, charge for better functionality or sell to larger organizations that would not otherwise use the product. This presents tradeoffs: unpredictable usage may deter customers, while an all-you-can-eat model may cause infrastructure costs to rise faster than subscription revenue. Look for retention, expansion, gross margin after inference and per-share cash rather than pure seat growth.
+
+SEGMENT 3 — ENTERPRISE MONETIZATION AND SOFTWARE BUSINESS MODELS
+
+Alex: What will convince you that enterprise AI can support this capital cycle?
+
+Morgan: Repeated revenue from customers who can show a return on their own investments. We can test customer-support software, for example. Measure resolved tickets per paid case, customer satisfaction, human escalations, cost of inference and implementation. If software reduces headcount but requires expensive verification, the benefit is smaller than a demo implies. If it genuinely resolves more work with less cost, the provider can earn a share of the improvement.
+
+Alex: Enterprise AI is deployed in coding, customer support, security, creative workflows, legal/document processing, healthcare and finance. The initial buy decision may be a pilot; deployment requires identity, data permissions, auditability, governance, change management and integration. Many tasks have costly exceptions. A process with high accuracy in routine cases can still fail economics if humans must review every result. Measure value on a cohort basis.
+
+Morgan: Microsoft's distribution offers AI capabilities inside established productivity and cloud workflows. Salesforce and ServiceNow compete in enterprise customer and process systems; Adobe has creative workflows and licensing relationships; SAP and Oracle possess deep operational data and application integration; Snowflake and Datadog facilitate data and observability; CrowdStrike and Palo Alto Networks apply AI to security and operate in a threat environment where reliability matters. Palantir aims to operationalize data and decisions across organisations through data and ontology integration.
+
+Alex: AI can threaten seat-based revenue if agents let a customer employ fewer users. A vendor may offset this through consumption, outcomes-based prices or higher revenue per retained user. These pricing models bring their own risks: usage variability, hard-to-predict inference costs, and customer willingness to pay. A vendor with distribution can exploit an installed base, but bundling can also make it harder to distinguish truly incremental revenue from retention.
+
+Morgan: Underwrite incremental subscription or consumption revenue less inference, vendor fees, support and integration costs. Look for paid renewal, customer expansion, adoption across diverse customers, low error-related costs and free cash flow after stock-based compensation. The revenue pool may be larger than the software provider's capture. In a competitive market, much of the productivity value accrues to customers and consumers.
+
+Alex: What do model prices tell us about the business?
+
+Morgan: The contract price and underlying unit cost shape contribution margin. A low API price can be rational if it expands a higher-margin business or lifts utilization on existing assets. But it can also be a symptom of an unsustainable pricing war. When comparing proprietary and open-weight systems, include hosting and integration costs, reliability and data protections. The provider's published cost per million tokens is not the customer's cost per completed task.
+
+SEGMENT 4 — CONSUMER APPLICATIONS, ROBOTICS AND PHYSICAL AI
+
+Alex: Physical AI sounds even more expansive. Do you think robots will deliver the next trillion-dollar capex cycle?
+
+Morgan: Possibly, but we're better served by milestone-based thinking than by immediately assigning a trillion-dollar market. The physical world introduces constraints: actuators break, sensors encounter noise, safety certification matters, and a robot must help a customer enough to recover its capital. Industrial automation may have clearer early ROI than a general-purpose humanoid. The economics of autonomous fleets depend on utilization, insurance and geographic coverage.
+
+Alex: AI's next frontier may be reasoning and control embedded in physical systems rather than exclusively digital content. Robotics combines perception, planning and actuation with sensors, motion control, mechanical design, safety and maintenance. Training in simulation can accelerate development, but performance in unstructured physical conditions and safe intervention determine economics. Industrial automation is often adopted when throughput improves, labor constraints ease or predictable quality lowers waste.
+
+Morgan: Autonomous transport technology has potentially large consumer and logistics markets, but vehicle costs, geographic restrictions, regulatory and insurance requirements, utilization and remote support matter. AI-enabled healthcare tools need clinical validation, reliable data and integration with practitioners. Scientific discovery may generate value through experimental productivity and better candidate selection; trials and manufacturing are still physical constraints.
+
+Alex: Edge AI runs some workloads on local devices. It can reduce network latency and privacy risk, and avoid sending every request to a central cluster. Apple and Qualcomm benefit from capable devices, Arm from processor IP, and industrial equipment companies may embed intelligence in installed systems. On-device execution does not necessarily eliminate cloud inference: local routing, synchronization and more capable models can coexist.
+
+Morgan: Underwrite a physical AI product as a capital asset. Savings are labor avoided, increased utilization, reduced errors and quality gains less maintenance, downtime, deployment, insurance and energy. For speculative markets with little operating history, use option-like valuation and milestone gating, not a fabricated TAM multiple. As applications develop, compute spending may shift toward real-time inference, sensors and edge devices. This shift could create winners even in a slowdown in frontier-training capex.
+
+Alex: How does physical AI complicate the investment model?
+
+Morgan: A warehouse robot has a physical asset life, maintenance schedule, downtime and deployment cost. A digital model can improve planning, but physical execution and safety still matter. Underwrite specific throughput, hours of useful service, installation time, maintenance and potential labor savings. In autonomous transportation, add vehicle economics, insurance and geography. Revenue can be substantial while capital intensity makes the return on invested capital poor.
+
+Alex: Which businesses should a long-term investor study beyond the most obvious model developers?
+
+Morgan: Those with strong distribution and proprietary workflows: enterprise application providers, cybersecurity platforms, data integration and devices, and industrial businesses with opportunities for measurable productivity. These are candidates, not assumptions of moat. A firm with useful data must have the rights, governance and technical means to use it. In each case require proof of adoption that turns to paid renewal or observable reduction in costs.
+
+Alex: Before closing, write down the two leading indicators that would alter your view of the businesses discussed. Compare them against the next public filing or operating update rather than reacting to price alone.
+
+Morgan: And make sure the value you ascribe to a business leaves room for error. The future of AI is exciting but the economic outcome for shareholders depends on what they pay and what the assets ultimately earn.
+

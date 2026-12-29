@@ -1,0 +1,75 @@
+PORTFOLIO CONVERSATIONS — THE BIG INVESTMENT THEMES
+THE GREAT AI BUILDOUT | DEEP DIVE 03
+POWERING THE INTELLIGENCE REVOLUTION
+December 29, 2026 | Alex and Morgan | Narration-ready draft
+
+Alex: Welcome to this dedicated episode on powering the intelligence revolution. Today we will work through the economics with examples and questions an investor can use in a company underwriting.
+
+Morgan: Our task is to distinguish current operating evidence from analyst assumptions, and to understand which facts would change an investment conclusion. The companion research report provides the evidence and a live model for the scenarios.
+
+SEGMENT 1 — ELECTRICITY: THE BINDING PHYSICAL CONSTRAINT
+
+Alex: This is the portion of our discussion that should interest anyone who has spent time in electric utilities. How large is the power problem?
+
+Morgan: The IEA's updated estimate moves from four hundred eighty-five terawatt-hours of worldwide data-center electricity in 2025 to around nine hundred fifty by 2030. That's all data centers, not only AI. Divide the increment of four hundred sixty-five by eight point seven six, and it corresponds to about fifty-three gigawatts of continuous average load. Local clustering is the real challenge. You might have ample generation one state away and no available capacity at the requested bus.
+
+Alex: The 2026 IEA update estimates world data center electricity consumption at 485 TWh in 2025 and roughly 950 TWh in 2030. That is an increase of 465 TWh annually, equivalent to about 53.1 GW average continuous grid demand. The IEA's earlier 2025 study projected approximately 1,200 TWh in 2035 under a base case. These are total data-center figures and are uncertain; the incremental energy includes traditional workloads as well as AI.
+
+Morgan: A gigawatt is a rate of power. A terawatt-hour is energy over a period. One gigawatt continuously delivered for a year equals 8.76 TWh. Capacity factor measures energy produced relative to nameplate energy; firm capacity is a different reliability quantity. A nuclear plant's average production, gas-turbine dispatch capability and renewable capacity are not substitutes one-for-one. Our illustrative nameplate calculation assumes 85% composite capacity factor plus 15% headroom. It is an indicative magnitude, not a resource adequacy calculation or an estimate of firm capacity.
+
+Alex: Local bottlenecks can dominate national totals. A project needs substation capacity, transmission access and sometimes generator additions before it consumes meaningful energy. Interconnection requests are not load contracts. Contracted MW is not in-service MW. A completed building with no firm supply is not an operating asset. Utility forecasts should distinguish a pipeline, binding deposits, approved construction, energized IT capacity and measured energy consumption.
+
+Morgan: The key investor opportunity may come from scarcity of equipment and engineering capacity: gas turbines, transformers, switchgear, protection systems, transmission conductors, control systems and qualified craft labor. But the physical needs are regional and technology-specific. A global TWh forecast cannot be translated mechanically into one utility's revenue. Our scenarios model the incremental average load and indicative resource build, with explicit cost assumptions and no claim of utility-specific capex.
+
+Alex: Start with the utility planner's problem, not the chip designer's. A campus applies for service at a very substantial load. What do we know?
+
+Morgan: Very little until we distinguish IT requested load, total facility demand and actual load ramp. A project might eventually need one gigawatt of capacity but use only a fraction during its first years. Several proposed projects may compete for the same grid capacity. Require signed milestones, deposits, load profile, forecasting probabilities and clear rights in case of delay or cancellation. A proposed campus should not automatically be treated as firmly committed demand.
+
+SEGMENT 2 — UTILITY ECONOMICS AND GRID PLANNING
+
+Alex: A regulated company is not the same as a turbine maker. Tell us how new data-center load translates into earnings for an electric utility.
+
+Morgan: It starts with prudent investment and an authorized framework for cost recovery. If new generation and grid assets enter approved rate base, the utility may earn an allowed return. But that capital is funded with debt and equity; the incremental allowed return has to be compared to financing costs and share dilution. If the project is cancelled, recovery is not automatic. Contract terms and allocation matter.
+
+Alex: An integrated regulated utility earns an allowed return on prudent rate-base investments funded with debt and equity; it does not simply earn a commodity margin on every additional kilowatt-hour. A useful simplified bridge is rate base  times  allowed equity share  times  allowed ROE, adjusted for taxes, depreciation, regulatory lag, O&M, financing and customer allocations. Actual tariff and recovery mechanisms vary. The value of incremental investment depends on the relationship between realized allowed earnings, cost of equity and the equity issuance required to finance growth.
+
+Morgan: The load forecast must be evaluated with firm service dates, minimum demand charges, security deposits, customer credit and contract termination provisions. If a large customer fails to take service after assets are built, someone absorbs the excess cost: shareholders, the customer or other ratepayers, depending on the contract and regulatory outcome. Cost allocation should be transparent and durable under regulatory scrutiny. A utility may have to procure scarce equipment ahead of fully committed load, trading speed against stranded-asset risk.
+
+Alex: Southern Company reported Q3 2026 earnings of $2.0 billion and described large commercial and industrial customer growth among earnings drivers; its release also noted dilution and cost offsets. Duke, Dominion, Entergy and American Electric Power may have exposure depending on projects in their service territories and approved plans. NextEra straddles regulated and contracted energy operations. Do not conflate consolidated earnings growth with AI-specific revenue.
+
+Morgan: Merchant or competitive generators such as Constellation and Vistra have different economics involving contracted power prices, market energy and capacity, hedges, fuel and outages. Long-term agreements can improve visibility but still depend on contract terms and delivery. Resource adequacy involves transmission security, coincidence, reserve margins, dispatch flexibility and weather risk. A direct-connect facility may change the grid burden but does not eliminate reliability or fuel-delivery constraints. Investors should evaluate the actual regulatory docket and contract protections instead of extrapolating from load announcements.
+
+Alex: Explain the reliability issue. The annual energy requirement may look manageable at a national level. Why does it create a local problem?
+
+Morgan: Electricity must be available at the needed location and time. Average annual energy is not peak load, and nameplate is not guaranteed firm capacity. Constraints include line ratings, voltage, generator availability, contingencies, transformer lead times and fuel supply. A highly concentrated flat load changes the resource plan. The existing grid may need reinforcement before the customer can take service. Our illustrative 2030 incremental 53.1 average GW is a global magnitude, not a regional grid model.
+
+SEGMENT 3 — GENERATION TECHNOLOGIES AND THE ELECTRICAL EQUIPMENT CYCLE
+
+Alex: Is natural gas the inevitable solution? Or could nuclear, renewables and batteries be enough?
+
+Morgan: It depends on the region, timing, reliability standard and existing resource mix. You need not only energy over a year but capacity available when the load needs it. Gas can provide dispatchable capacity, yet the availability of equipment, pipelines and permits matters. Nuclear can provide steady generation, but new projects take time. Renewable projects may have attractive marginal costs; their output timing and firming requirements are different. Storage and transmission add flexibility, but neither makes the energy balance disappear.
+
+Alex: Natural gas turbines provide dispatchable capability where pipelines, permits, manufacturing and interconnection allow. Combined-cycle configurations recover heat and improve fuel efficiency, though they take longer to engineer and construct than some simple-cycle packages. Nuclear provides high annual energy output, with long refurbishment/new-build lead times and licensing risk. Existing nuclear output can be contracted only within physical and regulatory constraints. SMRs are optionality, not a guaranteed near-term solution. Renewables and batteries can accelerate capacity additions, but intermittent output requires complementary resources, storage duration and transmission.
+
+Morgan: GE Vernova spans gas equipment, service and electrification. Its Q3 release described 122 GW of gas equipment backlog plus slot reservations and expected at least 130 GW by year end; that is a combined commercial measure, not energized capacity. December conference commentary indicated higher pricing on new gas contracts, but equipment mix and contract terms affect margin. Siemens Energy competes in generation and grid equipment; Quanta executes transmission and infrastructure projects. Caterpillar and Cummins are exposed to engines, distributed and backup generation, with dealer and service economics. Eaton and Hubbell address distribution, power management and components.
+
+Alex: The scarcity premium must be underwritten in two dimensions: price on new orders and profitability realized when systems ship. Backlog can include cancellation provisions and reservations; disclose deposits, funding and expected revenue schedules where available. Service installed base is critical because maintenance and spare-parts cash flows can outlast the equipment boom.
+
+Morgan: Watch booked-to-billed conversion, contract-margin progression, factory capacity, lead times, and customers' energization schedules. If lead times shrink and backlog coverage falls, margin normalization may precede a revenue slowdown. If gas is constrained by pipelines, backup generation, storage or grid reinforcement may take a larger share, changing the identity of the beneficiaries rather than necessarily ending demand.
+
+Alex: How might a regulated utility protect existing ratepayers while still encouraging economic development?
+
+Morgan: Through carefully approved and creditworthy contracts, explicit cost allocation, deposits, minimum demand charges and enforceable milestones. Costs already required for general system reliability should be allocated differently from incremental facilities built for a single large customer. Real frameworks vary by jurisdiction; follow the actual commission docket. An investor should not assume the allowed return will cover every speculative capital decision.
+
+Alex: Compare GE Vernova with Caterpillar and a utility like Southern Company.
+
+Morgan: GE Vernova sells generation equipment, grid products and service; Caterpillar sells equipment and engines and has a dealer and service channel. They benefit from orders, pricing, production utilization and installed-base service. Southern earns utility returns under regulatory frameworks and depends on approved recovery, financing, customer load and its broader operations. The end-market theme overlaps, but the economic instruments differ. For GEV focus on funded backlog, not just reservations. For CAT focus on realization through dealers. For SO track approved investment and capital cost.
+
+Alex: Is behind-the-meter generation a cure for interconnection delay?
+
+Morgan: It can shift the delivery architecture, but it needs reliable fuel, generation permits, emissions considerations, backup, maintenance, electrical controls and credible synchronization or isolation with grid needs. The project economics differ from a standard utility connection. If a customer relies on onsite turbines for a critical facility, reliability requires more than nominal capacity. IEA's updated assessment notes that reliable onsite gas generation may require material overbuild relative to load. An engineering study is essential.
+
+Alex: Before closing, write down the two leading indicators that would alter your view of the businesses discussed. Compare them against the next public filing or operating update rather than reacting to price alone.
+
+Morgan: And make sure the value you ascribe to a business leaves room for error. The future of AI is exciting but the economic outcome for shareholders depends on what they pay and what the assets ultimately earn.
+

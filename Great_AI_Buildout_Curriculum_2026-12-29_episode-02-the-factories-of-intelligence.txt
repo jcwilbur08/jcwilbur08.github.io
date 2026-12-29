@@ -1,0 +1,71 @@
+PORTFOLIO CONVERSATIONS — THE BIG INVESTMENT THEMES
+THE GREAT AI BUILDOUT | DEEP DIVE 02
+THE FACTORIES OF INTELLIGENCE
+December 29, 2026 | Alex and Morgan | Narration-ready draft
+
+Alex: Welcome to this dedicated episode on the factories of intelligence. Today we will work through the economics with examples and questions an investor can use in a company underwriting.
+
+Morgan: Our task is to distinguish current operating evidence from analyst assumptions, and to understand which facts would change an investment conclusion. The companion research report provides the evidence and a live model for the scenarios.
+
+SEGMENT 1 — NETWORKING AND OPTICAL INTERCONNECTS
+
+Alex: The networking part seems easy to overlook when the investment story starts with the GPU. Why is that a mistake?
+
+Morgan: In a synchronized cluster, data must move across processors efficiently. Imagine a football field with twenty athletes each waiting for a pass from another player. Adding a faster runner won't help if the connection between players is slow. It isn't exactly that simple, but the coordination cost is real. A fabric that reduces latency and congestion can let the expensive processors finish useful work more quickly.
+
+Alex: Compute accelerators cannot scale in isolation. Scale-up connects accelerators within a tightly coupled domain; scale-out links multiple nodes or racks and data centers. Collective communication, topology, congestion and failures affect usable compute. In a large synchronized training job, an underperforming link can delay other processors, so investing in networking may deliver more than an equivalent marginal investment in silicon.
+
+Morgan: Ethernet has broad standards and a large equipment ecosystem. InfiniBand is a specialized fabric designed for efficient high-performance communication. Both compete on system performance and cost; initiatives to improve Ethernet for large AI workloads are significant. The choice includes software, switch silicon, cables, optical modules and operational expertise, not only switch port speed.
+
+Alex: Broadcom supplies switch silicon and custom accelerators. NVIDIA sells integrated compute and networking. Arista and Cisco supply switching and networking systems; Arista's cloud concentration must be assessed alongside its software and operational consistency. Marvell, Credo, Astera Labs, Amphenol and Corning participate in the pathways for moving bits. Coherent and Lumentum are exposed to optical component demand. Copper can be economic over short distances; optical connectivity expands reach. Silicon photonics and co-packaged optics may reduce power and improve bandwidth density, while raising assembly, thermal and serviceability questions.
+
+Morgan: A proper forecast starts with topology, bandwidth per accelerator and alternative interconnect architectures. Do not multiply every accelerator by today's networking dollars forever. Watch changes in networking attach rates, optical component qualification, port speeds, component prices, customer concentration and whether higher throughput translates to actual system utilization. If a future architecture changes the number of switches or transceivers needed, revenue per accelerator can fall even as compute grows.
+
+Alex: Let's build a representative site in our heads. We have 100 megawatts of IT capacity and a total installed capital assumption of three billion dollars. What is the first financial choice?
+
+Morgan: Do we own the shell, the fit-out, the equipment or the delivered computing service? Each generates different revenue. A developer might lease the site with a long contract and never own an accelerator; a competing specialized cloud owner might buy the accelerator and pay rent and electricity. The same three billion dollars can represent several different balance sheets. We must not compare their EBITDA margins without adjusting for asset ownership and leases.
+
+SEGMENT 2 — FROM CHIPS TO AI FACTORIES
+
+Alex: What is actually inside an AI factory? Suppose we tour a new 100-megawatt facility.
+
+Morgan: The computing equipment may be the most expensive piece, but the building also needs a carefully engineered electrical and thermal system. There are incoming feeds, substations, transformers, switching, backup, power conversion, cables, pumps, heat exchangers, networks, control systems and people who commission and maintain the installation. None of those earns a compute dollar until the facility can operate continuously.
+
+Alex: Data centers combine several costly subsystems. Server racks contain processors, memory, power conversion, networking and storage. A cluster adds fabric and control software. The facility requires a building, electrical switchgear, UPS, backup supply, heat rejection, water or other cooling loops, fiber, controls and commissioning. Site density, available connection capacity and reliability requirements shape architecture.
+
+Morgan: An OEM integrates hardware, tests racks, deploys software and supports customers. Dell's AI system backlog has expanded rapidly; its Q3 FY27 release reported $132.3 billion of AI backlog and $60.2 billion of new orders. Its December 10-Q reported the infrastructure segment operating margin at 17% in the quarter. Gross-margin mix, operating expense absorption, supplier bargaining power, working capital and customer funding determine whether sales convert to shareholder cash. HPE and Super Micro compete in integration; a component reseller should not be valued as though it owns the underlying processor IP.
+
+Alex: A colocation company such as Equinix or Digital Realty earns recurring occupancy-related returns, often with customer-specific power and fit-out requirements. Specialist cloud operators such as CoreWeave buy and provision compute for concentrated customers. They can reduce customer time-to-deploy, but contract duration, collateral depreciation, leverage and concentration differ substantially from diversified cloud providers.
+
+Morgan: A campus capital budget must define whether it is shell-and-core, electrical/mechanical fit-out or full IT deployment. We use an explicitly hypothetical 100 MW IT project with $3 billion installed cost, not a universal construction estimate. Offsite power investments are excluded from the project schedule. The cost exhibit separates IT, networking and physical subcomponents to avoid counting the same rack twice.
+
+Alex: The site has networking, cooling and power. Which vendors are best protected if customers shift silicon architectures?
+
+Morgan: Electrical distribution remains needed whether the customer rents GPUs or custom accelerators, but form factors, densities and required equipment may change. Cooling vendors need qualified designs and field service. Network switch and optics makers face architecture changes in scale-up and scale-out. Eaton, Vertiv, Schneider and ABB compete in many parts of those systems. Their growing order books are different from the fixed returns a facility owner must generate. Follow price per engineered unit, warranty claims, customer diversity, service revenue and order conversion.
+
+SEGMENT 3 — COOLING, POWER DISTRIBUTION AND FACILITY ECONOMICS
+
+Alex: What changes when electrical density increases?
+
+Morgan: Heat intensity and power distribution become increasingly important. Liquid can move heat efficiently from a dense device, but the owner needs pumps, controls, redundancy, maintainable connections and ways to reject heat. An upside scenario for thermal equipment doesn't mean every cooling vendor captures the same economics. Qualified equipment and capacity to service an installed fleet are stronger evidence than a product announcement.
+
+Alex: Power usage effectiveness (power usage effectiveness) is total facility electrical energy divided by energy used by IT equipment. At power usage effectiveness 1.2, 100 MW of full IT load implies 120 MW facility demand. Assuming 85% annual average IT load, annual energy is 100  times  1.2  times  .85  times  8,760 MWh = 893,520 MWh, or about 0.894 TWh. At $70/MWh, electricity alone would cost about $62.5 million annually, excluding separately billed demand charges, transmission charges, fuel contingency, water and staffing. The average load factor is not the same as billable GPU utilization.
+
+Morgan: Increasing rack density can require cold plates, direct-to-chip liquid cooling, cooling distribution units, pumps and heat exchangers. Immersion may be appropriate in some designs but has different service and material considerations. Higher liquid cooling penetration need not imply rising long-run margins for every vendor; qualification, field service, reliability and standardized interfaces define the economic moat.
+
+Alex: Vertiv supplies thermal and power infrastructure and services. In Q3 2026 its presentation reported sales growth of 61% and adjusted operating margin of 25.2%. Eaton reported Electrical Americas segment margin of 29.8%, with 33% backlog growth in that segment and a marked increase in data-center orders. Schneider, ABB, Siemens and others compete across electrical equipment and automation.
+
+Morgan: The underwriting questions: how much of backlog is binding, how quickly customers commission facilities, whether price realization offsets inputs, whether factories become overbuilt and what share of mix is service rather than capital equipment. A delay in grid energization can defer both equipment sales and revenue generated by completed equipment. Track installed and operating systems, not just purchase orders.
+
+Alex: Suppose a site has the racks installed but a utility delay leaves it with half the desired energized capacity. What happens?
+
+Morgan: There is a mismatch between purchased assets and usable assets. Hardware ages economically before it produces revenue. The project may owe lease payments and debt interest anyway, and its customer may have remedies for delayed service. In a simplified example, one hundred megawatts planned at seventy percent billed usage could produce only thirty-five percent of the originally theoretical full capacity if half the facility is energized. Utilization of the available half may look excellent, but the return on the original aggregate capital is poor.
+
+Alex: What three operating ratios do you want from a provider?
+
+Morgan: Effective billed throughput per installed asset, cash received per contract dollar and remaining economic life of the hardware relative to funding maturity. For an integrator like Dell, watch the margin on system sales, cash collections and warranty or support attach. For a site owner, track occupancy, power delivery, tenant quality and renewal terms. For specialist cloud, examine utilization, cost of capital and residual value. These businesses aren't interchangeable.
+
+Alex: Before closing, write down the two leading indicators that would alter your view of the businesses discussed. Compare them against the next public filing or operating update rather than reacting to price alone.
+
+Morgan: And make sure the value you ascribe to a business leaves room for error. The future of AI is exciting but the economic outcome for shareholders depends on what they pay and what the assets ultimately earn.
+

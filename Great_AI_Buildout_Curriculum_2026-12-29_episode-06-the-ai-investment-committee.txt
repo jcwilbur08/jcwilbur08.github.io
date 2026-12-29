@@ -1,0 +1,161 @@
+PORTFOLIO CONVERSATIONS — THE BIG INVESTMENT THEMES
+THE GREAT AI BUILDOUT | DEEP DIVE 06
+THE AI INVESTMENT COMMITTEE
+December 29, 2026 | Alex and Morgan | Narration-ready draft
+
+Alex: Welcome to this dedicated episode on the ai investment committee. Today we will work through the economics with examples and questions an investor can use in a company underwriting.
+
+Morgan: Our task is to distinguish current operating evidence from analyst assumptions, and to understand which facts would change an investment conclusion. The companion research report provides the evidence and a live model for the scenarios.
+
+SEGMENT 1 — THE INVESTMENT COMMITTEE VERDICT
+
+Alex: If you had to choose between owning the company that sells the equipment and the company that owns the equipment, which would you choose today?
+
+Morgan: That's the question I would put to an investment committee. A seller can recognize profit on a piece of equipment long before the buyer knows whether the investment will return its cost of capital. Imagine a cloud company funds a hundred-dollar accelerator system. Its supplier earns twenty dollars of profit upon delivery, but the cloud company still has to earn a return from selling compute over several years. Both may be successful. Or just the supplier may be successful, until the next order cycle turns. Let's examine each layer rather than pick a headline winner.
+
+Alex: The AI buildout should be understood as a sequence of industrial investments, not a single technology market. There are three distinct economic tests: whether the equipment suppliers earn exceptional profits today, whether owners of the infrastructure achieve adequate lifetime returns, and whether the end users can sustain payments because AI creates measurable value. Those tests can produce different answers simultaneously.
+
+Morgan: Our view is positive on adoption and infrastructure demand, but selective on security purchases. The most defensible candidates combine a genuine technical or distribution bottleneck with pricing power, net cash generation, a balanced customer base or opportunities to redeploy assets. NVIDIA, TSMC, ASML, Broadcom, Microsoft and Alphabet deserve priority research; this is not a ranking of unconditional buys. Electrical infrastructure suppliers such as Eaton, Vertiv and GE Vernova have a differentiated route into the theme but are exposed to the same customers' capex decisions. Regulated utilities and merchant generators deserve separate underwriting. Software is where the ultimate value must be demonstrated; the market may reward neither the best technology nor the most visible vendor.
+
+Alex: The proposed watchlist is conditional: prioritise checking NVIDIA's cash conversion and guarantees, TSMC's leading-edge and packaging economics, Alphabet's Search and Cloud margins, Microsoft's lease-adjusted cash generation, ASML's order conversion, and Broadcom's customer concentration. In the power chain, compare equipment scarcity with realized margins and contracted load. In no case should high growth or recent price weakness alone qualify an investment.
+
+Morgan: At the end of 2026 the evidence is unusually mixed. The four major hyperscalers' latest annual guidance on differently defined measures adds to about $730 billion at the midpoints. Revenue and margins at key suppliers have expanded rapidly; Amazon's trailing free cash flow is negative and Meta reported negative quarterly free cash flow. These observations are consistent with a very large investment cycle and do not settle the return-on-capital debate. The distinction between realized and contracted cash is the organising principle of this discussion.
+
+Alex: Put a specific constraint on the investment committee: we are not allowed to buy any company just because it benefits from AI. How do we proceed?
+
+Morgan: Start with the business: customer value, economic moat, finances and management. Then price it. Stress the cash flow, capital intensity, discount rate, dilution and correlation with existing holdings. Rank business quality separately from valuation attractiveness, and portfolio fit separately from both. A business with a nine-out-of-ten moat may be a poor choice if the purchase price requires flawless execution.
+
+SEGMENT 2 — HISTORICAL SUPERCYCLES: USEFUL ANALOGIES AND THEIR LIMITS
+
+Alex: The analogy people use most often is the internet bubble. Is that fair?
+
+Morgan: The analogy is useful when it helps us ask who was funded, who earned a return and which assets had residual value. It is misleading if it implies we know where the market is in a four-year clock. A transformative technology can be adopted more successfully than anticipated while the equity holders of overleveraged infrastructure companies get poor returns.
+
+Alex: Railroads and electrification built network capacity before demand fully matured. The resulting productivity gains were broad, but equity returns depended on entry price, financing structure, competition, regulation and management. Fiber and telecommunications illustrate the risk of excessive capacity: customers can benefit from cheap bandwidth while investors who funded duplicate networks suffer. Cloud computing shows that the owner of an ecosystem with distribution, operating scale and a diversified customer base may convert infrastructure into recurring revenue.
+
+Morgan: AI resembles each but is identical to none. Semiconductor accelerators depreciate economically faster than rights-of-way, transformers or buildings. AI clusters have meaningful location constraints, and the power system has multi-year lead times. Software is more reproducible than electricity generation; price competition may transfer productivity gains to customers. The assets that retain residual value after a cycle are not the same as equipment valuable only to a narrow model configuration.
+
+Alex: The useful historical question is not whether a bubble exists. It is which assumptions about demand, cost, infrastructure utilization and price must be true at today's valuation. A company with a defensible installed base, customer diversification and balance-sheet flexibility can survive a temporary pause. A company whose financing depends on ever-rising collateral values may not.
+
+Morgan: A portfolio should avoid treating all of the beneficiaries as independent exposures. Broad hyperscaler retrenchment can simultaneously hit accelerator unit volumes, optics, rack integration, power equipment and large-load contracting. Conversely, overbuilding can eventually enable a flourishing application economy. That timing mismatch is the central risk of owning the builders at high valuation multiples.
+
+Alex: Suppose the market offers a company at a multiple of peak earnings that looks reasonable. How would Graham and Marks challenge it?
+
+Morgan: Normalize earnings through a cycle, check the balance sheet and lease commitments, and build a downside case in which both earnings and the multiple compress. A five-year earnings CAGR modeled from a cyclical trough or peak may create a misleading PEG. Ask what the market has already assumed. If you rely on unusually high margins persisting, put that assumption in the model rather than hiding it in a low-looking multiple.
+
+SEGMENT 3 — SCENARIO ANALYSIS AND THE STRONGEST BEAR CASE
+
+Alex: Let’s debate the bear case seriously. Suppose AI is broadly successful by 2035 but the capital investors lose money. How would that happen?
+
+Morgan: End users might pay much less for intelligence than infrastructure owners assumed. Model competition could compress prices. Hardware might need replacement sooner. A credit-sensitive operator might have to refinance expensive assets that have lost collateral value. Even if customers love AI, the capital owner can lose money. A scenario where capability grows and the price paid to providers falls dramatically is entirely plausible.
+
+Alex: Base case (50% illustrative weight): substantial adoption and infrastructure investment through 2030 with growth normalizing thereafter. Competition lowers some inference prices. Supply constraints support selected suppliers, but buyer returns vary and capex remains high. Assume global data-center use follows IEA's approximate 2030 value, then extends on an analyst scenario.
+
+Morgan: Bull (20%): agents, enterprise adoption, science and physical AI create very large paid workloads, productivity offsets model-price declines, and strong utilization supports reinvestment. Hardware, networking, electricity and application businesses grow together. Long lead times delay supply and can pressure near-term costs. Share prices may still disappoint when initial multiples already price in this outcome.
+
+Alex: Bear (20%): demand grows but less rapidly than contracted capacity; model prices fall; utilization declines; equipment replacement accelerates, leases remain fixed, and capex growth slows. The earnings damage concentrates in leveraged infrastructure, commodity memory and low-margin integrators, with second-order pressure on electrical and grid projects. Strong platforms may reduce capex and preserve some free cash flow while supplier earnings fall.
+
+Morgan: Disruption (10%): algorithms, decentralized or on-device computation, model compression or new silicon substantially reduce infrastructure required per task. Overall AI adoption could remain strong while incumbent accelerators and equipment vendors lose revenue per workload. It differs from a pure bear case because value migrates to customers, enterprise workflows and new architectures. The probabilities are judgement, not statistical frequencies.
+
+Alex: Pre-mortem for 2035: supplier orders were extrapolated into perpetual margins, financing commitments were counted as revenue, book depreciation understated replacement, weak demand was masked by internal transactions, ratepayer backlash slowed projects, and initial equity valuations left no room for surprises. Evidence that would reverse the cautious stance includes sustained external paid task growth, customer collections, utilization, improving capital productivity, cash generation and disciplined retirement of obsolete assets. Evidence that would reverse the broader constructive view includes multi-quarter cancellations, material defaults, and sharply lower end-user adoption or market willingness to pay.
+
+Alex: Use a numerical exercise. A company earns ten dollars per share today, grows earnings ten percent annually, and after five years the market awards it twenty times earnings. Assume no dividends.
+
+Morgan: Five-year earnings are about sixteen dollars and eleven cents. At twenty times, the future price is around three hundred twenty-two dollars. If the current price is two hundred fifty, annualized price appreciation is about five point two percent. If you pay one hundred eighty today for the same business, annualized appreciation is about twelve point four percent. These assumptions are illustrative. The business's growth rate hasn't changed, only the entry price. The mathematics illustrates the distinction between growth and return.
+
+SEGMENT 4 — INVESTMENT PHILOSOPHIES: EIGHT LENSES
+
+Alex: How would the Masters of Investing lenses disagree about this?
+
+Morgan: Graham might lead with downside protection and ask how much value exists if the optimistic assumptions don't hold. Fisher would push us to study product development, customer relationships and management quality. Buffett's framework challenges the economics of reinvestment and moat: what owner cash remains after the assets needed to maintain the franchise? Munger would invert the problem and identify the handful of mistakes that could be catastrophic. We are applying principles, not asserting what any person would buy.
+
+Alex: Benjamin Graham's margin of safety is particularly demanding when cash flows depend on unprecedented growth, financing terms and future technology. A lower multiple of peak earnings can be an illusion. Use normalized earnings, debt commitments and downside recoverable value; avoid an investment whose success depends on one high-growth case.
+
+Morgan: Warren Buffett's moat lens emphasizes repeat demand, switching costs, pricing power, owner earnings and the need for capital reinvestment to sustain returns. NVIDIA's ecosystem and ASML's process integration can be analyzed through this lens, but high value creation does not establish purchase attractiveness. Charlie Munger's inversion asks what must fail for a projected compounding story to break: customer funding, engineering qualification, energy access, architecture changes or a mistake in price.
+
+Alex: Philip Fisher encourages diligence into product roadmaps, R&D, organization, customer relationships and management's willingness to invest across cycles. A hyperscaler's AI strategy can defend and expand a franchise, but research must seek measurable evidence of commercialization rather than assume technical leadership drives cash. Peter Lynch's growth-at-a-reasonable-price discipline requires a normalized growth rate matched to the same earnings per share horizon. A one-year PEG at the peak of a memory or accelerator cycle is unreliable.
+
+Morgan: Howard Marks emphasizes cyclicality and expectations: excellent news can coexist with poor prospective returns if the market has discounted more. Joel Greenblatt prioritizes returns on capital and earnings yield, with adjusted invested capital where technology capital and leases are material and with sector-appropriate alternatives for utilities. Ben Carlson's diversification and behavioral lens asks whether an investor's businesses are implicitly one bet on a common capex customer base. Avoid overstating independent exposures.
+
+Alex: These are applications of general principles, not predictions about what the named investors would buy. Combined, they favor research into technical bottlenecks with repeat economics, financial resilience and measured cash flow, plus price discipline and the humility to avoid portfolio-level concentration.
+
+Alex: How does this interact with the portfolio?
+
+Morgan: The portfolio can already be quite exposed to the leading technology and cloud franchises through direct equities and funds. Owning a supplier and its customer may diversify management execution but concentrate a capital-spending shock. A power equipment company may reduce architecture risk while still sharing the same infrastructure cycle. Before adding a name, ask how the marginal holding reacts to a scenario in which hyperscaler spend, chip margins, grid project schedules and valuation multiples all deteriorate together.
+
+SEGMENT 5 — VALUATION AND CAPITAL-ALLOCATION GATES
+
+Alex: Suppose NVIDIA is trading around one hundred forty dollars based on our IEX daily-bar reference. What can we do today without relying on a stale forecast?
+
+Morgan: A reverse valuation allows us to choose a cost of equity, a terminal growth rate and future cash growth, and infer the first-year normalized owner cash per share required to support that price. For example, if we choose ten percent cash growth through year ten, a ten percent discount rate and three percent terminal growth, a seven-dollar first-year normalized cash assumption gives a modeled value of about one hundred fifty-seven dollars. The first-year cash required for a one-hundred-forty-dollar reference is about six dollars and twenty-four cents. Those are illustrative inputs, not consensus.
+
+Alex: Our companion valuation appendix compares December 29 IEX daily-bar references with dated prior PCC research valuation inputs; these are consolidated research priors, not fresh December 29 consensus estimates or a new full company underwrite. Where the registry had a more recent December 28 TSMC base case, that base is used. Where current reliable forward earnings are unavailable, the table either uses explicitly labeled prior/model/guided earnings per share or leaves the field blank. The resulting ratio is a diagnostic, not a certified forward consensus P/E. PEG is not decision-grade without a matched multiyear growth estimate and coherent earnings per share basis. Prior ratios and valuation ranges must not be treated as live price targets.
+
+Morgan: The ranking separates structural business quality from price risk. High-priority research: NVIDIA, TSMC, Alphabet, Microsoft and ASML; examine governance and cash conversion, high-end foundry yields, Search economics, lease-adjusted free cash flow and tool-order conversion, respectively. Broadcom offers custom-compute and networking economics but customer dependence and strong expectations matter. GEV, Eaton and Vertiv deserve price-gated comparison across power equipment and thermal systems. Dell has attractive execution but is an integrator with greater working-capital and customer funding risk than a pure IP vendor.
+
+Alex: Adobe may offer an application monetization/disruption contrast; Palantir requires unusually demanding per-share cash growth to justify high expectations. Oracle and CoreWeave need financing-adjusted valuation rather than headline backlog. For merchant generators, evaluate contract cash flows, hedge portfolios, fuel and asset valuation; for utilities use approved rate base, financing and recovery rather than generic PEG.
+
+Morgan: The preferred entry levels are research gates, not orders. Marked asterisk zones are a new mechanical 15% discount to prior internal base value rounded to a practical level, not independent underwriting. A risk-adjusted entry requires a verified updated downside case, a satisfactory expected-return hurdle after dilution and a portfolio weight that tolerates common-cycle drawdown. The interactive reverse cash-flow hurdle shows how much normalized first-year per-share owner cash must support today's price for chosen growth, cost of equity and terminal assumptions. It is useful precisely when current free cash flow is unusually depressed or inflated.
+
+Alex: End with your checklist for next quarter.
+
+Morgan: Look for external cash demand, funded delivery and collecting receivables. Check meaningful updates to architecture competitiveness, cost of serving inference, utilization and hardware replacement. Review electricity contract status, approved capital and equipment margins. Refresh normalized cash valuation and the price required to clear a conservative return hurdle. Finally, record which data would disconfirm the thesis. Ranking the most exciting stories is not equivalent to allocating retirement capital.
+
+SEGMENT 6 — PORTFOLIO CONSTRUCTION: ONE THEME, MANY SECURITIES
+
+Alex: Why isn't owning a foundry, chip designer, server company and electrical equipment supplier necessarily four independent positions?
+
+Morgan: Because the demand chain is connected. If the large cloud providers defer investments, the same shock can show up as fewer chip orders, slower system sales, postponed data-center projects and reduced electrical equipment demand. The risks are not identical, but they're correlated. A semiconductor investor can have substantial hidden exposure to the same businesses through index funds as well.
+
+Alex: A diversified AI allocation should map companies to demand drivers rather than ticker names. Hyperscalers spend, chips and systems sell, power equipment and utilities facilitate energization, model providers buy infrastructure, and applications monetize productivity. A single customer's capital budget may appear across multiple securities. Index funds and thematic ETFs may add hidden exposure to the same franchises; absent portfolio look-through, headline direct weights understate total economic exposure.
+
+Morgan: Separate core businesses with established cash engines from satellite positions whose returns depend on future AI capex or application monetization. A broad platform can be a core holding at the right price without an aggressive AI assumption; a specialist cloud operator may deserve a smaller risk budget even when revenue growth is extraordinary. Power infrastructure diversifies technological architecture risk but does not eliminate end-customer cycle risk. Regulated electricity has a materially different risk profile from merchant pricing and equipment backlogs.
+
+Alex: The private companion analysis uses only the verified retirement-portfolio-76.xlsx, designated December 28, 2026, with static export weights. No linked accounts are added. It groups direct positions by first-order exposure, isolates Alphabet-related share classes as separate securities but one economic family, and treats diversified funds as unallocated pending current holdings look-through. These weights are thematic proxies, not estimated percentage of revenues tied to AI. A company tagged with an AI exposure can be predominantly a non-AI business.
+
+Morgan: At a ten-year investing horizon, apply a portfolio loss tolerance, scenario shock mapping and marginal contribution to risk before scaling any position. Re-underwrite on evidence, not solely price. In particular, do not replace diversified allocation with direct concentrated semiconductor exposure merely because growth estimates are higher. Use incremental new cash or rebalancing only after a valuation gate and exposure check; this discussion makes no authoritative trade or thesis-status change.
+
+Alex: What is the portfolio strategy rather than the technology strategy?
+
+Morgan: Start with a core of cash-generating franchise businesses; separate satellites where returns depend heavily on a single architecture or capex cycle. Think about what the portfolio can lose if valuations and earnings compress simultaneously. Use the current authorized holdings file for actual exposures, not assumptions about past transactions. Keep private portfolio numbers out of a public podcast.
+
+SEGMENT 7 — MONITORING AND THESIS-BREAK CONDITIONS
+
+Alex: Which two or three indicators would be at the top of your quarterly dashboard?
+
+Morgan: For the builders, verify revenue conversion into cash, including working capital and customer guarantees. For the owners, verify utilization and incremental contribution relative to asset additions and leases. For the ultimate customers, verify paid usage, retention and task-level ROI. In electricity, distinguish announced demand from actually energized meters and contracted protections. None of this is as exciting as a headline about new capacity, but it is more directly related to value.
+
+Alex: Quarterly monitoring should reconcile four sequences: customer budget and funding; physical delivery and energization; billable utilization and unit economics; realized free cash per share. Distinguish a one-time project delay from broad demand deterioration. Monitor cash collections and contract quality because orders may lead income statements by many quarters.
+
+Morgan: For accelerator and networking investors, track qualified shipments, backlog conversions, gross margin, customer concentration, receivables and guarantees; confirm management's cash flow with filing disclosures. For foundries and equipment vendors, track utilization, wafer mix, yields, packaging capacity, service revenue and booking conversion. For memory, track inventory, bit growth, HBM yield and pricing, margin and capex through a cycle. For integrators, monitor supplier commitments, margin after configuration changes and collection terms.
+
+Alex: For hyperscalers, track capex on a comparable basis, lease-adjusted cash generation, cloud growth and operating margins, AI-specific disclosed revenue if available, utilization and depreciation assumptions. For model providers and apps, require paid cohort usage, price per completed task, churn and contribution after inference cost. For utilities and equipment, track signed minimum-demand contracts, customer collateral, approved cost allocation, actual energized load, equipment production and profitability.
+
+Morgan: Potential thesis-break triggers include sustained cash collections lagging reported revenues, repeated cancellation or renegotiation of large contracts, material deterioration in external paid demand, structurally lower pricing with no offset from volume or cost, failure of major infrastructure owners to refinance without dilution, or loss of a critical technology moat. For a utility, adverse rate treatment or stranded-capital exposure may overwhelm load growth. A coordinated CIO review would follow; none of these thresholds is a claim that the trigger has been met today.
+
+Alex: How do we know when the thesis breaks?
+
+Morgan: A repeated pattern of demand cancellations, receivables rising faster than payment, weakening financing terms, faster economic obsolescence, or a loss of pricing power without demand offset warrants re-underwriting. A technology change that invalidates the reason we owned an incumbent is an independent thesis break. A share price decline, in isolation, is not.
+
+SEGMENT 8 — OPEN QUESTIONS AND WHAT WOULD CHANGE THE CONCLUSION
+
+Alex: If we reconvene in six months, what is the highest-value work to complete next?
+
+Morgan: Refresh comparable cash-based underwrites of the research-priority companies, with source-dated forward forecasts and capital allocation gates. Then examine independent workload economics and site-level energy commitments. The global model can continue to be updated without pretending it removes the uncertainty. We should measure the investment opportunities at prevailing prices, not merely rank the companies by exposure to the theme.
+
+Alex: The biggest unknown is not whether billions of useful AI tasks will occur. It is what customers pay per task, how much computation is required, which firms maintain pricing power and how much reinvestment is necessary. Audited standalone AI unit economics remain scarce. Supplier economics are more visible than end-consumer value capture. The available primary sources substantiate recent reporting and guidance, not a full securities-wide current forecast dataset.
+
+Morgan: We have not independently refreshed forward multiyear consensus, market caps, net debt, long-run return on invested capital, normalized free cash flow, and historical/peer multiple distributions across every company in the ecosystem; such comparisons would require a company-level underwriting round. No speculative private model-company revenue or margin estimates are offered as fact. ETF look-through is unavailable in the holdings workbook, so the private portfolio stress illustration is a direct exposure illustration, not a full risk model. Long-horizon capital estimates are transparent assumptions, not third-party forecasts.
+
+Alex: Research priority one: cash economics of the installed hyperscaler capacity, including effective depreciation and leases; priority two: model demand independent of affiliated capital; priority three: site-level conversion from proposals into contracted and energized load; priority four: capital concentration and entry valuations. A multi-company follow-up can then refresh financial statements, consensus comparables and independent DCFs for the most attractive research ideas.
+
+Morgan: Our committee conclusion is constructive on AI as a general-purpose technology and conditional on investments. The better return opportunities are companies that solve persistent constraints and convert those solutions to per-share cash at a valuation that does not require perfect execution. A sophisticated investor should welcome both rising adoption and lower prices for useful intelligence, while understanding that lower prices may benefit customers much more than the producers whose capital is at risk.
+
+Alex: Final word: what are you most optimistic about, and what are you most skeptical about?
+
+Morgan: I'm optimistic that intelligence becomes more useful, accessible and embedded in workflows. I'm skeptical of the assumption that every dollar invested to create it will earn a high return. The best long-term investor can be enthusiastic about the technology while skeptical about the price and financing of its infrastructure. That is the discipline we want to bring to the next decade.
+
+Alex: Before closing, write down the two leading indicators that would alter your view of the businesses discussed. Compare them against the next public filing or operating update rather than reacting to price alone.
+
+Morgan: And make sure the value you ascribe to a business leaves room for error. The future of AI is exciting but the economic outcome for shareholders depends on what they pay and what the assets ultimately earn.
+
