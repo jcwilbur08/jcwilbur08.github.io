@@ -1,0 +1,119 @@
+Dell Technologies (DELL): Refresh and Re-underwrite
+Alex and Morgan podcast transcript
+December 28, 2026.
+
+Alex: Dell just doubled its quarterly sales in a year. Earnings per share more than tripled. And the stock trades at 12 times earnings. Morgan, that sounds like a gift.
+
+Morgan: It sounds like one. We don't think it is. The shares closed at 357 dollars and 63 cents, and we would only add at 263 dollars or less. That's 26 percent lower.
+
+Alex: That's a big gap. What do you see that the headline doesn't show?
+
+Morgan: Where the profit came from. Everybody assumes it was AI. Mostly, it wasn't.
+
+Alex: Hold on. Dell sold 22 billion dollars of AI servers last quarter.
+
+Morgan: It did. But management says those servers earn a mid-single-digit margin. Call it five and a half percent. That's about 1.2 billion of profit. The whole infrastructure group made 7.1 billion.
+
+Alex: So where did the other 6 billion come from?
+
+Morgan: Ordinary servers and storage. The unexciting part. We estimate those products earned about 30 percent last quarter. A year earlier it was about 17.
+
+Alex: Thirty percent, on a box that somebody else's chips go into?
+
+Morgan: That's the question. And here's the detail that caught our attention. Dell sold fewer ordinary servers than the year before. Prices went up, and there was more in each box. That looks like a memory shortage. If you have the parts and your customer is desperate, you can charge for it.
+
+Alex: And shortages end.
+
+Morgan: They usually do. TrendForce expects memory prices to start falling in early 2028, or in late 2027 if server demand slows. We don't think Dell goes all the way back. Our base case still gives those servers a 19 percent margin, better than any normal year. But it isn't 30.
+
+Alex: I want to be fair to Dell, though. Isn't some of this just good management?
+
+Morgan: A lot of it is. Operating costs are a record low share of sales. Dell is the largest named server vendor, with 14 percent of the market. And in February it guided to 12 dollars and 90 cents for the year. Now it's 29 dollars and 68 cents.
+
+Alex: That's not a small beat.
+
+Morgan: No. It's also a reminder that nobody could forecast this business ten months ago. That includes Dell. It cuts both ways.
+
+Alex: What are the shares worth?
+
+Morgan: About 309 dollars in the base case, 111 in the bear case, and 564 in the bull case.
+
+Alex: From 111 to 564. You could drive a truck through that.
+
+Morgan: You could, and that is the honest answer. The base case earns 7.2 percent a year. The bull case earns 21.3. The bear case loses 17.6 percent a year, and we give it one chance in four. Put together, that's 4.5 percent a year.
+
+Alex: A Treasury bond pays about 5.
+
+Morgan: Exactly. And we assume an index fund earns nine and a quarter. So for new money, both of those look better to us.
+
+Alex: Tell me about the bear case. What goes wrong?
+
+Morgan: Two things at once. Memory prices fall, and some AI customers can't raise the money to pay for what they ordered. That second part isn't imaginary. There's a company called Nscale.
+
+Alex: The one that paused the big campus in West Virginia.
+
+Morgan: That one. Jefferies says it's Dell's largest customer for next year's orders, about 12 percent of next year's revenue. Dell sells to it, lends to it, and owns a piece of it.
+
+Alex: Three ways to get hurt by one customer.
+
+Morgan: Right. And we need to stop here for a disclosure. That campus was being built for Anthropic. This research was prepared by Claude, an AI model made by Anthropic. We used only public sources, but listeners should know it.
+
+Alex: Thank you. So how bad is it if Nscale's orders disappear?
+
+Morgan: Less bad than you'd think. AI servers earn thin margins, so it's roughly 2 dollars of earnings per share, for one year. If ordinary server margins go back to normal, that costs a lot more. The scary headline isn't the biggest risk.
+
+Alex: What about the loans?
+
+Morgan: Dell's customer loans grew from 14 billion to 21 billion in nine months. The weakest group of borrowers went from about 13 percent of the total to more than 21. Late payments are still low, and Dell's finance chief said nothing is overdue. But loan books always look healthy while they're growing.
+
+Alex: Did you change anything in how you value Dell because of that?
+
+Morgan: We did, and we caught our own mistake. Our first draft took out only the debt Dell calls core debt. But Dell's lending income was still in our profit number. That counts the lending business twice. When we took out all of the debt, base value dropped from about 343 to 309.
+
+Alex: Now argue against yourself. What if you're too gloomy?
+
+Morgan: Fair. Suppose the good margins last. Then our buying price rises to about 297. Suppose instead that the market pays two more times earnings than we assume, in every case. Then it's about 305. Neither one gets you to today's price.
+
+Alex: And if both are true?
+
+Morgan: Then it's about 344. That's close to the market. So that is how we'd be wrong. You need the margin to hold and investors to pay up for it.
+
+Alex: What is the price assuming right now?
+
+Morgan: With our growth, a long-run operating margin of about 9.7 percent. Dell's best year before this one was 7.2. This year is about eleven and a half. The market is somewhere in between, and so are we. We're just lower.
+
+Alex: What's new since the last report on December 11?
+
+Morgan: The price is up 17 percent. NVIDIA said it will keep ownership of the systems it places with regional cloud companies, and that could squeeze Dell out of some deals. And a new export control law takes effect on January 1. Dell isn't accused of anything, but its name came up in a Senate hearing.
+
+Alex: So what's the call? If your return is below a Treasury bond, why not just say sell?
+
+Morgan: We argued about that. The rating is Hold. The base case still beats the Treasury bond, the bull case is large, and nothing in the thesis has broken. But we'd keep it small. If the position is bigger than its limit, trimming it makes sense to us.
+
+Alex: And the scorecard?
+
+Morgan: Quality 7 out of 10. Valuation 4. Fit 5. Conviction 6. The total is 56 out of 100, which our system calls a caution score.
+
+Alex: If I bought at 263 and the bear case came true?
+
+Morgan: You'd be down about 47 percent in total after five years, with dividends. And 263 is still 31 percent above our cautious value of 201. A strong add would be about 130.
+
+Alex: Wow. So even your buying price isn't safe.
+
+Morgan: It isn't safe. It's fair pay for the risk. Those are different things.
+
+Alex: What should people watch?
+
+Morgan: Late February. That's when Dell should report and give its first outlook for the new year. The date isn't confirmed. We want sales near 245 billion, and we want to hear that ordinary server margins are easing slowly instead of dropping. By the end of March, we want to know whether Nscale got its financing.
+
+Alex: And if it all goes well?
+
+Morgan: Then the bull case deserves better odds, and our buying price could rise to about 315. If orders are canceled, it could fall to about 219.
+
+Alex: What would break the thesis?
+
+Morgan: Big customers failing to pay, in a way that shows the backlog isn't real. Dell having to prop up its lending arm. Losing a key supplier. None of that has happened.
+
+Alex: So, record profits, helped by a shortage.
+
+Morgan: And a price that needs them to last. That's the call. This is research, not an order. The portfolio owner decides.
