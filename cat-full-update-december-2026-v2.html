@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>Caterpillar (CAT) — Full Update, December 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--paper:#f3f1ea;--surface:#fffdf7;--ink:#1c1a14;--muted:#5c574a;--faint:#8a8474;--line:#e0dacb;--navy:#17150f;--amber:#b97e06;--gold:#ffcd11;--red:#b42318;--soft:#fbf3d9;--soft2:#f1eee2;--shadow:0 18px 50px rgba(30,25,5,.12)}
+@media(prefers-color-scheme:dark){:root{--paper:#12100b;--surface:#1c1a13;--ink:#f5f0df;--muted:#c9c2ab;--faint:#9c957f;--line:#37331f;--soft:#2c2712;--soft2:#242114;--shadow:0 18px 50px rgba(0,0,0,.4)}}
+html[data-theme=light]{--paper:#f3f1ea;--surface:#fffdf7;--ink:#1c1a14;--muted:#5c574a;--line:#e0dacb;--soft:#fbf3d9;--soft2:#f1eee2;color-scheme:light}
+html[data-theme=dark]{--paper:#12100b;--surface:#1c1a13;--ink:#f5f0df;--muted:#c9c2ab;--line:#37331f;--soft:#2c2712;--soft2:#242114;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;font-size:16px;line-height:1.65;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+.report{width:min(1120px,100%);margin:0 auto;background:var(--surface);box-shadow:var(--shadow)}
+.cover{min-height:680px;padding:64px 72px 52px;display:flex;flex-direction:column;justify-content:space-between;color:#fff8dc;position:relative;overflow:hidden;background:linear-gradient(140deg,#100e07 0%,#33270a 48%,#8a6105 100%)}
+.cover:after{content:"";position:absolute;width:560px;height:560px;right:-220px;bottom:-280px;border:1px solid rgba(255,205,17,.35);border-radius:50%;box-shadow:0 0 0 68px rgba(255,205,17,.06),0 0 0 138px rgba(255,205,17,.04)}
+.cover>*{position:relative;z-index:1}.cover-top{display:flex;justify-content:space-between;gap:20px;font-size:.84rem;font-weight:700;letter-spacing:.06em}.pill{padding:8px 13px;border:1px solid rgba(255,255,255,.45);border-radius:999px}
+.company{font-size:clamp(3.4rem,9vw,7.4rem);font-weight:700;line-height:.88;letter-spacing:-.06em;margin:64px 0 26px}.company em{color:var(--gold);font-style:normal}
+.cover h1{font-family:"Libre Baskerville",serif;font-size:clamp(2rem,4.6vw,4rem);line-height:1.1;letter-spacing:-.035em;margin:0 0 24px;max-width:800px}
+.dek{font-size:clamp(1rem,1.6vw,1.22rem);max-width:720px;color:#f3e5b8;margin:0}
+.cover-foot{display:flex;justify-content:space-between;gap:32px;align-items:end;border-top:1px solid rgba(255,255,255,.25);padding-top:22px;margin-top:56px}.cover-foot strong{display:block;font-size:1.08rem}.cover-foot span{display:block;color:#e8d9a8;font-size:.88rem}
+.rating-strip{display:grid;grid-template-columns:1.25fr repeat(4,1fr);background:#100e07;color:#fff}
+.rc{padding:22px 24px;border-right:1px solid rgba(255,255,255,.14)}.rc:last-child{border:0}.rc span{display:block;color:#cbbd8a;font-size:.69rem;text-transform:uppercase;letter-spacing:.1em;font-weight:700;margin-bottom:5px}.rc strong{font-size:1.16rem}.rc small{display:block;color:#cbbd8a;margin-top:3px}.rc.primary{background:var(--gold);color:#1c1603}.rc.primary span,.rc.primary small{color:#5c4a05}.rc.primary strong{font-size:1.55rem}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 72px;border-bottom:1px solid var(--line);font-size:.86rem;color:var(--muted)}
+button.toggle{min-height:40px;padding:9px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:inherit;font-weight:700;cursor:pointer;flex:none}
+.page{padding:58px 72px}.page+.page{border-top:1px solid var(--line)}
+.kicker{display:flex;align-items:center;gap:12px;color:var(--amber);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px}.kicker:before{content:"";width:36px;height:3px;background:var(--gold)}
+h2{font-family:"Libre Baskerville",serif;font-size:clamp(1.9rem,4vw,3.1rem);line-height:1.16;letter-spacing:-.03em;margin:0 0 22px}
+h3{font-size:1.13rem;margin:30px 0 10px}p{margin:0 0 16px;max-width:880px}.lead{font-family:"Libre Baskerville",serif;font-size:1.22rem;line-height:1.65;max-width:880px}
+.toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;counter-reset:toc}.toc a{counter-increment:toc;display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit;font-weight:600;min-height:44px;align-items:center}.toc a:before{content:counter(toc,decimal-leading-zero);color:var(--amber);font-size:.75rem;font-weight:800}
+.callout{padding:26px 28px;background:var(--soft);border-radius:4px;margin:26px 0}.callout h3{margin-top:0}.callout p:last-child{margin:0}
+.verdict{background:var(--navy);color:#f7efcf;padding:30px;margin:26px 0}.verdict h3{margin-top:0;color:var(--gold)}.verdict p{color:#e9dfba}.verdict p:last-child{margin:0}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:28px 0}.metric{background:var(--soft2);padding:20px 18px}.metric .label{display:block;color:var(--muted);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:9px}.metric strong{display:block;font-family:"Libre Baskerville",serif;font-size:1.7rem;line-height:1.12}.metric small{display:block;color:var(--muted);margin-top:7px;line-height:1.4}
+table{width:100%;border-collapse:collapse;margin:22px 0 10px;table-layout:fixed}td,th{overflow-wrap:break-word}th{text-align:left;color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.07em;padding:10px 12px;border-bottom:2px solid var(--ink)}td{padding:12px;border-bottom:1px solid var(--line);vertical-align:top}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}td.num{font-weight:700}.note{font-size:.85rem;color:var(--muted)}
+.chart{margin:28px 0;padding:24px;background:var(--soft2)}.chart h3{margin-top:0}.bars{display:grid;gap:13px}.bar-row{display:grid;grid-template-columns:170px 1fr 82px;align-items:center;gap:14px;font-size:.9rem}.bar-track{height:16px;background:var(--line)}.bar-fill{height:100%;background:var(--amber)}.bar-fill.gold{background:var(--gold)}.bar-fill.dark{background:var(--ink)}.bar-val{text-align:right;font-weight:800}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:34px}.risk{display:grid;grid-template-columns:170px 1fr;gap:26px;padding:22px 0;border-top:1px solid var(--line)}.risk .level{font-weight:800;color:var(--red);text-transform:uppercase;letter-spacing:.07em;font-size:.75rem}.risk h3{margin:0 0 8px}.risk p{color:var(--muted);margin:0}
+ul{padding-left:20px}li{margin-bottom:9px}.appendix{font-size:.88rem}.appendix li{margin-bottom:12px}
+@media(max-width:760px){.cover{padding:42px 24px 36px;min-height:0}.page{padding:42px 24px}.toolbar{padding:12px 24px}.rating-strip{grid-template-columns:1fr 1fr}.rc{border-bottom:1px solid rgba(255,255,255,.14)}.toc,.two{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}.bar-row{grid-template-columns:112px 1fr 66px}.risk{grid-template-columns:1fr;gap:6px}table{font-size:.9rem}th,td{padding:10px 7px}}
+@media print{.toolbar{display:none}.report{box-shadow:none}.page{padding:36px 24px}}
+</style></head><body><main class="report">
+<header class="cover"><div class="cover-top"><span>CATERPILLAR INC. · NYSE: CAT</span><span class="pill">FULL UPDATE · ENTRY 198</span></div>
+<div><p class="company">CAT<em>.</em></p><h1>Buy the backlog, respect the margin question.</h1>
+<p class="dek">A complete re-underwriting of Caterpillar at the December 28, 2026 close — record backlog, a power-generation business carrying the growth, and a 2027 margin guide that has not yet been given. The desk maintains Buy, conviction 6/10, target $700.</p></div>
+<div class="cover-foot"><div><strong>December 29, 2026</strong><span>Reference price: December 28, 2026 close, $586.31</span></div><div><strong>Supersedes entry 191</strong><span>December 21, 2026 underwriting</span></div></div></header>
+
+<section class="rating-strip" aria-label="Rating summary">
+<div class="rc primary"><span>Rating</span><strong>Buy · 6/10</strong><small>Conviction maintained</small></div>
+<div class="rc"><span>12-month target</span><strong>$700</strong><small>+19.4% price upside</small></div>
+<div class="rc"><span>Reference price</span><strong>$586.31</strong><small>Dec 28, 2026 close</small></div>
+<div class="rc"><span>Dividend</span><strong>$6.52 / yr</strong><small>1.11% yield; ~+20.5% total</small></div>
+<div class="rc"><span>Gate · position</span><strong>≤ $670 · in zone</strong><small>30 shares held, ~1.0%</small></div>
+</section>
+<div class="toolbar"><span>Full underwriting · reported, calculated, estimated and opinion are distinguished in the prose</span><button class="toggle" id="themeBtn" type="button">Dark / light</button></div>
+
+<section class="page"><div class="kicker">Report map</div><h2>What this report covers</h2>
+<nav class="toc">
+<a href="#decision">Desk decision and entry verdict</a><a href="#correction">The correction, stated plainly</a>
+<a href="#changed">What changed since December 21</a><a href="#quarter">The quarter: Q3 2026 verified</a>
+<a href="#segments">Segments and the record backlog</a><a href="#guidance">Guidance, tariffs and dealer inventory</a>
+<a href="#monarch">Monarch and backlog quality</a><a href="#consensus">Consensus and the Street, provider by provider</a>
+<a href="#valuation">Valuation bridge and scenarios</a><a href="#risks">Risks, catalysts and falsification</a>
+<a href="#gate">Gate, sizing and ranking</a><a href="#open">Open questions, plainly unverified</a>
+<a href="#sources">Appendix — sources only</a>
+</nav></section>
+
+<section class="page" id="decision"><div class="kicker">01 · Desk decision</div><h2>Buy, 6/10, $700 — maintained, not raised</h2>
+<p class="lead">The desk decision is unchanged from the December 21 underwriting: Buy, conviction 6 out of 10, twelve-month target $700. What has changed is the position — Caterpillar is now held, 30 shares at about 1.0% of the portfolio — and the reference price, the December 28, 2026 close of $586.31. At that price the calculated upside to target is +19.4%, the reported dividend of $6.52 a year adds a 1.11% yield, and the calculated total return to target is roughly +20.5%.</p>
+<p>The target arithmetic is shown, not asserted. The desk's estimated fiscal 2027 earnings per share of about $32.5, multiplied by 21.5, gives $698.75, which rounds to $700. The same target is 18.1 times estimated fiscal 2028 earnings of about $38.6. At the reference price, calculated multiples are 18.0 times the desk's 2027 estimate and 15.2 times its 2028 estimate. In desk opinion, that is a fair price for a cyclical industrial with a record backlog but an unguided forward margin — cheap enough to buy inside the gate, not cheap enough to raise conviction above 6 before the company guides 2027.</p>
+<div class="metrics">
+<div class="metric"><span class="label">Backlog (reported)</span><strong>$78.1B</strong><small>Record at Q3; +96% year over year; ~58% due within 12 months</small></div>
+<div class="metric"><span class="label">Q3 adjusted EPS (reported)</span><strong>$7.20</strong><small>+45.5% vs $4.95 a year earlier; includes tariff recoveries</small></div>
+<div class="metric"><span class="label">Tariff cost FY26 (guided)</span><strong>~$2.2B</strong><small>Excluding recoveries; the margin swing factor</small></div>
+<div class="metric"><span class="label">Next catalyst</span><strong>Feb 2, 2027</strong><small>Q4 results and first 2027 outlook, per company deck</small></div>
+</div>
+<p>Conviction is capped at 6 for four stated reasons, all matters of record rather than mood: the quality of the backlog where it depends on developer financing, most visibly the Monarch project; roughly $2.2 billion of tariff cost in the current year; dealer inventories up $3.5 billion in the first nine months; and a 2027 operating margin that management has not guided and will not guide until the fourth-quarter call on February 2, 2027. Each of those is examined in its own section below. None of them, in desk opinion, breaks the thesis today; together they forbid paying a top-of-band multiple before the guide arrives.</p>
+<div class="verdict"><h3>The verdict in one paragraph</h3><p>Caterpillar at $586.31 sits at the bottom of the desk's calculated base zone of $580–645, inside the installed ≤$670 gate, with a record $78.1 billion backlog, power generation growing at a reported 30%, and a balance of evidence that supports $700 on forward earnings without heroic assumptions. The bear case of $450–520 and the bull case near $850 are both live, and both turn on the same February question: what margin does management guide for 2027? Until then, Buy 6/10 is the honest rating — accumulate inside the gate, do not chase above it, and let the guide move conviction.</p></div>
+</section>
+
+<section class="page" id="correction"><div class="kicker">02 · Correction</div><h2>The $850 error, stated plainly</h2>
+<p>An earlier desk entry framed $850 as 16.5 times estimated 2027 earnings of $32.19. That multiplication is wrong: 16.5 × $32.19 = $531, not $850. A price of $850 requires 26.4 times 2027 estimated earnings, or 22.0 times 2028 estimated earnings. The correction matters because it changes what $850 is: not a base case at a modest multiple, but a bull case that needs both earnings delivery and a re-rating.</p>
+<p>Entry 189 cut the target to $700 on that correction; entry 191 on December 21 re-underwrote the name from scratch and maintained $700; this entry 198 maintains it again. In desk opinion, owning the arithmetic error openly is part of the underwriting: every multiple in this report is multiplied out in the text so the reader can check it, and the $850 figure appears only where it belongs — as the bull scenario in Section 09.</p>
+<table><tr><th>Price</th><th class="num">× FY27E ~$32.2</th><th class="num">× FY28E ~$38.6</th><th>What it is</th></tr>
+<tr><td>$483</td><td class="num">15.0×</td><td class="num">12.5×</td><td>Script DCF low (reported)</td></tr>
+<tr><td>$531</td><td class="num">16.5×</td><td class="num">13.8×</td><td>The entry-184 multiple, correctly multiplied (calculated)</td></tr>
+<tr><td>$586.31</td><td class="num">18.2×</td><td class="num">15.2×</td><td>Reference price, Dec 28 close (reported); 18.0× desk FY27E $32.5</td></tr>
+<tr><td>$580–645</td><td class="num">18–20×</td><td class="num">15.0–16.7×</td><td>Desk base zone (opinion)</td></tr>
+<tr><td>$700</td><td class="num">21.5× desk $32.5</td><td class="num">18.1×</td><td>Desk target (opinion)</td></tr>
+<tr><td>$850</td><td class="num">26.4×</td><td class="num">22.0×</td><td>Bull case only (opinion)</td></tr></table>
+<p class="note">Multiples calculated from the stated earnings estimates; earnings estimates are provider figures detailed in Section 08.</p>
+</section>
+
+<section class="page" id="changed"><div class="kicker">03 · Since December 21</div><h2>What changed in eight days — and what did not</h2>
+<p class="lead">Very little changed in the investment case between the December 21 underwriting and this update, and the report says so plainly rather than manufacturing motion. The price moved from the December 21 close of $581.44 to the December 28 close of $586.31, a calculated gain of +0.8%. No new guidance, filing, order cancellation or analyst target action was located in the window; the latest Street actions remain Barclays' December 16 upgrade to Overweight with a target cut to $625, Truist's December 14 cut to $781, and JPMorgan's December 11 cut to $880, with Bank of America at $746, Morningstar's fair value at $760 and CFRA at $900 as standing reference points.</p>
+<h3>The position changed: CAT is now held</h3>
+<p>At the December 21 underwriting Caterpillar was not held and the ≤$670 level was an initiation gate. The December 28 holdings export (export 76) reports 30 shares held, up from 21 shares in export 74 — nine shares added at an implied price of about $574.37, calculated from the export, inside the gate. The position is about 1.0% of the portfolio, with a reported cost of $17,162.60, an average of $572.09 a share. The gate remains installed at ≤$670 and the reference price sits a calculated 12.5% below it, so the gate is in zone. Execution and any further sequencing remain the portfolio manager's call; this report recommends, it does not trade.</p>
+<h3>The class action now has a name</h3>
+<p>A proposed class action noted on December 21 is now identified: Hutto v. Caterpillar, case number 3:26-cv-04474 in the Northern District of Texas, filed December 21, with a class period of January 29 to December 9, 2026 and a lead-plaintiff deadline of February 19, 2027. Law-firm solicitations followed on December 23–24. The allegations are unproven, no company response was located, and the desk makes no change on an untested complaint — but it is now a dated item on the calendar rather than a rumour, and it is recorded here so February's deadline does not arrive unannounced.</p>
+<h3>Monarch: a collapse confirmed, a pause explained by financing</h3>
+<p>Two Monarch facts firmed up. A steel structure collapse at the West Virginia site in early December was confirmed on December 22 by the state regulator; no injuries were reported. The developer, Nscale, cites financing — not the collapse — as the reason for the managed ramp-down announced December 9, and December 22 analysis reported generator deliveries continuing. No cancellation of Caterpillar's order has been reported, and financing is still expected to close in the first quarter of 2027. In desk opinion this slightly improves the read — deliveries continuing is better than deliveries stopped — without removing the financing question that caps conviction.</p>
+<h3>What did not change</h3>
+<ul>
+<li>Rating Buy, conviction 6/10, target $700 — all maintained.</li>
+<li>Bear $450–520, base zone $580–645, bull about $850 — unchanged.</li>
+<li>The dividend: $1.63 a quarter, record date January 22, 2027, payable February 19, 2027, as reported.</li>
+<li>The key catalyst: the fourth-quarter call on February 2, 2027, carrying the first 2027 outlook and margin guide.</li>
+<li>The conviction cap: unguided 2027 margin, Monarch financing, about $2.2 billion of tariffs, and dealer inventories.</li>
+</ul>
+<p>For context on the price itself, reported figures through December 21 showed the shares up 9.71% over five sessions and 13.91% over one month, down 43.12% over six months, and up 1.5% year to date, from a 52-week high of $1,073.46 on June 30, 2026 and a low of $508.11 on November 20, 2026. Market capitalisation was about $261.6 billion, trailing price-to-earnings 22.1 times, beta 1.67, all as reported by the quote provider. The December 29 intraday indication of about $585.25 is just that — intraday — and is not used as a reference anywhere in this report; gates and targets are read on closes.</p>
+</section>
+
+<section class="page" id="quarter"><div class="kicker">04 · The quarter</div><h2>Q3 2026: a beat on earnings, a whisper of a miss on sales</h2>
+<p class="lead">The last reported quarter, Q3 2026, published October 29, 2026, is the factual spine of this underwriting. Reported sales were $20.682 billion, up 17.3% year over year, built from volume of +$2.207 billion, price of +$663 million, currency of +$58 million and Financial Products and other of +$116 million. Reported GAAP earnings were $7.13 a share and adjusted earnings $7.20, up 45.5% from $4.95 a year earlier.</p>
+<p>One adjustment deserves emphasis because it flatters the headline. Adjusted earnings include roughly $128 million of IEEPA tariff recoveries — about $0.21 a share, calculated — so earnings excluding that benefit were about $6.99. Recoveries of that kind are real cash but not a run-rate: the reported sequence was $392 million in Q2, $128 million in Q3, and none assumed in Q4 guidance. Any annualisation of Q3 that ignores the fading recovery overstates the earnings power the $700 target rests on; the desk's forward estimates in Section 08 do not annualise it.</p>
+<p>Against a single consistent source — FactSet, as reported in October — adjusted earnings of $7.20 beat the $7.06 consensus by a calculated 2.0%, while sales of $20.682 billion missed the $20.76 billion consensus by 0.4%. Other providers carried different bars; mixing them into one verdict would manufacture precision, so this report keeps the verdict to one source and notes the existence of others without blending.</p>
+<table><tr><th>Q3 2026 (reported)</th><th class="num">Figure</th><th>Note</th></tr>
+<tr><td>Sales</td><td class="num">$20.682B</td><td>+17.3%; volume +$2.207B, price +$663m</td></tr>
+<tr><td>GAAP / adjusted EPS</td><td class="num">$7.13 / $7.20</td><td>Adjusted +45.5% vs $4.95; ~$6.99 ex-tariff recoveries (calculated)</td></tr>
+<tr><td>Operating profit</td><td class="num">$4.214B · 20.4%</td><td>Adjusted $4.255B · 20.6%</td></tr>
+<tr><td>Net profit</td><td class="num">$3.287B</td><td>As reported</td></tr>
+<tr><td>MP&amp;E free cash flow</td><td class="num">$3.8B in Q3</td><td>$9.525B nine months; ~$13.2B trailing twelve months (derived)</td></tr>
+<tr><td>Cash</td><td class="num">$7.929B</td><td>At September 30, 2026; 457.6m shares</td></tr></table>
+<p>Cash conversion was strong but flattered, and the report distinguishes the two. Enterprise operating cash flow was a reported $4.4 billion in the quarter. Customer advances rose to $5.329 billion from $3.314 billion — customers prepaying for scarce generator slots — which lifts free cash flow today and obliges delivery tomorrow. Inventories absorbed $4.118 billion over nine months. In desk opinion, trailing free cash flow of about $13.2 billion (derived) overstates through-cycle cash generation; the prior full year figure of $9.5 billion is the soberer anchor, and the valuation section tests both.</p>
+</section>
+
+<section class="page" id="segments"><div class="kicker">05 · Segments &amp; backlog</div><h2>Power is carrying the growth; construction is carrying the inventory</h2>
+<p class="lead">Reported segment results for Q3 show where the growth actually lives. Power &amp; Energy sales were $8.784 billion, up 18%, with profit of $2.143 billion, up 31%, a 24.4% margin. Inside it, Power Generation sales were $3.421 billion, up 30% — a calculated 16.5% of consolidated sales and 25.9% of the year-over-year growth — with retail sales up a reported 75%. Construction sales were $7.983 billion, up 18%, profit $1.831 billion, up 33%, margin 22.9%, retail up 20% with North America up 27%. Resource Industries sales were $4.615 billion, up 15%, profit $622 million, up 14%, margin 13.5%. Financial Products revenue was $1.177 billion with profit of $264 million and past dues of 1.31%.</p>
+<table><tr><th>Segment (Q3, reported)</th><th class="num">Sales</th><th class="num">Growth</th><th class="num">Profit</th><th class="num">Margin</th></tr>
+<tr><td>Power &amp; Energy</td><td class="num">$8.784B</td><td class="num">+18%</td><td class="num">$2.143B</td><td class="num">24.4%</td></tr>
+<tr><td>— Power Generation</td><td class="num">$3.421B</td><td class="num">+30%</td><td class="num">—</td><td class="num">retail +75%</td></tr>
+<tr><td>Construction</td><td class="num">$7.983B</td><td class="num">+18%</td><td class="num">$1.831B</td><td class="num">22.9%</td></tr>
+<tr><td>Resource Industries</td><td class="num">$4.615B</td><td class="num">+15%</td><td class="num">$622m</td><td class="num">13.5%</td></tr>
+<tr><td>Financial Products</td><td class="num">$1.177B rev</td><td class="num">—</td><td class="num">$264m</td><td class="num">past dues 1.31%</td></tr></table>
+<div class="callout"><h3>A percentage this report will not invent</h3><p>Caterpillar does not disclose what share of Power Generation revenue, or of the backlog, is data-centre demand. No such percentage appears in this report, because none exists in the company's disclosure. What is reported is the growth rate, the retail surge, and named project agreements; anything more precise would be fabrication dressed as analysis. The same discipline applies to market share in prime power: undisclosed, therefore unstated.</p></div>
+<h3>The backlog: $78.1 billion, and what it is made of</h3>
+<p>The reported backlog at the end of Q3 was a record $78.1 billion, up $6.0 billion in the quarter and up $38.2 billion, or 96%, year over year. About 58% of it — roughly $45.5 billion, calculated — is scheduled within twelve months, with orders extending into 2029 and 2030. In desk opinion, a backlog of that size relative to about $79–88 billion of annual sales (estimated, Section 08) is genuine revenue visibility, the strongest single support for the Buy rating. It is not, however, uniform in quality: a backlog owed by a financed hyperscaler and a backlog owed by a developer still raising construction finance are different assets wearing the same label, which is the subject of Section 07.</p>
+<div class="chart"><h3>Price ladder — where the desk sits</h3><div class="bars">
+<div class="bar-row"><span>Bear case</span><div class="bar-track"><div class="bar-fill dark" style="width:58%"></div></div><span class="bar-val">$450–520</span></div>
+<div class="bar-row"><span>Reference price</span><div class="bar-track"><div class="bar-fill gold" style="width:65%"></div></div><span class="bar-val">$586.31</span></div>
+<div class="bar-row"><span>Base zone</span><div class="bar-track"><div class="bar-fill" style="width:68%"></div></div><span class="bar-val">$580–645</span></div>
+<div class="bar-row"><span>Gate</span><div class="bar-track"><div class="bar-fill" style="width:74%"></div></div><span class="bar-val">≤ $670</span></div>
+<div class="bar-row"><span>Desk target</span><div class="bar-track"><div class="bar-fill" style="width:78%"></div></div><span class="bar-val">$700</span></div>
+<div class="bar-row"><span>Morningstar FV</span><div class="bar-track"><div class="bar-fill" style="width:84%"></div></div><span class="bar-val">$760</span></div>
+<div class="bar-row"><span>Bull case</span><div class="bar-track"><div class="bar-fill dark" style="width:94%"></div></div><span class="bar-val">~$850</span></div>
+</div><p class="note">Desk zones are opinion; reference price and Morningstar fair value are reported. Bar lengths are illustrative, scaled to price.</p></div>
+</section>
+
+<section class="page" id="guidance"><div class="kicker">06 · Guidance &amp; costs</div><h2>2026 is guided. 2027 — the year the target prices — is not.</h2>
+<p class="lead">Management maintained fiscal 2026 guidance on October 29: sales growth in the mid-to-high teens; adjusted operating margin higher than 2025 and, excluding tariff recoveries, near the bottom of the company's target range; Machinery, Power &amp; Energy free cash flow in the top half of the $6–15 billion range; restructuring of about $300 million; a tax rate of about 23%; and capital expenditure of about $3.3 billion. The margin target bands themselves are reported as 15–19% at $60 billion of sales, 18–22% at $72 billion, and 21–25% at $100 billion.</p>
+<p>The tariff line is the largest single cost swing. Guided tariff cost for 2026 is about $2.2 billion excluding recoveries, with about $600 million in Q3 and about $600 million guided for Q4, split roughly 50/25/25 across Construction, Power &amp; Energy and Resource. Price is offsetting part of it — $663 million of price in Q3 alone, reported — but not all of it, and the offset is uneven: in Resource, reported Q3 price of $96 million ran against $208 million of manufacturing cost. In desk opinion, whether 2027 tariffs repeat at $2.2 billion, escalate, or get priced through is worth more to the target than any single order announcement.</p>
+<h3>Dealer inventory: the quieter risk</h3>
+<p>Dealer inventories rose a reported $800 million in Q3 and $3.5 billion over nine months, of which Construction accounted for $2.3 billion. Guidance calls for a Q4 Construction drawdown of about $1.6 billion against $0.6 billion a year earlier — a calculated year-over-year headwind of about $1.0 billion — with year-end dealer stock still above year-end 2025 levels to preload 2027. Q4 guidance overall is for moderate sales growth, with Power &amp; Energy moderate, Construction similar year over year, and Resource strong.</p>
+<p>Read generously, preloaded dealers are shelves stocked for demand management can see. Read sceptically, $3.5 billion of channel build ahead of a late-cycle construction market — mortgage rates above 7% are part of the reported backdrop — is how destocking quarters are born. Desk opinion sits between: the drawdown guide is specific enough to be checked in February, and the February print of dealer inventory is one of the three numbers that will move conviction.</p>
+<div class="callout"><h3>The unguided margin, quantified</h3><p>Consensus for 2027, detailed in Section 08, implies an operating margin of about 20.8% — estimated, and entirely unguided by the company. If management guides nearer 19.3%, the desk's earlier estimate put the share-price sensitivity at roughly $25 a share. That single guide, on February 2, is the difference between the base zone and the target. The desk will not pay for 20.8% before management says it.</p></div>
+</section>
+
+<section class="page" id="monarch"><div class="kicker">07 · Backlog quality</div><h2>Monarch: two gigawatts, one financing</h2>
+<p class="lead">The Monarch project in West Virginia is the test case for backlog quality. As reported, it is a 2-gigawatt installation of G3516 fast-response generator sets, ordered by AIP in January 2026, with deliveries scheduled from September 2026 to August 2027. Nscale acquired AIP in March 2026, announced a managed ramp-down on December 9 with financing not yet secured and expected to close in the first quarter of 2027, and denied reports of a sale. More than $2.5 billion has been invested, per the company, and an air permit issued December 4 covers 864 G3520K sets of 2,505 kilowatts each.</p>
+<p>What Monarch is worth to Caterpillar is genuinely unknown, and this report keeps it unknown. Published estimates conflict: Baird up to about $1.4 billion, Wells Fargo $1.5–2.5 billion, Truist about $3.4 billion — a calculated 1.8–4.4% of the total backlog depending on which estimate is used. No single figure is adopted here. The delivered and paid portion is undisclosed. No cancellation has been reported, and December 22 analysis reported deliveries continuing. Behind the project, reported agreements give Anthropic about $45 billion of six-year compute commitments tied to 460 megawatts of critical IT load, with financing said to include a reported Nvidia credit guarantee whose terms are unverified and secondary-sourced.</p>
+<h3>Frameworks are not purchase orders</h3>
+<p>Beyond Monarch, reported agreements include a PROPWR framework of at least 1.5 gigawatts with an option for about 2.1 gigawatts more, a Joule campus target of 4 gigawatts, a Hunt collaboration of up to 1 gigawatt, and six prime-power agreements of at least 1 gigawatt each whose aggregate capacity is unpublished. The desk insists on the distinctions: a framework is not a purchase order, a campus target is not a framework, and a collaboration is neither. The counterparties, as reported, are developers, independent power producers and rental fleets — not named hyperscalers writing cheques from operating cash flow. That counterparty mix is precisely why backlog quality caps conviction at 6 even as backlog size supports the Buy.</p>
+<div class="two"><div class="callout"><h3>What would reassure</h3><p>Nscale financing closing in Q1 2027 as expected; deliveries continuing on schedule; Q4 backlog holding at or above roughly $75–78 billion; customer advances converting into delivered revenue rather than refunds.</p></div>
+<div class="callout"><h3>What would alarm</h3><p>Monarch leaving the order book; financing slipping beyond Q1; other developer projects pausing in sympathy; backlog falling below $75 billion at Q4. Any of these is a stated thesis-break trigger in Section 10.</p></div></div>
+</section>
+
+<section class="page" id="consensus"><div class="kicker">08 · Consensus &amp; Street</div><h2>Providers kept separate, never averaged</h2>
+<p class="lead">Consensus figures below are reported provider by provider, because averaging providers with different analyst counts and update dates manufactures a number nobody published. Zacks, updated December 18, carried Q4 earnings of $6.59, fiscal 2026 of $27.30 and fiscal 2027 of $32.63, with sales of $20.71 billion, $79.28 billion and $88.00 billion respectively. An aggregator citing an unnamed provider carried fiscal 2026 earnings of $27.33 from 18 analysts, 2027 of $32.22 from 19 analysts within a $30.57–34.57 range, and 2028 of $38.61 from 9 analysts within a wide $32.51–42.84 range, with revenue of $88.3 billion in 2027 and $96.9 billion in 2028. TIKR's tracked figures were $27.03, $32.17 and $38.50; S&amp;P Global via StockAnalysis carried $27.05 and $32.14.</p>
+<p>The desk's working estimates — about $32.5 for 2027 and $38.6 for 2028 — sit inside those reported ranges, deliberately not at the top of them. At the reference price, calculated multiples are 21.3 times 2026 estimated earnings of $27.3, 17.9 times the desk's 2027 estimate (17.8 times Zacks' $32.63, 18.0 times the aggregator's $32.22), and 15.1 times 2028. For history, the reported next-twelve-months multiple peaked at 42 times on June 30 and had compressed to about 18 times by December 10, against a five-year average near 19 times and a 2014–24 average near 18 times. Price-to-sales of about 3.4 times compares with a reported thirteen-year median of 2.16 times — the shares are not cheap on sales, which is why the earnings delivery matters.</p>
+<table><tr><th>Street reference (reported)</th><th class="num">Target / FV</th><th>Basis as reported</th></tr>
+<tr><td>Barclays (Dec 16)</td><td class="num">$625</td><td>Upgraded to Overweight, target cut from $900</td></tr>
+<tr><td>Desk (this report)</td><td class="num">$700</td><td>21.5× FY27E ~$32.5; 18.1× FY28E ~$38.6 (calculated)</td></tr>
+<tr><td>Bank of America</td><td class="num">$746</td><td>Buy; EPS $26.75/$33.50/$42.00; ~22.3× their 2027E (calculated)</td></tr>
+<tr><td>Morningstar fair value</td><td class="num">$760</td><td>Raised from $720; wide moat, medium uncertainty</td></tr>
+<tr><td>Truist (Dec 14)</td><td class="num">$781</td><td>Buy, cut from $1,027</td></tr>
+<tr><td>JPMorgan (Dec 11)</td><td class="num">$880</td><td>Overweight, cut from $1,000; ~23× FY28E</td></tr>
+<tr><td>CFRA (Dec 19 report)</td><td class="num">$900</td><td>Buy; 22.7× 2028E $39.64 = $899.83 (calculated)</td></tr></table>
+<p>The desk target sits below Bank of America, Morningstar and CFRA, and the reason is stated rather than implied: those objectives pay, today, for a 2027 margin near the top of the implied band and for backlog conversion that developer financing has not yet underwritten. Desk opinion is that the February guide should be bought after it is given, not before. Notably, the December target cuts at Barclays, Truist and JPMorgan — all reported, all downward even where ratings rose — say the Street itself was repricing exactly that risk into year-end.</p>
+</section>
+
+<section class="page" id="valuation"><div class="kicker">09 · Valuation</div><h2>Bear, base, bull — with the multiplication shown</h2>
+<div class="two">
+<div><h3>Bear: $450–520</h3><p>Financing pauses spread beyond Monarch; Power &amp; Energy sales fall 5%; Construction destocks 15%; tariffs rise toward $2.8 billion; operating margin compresses to about 16.7%; earnings land at $27–29. At 16.5–18 times, calculated: 27 × 16.5 = $445.50 and 29 × 18 = $522 — hence the $450–520 zone. This is a scenario, not a forecast; its ingredients are the stated risks in Section 10 arriving together.</p></div>
+<div><h3>Base zone $580–645, target $700</h3><p>Revenue of about $88 billion, up roughly 11% (estimated); earnings of $32.2–32.5; margin of 19.3–20.8%; backlog holding at or above $75–78 billion. The base zone is 18–20 times 2027 estimated earnings; the $700 target is 21.5 times the desk estimate, a multiple the desk is willing to pay over twelve months as the February guide de-risks the margin — not before.</p></div>
+</div>
+<h3>Bull: about $850</h3><p>The backlog converts, Power &amp; Energy grows 17%, margin reaches 20.8% and pushes toward the 21–25% band the company associates with $100 billion of sales, and 2028 earnings of about $38.6 are capitalised at 22 times: 38.6 × 22 = $849.20, calculated. That is the honest anatomy of $850 — full conversion plus a re-rating — and why it is a bull case rather than a target.</p>
+<h3>A cash-flow cross-check</h3>
+<p>As a discipline against multiple-only thinking, a simple Gordon-model check: at an 8.6% discount rate and 3% growth, a $500 price requires about $28 of free cash flow per share in perpetuity, and $850 requires about $47.60; at 10% and 2%, the requirements are $40 and $68. Trailing free cash flow per share of about $28.80 is flattered by customer advances; the prior full year was about $20. Calculated plainly, the reference price already capitalises something close to advance-flattered cash flow at the kinder discount rate — another reason conviction stops at 6 and the gate, not enthusiasm, governs additions.</p>
+</section>
+
+<section class="page" id="risks"><div class="kicker">10 · Risks &amp; catalysts</div><h2>What would break this thesis</h2>
+<div class="risk"><span class="level">Thesis-break</span><div><h3>Backlog or Monarch failure</h3><p>Q4 backlog below $75 billion, or Monarch leaving the order book. Either converts the backlog-quality worry from a cap on conviction into a reason to cut the rating.</p></div></div>
+<div class="risk"><span class="level">Thesis-break</span><div><h3>A 2027 margin guide near 19.3%</h3><p>Consensus implies about 20.8%. A guide nearer 19.3% removes roughly $25 a share of value on desk estimates and strands the $700 target without its earnings base.</p></div></div>
+<div class="risk"><span class="level">High</span><div><h3>Dealer destocking into weak end demand</h3><p>$3.5 billion of nine-month dealer build meets a late-cycle construction market. The guided $1.6 billion Q4 drawdown is the first checkpoint.</p></div></div>
+<div class="risk"><span class="level">High</span><div><h3>Tariff escalation without price offset</h3><p>About $2.2 billion of 2026 tariff cost, recoveries fading to none assumed in Q4, and Resource already showing price lagging manufacturing cost.</p></div></div>
+<div class="risk"><span class="level">Medium</span><div><h3>Cycle and substitution</h3><p>Mining capital-expenditure reversal; construction late-cycle exposure with mortgage rates above 7%; standardisation toward large turbines and grid supply eroding prime-power share over time.</p></div></div>
+<div class="risk"><span class="level">Medium</span><div><h3>Cat Financial credit tail</h3><p>Past dues of 1.31% are reported and currently contained; a credit turn would hit earnings and the multiple together.</p></div></div>
+<h3>Catalyst calendar</h3>
+<table><tr><th>Date</th><th>Event</th><th>What the desk is watching</th></tr>
+<tr><td>Jan 22, 2027</td><td>Dividend record date</td><td>$1.63 a quarter (reported)</td></tr>
+<tr><td>Feb 2, 2027</td><td>Q4 results + 2027 outlook</td><td>Margin guide, backlog, dealer inventory — the conviction event</td></tr>
+<tr><td>Feb 19, 2027</td><td>Dividend payable; class-action lead-plaintiff deadline</td><td>Cash return; Hutto v. Caterpillar procedure</td></tr>
+<tr><td>Q1 2027</td><td>Nscale / Monarch financing</td><td>Close, delay, or failure — backlog quality verdict</td></tr>
+<tr><td>Ongoing</td><td>Dealer checks, China excavator data, copper and gold</td><td>Channel and commodity signals between prints</td></tr></table>
+</section>
+
+<section class="page" id="gate"><div class="kicker">11 · Gate &amp; sizing</div><h2>In the gate, at 1.0%, ranked second</h2>
+<p class="lead">The installed gate is ≤$670 and the December 28 close of $586.31 is inside it, a calculated 12.5% below the level. The position is 30 shares, about 1.0% of the portfolio, at a reported average cost of $572.09. In the desk's industrials ranking, Caterpillar sits second: GEV (Buy 7/10, target $1,200, gate ≤$875 in zone) ahead of it, then CAT, then VIS, then BE. That ranking is opinion, and it governs sequencing when more than one gate is in zone at once — as GEV and CAT both were on December 28 closes.</p>
+<p>Sizing arithmetic, for scale: at the reference price, each additional 10 shares is about $5,863, calculated. The desk recommends accumulating inside the gate toward a fuller position only in sequence behind GEV and only while the February guide is still ahead — the gate is permission to buy weakness, not an instruction to complete the position before the margin question is answered. Above $670 the recommendation inverts to hold-and-wait: the base zone tops out at $645, and paying above the gate means paying for the unguided margin in advance, which Section 08 declined to do. No gate change is recommended in this update; any change, and all execution, is the portfolio manager's decision.</p>
+<div class="verdict"><h3>Desk stance</h3><p>Buy 6/10, target $700, gate ≤$670 in zone, 30 shares held at about 1.0%. Add only inside the gate and in ranking sequence; reassess conviction on the February 2 margin guide and the Q1 Monarch financing. Nothing in the December 21–29 window — price, filings, litigation or Monarch — changes that stance, and this report has shown its working for why.</p></div>
+</section>
+
+<section class="page" id="open"><div class="kicker">12 · Open questions</div><h2>Plainly unverified</h2>
+<ul>
+<li>The dollar value of the Monarch order to Caterpillar — published estimates range from about $1.4 billion to about $3.4 billion and none is adopted here.</li>
+<li>The delivered and paid portion of Monarch, and therefore the true exposure if financing fails.</li>
+<li>Aggregate gigawatts across the six prime-power agreements of at least 1 gigawatt each — unpublished.</li>
+<li>Any data-centre percentage of revenue or backlog, and any prime-power market share — not disclosed by the company, not estimated here.</li>
+<li>The terms of the reported Nvidia credit guarantee behind Monarch's compute agreements — secondary-sourced and unverified.</li>
+<li>A December 15 Citi rating action — aggregators conflict, so none is cited.</li>
+<li>Current FactSet consensus — only the October print bar was located; December consensus here is Zacks, the unnamed-provider aggregator, TIKR and S&amp;P Global via StockAnalysis, kept separate.</li>
+<li>Morningstar's $760 fair value beyond secondary reads of it, and any filing in the December 18–29 windows beyond those located.</li>
+<li>The February 2, 2027 Q4 date beyond the company deck that states it.</li>
+</ul>
+<p>Each item above is a place where this report chose a stated unknown over an invented number. If the February print or the Monarch financing resolves any of them, the next update will say so and re-price accordingly.</p>
+</section>
+
+<section class="page appendix" id="sources"><div class="kicker">Appendix</div><h2>Sources only</h2>
+<ul>
+<li>Caterpillar Q3 2026 earnings release and call materials, October 29, 2026 — sales, earnings, segments, backlog, dealer inventories, guidance, tariffs, cash flow.</li>
+<li>Caterpillar dividend declaration, December 15, 2026 — $1.63 a quarter, record January 22, 2027, payable February 19, 2027.</li>
+<li>Caterpillar company deck — Q4 call February 2, 2027 and deferral of the 2027 outlook to that call.</li>
+<li>Finnhub quotations — December 21, 2026 close $581.44; December 28, 2026 close $586.31; December 29 intraday indication; 52-week range, market capitalisation, trailing multiple, beta.</li>
+<li>Holdings export 76, December 28, 2026, and export 74 — 30 shares held, cost $17,162.60, average $572.09; implied add price calculated from the exports.</li>
+<li>FactSet consensus as reported October 2026 — Q3 earnings and sales bars.</li>
+<li>Zacks consensus, updated December 18, 2026; unnamed-provider aggregator, December 18, 2026; TIKR tracked estimates; S&amp;P Global via StockAnalysis, December 18, 2026.</li>
+<li>Bank of America (Feniger), reiterated November 18, 2026; Morningstar fair value $760; CFRA (Sakraida), December 19, 2026 report; Barclays, December 16, 2026; Truist, December 14, 2026; JPMorgan, December 11, 2026.</li>
+<li>Nscale and AIP announcements, December 9, 2026; West Virginia regulator confirmation, December 22, 2026; December 22, 2026 analysis of continuing deliveries; air permit, December 4, 2026.</li>
+<li>Baird, Wells Fargo and Truist Monarch value estimates; ENR and Nscale filings on Anthropic compute agreements.</li>
+<li>Hutto v. Caterpillar, No. 3:26-cv-04474 (N.D. Tex.), filed December 21, 2026; law-firm solicitations December 23–24, 2026.</li>
+<li>Desk entries 184, 189 and 191 — target history and the $850 arithmetic correction.</li>
+</ul>
+<p class="note">This report is desk research for the portfolio manager. Ratings, targets, gates and rankings are recommendations; execution and allocation decisions rest with the portfolio manager.</p>
+</section>
+</main>
+<script>
+document.getElementById('themeBtn').addEventListener('click',function(){var h=document.documentElement;var dark=h.getAttribute('data-theme')==='dark'||(!h.getAttribute('data-theme')&&window.matchMedia('(prefers-color-scheme: dark)').matches);h.setAttribute('data-theme',dark?'light':'dark');});
+</script></body></html>
