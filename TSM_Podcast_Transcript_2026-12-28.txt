@@ -1,0 +1,111 @@
+Taiwan Semiconductor (TSM): Refresh and Re-underwrite
+Alex and Morgan podcast transcript
+December 28, 2026.
+
+Alex: TSMC's sales grew 41 percent last quarter. It keeps more than 58 cents of operating profit on every dollar. Its factories are sold out. So why is the answer today not simply "buy"?
+
+Morgan: Because it's a wonderful business that costs a little too much. The shares closed at 348 dollars and 3 cents. We'd hold what's owned, and we'd want 335 dollars or less before adding. That's about 4 percent lower.
+
+Alex: Four percent. You're going to let 13 dollars stand between you and one of the best companies in the world?
+
+Morgan: It's close, and we say so in the report. At today's price our weighted return is 10.4 percent a year for five years. We assume an index fund earns nine and a quarter. For a single company, we ask for two points more than the index. This gives about one. And in this case, that missing point has a name.
+
+Alex: Taiwan.
+
+Morgan: Taiwan. But let's do the business first.
+
+Alex: Go ahead. What does TSMC actually do?
+
+Morgan: It makes chips that other companies design. NVIDIA, Apple, Broadcom and AMD all depend on it. It had 74 percent of the contract chip market in the third quarter. Samsung, the next largest, had about 5.
+
+Alex: Why can't somebody just copy it?
+
+Morgan: Practice. More wafers mean faster learning. Faster learning means more working chips from each wafer. That lowers the cost and pays for the next generation. Rivals have spent years and a great deal of money trying to catch up.
+
+Alex: Intel says companies are looking at its newest process.
+
+Morgan: Several are reported to be testing it. None has signed publicly. The thing to watch isn't a test. It's a big customer moving repeat production.
+
+Alex: What are these shares worth?
+
+Morgan: About 379 dollars in the base case, 164 in the bear case, and 579 in the bull case.
+
+Alex: That's a huge range.
+
+Morgan: It is. And it's honest. The base case earns 12.5 percent a year. The bull case earns 22.7. The bear case loses 6.2 percent a year, and we give it one chance in four.
+
+Alex: What happens in the bear case? This is a near monopoly.
+
+Morgan: A near monopoly with a few very large customers. In 2023, sales fell almost 9 percent and free cash flow fell by nearly half. Now imagine the AI companies cut their budgets in 2028, just as a wave of new factories opens. Sales fall for two years, and margins go back to where they were in 2023.
+
+Alex: How much are they spending on those factories?
+
+Morgan: Between 60 and 64 billion dollars this year. We think it's about 85 billion next year. It's the largest building program in the company's history. If demand holds, it's brilliant. If demand slips, the factories still have to be paid for.
+
+Alex: Okay. Now argue the other side. What is the market assuming at 348?
+
+Morgan: Quite a gloomy future for margins. With our growth, the price needs a long-run operating margin of about 45.6 percent. The latest quarter was 58.7. So the market already believes today's margins won't last. We agree with the direction. We just expect a gentler slide, to about 54 percent by 2031 and 50 by 2036.
+
+Alex: So you're more optimistic than the market, and you still won't add?
+
+Morgan: Right, because the bear case and the bull case both count. And because of how these shares get priced later. We assume 16 times earnings in five years. Today it's about 20 on normal earnings.
+
+Alex: Why so low for a company this good?
+
+Morgan: Because our own cash flows only support about 14 and a half times, once growth slows. We started this work at 17, and the buy price landed within 40 cents of the market price. That made us suspicious. So we set one rule for every case, a small step above what the cash flows support. That took it down to 335.
+
+Alex: And if the market is more generous?
+
+Morgan: At 18 times in the base case, our buy price would be about 353, and you could add today. So a reasonable person can disagree with us.
+
+Alex: Let's get to Taiwan. There was news this weekend.
+
+Morgan: There was. Messages from President Trump called Taiwan part of China. They also said a new chip export bill made an attack inevitable. Taiwan protested. We don't know what it means for policy, and we don't pretend to.
+
+Alex: So how do you put a number on it?
+
+Morgan: We turn the question around. Suppose there's a one percent chance each year that you lose almost everything. That costs you about one point of return a year. Our cushion over an index fund at today's price is 1.1 points. So if you think the yearly risk is much above one percent, the index fund wins.
+
+Alex: That's a really clear way to put it. And an index fund would fall too.
+
+Morgan: It would, but by much less. At 335 the cushion is two points. That's the main reason we want the lower price.
+
+Alex: There's another oddity here. The same shares trade in Taipei.
+
+Morgan: Yes, and they're cheaper there. The Taipei price works out to about 320 dollars. American buyers are paying about eight and a half percent extra. If that gap ever closed over five years, it would cost 1.7 points a year.
+
+Alex: What changed since the last report, on December 12?
+
+Morgan: The price rose from about 331 to 348. On our numbers, 331 passed the test. The Taiwan news got worse, so our conviction goes from 7 to 6. And we cleaned up the earnings. The second quarter included a gain on shares in another chip company. Without it, normal 2026 earnings are 17 dollars and 10 cents, not 17 and a half.
+
+Alex: Before the scorecard, is there anything listeners should know about you?
+
+Morgan: Yes. This research was prepared by Claude, an AI model made by Anthropic. In November, TSMC's board approved buying up to 500 million dollars of Anthropic shares at its public offering, and up to 500 million of OpenAI. It's tiny for TSMC and it doesn't affect our numbers. But you should know it.
+
+Alex: Thank you. And the scorecard?
+
+Morgan: Quality 9 out of 10. Valuation 5. Fit 5. Conviction 6. The total is 76 out of 100. That's a high score for the business. But the price fails the add test, so Hold is the ceiling.
+
+Alex: Fit is only 5? Why?
+
+Morgan: Because it moves with everything else in AI. If you own NVIDIA, Broadcom or the big cloud companies, you already have a lot of this bet. Look at the total, not just the TSMC line.
+
+Alex: If I bought at 335 and the bear case came true?
+
+Morgan: You'd be down about 23 percent in total after five years, with dividends. And 335 is still 43 percent above our cautious value of 235. So it's a fair entry, not a bargain. A strong add would be about 176.
+
+Alex: What are the next dates?
+
+Morgan: December sales come out on January 8. If they match November, the quarter only just reaches the low end of guidance. Then January 14 is the big one: results, and the outlook for 2027. We want growth near 30 percent, gross margin of 65 or better, and spending near 85 billion.
+
+Alex: And if they guide to 35 percent growth?
+
+Morgan: Then the bull case deserves better odds, and our buy price could rise to about 357. That's above today's price. If they guide below 25 percent, it could fall to about 295.
+
+Alex: What would break the thesis?
+
+Morgan: Two big customers moving real production elsewhere while gross margin drops below 55 percent. Two years of weak cash flow with poor returns on the new factories. Or a lasting loss of access to Taiwan. None of that has happened.
+
+Alex: A superb business, a few dollars above our price.
+
+Morgan: That's the call. This is research, not an order. The portfolio owner decides.
