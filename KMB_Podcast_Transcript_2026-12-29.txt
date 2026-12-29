@@ -1,0 +1,135 @@
+Kimberly-Clark (KMB): Full Underwrite
+Alex and Morgan podcast transcript
+December 29, 2026.
+
+Alex: Huggies, Kleenex, Tylenol, Listerine and Band-Aid. As of November, one company owns all of them. Its shares cost about 14 times next year's earnings, and they pay a 5 percent dividend. Morgan, that sounds like a gift.
+
+Morgan: It might be. But we'd wait. The shares closed at 102 dollars and 89 cents. We would add at 85 dollars or less. That's about 17 percent lower.
+
+Alex: That's a big gap. Has it traded there?
+
+Morgan: Not lately. The low of the past year was about 92 dollars, in April. So I think better evidence is the more likely way in. And some of that evidence comes in February.
+
+Alex: Let's back up. What happened in November?
+
+Morgan: Kimberly-Clark bought Kenvue, the consumer company that Johnson and Johnson spun off. It's a very big deal. Counting the debt, it cost about 44 billion dollars. Sales doubled overnight. So did the job of running it.
+
+Alex: And they paid in shares?
+
+Morgan: Mostly. The share count went up by about 85 percent in one day. So here's a warning for anyone looking at a stock app. Some sites still use the old share count. And some show a very low price to earnings ratio, because last quarter had a large one-time gain from selling most of the international tissue business. Ignore those numbers.
+
+Alex: So what does the company actually earn now?
+
+Morgan: Nobody outside has seen a clean answer. The first combined history comes in the middle of February. We built our own estimate. Out of every dollar of sales, it keeps about 19 cents as operating profit, before the accounting cost of the deal.
+
+Alex: And the plan is to raise that.
+
+Morgan: Yes. Management wants 1.9 billion dollars a year in savings. If they got all of it and kept all of it, that 19 cents would become about 24 cents.
+
+Alex: What does the share price assume?
+
+Morgan: This is my favorite part. With our sales growth, the price needs 19. So the market is giving them credit for almost nothing.
+
+Alex: Then why wait? If they get even half, you win.
+
+Morgan: That's the real argument for buying, and it's a good one. But getting savings is the easy part. Keeping them is hard. A rival cuts prices, a store asks for a better deal, a brand needs more advertising. We assume they keep about 70 percent of it.
+
+Alex: Is there any sign of that happening already?
+
+Morgan: There is. In North America last quarter, Kimberly-Clark sold 2 percent more, but its prices were 1.8 percent lower. They're winning customers partly by charging less.
+
+Alex: What are the shares worth, then?
+
+Morgan: About 127 dollars in the base case, 60 in the bear case, and 169 in the bull case.
+
+Alex: That's a very wide range for a company that sells diapers.
+
+Morgan: It is. Debt and a merger do that. If none of the savings last, our base value drops to about 101 dollars. That's roughly today's price.
+
+Alex: And the returns?
+
+Morgan: From here, the base case earns 10.0 percent a year for five years. The bull case earns 16.8. The bear case loses 5.4 percent a year, even with the dividends. Weigh those by our odds and it's 6.8 percent. We assume 9 and a quarter for an index fund, and we want 2 points more than that for a single stock.
+
+Alex: What odds did you use?
+
+Morgan: 30 percent bear, 50 base, 20 bull.
+
+Alex: So you tilted it toward the bad outcome. Isn't that just pessimism?
+
+Morgan: It's a judgment, and people should push on it. Big mergers have more ways to go wrong than right in the first two years. And lawsuits only cut one way. If I make the odds equal, the buying price goes to about 90. Still below the market.
+
+Alex: Did anything get you to today's price?
+
+Morgan: No single change did. The best one got to 95 dollars. But if you believe three things at once, you get about 103 dollars. They keep all the savings, the market pays a higher multiple, and the odds are even. If you truly believe all three, buying today is reasonable. We don't have the proof yet.
+
+Alex: Let's talk about the lawsuits. Tylenol and autism. I thought that was over.
+
+Morgan: So did a lot of people. In 2024 a federal judge threw out the cases. This July an appeals court brought back more than 500 of them. It said three of the five expert witnesses should not have been excluded. In October it refused to look at it again.
+
+Alex: Did the court say Tylenol causes autism?
+
+Morgan: No. It was very clear about that. It did not decide that question. It only said the judge had gone too far in keeping those experts out.
+
+Alex: And Texas?
+
+Morgan: Good news for the company, one week ago. A Texas appeals court threw out part of the state's case, including everything against Johnson and Johnson. Claims about how Tylenol was marketed are still alive against the Kenvue unit that sells it.
+
+Alex: Then there's talc.
+
+Morgan: In the US and Canada, Johnson and Johnson keeps that problem. In the UK, Kenvue is a defendant too. The first big hearing is expected in 2028.
+
+Alex: How do you put a number on all that?
+
+Morgan: Honestly, you can't. We put in placeholders, from half a billion in the bull case to 8 billion in the bear case, after tax. They are not forecasts. What I can tell you is that each billion is worth about 1 dollar and 62 cents a share.
+
+Alex: So one or two billion wouldn't break the company.
+
+Morgan: Right. Ten billion would hurt a lot.
+
+Alex: Now the dividend. People buy this stock for the income. 54 years of raises. Is it safe?
+
+Morgan: I think they'll pay it. Profit covers the interest about 7 times. But look at the cash. The dividend now costs about 3.1 billion dollars a year. We think the business makes about 4.3 billion in free cash next year. Then you pay for the integration, and you're left with about 3.2 billion.
+
+Alex: So it's basically even.
+
+Morgan: Basically even. Which means hardly any debt gets paid down for a while. The company says its debt ratio will improve by the end of 2028. That happens because profits are supposed to grow, not because the debt shrinks.
+
+Alex: So the debt promise is really the savings promise.
+
+Morgan: Exactly. It's one promise, not two. If the savings slip, both miss.
+
+Alex: What about China? I saw something about Huggies.
+
+Morgan: False claims about chemicals in the diapers spread on social media in the summer. Volume fell 70 percent right away. The authorities said the diapers were safe. But parents don't take chances. Management expects weak numbers through the middle of next year, and it said sales won't snap back.
+
+Alex: And that hits profit?
+
+Morgan: International profit was down about a third last quarter. North America was up almost 3 percent, so it held together.
+
+Alex: Any good surprises in Kenvue?
+
+Morgan: Yes, actually. A year ago it was shrinking. Now it has grown four quarters in a row. Tylenol has been gaining share, even after all the headlines. Listerine and skin care are still weak.
+
+Alex: Give me the scorecard.
+
+Morgan: Quality 6 out of 10. Valuation 5. Fit 6. Conviction 4. The total is 59 out of 100. That's in our caution range.
+
+Alex: Conviction of 4 is low.
+
+Morgan: The company you'd be buying hasn't published a single quarter yet. We also couldn't read some of the legal and debt notes. It would be silly to pretend we're sure.
+
+Alex: If I bought at 85, what's the worst you'd expect?
+
+Morgan: In our bear case you'd lose about 6 percent in total over five years, after counting dividends. It could be worse than that, of course. The price where we'd get really interested is about 66 dollars.
+
+Alex: What should people watch?
+
+Morgan: February. First the combined history, then results and guidance by the end of the month. We want 7 dollars or more of adjusted earnings per share for 2027, and savings that are on time or early.
+
+Alex: And if it's good?
+
+Morgan: We'd likely move to even odds, which puts the buying price at about 90. If guidance comes in under 6.85, it falls to about 79.
+
+Alex: So, great brands, a low price, and a lot to prove.
+
+Morgan: That's it. Cheap for a reason, and the reason might go away. One last thing. This research was prepared by Claude, an AI model, from public sources, and the same model did the challenge. It's research, not an order. The portfolio owner decides.
