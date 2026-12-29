@@ -1890,6 +1890,16 @@
    "summary": "Supplied refresh: headline +33% sales is Purell + easy comparison, base value $113.64 vs $103.88 close, buy at or below $87.92. No desk rating.",
    "target": 113.64,
    "ticker": "CLX"
+  },
+  {
+   "date": "2026-12-29",
+   "file": "financials-sector-outlook-2027.html",
+   "kind": "market",
+   "name": "Financials Sector Outlook 2027 \u2014 Own the Toll Roads and the Fortress",
+   "rating": "Selective 6/10",
+   "summary": "Sector stance Selective/market-weight-plus, conviction 6/10. Financials 22.6% of portfolio (export 76): MA Buy 7/10 $750, JPM Hold 5/10 $360, GS Buy 6/10 $1,050 maintained; V/AXP sector opinion only. Hiking Fed helps NII, tightens credit; scenarios 30/45/25 aligned with entry 195. No new gates.",
+   "target": null,
+   "ticker": "XLF"
   }
  ],
  "updated": "2026-12-29"
