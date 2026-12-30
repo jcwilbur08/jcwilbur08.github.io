@@ -1940,6 +1940,16 @@
    "summary": "All 11 GICS sectors underwritten (100pp): OW Tech/Industrials/Financials, MW Health/Comms/Utilities/Materials/Energy, UW Real Estate/Discretionary/Staples. Top scores TSM 88, MSFT/GOOG 86, AVGO 85, GEV 83 \u2014 most above desk gates, gated not chaseable. Scenarios 30/45/25. Desk ratings unchanged.",
    "target": null,
    "ticker": ""
+  },
+  {
+   "date": "2026-12-29",
+   "file": "etn-initiation-december-2026.html",
+   "kind": "company",
+   "name": "Eaton (ETN) Initiation \u2014 December 2026",
+   "rating": "Buy 6/10",
+   "summary": "Initiation: distribution/cooling bottleneck, electrical backlog >$20bn +46%, de-rated 30% from August high. Target $400 (24.4x 2027E ~$16.40) vs $333.16 close; accumulate gate rec. \u2264$310, not installed. Not held.",
+   "target": 400,
+   "ticker": "ETN"
   }
  ],
  "updated": "2026-12-29"
