@@ -392,7 +392,7 @@ const FINNHUB_KEY = 'dargdr9r01qn6lvf8tggdargdr9r01qn6lvf8th0';
   document.getElementById('tsUp').addEventListener('click',function(){apply(cur+1);});
 })();
 
-const BUILD = 'rev66'; // bump on every revision — visible in the header so we know what's live
+const BUILD = 'rev67'; // bump on every revision — visible in the header so we know what's live
 // Prefix for analyst-report links, e.g. 'https://you.github.io/reports/'.
 // '' = same directory as this file.
 const REPORT_BASE = '';
@@ -1078,9 +1078,15 @@ function renderGates(){
 let RES_FILTER = 'all';
 let RES_QUERY = '';
 let RES_ARCH = 'current'; // 'current' = latest edition per company/topic; 'archived' = superseded editions
+function repTitle(r){
+  if(r.title) return r.title;
+  if(r.name) return r.name;
+  const f=String(r.file||'').replace(/\.html$/,'').replace(/[-_]+/g,' ').replace(/\b\d{4} \d{2} \d{2}\b/g,'').trim();
+  return f? f.replace(/\b\w/g,c=>c.toUpperCase()) : (r.ticker||'Report');
+}
 function repText(r){
-  const isEq = !!r.ticker;
-  const nm = isEq ? ((BY[r.ticker]&&BY[r.ticker].name)||r.name||r.ticker) : (r.title||'');
+  const isEq = !!r.ticker && (r.kind==='company'||r.kind==='fund');
+  const nm = isEq ? ((BY[r.ticker]&&BY[r.ticker].name)||r.name||r.ticker) : repTitle(r);
   return [r.ticker||'', nm, r.rating||'', r.target||'', r.summary||'', r.kind||'', r.sub||'', r.date||'', r.file||''].join(' ');
 }
 function renderResearch(f){
@@ -1133,8 +1139,8 @@ function renderResearch(f){
   const archMatchNote = (words.length && !vlist.length && qlist.length)
     ? ' '+qlist.filter(isArchived).length+' archived edition(s) match — switch to Archive to view them.' : '';
   function card(r){
-    const isEq = !!r.ticker;
-    const nm = isEq ? esc((BY[r.ticker]&&BY[r.ticker].name)||r.name||r.ticker) : esc(r.title);
+    const isEq = !!r.ticker && (r.kind==='company'||r.kind==='fund');
+    const nm = isEq ? esc((BY[r.ticker]&&BY[r.ticker].name)||r.name||r.ticker) : esc(repTitle(r));
     const tag = isEq ? '<b>'+r.ticker+'</b> '+pill(r.rating) : '<span class="tag">'+esc(r.sub||r.kind)+'</span>';
     const meta = isEq ? ((r.target?('Target '+r.target+' · '):'')+r.date) : r.date;
     const cta = isEq ? 'Open full report →' : 'Open report →';
@@ -1270,7 +1276,7 @@ function podCat(e){
   return 'Equity/ETF Research';
 }
 
-/* rev66 resume start: podcast resume playback + progress (localStorage, per device) */
+/* rev67 resume start: podcast resume playback + progress (localStorage, per device) */
 var POD_LS_KEY = 'cioPodProgress.v1';
 function podStoreRead(){
   try{ var o = JSON.parse(localStorage.getItem(POD_LS_KEY)||'{}'); return (o&&typeof o==='object')?o:{}; }
