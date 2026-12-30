@@ -1,0 +1,18 @@
+priority,ticker,company,price,add_price,gap_to_add,rating,conviction_10,next_event,event_date,date_status
+1,PM,Philip Morris International,185.67,167.08,-0.1001,Watch,7,Q4 2026 results,"Feb 5, 2027",Tentative
+2,PEP,PepsiCo,141.85,127.89,-0.0984,Watch,6,Q4 2026 results,"Feb 10, 2027",Confirmed
+3,BTI,British American Tobacco,58.09,52.61,-0.0944,Watch,5,FY2026 results,"Feb 11, 2027",Confirmed
+4,BUD,Anheuser-Busch InBev,74.18,65.24,-0.1206,Watch,6,Q4 2026 results,"Feb 18, 2027",Confirmed
+5,MDLZ,Mondelez International,64.4,55.94,-0.1313,Watch,6,Q4 2026 results,"Feb 2, 2027",Tentative
+6,HSY,Hershey,179.0,155.29,-0.1325,Watch,5,Q4 2026 results,"Feb 4, 2027",Tentative
+7,KR,Kroger,68.46,59.18,-0.1355,Watch,5,Q4 2026 results,"Mar 4, 2027",Tentative
+8,MKC,McCormick,47.63,44.06,-0.0748,Watch,4,Q4 2026 results,"Jan 28, 2027",Confirmed
+9,STZ,Constellation Brands,131.94,111.38,-0.1558,Watch,4,Q3 FY2027 results,"Jan 6, 2027",Confirmed
+10,KDP,Keurig Dr Pepper,33.5,27.86,-0.1684,Watch,4,Q4 2026 results,"Feb 23, 2027",Tentative
+11,SFM,Sprouts Farmers Market,48.38,39.82,-0.177,Watch,4,Q4 2026 results,"Feb 18, 2027",Tentative
+12,KMB,Kimberly-Clark Corporation,101.47,85.49,-0.1575,Watch,4,Q4 2026 results,"Jan 26, 2027",Tentative
+13,CLX,Clorox,104.24,87.92,-0.1566,Watch,5,Q2 FY2027 results,"Feb 2, 2027",Tentative
+14,KO,Coca-Cola,94.7,71.28,-0.2473,Hold,7,Q4 2026 results,"Feb 9, 2027",Tentative
+15,PG,Procter & Gamble,175.31,127.5,-0.2727,Trim,7,Q2 FY2027 results,"Jan 22, 2027",Confirmed
+16,COST,Costco Wholesale,1056.83,731.81,-0.3075,Trim,7,Q2 FY2027 results,"Mar 4, 2027",Confirmed
+17,WMT,Walmart,124.61,85.84,-0.3111,Trim,6,Q4 FY2027 results,"Feb 18, 2027",Confirmed

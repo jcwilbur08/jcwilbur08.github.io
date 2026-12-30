@@ -1,0 +1,135 @@
+{
+  "series": "Institutional Sector Intelligence",
+  "episodeTitle": "Beyond the Defensive Label: The Consumer Staples Investment Playbook for 2027",
+  "description": "Staples have a halo entering 2027. Alex and Morgan ask whether it is earned. They follow the money from concentrate to checkout, separate volume from price, and explain why the best companies in the sector offer some of the lowest returns. They finish with five companies, five entry prices, and the dates that will test each case. Research and education, not personal advice.",
+  "hosts": [
+    "Alex",
+    "Morgan"
+  ],
+  "publicationDate": "2026-12-30",
+  "reportDate": "2026-12-30",
+  "priceDate": "2026-12-29",
+  "wordCount": 11454,
+  "estimatedRuntimeMinutes": 72,
+  "runtimeBasis": "Measured from the audio file. Chapter starts are estimates based on word counts",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Why Consumer Staples matters in 2027",
+      "wordCount": 458,
+      "estimatedStart": "0:00:00"
+    },
+    {
+      "number": 2,
+      "title": "The myth of automatically defensive stocks",
+      "wordCount": 448,
+      "estimatedStart": "0:02:51"
+    },
+    {
+      "number": 3,
+      "title": "The consumer economy and household spending",
+      "wordCount": 557,
+      "estimatedStart": "0:05:39"
+    },
+    {
+      "number": 4,
+      "title": "Where the industry actually makes money",
+      "wordCount": 734,
+      "estimatedStart": "0:09:08"
+    },
+    {
+      "number": 5,
+      "title": "The battle between national brands and private labels",
+      "wordCount": 580,
+      "estimatedStart": "0:13:43"
+    },
+    {
+      "number": 6,
+      "title": "The beverage industry and pricing power",
+      "wordCount": 670,
+      "estimatedStart": "0:17:20"
+    },
+    {
+      "number": 7,
+      "title": "Packaged food and changing consumer behavior",
+      "wordCount": 1182,
+      "estimatedStart": "0:21:31"
+    },
+    {
+      "number": 8,
+      "title": "GLP-1 medications and health-related disruption",
+      "wordCount": 553,
+      "estimatedStart": "0:28:54"
+    },
+    {
+      "number": 9,
+      "title": "Household and personal product economics",
+      "wordCount": 603,
+      "estimatedStart": "0:32:21"
+    },
+    {
+      "number": 10,
+      "title": "Costco, Walmart, and the economics of retail scale",
+      "wordCount": 895,
+      "estimatedStart": "0:36:07"
+    },
+    {
+      "number": 11,
+      "title": "Tobacco, nicotine, and exceptional cash-flow economics",
+      "wordCount": 1000,
+      "estimatedStart": "0:41:42"
+    },
+    {
+      "number": 12,
+      "title": "Dividend investing and long-term compounding",
+      "wordCount": 547,
+      "estimatedStart": "0:47:57"
+    },
+    {
+      "number": 13,
+      "title": "The best businesses versus the best stock investments",
+      "wordCount": 548,
+      "estimatedStart": "0:51:22"
+    },
+    {
+      "number": 14,
+      "title": "Value traps and deteriorating competitive moats",
+      "wordCount": 553,
+      "estimatedStart": "0:54:47"
+    },
+    {
+      "number": 15,
+      "title": "The leading investment opportunities",
+      "wordCount": 530,
+      "estimatedStart": "0:58:14"
+    },
+    {
+      "number": 16,
+      "title": "Valuation and what the market is pricing in",
+      "wordCount": 650,
+      "estimatedStart": "1:01:33"
+    },
+    {
+      "number": 17,
+      "title": "The role of Consumer Staples in a diversified portfolio",
+      "wordCount": 551,
+      "estimatedStart": "1:05:36"
+    },
+    {
+      "number": 18,
+      "title": "The investment committee's final conclusions",
+      "wordCount": 395,
+      "estimatedStart": "1:09:03"
+    }
+  ],
+  "relatedResearch": [
+    "consumer-staples-sector-intelligence-2026-12-30",
+    "institutional-sector-intelligence-2026-12-29",
+    "kmb-full-underwrite-2026-12-29",
+    "clx-refresh-reunderwrite-2026-12-29"
+  ],
+  "audioStatus": "Complete",
+  "publicationStatus": "Published to the Claude Portfolio Command Center",
+  "runtimeSeconds": 4291,
+  "audioFile": "portfolio-conversations-consumer-staples-2026-12-30.mp3"
+}

@@ -1,0 +1,17 @@
+as_of,metric,value,unit,basis
+2026-12-29,rating_12m,Underweight,,
+2026-12-29,rating_3_5y,Underweight,,
+2026-12-29,rating_5_10y,Market Weight,,
+2026-12-29,conviction,7,of 10,judgment
+2026-12-18,forward_pe,22.6,x,FactSet via house report 2026-12-29
+2026-12-18,forward_pe_5y_avg,20.9,x,FactSet via house report 2026-12-29
+2026-12-18,forward_pe_10y_avg,20.2,x,FactSet via house report 2026-12-29
+2026-12-18,eps_growth_2027,5.9,%,FactSet via house report 2026-12-29
+2026-12-29,proxy_weighted_return_5y,5.2,% a year,model
+2026-12-29,treasury_10y,5.06,%,CNBC
+2026-12-29,index_assumption,9.25,% a year,house assumption
+2026-12-29,add_hurdle,11.25,% a year,house framework v3.2
+2026-11-30,xlp_return_ytd,19.7,%,calculated
+2026-11-30,spy_return_ytd,8.3,%,calculated
+2026-11-01,store_brand_unit_share,23.7,%,PLMA/Circana
+2026-11-01,national_brand_units_yoy,-0.9,%,PLMA/Circana

@@ -1,0 +1,57 @@
+rank,ticker,company,subsector,price_usd,price_date,composite_score,quality_10,valuation_10,portfolio_fit_10,conviction_10,weighted_return_5y,bear_return,base_return,bull_return,add_price,trim_review_price,rating,coverage
+1,PM,Philip Morris International,Tobacco and nicotine,185.67,2026-12-29,78.9,9,6.1,8.7,7,0.0876,0.0058,0.1069,0.1621,167.08,237.35,Watch,full
+2,COST,Costco Wholesale,Warehouse clubs,1056.83,2026-12-29,75.0,10,2.3,6.2,7,0.0326,-0.0309,0.0433,0.101,731.81,1020.9,Trim,full
+3,KO,Coca-Cola,Nonalcoholic beverages,94.7,2026-12-29,70.5,9,3.4,8.5,7,0.048,-0.0031,0.0573,0.1015,71.28,97.61,Hold,full
+4,HSY,Hershey,Snacks and confectionery,179.0,2026-12-29,69.3,8,5.6,8.5,5,0.0793,-0.0022,0.0982,0.1543,155.29,220.67,Watch,full
+5,PEP,PepsiCo,Nonalcoholic beverages,141.85,2026-12-29,68.7,8,6.2,9.5,6,0.0878,0.0222,0.0992,0.1575,127.89,175.01,Watch,full
+6,MNST,Monster,Nonalcoholic beverages,44.31,2026-12-29,68.2,8,2.4,5.5,3,0.0339,-0.0423,0.0499,0.108,30.71,44.17,Trim,screen
+7,BUD,Anheuser-Busch InBev,Alcoholic beverages,74.18,2026-12-29,68.1,7,5.8,8.2,6,0.083,0.0015,0.0983,0.1668,65.24,91.82,Watch,full
+8,MDLZ,Mondelez International,Snacks and confectionery,64.4,2026-12-29,67.5,7,5.6,9.0,6,0.0795,0.0076,0.094,0.1511,55.94,77.94,Watch,full
+9,WMT,Walmart,Mass and discount retail,124.61,2026-12-29,67.3,9,2.2,5.9,6,0.0311,-0.0386,0.0428,0.1065,85.84,120.13,Trim,full
+10,CL,Colgate,Personal care and hygiene,95.8,2026-12-29,65.4,8,3.5,7.1,3,0.05,-0.0249,0.0657,0.1232,72.72,102.56,Hold,screen
+11,PG,Procter & Gamble,Household products,175.31,2026-12-29,65.4,9,2.8,7.6,7,0.04,-0.0118,0.0494,0.0943,127.5,174.33,Trim,full
+12,MKC,McCormick,Packaged food,47.63,2026-12-29,64.2,7,6.6,7.9,4,0.0938,0.002,0.1157,0.177,44.06,63.01,Watch,full
+13,CHD,Church & Dwight,Household products,108.99,2026-12-29,63.2,8,2.4,6.3,3,0.0343,-0.0408,0.0501,0.1076,76.42,108.72,Trim,screen
+14,KR,Kroger,Grocery retail,68.46,2026-12-29,62.8,6,5.5,8.6,5,0.079,0.0007,0.0966,0.1526,59.18,84.08,Watch,full
+15,BTI,British American Tobacco,Tobacco and nicotine,58.09,2026-12-29,61.7,7,6.2,8.4,5,0.0881,0.0053,0.1077,0.1633,52.61,73.85,Watch,full
+16,ELF,e.l.f. Beauty,Beauty and cosmetics,99.47,2026-12-29,61.6,6,3.6,4.4,3,0.0519,-0.025,0.0681,0.1268,75.18,108.05,Hold,screen
+17,LRLCY,L'Oreal (ADR),Beauty and cosmetics,95.9,2026-12-29,60.3,9,1.9,5.4,3,0.0272,-0.0469,0.0427,0.0995,65.12,92.46,Trim,screen
+18,CASY,Casey's General Stores,Grocery retail,777.71,2026-12-29,60.1,7,1.2,5.3,3,0.0172,-0.057,0.0328,0.0896,499.0,714.64,Trim,screen
+19,STZ,Constellation Brands,Alcoholic beverages,131.94,2026-12-29,59.7,7,5.1,6.9,4,0.0731,-0.0371,0.0993,0.1729,111.38,163.59,Watch,full
+20,EL,Estee Lauder,Beauty and cosmetics,102.36,2026-12-29,58.9,6,3.7,4.6,3,0.0523,-0.0224,0.068,0.1251,78.12,110.89,Hold,screen
+21,ADRNY,Ahold Delhaize (ADR),Grocery retail,38.66,2026-12-29,58.9,6,4.9,7.4,3,0.0699,-0.0052,0.0856,0.1434,32.18,45.14,Watch,screen
+22,USFD,US Foods,Food distribution,110.79,2026-12-29,58.8,6,2.7,5.7,3,0.0389,-0.0376,0.055,0.1134,78.69,113.15,Hold,screen
+23,COKE,Coca-Cola Consolidated,Nonalcoholic beverages,232.82,2026-12-29,58.7,7,1.3,5.1,3,0.018,-0.0557,0.0335,0.0899,150.77,214.82,Trim,screen
+24,UL,Unilever,Personal care and hygiene,65.21,2026-12-29,58.2,7,4.6,7.6,3,0.0655,-0.0094,0.0811,0.1388,53.27,74.65,Watch,screen
+25,BJ,BJs,Warehouse clubs,93.37,2026-12-29,58.1,6,2.7,6.8,3,0.0383,-0.0389,0.0546,0.1135,66.13,95.15,Hold,screen
+26,SFM,Sprouts Farmers Market,Grocery retail,48.38,2026-12-29,58.1,6,4.9,2.4,4,0.07,-0.0949,0.102,0.2371,39.82,61.44,Watch,full
+27,DG,Dollar General,Mass and discount retail,143.97,2026-12-29,57.6,6,4.3,7.9,3,0.0616,-0.0148,0.0776,0.1361,114.81,162.84,Hold,screen
+28,SYY,Sysco,Food distribution,79.49,2026-12-29,57.1,6,4.8,7.2,3,0.0691,-0.0065,0.0848,0.143,65.85,92.59,Watch,screen
+29,INGR,Ingredion,Agricultural products,87.1,2026-12-29,57.1,5,5.0,7.4,3,0.0714,-0.0039,0.087,0.1451,73.16,102.14,Watch,screen
+30,KMB,Kimberly-Clark Corporation,Personal care and hygiene,101.47,2026-12-29,56.7,6,5.1,6.0,4,0.072,-0.0492,0.1046,0.1724,85.82,127.78,Watch,carried 2026-12-29
+31,HRL,Hormel,Packaged food,18.81,2026-12-29,55.7,5,5.5,8.9,3,0.0789,0.0066,0.0939,0.15,16.42,22.55,Watch,screen
+32,CELH,Celsius,Nonalcoholic beverages,33.25,2026-12-29,55.0,5,3.4,5.5,3,0.0485,-0.0291,0.0648,0.124,24.72,35.56,Hold,screen
+33,DEO,Diageo,Alcoholic beverages,97.57,2026-12-29,54.6,7,4.4,7.1,3,0.0631,-0.0137,0.0792,0.1382,78.48,111.06,Hold,screen
+34,BG,Bunge Global,Agricultural products,88.31,2026-12-29,54.3,5,5.7,7.8,3,0.0806,0.0043,0.0965,0.1552,77.02,108.08,Watch,screen
+35,CLX,Clorox,Household products,104.24,2026-12-29,53.9,6,4.7,6.9,5,0.067,-0.0358,0.0905,0.1627,86.24,123.76,Watch,carried 2026-12-29
+36,MO,Altria,Tobacco and nicotine,77.78,2026-12-29,53.4,6,3.2,7.3,3,0.0459,-0.0232,0.0602,0.114,59.28,81.0,Hold,screen
+37,PFGC,Performance Food Group,Food distribution,112.19,2026-12-29,52.3,5,3.1,5.4,3,0.0443,-0.0324,0.0604,0.1189,81.76,117.54,Hold,screen
+38,KDP,Keurig Dr Pepper,Nonalcoholic beverages,33.5,2026-12-29,49.9,6,4.9,7.0,4,0.07,-0.0285,0.091,0.165,27.86,40.11,Watch,full
+39,DLTR,Dollar Tree,Mass and discount retail,151.14,2026-12-29,49.8,5,1.3,5.4,3,0.0189,-0.0567,0.0348,0.0926,97.41,140.14,Trim,screen
+40,DANOY,Danone (ADR),Packaged food,14.02,2026-12-29,49.7,6,2.4,5.8,3,0.0348,-0.0381,0.05,0.1061,9.97,13.98,Trim,screen
+41,ADM,Archer Daniels Midland,Agricultural products,62.57,2026-12-29,49.5,5,4.3,6.7,3,0.062,-0.013,0.0776,0.1354,50.35,70.52,Hold,screen
+42,BF.B,Brown-Forman,Alcoholic beverages,27.52,2026-12-29,48.3,7,3.0,6.2,3,0.0431,-0.03,0.0583,0.1147,20.41,28.48,Hold,screen
+43,GIS,General Mills,Packaged food,30.98,2026-12-29,48.1,5,5.0,8.5,3,0.0705,0.0071,0.0833,0.1338,26.28,35.4,Watch,screen
+44,SJM,J.M. Smucker,Packaged food,130.27,2026-12-29,47.7,5,3.2,6.7,3,0.0455,-0.028,0.0608,0.1175,97.61,136.3,Hold,screen
+45,TGT,Target,Mass and discount retail,161.96,2026-12-29,47.2,6,1.3,5.3,3,0.0191,-0.0528,0.0341,0.0894,107.45,150.29,Trim,screen
+46,DAR,Darling Ingredients,Agricultural products,48.49,2026-12-29,45.2,4,3.5,6.0,3,0.0494,-0.0294,0.066,0.1262,36.21,52.14,Hold,screen
+47,TSN,Tyson Foods,Packaged food,64.55,2026-12-29,44.6,4,2.4,6.8,3,0.0337,-0.0382,0.0486,0.104,45.84,63.99,Exit,screen
+48,PRMB,Primo Brands,Nonalcoholic beverages,21.23,2026-12-29,44.5,5,3.4,6.4,3,0.0488,-0.0257,0.0644,0.1217,16.04,22.6,Hold,screen
+49,LW,Lamb Weston,Packaged food,50.49,2026-12-29,44.4,5,3.4,5.9,3,0.0488,-0.0251,0.0642,0.1211,38.29,53.65,Hold,screen
+50,NSRGY,Nestle (ADR),Packaged food,100.1,2026-12-29,42.6,7,0.2,4.4,3,0.0029,-0.0678,0.0177,0.0721,61.5,86.1,Trim,screen
+51,POST,Post Holdings,Packaged food,73.84,2026-12-29,42.0,4,2.3,6.0,3,0.0326,-0.0446,0.0488,0.1078,50.87,73.22,Exit,screen
+52,TAP,Molson Coors Beverage,Alcoholic beverages,36.87,2026-12-29,41.0,4,3.1,6.9,3,0.0449,-0.026,0.0595,0.1146,27.88,38.3,Hold,screen
+53,KHC,Kraft Heinz Co,Packaged food,24.64,2026-12-29,37.9,4,2.3,7.2,3,0.0327,-0.0299,0.0453,0.095,17.85,24.1,Exit,screen
+54,CPB,The Campbell's Company,Packaged food,21.18,2026-12-29,32.4,4,1.5,6.4,3,0.0208,-0.0452,0.0343,0.086,14.39,19.72,Exit,screen
+55,ACI,Albertsons,Grocery retail,10.82,2026-12-29,30.6,4,2.6,7.0,3,0.0374,-0.0269,0.0504,0.1014,7.98,10.81,Exit,screen
+56,CAG,Conagra,Packaged food,13.77,2026-12-29,29.5,3,1.3,6.1,3,0.0187,-0.0527,0.0335,0.0886,9.26,12.77,Exit,screen

@@ -1,0 +1,14 @@
+rank,subsector,attractiveness_mark,median_operating_margin,median_roic,median_pe,median_weighted_return_5y,covered_revenue_usd_b,covered_ebit_usd_b,companies
+1,Nonalcoholic beverages,4.08,0.1589,0.1828,19.11,0.0485,199.8,40.2,KO PEP KDP MNST COKE CELH PRMB
+2,Tobacco and nicotine,4.08,0.4921,0.4206,13.23,0.0876,63.8,29.0,PM MO BTI
+3,Personal care and hygiene,3.62,0.1687,0.3372,17.98,0.0655,37.9,6.5,CL KMB UL
+4,Warehouse clubs,3.62,0.0403,0.2897,32.4,0.0354,326.9,12.7,COST BJ
+5,Snacks and confectionery,3.46,0.1754,0.1483,18.9,0.0794,52.2,8.2,MDLZ HSY
+6,Household products,3.46,0.1801,0.1387,25.15,0.04,101.4,22.0,PG CLX CHD
+7,Alcoholic beverages,3.23,0.2698,0.0914,14.49,0.0631,84.2,21.6,STZ TAP DEO BUD BF.B
+8,Beauty and cosmetics,3.15,0.129,0.1281,29.67,0.0519,17.2,2.1,EL ELF LRLCY
+9,Mass and discount retail,3.0,0.059,0.1506,18.76,0.0251,909.4,44.3,WMT TGT DG DLTR
+10,Food distribution,2.77,0.0348,0.1133,19.48,0.0443,194.3,5.4,SYY USFD PFGC
+11,Grocery retail,2.62,0.0432,0.125,12.56,0.0699,260.3,6.8,KR SFM CASY ACI ADRNY
+12,Agricultural products,2.54,0.0631,0.0557,8.4,0.0667,191.5,6.4,ADM BG INGR DAR
+13,Packaged food,2.46,0.1082,0.071,12.86,0.0342,164.1,15.4,GIS KHC CPB CAG MKC SJM HRL TSN POST LW NSRGY DANOY
