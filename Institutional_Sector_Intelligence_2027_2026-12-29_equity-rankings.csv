@@ -1,0 +1,111 @@
+Overall rank,Sector rank,Ticker,Sector,Price USD,Forward PE,Valuation basis,Basis multiple,Quality score,Growth assumption,Exit multiple,Haircut factor,Base value,Preferred entry,Strong threshold,Weighted 5y return,Score,Action,Source URL
+1,1,NVDA,Information Technology,140.11,9.71,Forward EPS,9.71,10,0.12,16.0,0.82,188.76,160.446,132.13199999999998,0.15263,83.0,Watch / higher risk,https://stockanalysis.com/stocks/nvda/
+2,2,ASML,Information Technology,1375.28,22.64,Forward EPS,22.64,10,0.11,25.0,1,1461.46,1242.241,1023.0219999999999,0.104745,80.0,Watch / verify thesis,https://stockanalysis.com/stocks/asml/
+3,3,TSM,Information Technology,342.59,16.45,Forward EPS,16.45,10,0.11,21.0,0.9,387.93,329.7405,271.551,0.1182725,79.2,Watch / verify thesis,https://stockanalysis.com/stocks/tsm/
+4,4,MSFT,Information Technology,461.84,22.23,Forward EPS,22.23,10,0.1,25.0,1,487.03,413.97549999999995,340.92099999999994,0.1027875,78.9,Watch / verify thesis,https://stockanalysis.com/stocks/msft/
+5,1,BKNG,Consumer Discretionary,149.19,12.71,Forward EPS,12.71,9,0.09,18.0,1,191.55,162.8175,134.085,0.146975,78.2,Add candidate,https://stockanalysis.com/stocks/bkng/
+6,1,MA,Financials,683.18,30.72,Forward EPS,30.72,10,0.12,27.0,1,601.82,511.547,421.274,0.063975,76.3,Watch / valuation gate,https://stockanalysis.com/stocks/ma/
+7,2,SPGI,Financials,471.05,24.37,Forward EPS,24.37,10,0.09,25.0,1,438.25,372.5125,306.775,0.0754,74.9,Watch / valuation gate,https://stockanalysis.com/stocks/spgi/
+8,3,V,Financials,446.89,29.7,Forward EPS,29.7,10,0.11,26.0,1,380.59,323.50149999999996,266.41299999999995,0.0566475,74.7,Watch / valuation gate,https://stockanalysis.com/stocks/v/
+9,1,SYK,Health Care,295.67,18.53,Forward EPS,18.53,9,0.09,23.0,1,335.61,285.2685,234.927,0.118835,74.5,Watch / verify thesis,https://stockanalysis.com/stocks/syk/
+10,1,ETN,Industrials,333.16,20.86,Forward EPS,20.86,9,0.1,24.0,1,365.14,310.36899999999997,255.59799999999998,0.11093,74.4,Watch / verify thesis,https://stockanalysis.com/stocks/etn/
+11,4,LPLA,Financials,250.83,10.68,Forward EPS,10.68,8,0.08,16.0,1,321.99,273.6915,225.393,0.14740999999999999,74.3,Add candidate,https://stockanalysis.com/stocks/lpla/
+12,5,AVGO,Information Technology,397.98,20.15,Forward EPS,20.15,9,0.12,22.0,0.9,393.0,334.05,275.09999999999997,0.0884925,73.5,Watch / valuation gate,https://stockanalysis.com/stocks/avgo/
+13,1,META,Communication Services,722.07,22.22,Forward EPS,22.22,9,0.12,22.0,1,706.46,600.491,494.522,0.08689,73.3,Watch / valuation gate,https://stockanalysis.com/stocks/meta/
+14,2,GOOGL,Communication Services,285.55,20.72,Forward EPS,20.72,10,0.1,22.0,0.95,265.18,225.403,185.626,0.075545,73.2,Watch / valuation gate,https://stockanalysis.com/stocks/googl/
+15,2,LLY,Health Care,1350.39,28.23,Forward EPS,28.23,9,0.13,28.0,1,1386.17,1178.2445,970.319,0.09166250000000001,72.9,Watch / verify thesis,https://stockanalysis.com/stocks/lly/
+16,3,ISRG,Health Care,432.49,35.79,Forward EPS,35.79,10,0.12,30.0,1,354.2,301.07,247.93999999999997,0.049175,72.3,Watch / valuation gate,https://stockanalysis.com/stocks/isrg/
+17,2,UBER,Industrials,58.86,14.4,Forward EPS,14.4,8,0.12,19.0,0.9,68.29,58.0465,47.803000000000004,0.11905,72.3,Watch / verify thesis,https://stockanalysis.com/stocks/uber/
+18,5,JPM,Financials,311.19,12.44,Forward EPS,12.44,10,0.06,14.0,1,299.55,254.6175,209.685,0.08145000000000001,72.0,Watch / valuation gate,https://stockanalysis.com/stocks/jpm/
+19,3,NFLX,Communication Services,63.03,17.6,Forward EPS,17.6,8,0.11,22.0,1,74.27,63.12949999999999,51.989,0.1224325,71.9,Watch / higher risk,https://stockanalysis.com/stocks/nflx/
+20,2,AMZN,Consumer Discretionary,273.99,27.68,Forward EPS,27.68,10,0.12,25.0,0.9,217.6,184.95999999999998,152.32,0.04275,71.7,Watch / valuation gate,https://stockanalysis.com/stocks/amzn/
+21,1,PM,Consumer Staples,185.67,21.51,Forward EPS,21.51,9,0.08,22.0,1,184.68,156.978,129.276,0.087325,70.1,Watch / valuation gate,https://stockanalysis.com/stocks/pm/
+22,6,AXP,Financials,305.86,15.77,Forward EPS,15.77,9,0.08,17.0,1,292.93,248.9905,205.051,0.0812525,69.1,Watch / valuation gate,https://stockanalysis.com/stocks/axp/
+23,1,LIN,Materials,511.96,26.86,Forward EPS,26.86,10,0.07,24.0,1,396.58,337.09299999999996,277.606,0.036019999999999996,68.2,Watch / valuation gate,https://stockanalysis.com/stocks/lin/
+24,7,MSCI,Financials,653.53,30.22,Forward EPS,30.22,9,0.09,25.0,1,504.95,429.2075,353.465,0.0355125,67.9,Watch / valuation gate,https://stockanalysis.com/stocks/msci/
+25,8,CB,Financials,365.1,12.63,Forward EPS,12.63,9,0.06,14.0,1,332.71,282.8035,232.89699999999996,0.07059,67.7,Watch / valuation gate,https://stockanalysis.com/stocks/cb/
+26,4,TMUS,Communication Services,171.6,12.61,Forward EPS,12.61,8,0.07,15.0,1,183.88,156.298,128.71599999999998,0.104565,67.1,Watch / verify thesis,https://stockanalysis.com/stocks/tmus/
+27,1,VICI,Real Estate,24.08,8.15,Trailing AFFO,9.82,8,0.04,12.0,1,28.35,24.0975,19.845,0.12129,67.0,Add candidate,https://stockanalysis.com/stocks/vici/
+28,6,ADBE,Information Technology,205.01,7.31,Forward EPS,7.31,8,0.05,14.0,0.85,251.88,214.09799999999998,176.31599999999997,0.1313975,66.7,Watch / higher risk,https://stockanalysis.com/stocks/adbe/
+29,2,PEP,Consumer Staples,141.85,16.85,Forward EPS,16.85,8,0.05,19.0,1,143.16,121.68599999999999,100.21199999999999,0.0897825,66.2,Watch / verify thesis,https://stockanalysis.com/stocks/pep/
+30,3,PH,Industrials,959.06,25.09,Forward EPS,25.09,9,0.08,23.0,1,773.01,657.0585,541.107,0.044827500000000006,65.4,Watch / valuation gate,https://stockanalysis.com/stocks/ph/
+31,3,COST,Consumer Staples,1056.83,46.1,Forward EPS,46.1,10,0.08,30.0,1,603.26,512.771,422.282,-0.024785,65.0,Watch / valuation gate,https://stockanalysis.com/stocks/cost/
+32,1,EXC,Utilities,44.14,14.98,Forward EPS,14.98,8,0.05,16.0,1,41.95,35.6575,29.365,0.0769,64.8,Watch / valuation gate,https://stockanalysis.com/stocks/exc/
+33,2,SHW,Materials,343.5,26.77,Forward EPS,26.77,9,0.07,23.0,1,252.33,214.4805,176.631,0.0253975,64.2,Watch / valuation gate,https://stockanalysis.com/stocks/shw/
+34,2,O,Real Estate,59.71,35.75,Trailing AFFO,13.49,8,0.04,14.0,1,57.37,48.7645,40.159,0.077505,64.1,Watch / valuation gate,https://stockanalysis.com/stocks/o/
+35,9,GS,Financials,813.62,11.46,Forward EPS,11.46,8,0.06,13.0,1,799.32,679.422,559.524,0.0855775,64.0,Watch / valuation gate,https://stockanalysis.com/stocks/gs/
+36,3,PLD,Real Estate,131.64,40.46,Trailing AFFO,24.53,9,0.06,20.0,1,100.36,85.306,70.252,0.030207499999999998,64.0,Watch / valuation gate,https://stockanalysis.com/stocks/pld/
+37,3,MCD,Consumer Discretionary,290.14,21.83,Forward EPS,21.83,9,0.05,20.0,1,229.89,195.4065,160.92299999999997,0.039052500000000004,63.8,Watch / valuation gate,https://stockanalysis.com/stocks/mcd/
+38,4,HD,Consumer Discretionary,330.36,21.41,Forward EPS,21.41,9,0.06,20.0,1,277.24,235.654,194.06799999999998,0.051074999999999995,63.4,Watch / valuation gate,https://stockanalysis.com/stocks/hd/
+39,4,TMO,Health Care,729.65,27.07,Forward EPS,27.07,9,0.08,23.0,1,530.83,451.20550000000003,371.581,0.024237500000000002,63.4,Watch / valuation gate,https://stockanalysis.com/stocks/tmo/
+40,4,GEV,Industrials,809.29,34.32,Forward EPS,34.32,8,0.14,27.0,0.85,582.7,495.295,407.89,0.0169075,63.1,Watch / valuation gate,https://stockanalysis.com/stocks/gev/
+41,5,TJX,Consumer Discretionary,141.18,25.7,Forward EPS,25.7,9,0.07,23.0,1,110.11,93.59349999999999,77.077,0.03732,62.8,Watch / valuation gate,https://stockanalysis.com/stocks/tjx/
+42,2,SO,Utilities,94.09,19.91,Forward EPS,19.91,8,0.06,18.0,1,78.21,66.4785,54.74699999999999,0.048537500000000004,62.7,Watch / valuation gate,https://stockanalysis.com/stocks/so/
+43,3,AEP,Utilities,126.41,18.57,Forward EPS,18.57,8,0.06,17.0,1,105.42,89.607,73.794,0.049445,62.7,Watch / valuation gate,https://stockanalysis.com/stocks/aep/
+44,4,PG,Consumer Staples,175.31,24.76,Forward EPS,24.76,9,0.05,21.0,1,128.71,109.40350000000001,90.097,0.0233125,62.4,Watch / valuation gate,https://stockanalysis.com/stocks/pg/
+45,5,WM,Industrials,243.42,28.31,Forward EPS,28.31,9,0.06,23.0,1,169.36,143.95600000000002,118.552,0.01343,62.3,Watch / valuation gate,https://stockanalysis.com/stocks/wm/
+46,7,ORCL,Information Technology,115.26,12.79,Forward EPS,12.79,7,0.08,17.0,0.85,117.59,99.9515,82.313,0.0892375,62.2,Watch / verify thesis,https://stockanalysis.com/stocks/orcl/
+47,5,VRTX,Health Care,522.24,27.67,Forward EPS,27.67,9,0.09,23.0,1,380.48,323.408,266.336,0.019407499999999998,61.8,Watch / valuation gate,https://stockanalysis.com/stocks/vrtx/
+48,6,GEHC,Health Care,79.96,15.0,Forward EPS,15.0,8,0.06,17.0,1,71.64,60.894,50.147999999999996,0.067895,61.8,Watch / valuation gate,https://stockanalysis.com/stocks/gehc/
+49,6,GE,Industrials,354.47,39.92,Forward EPS,39.92,9,0.1,28.0,0.9,210.55,178.9675,147.385,-0.0168975,61.8,Watch / valuation gate,https://stockanalysis.com/stocks/ge/
+50,7,CARR,Industrials,50.53,17.11,Forward EPS,17.11,7,0.07,19.0,1,49.46,42.041,34.622,0.0852625,61.8,Watch / valuation gate,https://stockanalysis.com/stocks/carr/
+51,3,ECL,Materials,306.71,34.17,Forward EPS,34.17,9,0.08,25.0,1,202.15,171.8275,141.505,0.0030749999999999996,61.7,Watch / valuation gate,https://stockanalysis.com/stocks/ecl/
+52,4,DUK,Utilities,128.91,18.54,Forward EPS,18.54,8,0.05,17.0,1,105.66,89.81099999999999,73.96199999999999,0.0453925,61.5,Watch / valuation gate,https://stockanalysis.com/stocks/duk/
+53,6,LOW,Consumer Discretionary,220.0,17.87,Forward EPS,17.87,8,0.06,18.0,1,192.67,163.7695,134.86899999999997,0.06081249999999999,61.3,Watch / valuation gate,https://stockanalysis.com/stocks/low/
+54,5,KO,Consumer Staples,94.7,27.35,Forward EPS,27.35,9,0.05,22.0,1,65.53,55.7005,45.870999999999995,0.011394999999999997,61.3,Watch / valuation gate,https://stockanalysis.com/stocks/ko/
+55,7,ABBV,Health Care,295.04,18.69,Forward EPS,18.69,8,0.07,17.0,1,246.02,209.117,172.214,0.050124999999999996,61.1,Watch / valuation gate,https://stockanalysis.com/stocks/abbv/
+56,5,PEG,Utilities,75.42,16.78,Forward EPS,16.78,8,0.05,17.0,1,67.83,57.655499999999996,47.480999999999995,0.065125,61.0,Watch / valuation gate,https://stockanalysis.com/stocks/peg/
+57,8,CRM,Information Technology,156.29,10.22,Forward EPS,10.22,7,0.06,15.0,0.9,168.51,143.2335,117.95699999999998,0.10165249999999999,60.9,Watch / verify thesis,https://stockanalysis.com/stocks/crm/
+58,8,CAT,Industrials,584.0,19.3,Forward EPS,19.3,9,0.06,19.0,0.88,421.32,358.12199999999996,294.924,0.02143,60.4,Watch / valuation gate,https://stockanalysis.com/stocks/cat/
+59,5,DIS,Communication Services,135.5,17.77,Forward EPS,17.77,8,0.07,18.0,1,119.29,101.3965,83.503,0.0575575,59.8,Watch / valuation gate,https://stockanalysis.com/stocks/dis/
+60,4,APD,Materials,297.07,20.68,Forward EPS,20.68,8,0.06,19.0,1,241.4,205.19,168.98,0.0446675,59.7,Watch / valuation gate,https://stockanalysis.com/stocks/apd/
+61,9,UNP,Industrials,293.47,20.84,Forward EPS,20.84,9,0.05,18.0,1,212.84,180.914,148.988,0.021472500000000002,59.6,Watch / valuation gate,https://stockanalysis.com/stocks/unp/
+62,6,NEE,Utilities,84.15,20.33,Forward EPS,20.33,8,0.06,18.0,1,67.84,57.664,47.488,0.0423775,59.6,Watch / valuation gate,https://stockanalysis.com/stocks/nee/
+63,6,MDLZ,Consumer Staples,64.4,19.53,Forward EPS,19.53,8,0.06,17.0,1,51.83,44.055499999999995,36.281,0.041667499999999996,59.5,Watch / valuation gate,https://stockanalysis.com/stocks/mdlz/
+64,4,AMT,Real Estate,200.89,29.23,Trailing AFFO,18.24,8,0.05,17.0,1,168.45,143.18249999999998,117.91499999999998,0.0500175,59.5,Watch / valuation gate,https://stockanalysis.com/stocks/amt/
+65,6,TTWO,Communication Services,208.82,18.59,Forward EPS,18.59,7,0.08,20.0,1,189.78,161.313,132.846,0.06542,59.4,Watch / valuation gate,https://stockanalysis.com/stocks/ttwo/
+66,1,SLB,Energy,47.66,16.69,Forward EPS,16.69,8,0.06,15.0,1,38.05,32.342499999999994,26.634999999999998,0.0408925,59.4,Watch / valuation gate,https://stockanalysis.com/stocks/slb/
+67,7,SPOT,Communication Services,624.92,40.91,Forward EPS,40.91,7,0.13,25.0,1,386.62,328.627,270.63399999999996,-0.008045000000000004,59.2,Watch / valuation gate,https://stockanalysis.com/stocks/spot/
+68,7,WMT,Consumer Staples,124.61,40.11,Forward EPS,40.11,9,0.07,25.0,1,66.97,56.924499999999995,46.879,-0.036914999999999996,59.2,Watch / valuation gate,https://stockanalysis.com/stocks/wmt/
+69,7,RCL,Consumer Discretionary,303.38,15.42,Forward EPS,15.42,7,0.07,15.0,1,262.94,223.499,184.058,0.0589225,59.0,Watch / valuation gate,https://stockanalysis.com/stocks/rcl/
+70,7,SRE,Utilities,78.87,15.2,Forward EPS,15.2,7,0.05,16.0,1,72.63,61.735499999999995,50.840999999999994,0.0705075,58.5,Watch / valuation gate,https://stockanalysis.com/stocks/sre/
+71,5,PSA,Real Estate,325.34,36.63,Trailing FFO,19.46,8,0.04,16.0,1,239.79,203.8215,167.85299999999998,0.022532499999999997,58.5,Watch / valuation gate,https://stockanalysis.com/stocks/psa/
+72,2,CVX,Energy,215.13,11.67,Forward EPS,11.67,9,0.04,12.0,0.78,152.33,129.4805,106.631,0.014680000000000002,58.3,Watch / valuation gate,https://stockanalysis.com/stocks/cvx/
+73,8,CEG,Utilities,278.82,23.23,Forward EPS,23.23,8,0.09,21.0,0.85,194.26,165.12099999999998,135.98199999999997,0.009822499999999998,58.0,Watch / valuation gate,https://stockanalysis.com/stocks/ceg/
+74,8,ABNB,Consumer Discretionary,182.12,29.58,Forward EPS,29.58,8,0.09,20.0,1,107.93,91.7405,75.551,-0.01661,57.9,Watch / valuation gate,https://stockanalysis.com/stocks/abnb/
+75,9,AMD,Information Technology,476.95,31.62,Forward EPS,31.62,8,0.12,22.0,0.85,275.59,234.25149999999996,192.91299999999998,-0.0265875,57.7,Watch / valuation gate,https://stockanalysis.com/stocks/amd/
+76,3,XOM,Energy,162.84,11.77,Forward EPS,11.77,9,0.04,12.0,0.78,110.29,93.7465,77.203,0.006460000000000001,57.5,Watch / valuation gate,https://stockanalysis.com/stocks/xom/
+77,6,DLR,Real Estate,171.59,66.88,Trailing AFFO,22.77,8,0.07,19.0,1,135.03,114.7755,94.521,0.032799999999999996,57.5,Watch / valuation gate,https://stockanalysis.com/stocks/dlr/
+78,10,BRK.B,Financials,590.88,26.07,Forward EPS,26.07,9,0.06,19.0,1,337.58,286.943,236.30599999999998,-0.02384,56.7,Watch / valuation gate,
+79,10,RTX,Industrials,208.96,26.91,Forward EPS,26.91,8,0.07,20.0,1,137.47,116.84949999999999,96.229,0.0022624999999999998,56.7,Watch / valuation gate,https://stockanalysis.com/stocks/rtx/
+80,4,EOG,Energy,150.44,8.58,Forward EPS,8.58,9,0.03,10.0,0.72,104.9,89.165,73.42999999999999,0.012039999999999999,56.6,Watch / valuation gate,https://stockanalysis.com/stocks/eog/
+81,8,CL,Consumer Staples,95.8,24.13,Forward EPS,24.13,8,0.05,20.0,1,67.96,57.76599999999999,47.571999999999996,0.016565000000000003,56.2,Watch / valuation gate,https://stockanalysis.com/stocks/cl/
+82,9,KMB,Consumer Staples,101.47,14.65,Forward EPS,14.65,7,0.04,15.0,0.9,87.33,74.23049999999999,61.13099999999999,0.053845,56.1,Watch / valuation gate,https://stockanalysis.com/stocks/kmb/
+83,9,D,Utilities,67.07,18.28,Forward EPS,18.28,7,0.05,16.0,1,54.43,46.265499999999996,38.101,0.042510000000000006,55.8,Watch / valuation gate,https://stockanalysis.com/stocks/d/
+84,10,PANW,Information Technology,507.71,115.77,Forward EPS,115.77,8,0.12,24.0,1,102.83,87.40549999999999,71.981,-0.2106925,55.3,Watch / valuation gate,https://stockanalysis.com/stocks/panw/
+85,8,UNH,Health Care,353.85,15.33,Forward EPS,15.33,7,0.06,16.0,0.9,295.73,251.37050000000002,207.011,0.045585,54.8,Watch / valuation gate,https://stockanalysis.com/stocks/unh/
+86,8,CMCSA,Communication Services,27.51,8.04,Forward EPS,8.04,6,0.02,10.0,1,28.0,23.8,19.599999999999998,0.091015,54.7,Watch / verify thesis,https://stockanalysis.com/stocks/cmcsa/
+87,9,VZ,Communication Services,51.45,9.85,Forward EPS,9.85,7,0.02,10.0,1,45.83,38.9555,32.080999999999996,0.060812500000000005,54.6,Watch / valuation gate,https://stockanalysis.com/stocks/vz/
+88,5,VMC,Materials,287.69,30.1,Forward EPS,30.1,8,0.06,22.0,1,172.72,146.81199999999998,120.904,-0.0151225,54.4,Watch / valuation gate,https://stockanalysis.com/stocks/vmc/
+89,6,DD,Materials,153.12,19.11,Forward EPS,19.11,7,0.06,16.0,1,109.59,93.1515,76.713,0.0192325,54.3,Watch / valuation gate,https://stockanalysis.com/stocks/dd/
+90,10,CLX,Consumer Staples,104.24,18.08,Forward EPS,18.08,7,0.04,16.0,0.92,80.6,68.50999999999999,56.419999999999995,0.031162500000000003,53.9,Watch / valuation gate,https://stockanalysis.com/stocks/clx/
+91,5,WMB,Energy,74.47,29.67,Forward EPS,29.67,8,0.05,20.0,1,45.85,38.972500000000004,32.095,-0.013212499999999999,53.9,Watch / valuation gate,https://stockanalysis.com/stocks/wmb/
+92,9,MRK,Health Care,138.08,16.53,Forward EPS,16.53,8,0.05,15.0,0.9,98.45,83.6825,68.91499999999999,0.012547500000000001,53.8,Watch / valuation gate,https://stockanalysis.com/stocks/mrk/
+93,7,SPG,Real Estate,225.13,32.7,Trailing AFFO,20.66,8,0.04,14.0,1,145.69,123.8365,101.98299999999999,-0.005015000000000002,53.8,Watch / valuation gate,https://stockanalysis.com/stocks/spg/
+94,10,JNJ,Health Care,259.8,24.59,Forward EPS,24.59,8,0.05,17.0,1,155.88,132.498,109.11599999999999,-0.0172325,53.5,Watch / valuation gate,https://stockanalysis.com/stocks/jnj/
+95,10,T,Communication Services,24.41,9.6,Forward EPS,9.6,6,0.03,10.0,1,21.98,18.683,15.386,0.06423999999999999,52.7,Watch / valuation gate,https://stockanalysis.com/stocks/t/
+96,7,MLM,Materials,566.05,35.13,Forward EPS,35.13,8,0.06,22.0,1,290.62,247.027,203.434,-0.04542,52.2,Watch / valuation gate,https://stockanalysis.com/stocks/mlm/
+97,6,FANG,Energy,176.65,7.96,Forward EPS,7.96,8,0.03,10.0,0.7,126.46,107.49099999999999,88.52199999999999,0.013145,51.6,Watch / valuation gate,https://stockanalysis.com/stocks/fang/
+98,7,COP,Energy,139.56,11.73,Forward EPS,11.73,8,0.03,11.0,0.74,81.78,69.513,57.245999999999995,-0.022885000000000003,50.8,Watch / valuation gate,https://stockanalysis.com/stocks/cop/
+99,8,WELL,Real Estate,263.08,86.04,Trailing FFO,73.84,8,0.07,20.0,1,70.88,60.248,49.61599999999999,-0.1671625,49.8,Watch / valuation gate,https://stockanalysis.com/stocks/well/
+100,8,FCX,Materials,50.77,12.64,Forward EPS,12.64,7,0.05,13.0,0.8,33.8,28.729999999999997,23.659999999999997,-9.75000000000021e-05,49.6,Watch / valuation gate,https://stockanalysis.com/stocks/fcx/
+101,9,NUE,Materials,283.85,9.42,Forward EPS,9.42,8,0.03,10.0,0.72,160.41,136.3485,112.28699999999999,-0.0322775,47.8,Watch / valuation gate,https://stockanalysis.com/stocks/nue/
+102,10,VST,Utilities,146.81,15.91,Forward EPS,15.91,7,0.06,14.0,0.75,79.44,67.524,55.608,-0.040307499999999996,47.4,Watch / valuation gate,https://stockanalysis.com/stocks/vst/
+103,9,CCI,Real Estate,90.98,32.47,Trailing AFFO,20.16,7,0.03,14.0,1,60.26,51.221,42.181999999999995,-0.004837499999999999,47.3,Watch / valuation gate,https://stockanalysis.com/stocks/cci/
+104,9,NKE,Consumer Discretionary,33.42,28.58,Forward EPS,28.58,7,0.04,16.0,1,19.81,16.8385,13.866999999999999,-0.0276575,46.9,Watch / valuation gate,https://stockanalysis.com/stocks/nke/
+105,10,SBUX,Consumer Discretionary,107.82,33.63,Forward EPS,33.63,7,0.05,19.0,1,55.53,47.2005,38.870999999999995,-0.0518625,45.9,Watch / valuation gate,https://stockanalysis.com/stocks/sbux/
+106,10,NEM,Materials,106.37,12.72,Forward EPS,12.72,7,0.02,11.0,0.85,56.49,48.0165,39.543,-0.044505,43.1,Watch / valuation gate,https://stockanalysis.com/stocks/nem/
+107,8,OXY,Energy,53.34,9.26,Forward EPS,9.26,6,0.03,9.0,0.7,29.61,25.168499999999998,20.726999999999997,-0.03715,41.6,Watch / valuation gate,https://stockanalysis.com/stocks/oxy/
+108,9,MPC,Energy,376.57,6.25,Forward EPS,6.25,7,0.0,7.0,0.62,179.04,152.184,125.32799999999999,-0.06587749999999999,40.4,Watch / valuation gate,https://stockanalysis.com/stocks/mpc/
+109,10,VLO,Energy,377.71,7.26,Forward EPS,7.26,7,0.0,7.0,0.62,158.4,134.64000000000001,110.88,-0.08935749999999999,40.1,Watch / valuation gate,https://stockanalysis.com/stocks/vlo/
+110,10,EQIX,Real Estate,1072.01,56.69,Unavailable AFFO,,9,0.08,23.0,1,,,,,,Unavailable,https://stockanalysis.com/stocks/eqix/

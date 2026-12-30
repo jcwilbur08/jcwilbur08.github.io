@@ -1,0 +1,109 @@
+{
+  "series": "Portfolio Conversations \u2014 Institutional Sector Intelligence",
+  "episodeTitle": "2027 Institutional Sector Intelligence: All 11 Sectors",
+  "hosts": [
+    "Alex",
+    "Morgan"
+  ],
+  "date": "2026-12-29",
+  "wordCount": 13971,
+  "estimatedRuntimeMinutes": 96,
+  "chapters": [
+    {
+      "title": "Macro and methodology"
+    },
+    {
+      "title": "Information Technology",
+      "tickers": [
+        "NVDA",
+        "ASML",
+        "TSM"
+      ]
+    },
+    {
+      "title": "Communication Services",
+      "tickers": [
+        "META",
+        "GOOGL",
+        "NFLX"
+      ]
+    },
+    {
+      "title": "Consumer Discretionary",
+      "tickers": [
+        "BKNG",
+        "AMZN",
+        "MCD"
+      ]
+    },
+    {
+      "title": "Consumer Staples",
+      "tickers": [
+        "PM",
+        "PEP",
+        "COST"
+      ]
+    },
+    {
+      "title": "Financials",
+      "tickers": [
+        "MA",
+        "SPGI",
+        "V"
+      ]
+    },
+    {
+      "title": "Health Care",
+      "tickers": [
+        "SYK",
+        "LLY",
+        "ISRG"
+      ]
+    },
+    {
+      "title": "Industrials",
+      "tickers": [
+        "ETN",
+        "UBER",
+        "PH"
+      ]
+    },
+    {
+      "title": "Energy",
+      "tickers": [
+        "SLB",
+        "CVX",
+        "XOM"
+      ]
+    },
+    {
+      "title": "Utilities",
+      "tickers": [
+        "EXC",
+        "SO",
+        "AEP"
+      ]
+    },
+    {
+      "title": "Materials",
+      "tickers": [
+        "LIN",
+        "SHW",
+        "ECL"
+      ]
+    },
+    {
+      "title": "Real Estate",
+      "tickers": [
+        "VICI",
+        "O",
+        "PLD"
+      ]
+    },
+    {
+      "title": "Investment committee"
+    }
+  ],
+  "audioStatus": "Transcript only; audio not generated",
+  "publicationStatus": "Draft \u2014 approval required"
+}
