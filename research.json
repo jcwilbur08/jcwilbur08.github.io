@@ -2058,7 +2058,18 @@
    "target": null,
    "ticker": "",
    "title": "Consumer Staples: The 2027 Institutional Sector Intelligence & Equity Opportunity Report"
+  },
+  {
+   "date": "2026-12-31",
+   "file": "hood-full-underwrite-december-31-2026.html",
+   "kind": "company",
+   "name": "HOOD Full Underwrite \u2014 31 December 2026",
+   "rating": "Hold 5/10, $87",
+   "summary": "Robinhood full re-underwrite: Hold 5/10, $87 target maintained (+23.8% from $70.28 Dec 30 close; 30x 2027E EPS $2.90; bear $47/base $87/bull $115.50, prob-weighted $82.13), accumulate \u2264$65/add \u2264$55 recommendation only, no gate. Price fell 8.3% in six days on unchanged estimates; prediction-market legal binary (Supreme Court Jan 8, CFTC Feb 8) caps conviction at 5.",
+   "target": 87,
+   "ticker": "HOOD",
+   "title": "HOOD Full Underwrite \u2014 31 December 2026"
   }
  ],
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }
