@@ -1,6 +1,15 @@
 {
  "episodes": [
   {
+   "title": "The Daily Close: Thursday, December 31, 2026",
+   "date": "2026-12-31",
+   "duration": "11:47",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-daily-2026-12-31.mp3",
+   "summary": "2026 ends in the red: oil up about 6% on Iran strike reports, the 10-year above 5%, the book at about $1.709M on export 77, Anthropic down 5.7% into its lockup, and only the GEV and CAT gates in zone.",
+   "category": "Daily/Weekly Reporting"
+  },
+  {
    "title": "The 2037 Portfolio — Episode 2: The Businesses We Want to Own",
    "date": "2026-12-31",
    "duration": "45:01",
