@@ -1,6 +1,15 @@
 {
  "episodes": [
   {
+   "title": "The Midday Update: Thursday, December 31, 2026",
+   "date": "2026-12-31",
+   "duration": "08:39",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-midday-2026-12-31.mp3",
+   "summary": "Oil up about 6% on Iran strike reports and the 10-year near 5.19% push indexes down about 1.5% into the final session of 2026; the book falls roughly 1% with only ExxonMobil green, Anthropic drops ahead of its January lockup tranche, and only the GEV and CAT gates sit in zone.",
+   "category": "Daily/Weekly Reporting"
+  },
+  {
    "title": "Robinhood Revisited: Cheaper Stock, Same Binary",
    "date": "2026-12-31",
    "duration": "09:46",
