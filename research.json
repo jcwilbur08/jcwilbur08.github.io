@@ -2135,6 +2135,17 @@
    "target": null,
    "ticker": "XLE",
    "title": "Energy Sector Intelligence — Buy the cash return, not the headline"
+  },
+  {
+   "date": "2026-12-31",
+   "file": "materials-sector-intelligence-december-2026.html",
+   "kind": "market",
+   "name": "Materials Sector Intelligence — Tariffs moved the price. Supply hasn't moved yet.",
+   "rating": "Selective build / MW 6/10",
+   "summary": "Materials deep dive (33 names screened): Selective build/market-weight, conviction 6/10, scenarios 30/45/25 (weighted +4.6% price, ~+6.5% with yield). Tariffs moved the price; supply hasn't moved yet. Top staged rec-only: CRH ≤$78/≤$68, WPM ≤$115/≤$100, FCX ≤$48/≤$42 (do not chase the Dec 31 print), LIN ≤$450/≤$410, VMC ≤$245/≤$220, PPG ≤$100/≤$90. Adjacent GRID/CAT/GEV desk views and CAT ≤$670 / GEV ≤$875 gates preserved. Desk ratings/gates unchanged.",
+   "target": null,
+   "ticker": "XLB",
+   "title": "Materials Sector Intelligence — Tariffs moved the price. Supply hasn't moved yet."
   }
  ],
  "updated": "2026-12-31"
