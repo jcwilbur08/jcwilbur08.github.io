@@ -2124,6 +2124,17 @@
    "target": null,
    "ticker": "XLC",
    "title": "Communication Services Sector Intelligence — Own the tollbooths, rent the rest"
+  },
+  {
+   "date": "2026-12-31",
+   "file": "energy-sector-intelligence-december-2026.html",
+   "kind": "market",
+   "name": "Energy Sector Intelligence — Buy the cash return, not the headline",
+   "rating": "Selective / MW 6/10",
+   "summary": "Energy deep dive: Selective/market-weight, conviction 6/10, scenarios 30/45/25 (weighted +5.7%). Buy the cash return, not the headline. Top staged rec-only: EPD ≤$34/≤$30, COP ≤$122/≤$108, EOG ≤$132/≤$118, CVX ≤$190/≤$170, KMI ≤$29/≤$26, MPC ≤$325/≤$285. XOM held with no desk rating on record; adjacent SO/CEG/GEV desk views and GEV ≤$875 gate preserved. Desk ratings/gates unchanged.",
+   "target": null,
+   "ticker": "XLE",
+   "title": "Energy Sector Intelligence — Buy the cash return, not the headline"
   }
  ],
  "updated": "2026-12-31"
