@@ -22,7 +22,8 @@
     "so-post-earnings-2026-11-05": "Published directly to Claude PCC on 2026-11-05 using the approved bridge HTML and GitHub-workflow PDF; prevent duplicate sync. September 2026 SO report preserved in archive.",
     "tsm-refresh-reunderwrite-2026-12-28": "Published directly to Claude PCC on 2026-12-28 as TSM_Underwriting_2026-12-28 (html, pdf, mp3); prevent the nightly sync from adding a duplicate card.",
     "unh-refresh-reunderwrite-2026-12-28": "Published directly to Claude PCC on 2026-12-28 as UNH_Underwriting_2026-12-28 (html, pdf, mp3); prevent the nightly sync from adding a duplicate card.",
-    "institutional-sector-intelligence-2026-12-29": "Published directly to Claude PCC with exact PDF and companion package; the HTML display has the existing narration widget. Prevent nightly sync from duplicating the report."
+    "institutional-sector-intelligence-2026-12-29": "Published directly to Claude PCC with exact PDF and companion package; the HTML display has the existing narration widget. Prevent nightly sync from duplicating the report.",
+    "year-end-review-2026-outlook-2027-2027-01-01": "Public edition published directly to Claude PCC on 2027-01-01 as Year_End_Review_2026_Outlook_2027_2027-01-01. The ChatGPT PCC holds a private edition with position sizes; never sync it here."
   },
   "managed": {
     "daily-close": {
