@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en" data-theme="light"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark"><link rel="icon" href="data:,">
+<title>Utilities Sector Intelligence — The load growth is real. So is the price.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,700;8..60,900&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f2ec;--paper:#fffdf8;--ink:#17202b;--mut:#5c6773;--line:#ddd6c7;--navy:#0b2239;--teal:#0e7c7b;--gold:#a87f24;--red:#b3402e;--green:#1d7a4f;--soft:#ece7da;--soft2:#e3ecea;--shadow:0 18px 50px rgba(11,34,57,.14)}
+html[data-theme="dark"]{--bg:#0d141d;--paper:#141e2a;--ink:#e9eef4;--mut:#a7b3c0;--line:#2b3a4b;--navy:#0a1f33;--teal:#35b8b2;--gold:#d9b45c;--red:#e07a63;--green:#5cc98d;--soft:#1b2838;--soft2:#17302f;--shadow:0 18px 50px rgba(0,0,0,.4)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,sans-serif;line-height:1.62;font-size:16.5px;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:var(--teal)}button{font:inherit;cursor:pointer;min-height:40px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px 70px}
+.cover{margin:0 -20px;padding:54px 34px 46px;color:#f5f1e6;background:linear-gradient(135deg,#071a2e 0%,#0b3552 52%,#0e7c7b 130%);border-radius:0 0 28px 28px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.cover:after{content:"";position:absolute;right:-90px;top:-90px;width:340px;height:340px;border:1px solid rgba(255,255,255,.22);border-radius:50%;box-shadow:0 0 0 42px rgba(255,255,255,.04),0 0 0 92px rgba(255,255,255,.03)}
+.eyebrow{letter-spacing:.16em;text-transform:uppercase;font-size:.72rem;font-weight:700;color:#e8c877}
+h1{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(2.2rem,6vw,4rem);line-height:1.02;margin:.35em 0 .25em;max-width:15ch}
+.dek{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(1.25rem,3vw,1.7rem);font-style:italic;color:#d9ecdf;max-width:34ch;margin:0 0 18px}
+.cover p.meta{color:#c7d6e2;max-width:68ch;margin:0;position:relative;z-index:2}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px;position:relative;z-index:2}
+.btn{border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.1);color:#fff;border-radius:999px;padding:9px 16px;font-weight:600}
+.stance{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:-24px 6px 8px;position:relative;z-index:3}
+.stance div{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:14px;padding:16px;box-shadow:var(--shadow)}
+.stance b{display:block;font-family:"Source Serif 4",serif;font-size:1.3rem;line-height:1.15}
+.stance span{color:var(--mut);font-size:.86rem}
+section{padding-top:42px}
+h2{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(1.7rem,4vw,2.45rem);line-height:1.12;margin:.15em 0 .45em}
+h3{font-family:"Source Serif 4",Georgia,serif;font-size:1.35rem;margin:1.5em 0 .4em}
+.kicker{color:var(--teal);font-weight:700;letter-spacing:.13em;text-transform:uppercase;font-size:.72rem}
+.lede{font-size:1.12rem;color:var(--mut);max-width:72ch}
+.toc{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px 26px;margin-top:34px}
+.toc h2{font-size:1.4rem;margin:0 0 10px}.toc ol{margin:0;padding-left:22px;columns:2;column-gap:44px}.toc li{margin:7px 0;break-inside:avoid}.toc a{text-decoration:none;color:var(--ink);font-weight:500;padding:5px 0;display:inline-block}
+.callout{background:var(--soft2);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:24px 0}
+.callout.warn{background:var(--soft)}.callout h3{margin-top:0}
+.verdict{background:var(--navy);color:#eef3f7;border-radius:18px;padding:26px;margin:26px 0}
+.verdict h3{color:#e8c877;margin-top:0}
+table{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line);font-size:.92rem;margin:18px 0}
+caption{text-align:left;font-weight:700;padding:12px 14px 4px}
+th,td{padding:11px 13px;text-align:left;border-top:1px solid var(--line);vertical-align:top}
+th{background:var(--soft);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase}
+td.num,th.num{text-align:right;font-family:"IBM Plex Mono",monospace;white-space:nowrap}
+.pos{color:var(--green);font-weight:600}.neg{color:var(--red);font-weight:600}.flag{color:var(--red);font-size:.85em;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card h3{margin-top:0}.card .big{font-family:"Source Serif 4",serif;font-size:1.9rem;line-height:1}
+.rings{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0}
+.ring{border-radius:16px;padding:20px;color:#fff}.ring:nth-child(1){background:#0b3552}.ring:nth-child(2){background:#0e6b6a}.ring:nth-child(3){background:#7a5a16}
+.ring b{font-family:"Source Serif 4",serif;font-size:1.25rem;display:block}.ring p{margin:.4em 0 0;color:#e8eef2;font-size:.94rem}
+.chart{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px;margin:20px 0}
+.chart h3{margin-top:0}.note{color:var(--mut);font-size:.88rem}
+.bar-row{display:grid;grid-template-columns:58px 1fr 92px;gap:10px;align-items:center;margin:9px 0;font-size:.9rem}
+.bar{height:16px;background:var(--soft);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),#c39a3b);border-radius:99px}
+.scen{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.scen .card{border-top:5px solid var(--teal)}.scen .card:nth-child(2){border-top-color:#c39a3b}.scen .card:nth-child(3){border-top-color:var(--red)}
+.pct{font-family:"Source Serif 4",serif;font-size:2.4rem;line-height:1}
+.transcript{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:26px;margin-top:18px}
+.transcript p{margin:0 0 14px}.who{font-weight:700;color:var(--teal)}.who.alex{color:var(--gold)}
+.tbtns{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.tbtn{border:1px solid var(--teal);color:var(--teal);background:transparent;border-radius:999px;padding:9px 16px;font-weight:600}
+.sources{font-size:.92rem;color:var(--mut)}.sources li{margin:7px 0}
+footer{margin-top:50px;border-top:1px solid var(--line);padding-top:20px;color:var(--mut);font-size:.9rem}
+@media(max-width:760px){.stance{grid-template-columns:1fr 1fr}.grid,.grid2,.rings,.scen{grid-template-columns:1fr}.toc ol{columns:1}.cover{padding:40px 22px 40px}body{font-size:16px}
+table,thead,tbody,tr,td{display:block}thead{display:none}tr{border-top:2px solid var(--line);padding:8px 0}td{border:0;padding:6px 14px;display:flex;justify-content:space-between;gap:18px;text-align:right}td:before{content:attr(data-l);font-weight:700;text-align:left;color:var(--mut);font-size:.78rem;text-transform:uppercase}td.num{text-align:right}}
+@media print{.toolbar,.tbtns{display:none}body{background:#fff}}
+
+@media print{.toolbar{display:none}body{font-size:11pt}.cover{border-radius:0}section{page-break-inside:avoid}}
+</style></head><body>
+<div class="wrap">
+<header class="cover">
+<div class="eyebrow">Portfolio Intelligence · Sector Intelligence · 31 December 2026</div>
+<h1>Utilities Sector Intelligence</h1>
+<p class="dek">The load growth is real. So is the price.</p>
+<p class="meta">For fifteen years U.S. electricity demand was flat and utilities were a bond proxy. That regime is over: NERC now forecasts 224 GW of summer-peak growth over ten years, investor-owned utilities plan roughly $1.36 trillion of capex for 2026–30, and rate base is guided to grow around 11% a year. But the equity market has already done the maths. At roughly 16.8× forward earnings — about 0.99× the S&amp;P 500 multiple — and a 2.9% yield sitting 2.3 percentage points below a ~5.2% 10-year Treasury, utilities are priced for growth delivery, not offered as a cheap defensive. Prices are 31 December 2026 closes. Reported, calculated, estimated and opinion figures are distinguished in the text; full references are in the appendix.</p>
+<div class="toolbar"><button class="btn" id="themeBtn" type="button">Dark / light</button><button class="btn" id="dlBtn" type="button">Download HTML</button></div>
+</header>
+<div class="stance">
+<div><b>Selective build · 6/10</b><span>Market-Weight-plus (opinion). Own contracted nuclear/merchant and constructive-jurisdiction regulated names on weakness; do not pay hyperscaler multiples for regulated EPS.</span></div>
+<div><b>+224 GW peak / 10 yrs</b><span>NERC 2025 LTRA summer-peak growth forecast (estimated), up from 55 GW in the 2022 vintage. Winter growth is larger still, about 245 GW.</span></div>
+<div><b>16.8× fwd · 2.9% yield</b><span>Sector forward P/E ~0.99× the market multiple (reported/calculated); yield minus 10-year Treasury ≈ −2.3pp (calculated: 2.9 − 5.2).</span></div>
+<div><b>~2.1% direct</b><span>Calculated direct utilities weight (Southern Company) on the latest portfolio base; estimated total including fund look-through remains under ~3.5%. No new gates installed here.</span></div>
+</div>
+
+<nav class="toc"><h2>Report map</h2><ol>
+<li><a href="#verdict">The verdict in one page</a></li>
+<li><a href="#demand">Demand: a regime change, an unsettled slope</a></li>
+<li><a href="#capex">Capex, rate base and the funding question</a></li>
+<li><a href="#regulation">Regulation, allowed ROE and affordability</a></li>
+<li><a href="#rates">Rates and valuation: growth at a full price</a></li>
+<li><a href="#subsectors">Subsector rankings</a></li>
+<li><a href="#screen">The 28-name screen and scoring</a></li>
+<li><a href="#ideas">Top staged ideas</a></li>
+<li><a href="#traps">Value traps and what to avoid</a></li>
+<li><a href="#etfs">ETFs: XLU, VPU, FUTY, IDU</a></li>
+<li><a href="#scenarios">Scenarios 30 / 45 / 25</a></li>
+<li><a href="#portfolio">What this means for the portfolio</a></li>
+<li><a href="#checkpoints">Checkpoints and thesis-breaks</a></li>
+<li><a href="#sources">Sources &amp; open questions</a></li>
+</ol></nav>
+
+<section id="verdict"><div class="kicker">Verdict</div><h2>Buy the contract, not the queue</h2>
+<p class="lede">Utilities have become a growth sector whose growth is regulator-approved capex. That is a better business than the flat-demand bond proxy of 2005–19, and a worse entry price than the defensive discount investors used to be paid to own it. The desk stance is <strong>Selective build / Market-Weight-plus, conviction 6/10</strong>: add exposure in stages, at levels, in the names where contracted load or a constructive commission converts capex into per-share earnings — and refuse the names where the load story is already capitalized at 19–21× regulated EPS.</p>
+<div class="callout"><h3>The one-sentence underwrite</h3><p>Constellation (desk Buy 6/10, $345) is the contracted-nuclear expression with calculated upside of about 29% from $267.20; Exelon, PSEG, Sempra, FirstEnergy and PPL are the staged regulated entries at 14–16×; Vistra is the merchant satellite; Southern (desk Hold 5/10, $98) is a quality hold to add to only at or below $85; and the adjacent equipment picks GEV (Buy 7/10, $1,200, inside its installed ≤$875 gate) and Eaton (Buy 6/10, $400) remain the cleaner way to own the build-out itself. Desk ratings and gates are unchanged by this report; every other level below is a recommendation only, not an installed gate.</p></div>
+<p>Three numbers frame everything that follows. First, demand: EIA reports electricity demand grew about 2.1% a year over the last five years after fifteen near-flat years, and Berkeley Lab estimates data centres used 192 TWh in 2024 (4.7% of U.S. electricity) with a 2030 reference case of 649 TWh (11.8%) inside a wide 521–843 TWh uncertainty range. Second, supply: EEI projects investor-owned electric utility capex of $238.8bn in 2026 rising to $296.3bn in 2030 — $1.36 trillion over five years — with company guidance compilations putting average rate-base growth near 11% and EPS growth mostly at 6–8%. Third, price: at ~16.8× forward earnings and a ~2.9% yield against a ~5.2% 10-year, the implied return if the multiple merely holds is yield plus growth, roughly 9–11% (calculated, illustrative) — respectable, with no margin for a further 100bp rise in yields, which history associates with a 5–11% sector price hit.</p>
+<div class="verdict"><h3>What would change the verdict</h3><p>Upgrade toward overweight if the 10-year falls back toward 4.5% while capex guidance holds, or if rate-driven weakness takes quality regulated names to 13–14× forward earnings. Downgrade if commissions begin trimming capex plans or authorised returns on affordability grounds, if signed large-load agreements slip materially, or if the 10-year pushes sustainably above ~5.5% with the Fed still hiking — the December SEP median already projects further hikes in 2027.</p></div>
+</section>
+
+<section id="demand"><div class="kicker">Demand</div><h2>A regime change, an unsettled slope</h2>
+<p>The direction is not in doubt; the slope is. NERC's ten-year summer-peak growth forecast has quadrupled in four vintages — 55 GW (2022), 80 GW (2023), 132 GW (2024), 224 GW (2025 LTRA, released January 2026) — a 24% rise on 2025 peak, with winter-peak growth of about 245 GW. NERC counts only data-centre projects that have advanced beyond speculative stages, which supports credibility; the repeated upward revisions show forecasters have consistently underestimated. Grid Strategies' aggregation of utility forecasts tells the same story: five-year summer-peak growth of 166 GW in the 2025 vintage versus 24 GW in 2022, implying about 3.7% a year peak growth, with data centres roughly 90 GW of it — and even Grid Strategies estimates that portion may be overstated by about 25 GW.</p>
+<p>Grid operators are more aggressive than national energy models, and the gap is the analytical point. PJM forecasts peak up 32 GW from 2024 to 2030, about 30 GW of it data centres, while flagging a large cone of uncertainty. MISO projects peak from 121 GW in 2025 to about 163 GW in 2035. ERCOT's raw large-load requests are an order of magnitude larger than energised load, and ERCOT itself cautioned its preliminary 2026 long-term forecast was higher than expected growth. EIA's AEO2026, by contrast, projects national consumption growth of 0.9–1.6% a year through 2050. Peak gigawatts, annual terawatt-hours, firm load and requested load answer different questions; this report triangulates them and never sums them.</p>
+<div class="callout warn"><h3>Queue GW is not load</h3><p>The generation interconnection queue held about 2,061 GW active at end-2025 (1,312 GW generation plus ~749 GW storage), yet only 13% of capacity requesting interconnection in 2000–20 had reached operation by end-2025, with 75% withdrawn and median request-to-operation over five years for projects built in 2025. The same funnel logic applies to load: ERCOT's large-load queue exceeded 233 GW at the start of 2026 against only a few gigawatts energised. Any thesis quoting queue or pipeline gigawatts instead of signed electric service agreements and PPAs is marketing. Exelon's pipeline shrinking from 43 GW to 23 GW as transmission service agreements filter speculation is the sector's honesty benchmark, not a demand collapse.</p></div>
+<p>Beyond data centres, manufacturing and reshoring add roughly 30 GW of Grid Strategies' five-year peak growth, oil, gas and mining about 10 GW more, and electrification — EVs, heat pumps — builds more slowly: light-duty EV consumption was an estimated ~23.5 TWh in 2025, still only about 0.6% of national consumption (calculated), though its coincident-peak impact matters more than its annual share. The generation mix meeting this load is, for now, solar plus storage additions and deferred retirements: 2025 utility-scale generation was about 41% gas, 18% nuclear, 17% coal, 11% wind and 7% utility solar, and NERC's planned retirements fell 10 GW vintage-on-vintage to 105 GW. Incremental load is being met first by keeping existing dispatchable and nuclear fleets online longer — which favours owners of those fleets and of T&amp;D rate base over merchant thermal development risk.</p>
+<p>What would falsify the high-load case is energisation, not announcements: MISO expects 8–14 GW of data centres online in 2026–27; PJM cut its 2028 peak forecast by about 4.4 GW in January 2026 after stricter large-load screening; and an August 2026 EIA revision cut Texas 2027 load growth from 14% to 6% after a state pause on new data-centre development. Policy and interconnection timing, not just AI demand, drive realisation.</p>
+</section>
+
+<section id="capex"><div class="kicker">Capex</div><h2>Rate base is the earnings engine; funding is the constraint</h2>
+<p>EEI's March 2026 projection puts investor-owned electric capex at $238.8bn in 2026, rising each year to $296.3bn in 2030, $1.36 trillion over 2026–30; S&amp;P Global RRA's 46 tracked energy utilities plan $1.295 trillion over the same window, and other compilations reach $1.4 trillion. Scopes differ, so the honest statement is a $1.3–1.4 trillion five-year planning envelope. About half of 2026 capex is transmission and distribution ($116.8bn calculated: $44.5bn transmission plus $72.3bn distribution), which is the most reliably recovered, least commodity-exposed spend in the sector. Transmission specifically must grow at 3%-plus a year to 2050 on CBO-cited studies, against a recent build rate under 1% a year — the bottleneck is real, and it is why the adjacent equipment names matter.</p>
+<p>Double-digit rate-base CAGRs are now common in guidance — AEP 13%-plus, Ameren 13.3%, WEC 13.4% asset growth, Xcel and Sempra about 11%, CMS 10.5%, PPL and FirstEnergy about 10% — against a historical 5–7%. But EPS growth guides to 6–8%, not 11%, because equity issuance, depreciation, interest and regulatory lag sit between rate base and per-share earnings. An 11% rate-base CAGR funded at roughly 50% equity requires continuous external equity; per-share value creation depends on issuing above book value and earning close to the authorised return. The binding constraints are therefore no longer demand but equity issuance, allowed ROE against ~5% long rates, and affordability politics.</p>
+<div class="grid">
+<div class="card"><h3>Cleanest funding</h3><p><strong>PSEG</strong> funds a $22.5–25.5bn regulated plan with no new equity. <strong>Atmos</strong> holds 60% equity capitalisation. <strong>Southern</strong> pre-funded roughly $9bn of equity needs in 2025 targeting FFO/debt near 15% through 2027 rising toward 17% by 2029.</p></div>
+<div class="card"><h3>Funded, with work to do</h3><p><strong>Duke</strong> targets 14.5% FFO/debt in 2026 and 15% long term, with $10bn of equity in plan, about a third addressed, plus Brookfield's Florida minority stake. <strong>Exelon</strong> guides ~14% credit metrics through 2029 with $3.4bn of equity needs.</p></div>
+<div class="card"><h3>Least headroom</h3><p><strong>Xcel</strong> (parent Baa1 Negative) and <strong>Eversource</strong> (FFO/debt only ~100bp above downgrade thresholds on Q3 2026 call summaries) have the thinnest ratings cushion. AES being taken private in December 2026 — explicitly because growth capex would otherwise force a dividend cut or major equity — is the tell on public-market funding costs for developers.</p></div>
+</div>
+<p>Load quality separates names as much as funding. Signed agreements with minimum bills and take-or-pay terms — Southern's 10 GW signed with 15-year-plus data-centre terms and minimum bills covering incremental cost; AEP's 84 GW contracted-by-2031 claim; WEC's very-large-customer tariff with full cost commitment — are underwritable. Pipelines awaiting conversion, such as Duke's 15.4 GW late-stage data-centre pipeline targeted to convert by mid-2027, are options. The screen below scores contracted quality explicitly for this reason.</p>
+</section>
+
+<section id="regulation"><div class="kicker">Regulation</div><h2>Allowed ROE is not rising to meet bond yields</h2>
+<p>Average authorised electric ROE was 9.77% for 2025 general rate cases and 9.84% across all 2025 electric cases (S&amp;P Global RRA). Against a ~5.2% 10-year Treasury, that is a spread of roughly 460bp (calculated) — far narrower than in the zero-rate era. Commissions are reluctant to raise headline profit rates while bills compound: investor-owned utilities requested about $18bn of rate increases in 2025, regulators approved 66% of requested dollars (64% on average over 2021–25, versus 52% in prior decades), and residential prices rose 33% nominally from 2019 to 2025. High approval rates support near-term recovery and simultaneously raise the political risk that the next case goes the other way. Affordability is now the binding regulatory constraint.</p>
+<p>Authorised ROE is an opportunity, not a guarantee. Earned returns typically run 50–150bp below authorised when capex and inflation outpace rate-case timing (illustrative magnitudes; direction well evidenced). Lag mitigants — forecast test years, riders and trackers, formula rates, multi-year plans, construction work in progress in rate base where allowed — each shift risk to customers and attract scrutiny. Jurisdiction therefore dominates sector beta: the June 2025 RRA snapshot ranked Alabama, Florida, Georgia and Pennsylvania constructive and Connecticut and Maryland not so much, with California and Southeast authorised ROEs above 10% and New England/New York near 9.3%. That ranking is dated and commission composition changes; the name-level work checks current orders rather than relying on it. Wildfire in California, storm hardening in Florida and the Gulf, and data-centre cost allocation in Virginia/PJM, Texas, Georgia, Indiana and Ohio now swamp national averages.</p>
+<div class="callout"><h3>The regulatory question that matters most</h3><p>Who pays for large-load interconnection — the hyperscaler through minimum bills, exit fees and curtailment terms, or residential customers through socialised network costs? FERC's December 2025 co-located-load order in PJM, state very-large-customer tariffs, and the first affordability backlash cases will decide whether load growth is earnings-accretive or politically toxic. Signed minimum-bill structures are the observable answer, name by name.</p></div>
+</section>
+
+<section id="rates"><div class="kicker">Rates &amp; valuation</div><h2>Growth at a full price, defence at a discount that no longer exists</h2>
+<p>The Fed raised the funds target 25bp on 9 December 2026 to 4.00–4.25%, and the December SEP median projects 4.6% at end-2027 — further hikes, not cuts — with longer-run neutral at 3.4%. The 10-year Treasury ended the year around 5.2% (intraday reports 5.14–5.21% on 31 December). For a leveraged, capex-heavy sector that must issue both debt and equity continuously, that is the cost-of-capital backdrop against which every plan above must be financed.</p>
+<table><caption>Sector valuation, late December 2026 (reported; calculated where shown)</caption>
+<tr><th>Metric</th><th class="num">Level</th><th>Context</th></tr>
+<tr><td>Forward P/E</td><td class="num">~16.8×</td><td>Range 16.7–16.8× across providers; S&amp;P 500 ~16.9× on the same basis</td></tr>
+<tr><td>Utilities / market multiple</td><td class="num">~0.99×</td><td>Calculated; average since 2016 is 0.96× (range 0.82–1.17)</td></tr>
+<tr><td>Dividend yield</td><td class="num">~2.9%</td><td>Median since 2011 about 3.4%; low percentile on long histories</td></tr>
+<tr><td>Yield minus 10-year</td><td class="num">−2.3pp</td><td>Calculated: 2.9 − 5.2. Growth must justify total return</td></tr>
+<tr><td>Price / book</td><td class="num">~2.1–2.2×</td><td>Median since 2011 about 2.0×</td></tr>
+<tr><td>Free-cash-flow yield</td><td class="num">−3.2%</td><td>Median since 2011 −2.1%; the capex supercycle is externally funded</td></tr>
+<tr><td>Authorised ROE spread</td><td class="num">~460bp</td><td>Calculated: 9.77% authorised minus ~5.2% 10-year</td></tr>
+</table>
+<p>Rate sensitivity is empirical, not theoretical. A 2021–26 weekly regression controlling for the market associates a 100bp rise in the 10-year with about a 5.3% utilities total-return hit; one December 2026 analysis of 2026 alone estimated roughly double that, about 11% per 100bp, in a year when yields spiked toward 5.3%. Treat the range, not a point: a further 100bp costs roughly 5–11% of price, against a 2.9% yield. Defensive history deserves the same haircut. XLU's long-run beta is about 0.46, yet it fell 42.5% in 2007–09 and 35.4% in February–March 2020 — worse than the S&amp;P 500 in that window. Utilities defend best in growth scares with falling yields (2011, 2018, 2022) and worst in liquidity and rate shocks. With the Fed projecting hikes into 2027, the historical defensive prior should be discounted until yields peak.</p>
+<p>Inside the sector, averages hide a two-tier market: regulated names mostly traded 17–21× 2027E EPS in late December, California names near 9× on wildfire discount, merchant names lower on EBITDA/FCF bases. Stock selection dominates sector beta — which is the argument for the screen, and against buying the sector multiple outright.</p>
+</section>
+
+<section id="subsectors"><div class="kicker">Subsectors</div><h2>Rankings: contracted scarcity first, litigation last</h2>
+<table><caption>Subsector ranking (desk opinion, 12-month horizon)</caption>
+<tr><th class="num">Rank</th><th>Subsector</th><th>Stance</th><th>Why</th></tr>
+<tr><td class="num">1</td><td>Contracted nuclear / merchant</td><td>Selective build</td><td>20-year hyperscaler PPAs on existing fleets; scarcity pricing; uprates are the near-term value, SMRs option value only. PPA prices undisclosed — underwrite volume and tenor, not invented $/MWh.</td></tr>
+<tr><td class="num">2</td><td>T&amp;D wires (pure)</td><td>Selective build</td><td>Transmission/distribution rate base is the most reliably recovered capex; cheapest quality multiples in the sector; no commodity exposure.</td></tr>
+<tr><td class="num">3</td><td>Constructive-jurisdiction regulated</td><td>Selective build on weakness</td><td>Signed large-load agreements plus timely recovery; entry multiple decides, several names already capitalize the load.</td></tr>
+<tr><td class="num">4</td><td>Transmission-heavy regulated</td><td>Market-weight-plus</td><td>765kV backbones and FERC formula rates are tollbooths; FERC ROE decisions are the swing factor, as Eversource's 2026 guide cut showed.</td></tr>
+<tr><td class="num">5</td><td>Gas utilities</td><td>Market-weight, quality only</td><td>Atmos is the compounder; gas-system capex in the Northeast/Mid-Atlantic carries affordability and policy risk.</td></tr>
+<tr><td class="num">6</td><td>Renewables platforms</td><td>Market-weight</td><td>NextEra and Brookfield Renewable are the investable platforms; AES's take-private marks public funding costs for developers.</td></tr>
+<tr><td class="num">7</td><td>Water</td><td>Underweight at price</td><td>American Water at ~23× 2027E with merger integration; 7–9% dividend growth does not clear a ~5% 10-year at this entry.</td></tr>
+<tr><td class="num">8</td><td>California wildfire-exposed</td><td>Special situations only</td><td>Single-digit P/Es because the tail is legal, not operational. Size must survive the liability-cap outcome.</td></tr>
+</table>
+<p>Adjacent industrials sit above this ranking as expressions of the same cycle: GEV (turbines/grid equipment, Buy 7/10, $1,200, inside its ≤$875 gate at $796.68) and Eaton (distribution/cooling bottleneck, Buy 6/10, $400, accumulate ≤$310 recommended) sell the build-out rather than finance it, without rate-case lag. They are already desk Buys; this report changes neither rating nor gate.</p>
+</section>
+
+<section id="screen"><div class="kicker">Screen</div><h2>28 names, scored; AES has left the building</h2>
+<p>The screen covers 28 names at 31 December 2026 closes. AES was taken private on 2 December 2026 at $15.00 cash and delisted — any screen still showing it is stale — leaving 27 ranked names plus GEV and Eaton as adjacent industrials. Forward P/E is desk arithmetic on company guidance (price divided by 2027E EPS where guided, otherwise guidance grown at the guided CAGR; merchant names shown on EBITDA/FCF bases, not forced into P/E), not consensus. Yield is annualised declared dividend divided by close. Scores are desk opinion, 0–20 each across growth, value, quality/funding, contracted/regulatory position, and risk (inverse — higher is safer), totalling 100. A high score with a low value mark, Southern being the case in point, means a good company at a full price: the entry level, not the score, governs action.</p>
+<table><caption>Screen and scoring at 31 Dec 2026 closes (scores desk opinion /100; P/E and yield calculated approximations)</caption><tr><th class="num">Rank</th><th>Ticker</th><th class="num">Close</th><th class="num">Fwd P/E ~</th><th class="num">Yield ~</th><th>EPS CAGR guide</th><th class="num">Score</th><th>Action</th></tr>
+<tr><td class='num'>1</td><td><strong>CEG</strong> Constellation</td><td class='num'>$267.20</td><td class='num'>21.1×</td><td class='num'>0.6%</td><td>&gt;20% base EPS &#x27;26-&#x27;29 targeted</td><td class='num'>82</td><td>Desk Buy 6/10, $345</td></tr>
+<tr><td class='num'>2</td><td><strong>EXC</strong> Exelon</td><td class='num'>$43.17</td><td class='num'>14.1×</td><td class='num'>3.9%</td><td>5-7% near top end</td><td class='num'>82</td><td>Staged rec only</td></tr>
+<tr><td class='num'>3</td><td><strong>PEG</strong> PSEG</td><td class='num'>$73.60</td><td class='num'>15.9×</td><td class='num'>3.6%</td><td>6-8% thru &#x27;30</td><td class='num'>82</td><td>Staged rec only</td></tr>
+<tr><td class='num'>4</td><td><strong>SRE</strong> Sempra</td><td class='num'>$76.54</td><td class='num'>14.2×</td><td class='num'>3.4%</td><td>7-9% long term</td><td class='num'>80</td><td>Staged rec only</td></tr>
+<tr><td class='num'>5</td><td><strong>VST</strong> Vistra</td><td class='num'>$138.68</td><td class='num'>n/a*</td><td class='num'>0.7%</td><td>EBITDA growth guided</td><td class='num'>78</td><td>Satellite rec only</td></tr>
+<tr><td class='num'>6</td><td><strong>SO</strong> Southern Company</td><td class='num'>$92.63</td><td class='num'>18.9×</td><td class='num'>3.3%</td><td>8-9% thru &#x27;28</td><td class='num'>78</td><td>Desk Hold 5/10, $98</td></tr>
+<tr><td class='num'>7</td><td><strong>FE</strong> FirstEnergy</td><td class='num'>$44.92</td><td class='num'>15.4×</td><td class='num'>4.1%</td><td>6-8% near top</td><td class='num'>76</td><td>Staged rec only</td></tr>
+<tr><td class='num'>8</td><td><strong>PPL</strong> PPL Corp</td><td class='num'>$32.63</td><td class='num'>15.5×</td><td class='num'>3.5%</td><td>7-9% thru &#x27;30</td><td class='num'>76</td><td>Staged rec only</td></tr>
+<tr><td class='num'>9</td><td><strong>AEP</strong> American Electric</td><td class='num'>$123.77</td><td class='num'>17.9×</td><td class='num'>3.1%</td><td>9-11% &#x27;27-&#x27;31</td><td class='num'>76</td><td>Quality on weakness</td></tr>
+<tr><td class='num'>10</td><td><strong>DUK</strong> Duke Energy</td><td class='num'>$127.08</td><td class='num'>17.7×</td><td class='num'>3.4%</td><td>5-7% thru &#x27;30</td><td class='num'>74</td><td>Quality on weakness</td></tr>
+<tr><td class='num'>11</td><td><strong>CMS</strong> CMS Energy</td><td class='num'>$69.40</td><td class='num'>16.8×</td><td class='num'>3.3%</td><td>6-8%, 7% or better</td><td class='num'>74</td><td>Quality on weakness</td></tr>
+<tr><td class='num'>12</td><td><strong>NEE</strong> NextEra</td><td class='num'>$82.25</td><td class='num'>19.2×</td><td class='num'>3.0%</td><td>8%+ thru &#x27;32/&#x27;35</td><td class='num'>74</td><td>Quality on weakness</td></tr>
+<tr><td class='num'>13</td><td><strong>ATO</strong> Atmos Energy</td><td class='num'>$163.60</td><td class='num'>17.9×</td><td class='num'>2.7%</td><td>6-8% thru FY31</td><td class='num'>73</td><td>Quality on weakness</td></tr>
+<tr><td class='num'>14</td><td><strong>ED</strong> ConEd</td><td class='num'>$115.80</td><td class='num'>17.8×</td><td class='num'>3.1%</td><td>6-7% thru &#x27;30</td><td class='num'>72</td><td>Quality on weakness</td></tr>
+<tr><td class='num'>15</td><td><strong>BEP</strong> Brookfield Renewable</td><td class='num'>$36.90</td><td class='num'>16.9×</td><td class='num'>4.3%</td><td>10%+ FFO/unit targeted</td><td class='num'>72</td><td>Quality on weakness</td></tr>
+<tr><td class='num'>16</td><td><strong>WEC</strong> WEC Energy</td><td class='num'>$116.00</td><td class='num'>19.3×</td><td class='num'>3.3%</td><td>7-9%+ thru &#x27;31</td><td class='num'>72</td><td>Priced-in load</td></tr>
+<tr><td class='num'>17</td><td><strong>AEE</strong> Ameren</td><td class='num'>$107.31</td><td class='num'>18.5×</td><td class='num'>2.8%</td><td>8-10% &#x27;27-&#x27;31</td><td class='num'>71</td><td>Priced-in load</td></tr>
+<tr><td class='num'>18</td><td><strong>TLN</strong> Talen Energy</td><td class='num'>$432.75</td><td class='num'>n/a*</td><td class='num'>0.0%</td><td>~26% EBITDA growth &#x27;27E mid</td><td class='num'>70</td><td>Small satellite only</td></tr>
+<tr><td class='num'>19</td><td><strong>XEL</strong> Xcel Energy</td><td class='num'>$78.56</td><td class='num'>17.3×</td><td class='num'>3.0%</td><td>9%+ thru &#x27;31</td><td class='num'>69</td><td>Quality on weakness</td></tr>
+<tr><td class='num'>20</td><td><strong>ETR</strong> Entergy</td><td class='num'>$104.55</td><td class='num'>20.7×</td><td class='num'>2.6%</td><td>&gt;8% thru &#x27;30/&#x27;35</td><td class='num'>69</td><td>Priced-in load</td></tr>
+<tr><td class='num'>21</td><td><strong>D</strong> Dominion</td><td class='num'>$65.65</td><td class='num'>17.4×</td><td class='num'>4.1%</td><td>5-7% standalone</td><td class='num'>67</td><td>Merger security</td></tr>
+<tr><td class='num'>22</td><td><strong>NI</strong> NiSource</td><td class='num'>$42.63</td><td class='num'>18.9×</td><td class='num'>2.7%</td><td>10-11% incl. GenCo claim</td><td class='num'>65</td><td>Priced-in / novelty</td></tr>
+<tr><td class='num'>23</td><td><strong>AWK</strong> American Water</td><td class='num'>$151.26</td><td class='num'>23.0×</td><td class='num'>2.4%</td><td>7-9% EPS &amp; div</td><td class='num'>64</td><td>Avoid chasing</td></tr>
+<tr><td class='num'>24</td><td><strong>ES</strong> Eversource</td><td class='num'>$68.73</td><td class='num'>13.9×</td><td class='num'>4.6%</td><td>5-7% thru &#x27;30</td><td class='num'>63</td><td>Revisit lower</td></tr>
+<tr><td class='num'>25</td><td><strong>WTRG</strong> Essential Utilities</td><td class='num'>$45.94</td><td class='num'>20.0×</td><td class='num'>3.1%</td><td>5-7%</td><td class='num'>59</td><td>Merger arb</td></tr>
+<tr><td class='num'>26</td><td><strong>PCG</strong> PG&amp;E</td><td class='num'>$14.49</td><td class='num'>8.1×</td><td class='num'>2.1%</td><td>~9-10% near term</td><td class='num'>58</td><td>Legislative option only</td></tr>
+<tr><td class='num'>27</td><td><strong>EIX</strong> Edison International</td><td class='num'>$64.00</td><td class='num'>9.9×</td><td class='num'>5.8%</td><td>5-7% core thru &#x27;30</td><td class='num'>57</td><td>Litigation binary</td></tr>
+</table><p class="note">* Merchant names guide EBITDA/FCF, not EPS (VST ~9.9× 2027E FCF/share approx.; TLN EBITDA-guided); CEG P/E on 2026 adjusted guidance; BEP on LTM FFO/unit. AES excluded — taken private 2 Dec 2026 at $15.00, delisted.</p>
+<p class="note">Full screen, scoring, scenarios and watchlist with formulas are in the companion workbook; rankings and watchlist are also delivered as CSV. Guidance is management's, not verified outcome. PPA prices are undisclosed in every hyperscaler nuclear deal; pipeline gigawatts are not contracted load.</p>
+</section>
+
+<section id="ideas"><div class="kicker">Ideas</div><h2>Top staged ideas — levels, not chases</h2>
+<p>Ranked by growth-per-multiple with funding quality. Entry is the accumulate level, add the second tranche. All levels are recommendations only; no gates are installed by this report, and sizing remains the CIO's call.</p>
+<table><caption>Staged ideas at 31 December 2026 closes</caption>
+<tr><th>Name</th><th class="num">Close</th><th class="num">Accumulate ≤</th><th class="num">Add ≤</th><th>Underwrite</th></tr>
+<tr><td><strong>CEG</strong> Constellation — desk Buy 6/10, $345</td><td class="num">$267.20</td><td class="num">$250</td><td class="num">$225</td><td>+29.1% to desk target (calculated) before 0.6% yield. Microsoft 20-yr Crane restart PPA, Meta 20-yr Clinton PPA, Calpine closed Jan 2026 (~55 GW fleet). Thesis-break: Crane NRC denial/delay beyond 2028 or Calpine leverage not falling.</td></tr>
+<tr><td><strong>EXC</strong> Exelon</td><td class="num">$43.17</td><td class="num">$38</td><td class="num">$34</td><td>~12.4×/11.1× at entry, ~4.4% yield. Cheapest quality wires; 7.9% rate-base CAGR, 5–7% EPS growth near top end. The defensive first buy.</td></tr>
+<tr><td><strong>PEG</strong> PSEG</td><td class="num">$73.60</td><td class="num">$65</td><td class="num">$58</td><td>~14×, ~4.1% yield at entry. No-equity funding, 6–8% growth, Salem/Hope Creek nuclear upside not in the multiple.</td></tr>
+<tr><td><strong>SRE</strong> Sempra</td><td class="num">$76.54</td><td class="num">$68</td><td class="num">$60</td><td>~12.6× 2027E at entry. Oncor-led 7–9% growth at a conglomerate discount; SI Partners stake-sale closing is the catalyst check.</td></tr>
+<tr><td><strong>FE</strong> FirstEnergy</td><td class="num">$44.92</td><td class="num">$40</td><td class="num">$36</td><td>~13.7×, ~4.7% yield at entry. 7.9 GW contracted data-centre load; governance/rate-case discount must be earned away.</td></tr>
+<tr><td><strong>PPL</strong> PPL Corp</td><td class="num">$32.63</td><td class="num">$29</td><td class="num">$26</td><td>~13.8× 2027E at entry. 7–9% growth raised November 2026; Kentucky large-load execution is the proof point.</td></tr>
+<tr><td><strong>VST</strong> Vistra (satellite)</td><td class="num">$138.68</td><td class="num">$120</td><td class="num">$105</td><td>Meta 2,609 MW and AWS 1,200 MW contracted; hedged ~100%/98%/78% for 2026/27/28; buyback-led returns. Satellite beside CEG, not a substitute.</td></tr>
+<tr><td><strong>SO</strong> Southern — desk Hold 5/10, $98</td><td class="num">$92.63</td><td class="num">$85 (add only)</td><td class="num">—</td><td>+5.8% to target plus 3.3% yield at close. Best contracted large-load book at 18.9×; at ≤$85 yield ~3.6% plus 8%-class growth clears the bar. Do not chase headlines at 19×.</td></tr>
+</table>
+<p>Quality regulated on deeper weakness: Duke ≤$115, AEP ≤$110, NextEra ≤$72 (buying NextEra is also buying Dominion's assets under the 0.8138× merger terms), WEC ≤$100, Ameren ≤$95, Xcel ≤$68, CMS ≤$60, ConEd ≤$100, Atmos ≤$145, Brookfield Renewable ≤$32. Talen only ≤$360 (add ≤$320) and smaller than Vistra, given single-asset concentration on Susquehanna despite the Amazon 1,920 MW contract through 2042. Special situations, sized as such: Edison International ≤$55 only with wildfire-reform progress (AB1054 cap math ~$11/share pre-tax), PG&amp;E ≤$12 only as a legislative option. Dominion and Essential Utilities are merger spreads, not investments.</p>
+</section>
+
+<section id="traps"><div class="kicker">Traps</div><h2>Value traps and priced-in load</h2>
+<div class="grid2">
+<div class="card"><h3>Cheap for a legal reason</h3><p><strong>PG&amp;E (8.1×) and Edison International (9.9×)</strong> are litigation and legislative binaries with a utility attached. Edison's Eaton Fire exposure turns on the AB1054 imprudence cap of about $4.3bn (~$11.17/share pre-tax) and uncapped risk if the framework fails; PG&amp;E cut 2027 capex by $2bn on financing costs with authorised ROE stepping down to 9.98%. Earnings are not the constraint; liability law is.</p></div>
+<div class="card"><h3>Great companies, wrong entry</h3><p><strong>Entergy (20.7×), WEC (19.3×), Ameren (18.5×) and NiSource (18.9×)</strong> already capitalize Meta, Microsoft and Oracle load in guidance and multiple. Any ESA slippage, equity-issuance surprise or affordability backlash de-rates two turns quickly. NiSource's 10–11% CAGR claim rests on a novel GenCo structure that must be underwritten, not assumed.</p></div>
+<div class="card"><h3>Premium without torque</h3><p><strong>American Water at ~23× 2027E</strong> offers water-compounder quality and PFAS capex, but no data-centre torque, merger integration with Essential, and a 2.4% yield against a ~5% Treasury. Defensive ballast only at a discount not currently offered.</p></div>
+<div class="card"><h3>Yield as compensation</h3><p><strong>Eversource's 4.6% yield</strong> pays for a FERC transmission ROE cut that already reduced 2026 guidance, Connecticut regulatory friction and Aquarion sale execution. <strong>Dominion's 4.1%</strong> is NextEra stock in escrow. Neither yield is a gift; revisit Eversource ≤$60.</p></div>
+</div>
+</section>
+
+<section id="etfs"><div class="kicker">ETFs</div><h2>XLU is the preferred vehicle; the others are near-substitutes</h2>
+<table><caption>Utilities ETFs, holdings/yields late December 2026 (reported; yield definitions differ)</caption>
+<tr><th>ETF</th><th class="num">Expense</th><th class="num">Holdings</th><th class="num">Top-10</th><th>Read</th></tr>
+<tr><td><strong>XLU</strong> State Street</td><td class="num">0.08%</td><td class="num">~30</td><td class="num">~59%</td><td><strong>Preferred vehicle</strong> for a sector allocation: liquidity, options, S&amp;P 500 purity. Cost is concentration — NextEra alone ~13%.</td></tr>
+<tr><td><strong>VPU</strong> Vanguard</td><td class="num">0.09%</td><td class="num">~68</td><td class="num">~52%</td><td>Broader large/mid/small exposure at essentially XLU's fee; 97% overlap with FUTY, 89% with XLU.</td></tr>
+<tr><td><strong>FUTY</strong> Fidelity</td><td class="num">0.084%</td><td class="num">~61–66</td><td class="num">~53%</td><td>Near-twin of VPU; choose between them on platform, not thesis.</td></tr>
+<tr><td><strong>IDU</strong> iShares</td><td class="num">0.37%</td><td class="num">~46–47</td><td class="num">~51%</td><td>Impure: ~12.7% environmental &amp; facilities services (Waste Management top-5) and a fee 29bp above XLU/FUTY (calculated). Needs a specific reason.</td></tr>
+</table>
+<p>None of the four isolates regulated T&amp;D rate-base growth: all hold merchant/nuclear, renewables-heavy and gas/water names. A regulated-pure expression requires single names from the staged list above. For tactical sector weight while waiting for entry levels, XLU; for a permanent broader sleeve, VPU or FUTY are equivalent substitutes.</p>
+</section>
+
+<section id="scenarios"><div class="kicker">Scenarios</div><h2>30 / 45 / 25 — and the maths is not heroic</h2>
+<div class="scen">
+<div class="card"><div class="pct">30%</div><h3>Constructive · +18%</h3><p>10-year falls toward 4.5%, capex plans convert, large-load ESAs energise on schedule, commissions approve recovery. Return ≈ 2.9% yield + 8% EPS growth + ~7% re-rating (opinion, additive approximation).</p></div>
+<div class="card"><div class="pct">45%</div><h3>Middle · +9%</h3><p>Load growth real but slower than queues imply, 10-year stays near 5%, earned ROE trails authorised by lag, multiples hold. Return ≈ 2.9% + 6.5% − 0.4%.</p></div>
+<div class="card"><div class="pct">25%</div><h3>Risk · −12%</h3><p>Fed hikes into 2027 per SEP, 10-year above 5.5%, affordability backlash trims capex/ROE, equity issuance at compressed multiples. Return ≈ 2.9% + 4% − 18.9% de-rating.</p></div>
+</div>
+<div class="callout"><h3>Probability-weighted return (calculated)</h3><p>0.30 × (+18%) + 0.45 × (+9%) + 0.25 × (−12%) = 5.40 + 4.05 − 3.00 = <strong>+6.45%</strong> over twelve months (opinion inputs, arithmetic shown). That is a positive but unspectacular expected return for equity risk at a 5.2% risk-free rate — exactly what Market-Weight-plus at 6/10 conviction means. The distribution improves materially at the staged entry levels above, which is the whole strategy: the sector is a buy on weakness, not a chase at the multiple.</p></div>
+</section>
+
+<section id="portfolio"><div class="kicker">Portfolio</div><h2>Underweight the sector, overweight the build-out</h2>
+<p>Direct utilities exposure is about <strong>2.1% of the portfolio</strong> (calculated: roughly $35.3k of Southern Company on a ~$1.709M base including cash, latest export). Fund look-through adds an estimated further ~0.6–1.0 percentage points (estimated, method: broad-fund utilities weights applied to fund holdings; not a verified holdings-level pull), putting total utilities exposure under ~3.5% — below a broad-market utilities weight and well below the portfolio's indirect power-cycle torque through GEV, Eaton-adjacent industrials exposure, GRID, and the hyperscaler/AI chain that is driving the load in the first place. In economic terms the book is long the build-out and short the regulated financing of it. That has been the right shape while equipment scarcity earns more than rate base; it leaves room to add regulated ballast at levels without doubling the same factor.</p>
+<p>The staged path that fits the existing book: first, Constellation adds only on merchant-multiple compression toward the accumulate level, complementing rather than duplicating GEV; second, one wires name (Exelon or PSEG) as the defensive regulated leg, funded from cash reserve discipline rather than by selling growth; third, Southern adds only at or below $85. Dividend growth, a stated portfolio pillar, is served by EXC/PEG/FE yields of 3.6–4.1% at current prices rising to roughly 4.1–4.7% at entry levels — income bought at a discount rather than chased at 19×. No desk ratings or installed gates change: GEV's ≤$875 gate remains the live in-zone industrial gate, and every utilities level in this report is recommendation only until the CIO installs it.</p>
+</section>
+
+<section id="checkpoints"><div class="kicker">Checkpoints</div><h2>What to watch, and what breaks the thesis</h2>
+<table><caption>Checkpoints (reported dates where given)</caption>
+<tr><th>Checkpoint</th><th>Why it matters</th></tr>
+<tr><td>Jan 2027 FOMC (26–27 Jan) and 10-year path</td><td>SEP median implies hikes in 2027; sector return is hostage to the long end until yields peak.</td></tr>
+<tr><td>MISO data-centre energisations 2026–27 (8–14 GW expected)</td><td>The near-term falsification test for high-load forecasts.</td></tr>
+<tr><td>PJM large-load tariff / capacity auction; ERCOT revised long-term forecast</td><td>Who pays for interconnection; whether raw requests get haircut to firm load.</td></tr>
+<tr><td>Duke pipeline conversion by mid-2027; NextEra/Dominion merger close H2 2027</td><td>Pipeline-to-contract conversion and merger execution in two quality names.</td></tr>
+<tr><td>Crane restart NRC review (targeted H2 2027); Vistra Meta deliveries from late 2026</td><td>Contracted-nuclear ramp proof points for CEG/VST.</td></tr>
+<tr><td>2027 rate cases: approved vs requested $, authorised ROE vs 9.77%</td><td>Affordability backlash would show here first.</td></tr>
+<tr><td>EEI/RRA capex revisions; EIA STEO Texas/PJM load revisions</td><td>Whether $262–276bn 2027 capex planning levels hold.</td></tr>
+<tr><td>California wildfire reform; Edison/PG&amp;E proceedings</td><td>Converts litigation binaries into underwritable utilities, or confirms the trap.</td></tr>
+</table>
+<p><strong>Thesis-breaks.</strong> Sector: commissions systematically trimming capex or authorised ROE on affordability grounds; signed large-load agreements slipping by years; 10-year sustainably above ~5.5% with equity issuance forced at compressed multiples. Name-level: Crane NRC denial or delay beyond 2028 (CEG); Calpine leverage not falling (CEG); FERC ROE cuts spreading (transmission-heavy names); wildfire framework failure in California (EIX/PCG). None is triggered at publication.</p>
+</section>
+
+<section id="sources"><div class="kicker">Appendix</div><h2>Sources &amp; open questions</h2>
+<p>All references are collected here; the report body carries no inline citation tags. Figures labelled reported are as published by the cited source; calculated figures show their arithmetic in the text; estimated figures are forecasts, guidance or scenarios; stance, scores, rankings and entry levels are desk opinion. Company guidance is management's forward-looking statement, not verified outcome. Forward P/E and yield are calculated approximations on guidance and declared dividends, not consensus. PPA prices are undisclosed in hyperscaler nuclear deals. Cells flagged approximate in the underlying research files rest on secondary summaries and should be verified against primary filings before any trade.</p>
+<h3>Demand, regulation, rates, valuation</h3>
+<ul class="sources">
+<li>EIA, AEO2026 press release and narrative, 8 Apr 2026; Today in Energy (data-centre servers), 19 May 2026 — eia.gov</li>
+<li>EIA, Short-Term Energy Outlook, Sep and Dec 2026 vintages — eia.gov/outlooks/steo</li>
+<li>EIA, Electricity in the U.S. (2025 generation mix), accessed Dec 2026 — eia.gov/energyexplained</li>
+<li>NERC, 2025 Long-Term Reliability Assessment release, 29 Jan 2026; industry webinar 19 Feb 2026 — nerc.com</li>
+<li>PJM, Critical Issue Fast Path large-load problem statement, 1 Oct 2025; Annual Report 2025 planning — pjm.com</li>
+<li>MISO, 2026 Long-Term Load Forecast summary, 13 Apr 2026; Futures Series 2, Jun/Sep 2026 — misoenergy.org</li>
+<li>ERCOT, CEO update / preliminary long-term load forecast, 21 Apr 2026 — ercot.com</li>
+<li>Berkeley Lab, U.S. Data Center Energy Usage Report: 2025 Update, Jun 2026; Queued Up 2026, May 2026; Retail Electricity Price Trends 2026, Apr/Jul 2026 — lbl.gov</li>
+<li>IEA, Energy and AI, Apr 2025; Key Questions on Energy and AI update, 16 Apr 2026 — iea.org</li>
+<li>Grid Strategies, National Load Growth Report, Nov 2025 — gridstrategiesllc.com</li>
+<li>FERC, Major Orders (Order 2023; Order 1920/A/B) — ferc.gov</li>
+<li>EEI, Industry Capital Expenditures, updated Mar 2026 (functional split Sep 2026) — eei.org</li>
+<li>S&amp;P Global Regulatory Research Associates, quarterly rate-case update, Jun 2026 (authorised ROE, capex compilations)</li>
+<li>CBO, Overview of Electric Transmission, Aug 2026 — cbo.gov</li>
+<li>Federal Reserve FOMC decision and Summary of Economic Projections, 9 Dec 2026; Treasury yields late Dec 2026 (WSJ/LSEG intraday reports; ~5.2% anchor, daily par close not pulled)</li>
+<li>Valuation: FactSet via AYK Research utilities, Dec 2026; Siblis Research utilities valuation, Nov 2026; Filings Report utilities sector, 31 Dec 2026; State Street XLU fund page, 30 Dec 2026</li>
+<li>Rate sensitivity and defensive history compilations, Oct–Dec 2026 (regression and drawdown windows as cited in research file)</li>
+<li>ETF data: State Street (XLU), Vanguard (VPU), iShares (IDU), Fidelity (FUTY) fund pages/fact sheets, Sep–Dec 2026</li>
+</ul>
+<h3>Companies</h3>
+<ul class="sources">
+<li>Prices: Finnhub closes, 31 Dec 2026. Yield cross-checks: Dec 2026 dividend screens (secondary).</li>
+<li>Southern Q4 2025 release/call and Jun 2026 shareholder deck; Duke Q2/Q3 2026 releases; NextEra 8-K 8 Dec 2025, Sep 2026 investor presentation, NextEra/Dominion merger release 18 May 2026</li>
+<li>Exelon Q1/Q3 2026 releases (SEC); Xcel Q3 2026 release; PG&amp;E Q2/Q3 2026 decks (SEC); Edison International Q3 2026 and 10 Dec 2026 dividend declaration</li>
+<li>PSEG 2026 fact sheet and Nov 2026 presentation; AEP Q1/Q3 2026 releases; FirstEnergy Feb and Q3 2026 releases; Entergy Q1/Q3 2026 calls and releases</li>
+<li>CMS Q3 2026 call; WEC Q3 2026 call and Dec 2026 presentation; Eversource Feb/May/Nov 2026 releases; PPL Q3 2026 release 6 Nov 2026; Ameren Q3 2026 call</li>
+<li>AES definitive agreement 2 Mar 2026 and closing 8-K 2 Dec 2026 (taken private, delisted)</li>
+<li>Sempra 2025 results and Q1/Q3 2026 releases; NiSource Q3 2026 (secondary summary); Atmos Q4 FY26 presentation 5 Nov 2026</li>
+<li>American Water Q3 2026 release 28 Oct 2026 and Essential merger terms Oct 2025</li>
+<li>Constellation Microsoft/Crane 8-K 20 Sep 2024 (SEC), Meta/Clinton Jun 2025, Q3 2026 release 9 Nov 2026, Calpine close 7 Jan 2026</li>
+<li>Vistra Meta PPAs 9 Jan 2026, Q3 2026 release 6 Nov 2026; Talen Amazon expansion 8-K 11 Jun 2025 (SEC), Q3 2026</li>
+<li>Brookfield Renewable Q3 2026 call 4 Nov 2026; Fortis/ITC Q3 2026; ConEd Jan 2026 rate plans and 2026 guidance (company releases via summaries)</li>
+</ul>
+<h3>Open questions and gaps</h3>
+<ul class="sources">
+<li>Treasury daily par yield close for 31 Dec 2026 not pulled; ~5.2% anchor from intraday range 5.14–5.21%.</li>
+<li>No audited sector-wide rate-base total/CAGR from primary EEI/RRA tables; ~11% is a guidance compilation.</li>
+<li>December 2026 RRA jurisdiction rankings not verified; June 2025 snapshot used and dated as such.</li>
+<li>Same-date issuer SEC yields for VPU/FUTY not verified; yield definitions differ across ETFs.</li>
+<li>Uranium/coal delivered fuel costs and fleet $/MWh not pulled. Post-2025-policy EV/heat-pump TWh on a primary basis not verified.</li>
+<li>Fund look-through utilities weight is an estimate, not a holdings-level pull. Company signed-vs-announced large-load GW verified only where research files cite agreements.</li>
+<li>Several company cells rest on secondary summaries (flagged in research files); verify against 8-K/10-Q primaries before trading, including Constellation's reported Oct 2026 Google/Amazon packages and Vistra's Perry delivery start.</li>
+</ul>
+<footer>Portfolio Intelligence — Utilities Sector Intelligence, 31 December 2026. Desk ratings maintained: CEG Buy 6/10 $345; SO Hold 5/10 $98; GEV Buy 7/10 $1,200 (installed gate ≤$875); ETN Buy 6/10 $400. All other names unrated; entry levels are recommendations only, not installed gates. This report is research for the CIO's decision; execution and sizing remain his.</footer>
+</section>
+
+</div>
+<script>
+(function(){var root=document.documentElement;
+try{if(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches){root.setAttribute("data-theme","dark");}}catch(e){}
+document.getElementById("themeBtn").addEventListener("click",function(){root.setAttribute("data-theme",root.getAttribute("data-theme")==="dark"?"light":"dark");});
+document.getElementById("dlBtn").addEventListener("click",function(){var b=new Blob(["<!doctype html>\n"+document.documentElement.outerHTML],{type:"text/html"});var u=URL.createObjectURL(b);var a=document.createElement("a");a.href=u;a.download="utilities-sector-intelligence-december-2026.html";document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},2000);});
+})();
+</script></body></html>
