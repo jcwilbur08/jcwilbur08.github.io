@@ -1,30 +1,39 @@
 {
  "episodes": [
   {
-   "title": "Real Estate Sector Intelligence — Scarcity is real. So is the discount rate.",
+   "title": "All 11 Sectors, One Page \u2014 The Capstone Map",
+   "date": "2027-01-01",
+   "duration": "6:21",
+   "hosts": "Muse & Alex",
+   "file": "podcasts/portfolio-intelligence-all-11-sectors-map-2027-01-01.mp3",
+   "summary": "Capstone one-page map of all 11 standalone sector packages (entries 201-203, 208, 211-217) against export-77 direct weights. Tech +9.3% prob-weighted/17.0% direct and Communication Services +7.6%/9.1% top expected return; Materials ~+6.5% with yield at 0% direct is the cleanest new sleeve; Discretionary -0.5% is 8.2% only because it is all AMZN. Only installed gates in zone: GEV $796.68 (\u2264$875) and CAT $567.74 (\u2264$670); next closest GOOGN -3.8% to \u2264$40 rec, QCOM -5.2% re-entry, GOOG/CEG -6.4%. TSM below former levels is not a fresh trigger (gates fired/executed November). Desk ratings/gates unchanged.",
+   "category": "Market Research"
+  },
+  {
+   "title": "Real Estate Sector Intelligence \u2014 Scarcity is real. So is the discount rate.",
    "date": "2026-12-31",
    "duration": "11:19",
    "hosts": "Muse & Alex",
    "file": "podcasts/portfolio-intelligence-real-estate-2026-12-31.mp3",
-   "summary": "Real Estate deep dive (32 names screened): Selective build/market-weight, staged, conviction 6/10, scenarios 30/45/25 (weighted +5.2%). Scarcity is real; so is the discount rate. Top staged rec-only: INVH ≤$24/≤$21, CCI ≤$80/≤$70, PLD ≤$115/≤$102, REG ≤$64/≤$57, O ≤$52/≤$47, EXR ≤$140/≤$125, DLR ≤$150/≤$132. No gates installed. Desk ratings/gates unchanged.",
+   "summary": "Real Estate deep dive (32 names screened): Selective build/market-weight, staged, conviction 6/10, scenarios 30/45/25 (weighted +5.2%). Scarcity is real; so is the discount rate. Top staged rec-only: INVH \u2264$24/\u2264$21, CCI \u2264$80/\u2264$70, PLD \u2264$115/\u2264$102, REG \u2264$64/\u2264$57, O \u2264$52/\u2264$47, EXR \u2264$140/\u2264$125, DLR \u2264$150/\u2264$132. No gates installed. Desk ratings/gates unchanged.",
    "category": "Market Research"
   },
   {
-   "title": "Materials Sector Intelligence — Tariffs moved the price. Supply hasn't moved yet.",
+   "title": "Materials Sector Intelligence \u2014 Tariffs moved the price. Supply hasn't moved yet.",
    "date": "2026-12-31",
    "duration": "13:36",
    "hosts": "Muse & Alex",
    "file": "podcasts/portfolio-intelligence-materials-2026-12-31.mp3",
-   "summary": "Materials deep dive (33 names screened): Selective build/market-weight, conviction 6/10, scenarios 30/45/25 (weighted +4.6% price, ~+6.5% with yield). Tariffs moved the price; supply hasn't moved yet. Top staged rec-only: CRH ≤$78/≤$68, WPM ≤$115/≤$100, FCX ≤$48/≤$42 (do not chase the Dec 31 print), LIN ≤$450/≤$410, VMC ≤$245/≤$220, PPG ≤$100/≤$90. Adjacent GRID/CAT/GEV desk views and CAT ≤$670 / GEV ≤$875 gates preserved. Desk ratings/gates unchanged.",
+   "summary": "Materials deep dive (33 names screened): Selective build/market-weight, conviction 6/10, scenarios 30/45/25 (weighted +4.6% price, ~+6.5% with yield). Tariffs moved the price; supply hasn't moved yet. Top staged rec-only: CRH \u2264$78/\u2264$68, WPM \u2264$115/\u2264$100, FCX \u2264$48/\u2264$42 (do not chase the Dec 31 print), LIN \u2264$450/\u2264$410, VMC \u2264$245/\u2264$220, PPG \u2264$100/\u2264$90. Adjacent GRID/CAT/GEV desk views and CAT \u2264$670 / GEV \u2264$875 gates preserved. Desk ratings/gates unchanged.",
    "category": "Market Research"
   },
   {
-   "title": "Energy Sector Intelligence — Buy the cash return, not the headline",
+   "title": "Energy Sector Intelligence \u2014 Buy the cash return, not the headline",
    "date": "2026-12-31",
    "duration": "12:11",
    "hosts": "Muse & Alex",
    "file": "podcasts/portfolio-intelligence-energy-2026-12-31.mp3",
-   "summary": "Energy deep dive: Selective/market-weight, conviction 6/10, scenarios 30/45/25 (weighted +5.7%). Buy the cash return, not the headline. Top staged rec-only: EPD ≤$34/≤$30, COP ≤$122/≤$108, EOG ≤$132/≤$118, CVX ≤$190/≤$170, KMI ≤$29/≤$26, MPC ≤$325/≤$285. XOM held with no desk rating on record; adjacent SO/CEG/GEV desk views and GEV ≤$875 gate preserved. Desk ratings/gates unchanged.",
+   "summary": "Energy deep dive: Selective/market-weight, conviction 6/10, scenarios 30/45/25 (weighted +5.7%). Buy the cash return, not the headline. Top staged rec-only: EPD \u2264$34/\u2264$30, COP \u2264$122/\u2264$108, EOG \u2264$132/\u2264$118, CVX \u2264$190/\u2264$170, KMI \u2264$29/\u2264$26, MPC \u2264$325/\u2264$285. XOM held with no desk rating on record; adjacent SO/CEG/GEV desk views and GEV \u2264$875 gate preserved. Desk ratings/gates unchanged.",
    "category": "Market Research"
   },
   {
@@ -33,7 +42,7 @@
    "duration": "13:56",
    "hosts": "Muse & Alex",
    "file": "podcasts/portfolio-intelligence-communication-services-2026-12-31.mp3",
-   "summary": "Communication Services deep dive (30 names scored): Selective build/market-weight-plus, conviction 6/10, scenarios 30/45/25 (weighted +7.6%). Top staged: GOOG at installed ≤$260 gate (desk Buy 6/10, $430; ≤$230 second gate), META ≤$640 rec (Buy 6/10, $850), NFLX ≤$55 rec (Buy 6/10, $80), T ≤$22, CMCSA ≤$24, FOXA ≤$62 rec only. GOOGN Buy 6/10 $48, DIS/BATRA Hold 5/10 preserved. Desk ratings/gates unchanged; other levels rec-only.",
+   "summary": "Communication Services deep dive (30 names scored): Selective build/market-weight-plus, conviction 6/10, scenarios 30/45/25 (weighted +7.6%). Top staged: GOOG at installed \u2264$260 gate (desk Buy 6/10, $430; \u2264$230 second gate), META \u2264$640 rec (Buy 6/10, $850), NFLX \u2264$55 rec (Buy 6/10, $80), T \u2264$22, CMCSA \u2264$24, FOXA \u2264$62 rec only. GOOGN Buy 6/10 $48, DIS/BATRA Hold 5/10 preserved. Desk ratings/gates unchanged; other levels rec-only.",
    "category": "Market Research"
   },
   {
@@ -42,7 +51,7 @@
    "duration": "14:33",
    "hosts": "Muse & Alex",
    "file": "podcasts/portfolio-intelligence-information-technology-2026-12-31.mp3",
-   "summary": "Overweight-selective 7/10. Tech trades at ~15.8x forward earnings (below the 16.9x market) on +43% estimated CY2027 EPS growth concentrated in NVDA/MU, with ~$730bn big-4 2026 capex guides and ~$1.2tn estimated 2027 five-name capex. Own foundry/equipment/networking/platform tollbooths at staged levels; installed gates govern NVDA (≤$125/≤$105) and AVGO (≤$340), TSM sits in its fired gate zone. Scenarios 30/45/25 probability-weighted +9.3%. Desk ratings/gates unchanged; all other levels recommendation only.",
+   "summary": "Overweight-selective 7/10. Tech trades at ~15.8x forward earnings (below the 16.9x market) on +43% estimated CY2027 EPS growth concentrated in NVDA/MU, with ~$730bn big-4 2026 capex guides and ~$1.2tn estimated 2027 five-name capex. Own foundry/equipment/networking/platform tollbooths at staged levels; installed gates govern NVDA (\u2264$125/\u2264$105) and AVGO (\u2264$340), TSM sits in its fired gate zone. Scenarios 30/45/25 probability-weighted +9.3%. Desk ratings/gates unchanged; all other levels recommendation only.",
    "category": "Market Research"
   },
   {
@@ -55,12 +64,12 @@
    "category": "Market Research"
   },
   {
-   "title": "Utilities: The Load Growth Is Real — So Is the Price",
+   "title": "Utilities: The Load Growth Is Real \u2014 So Is the Price",
    "date": "2026-12-31",
    "duration": "14:25",
    "hosts": "Muse & Alex",
    "file": "podcasts/portfolio-intelligence-utilities-2026-12-31.mp3",
-   "summary": "Utilities sector intelligence companion: selective build 6/10, scenarios 30/45/25; NERC +224GW peak, $1.36tn capex, 16.8x forward and 2.9% yield vs ~5.2% 10yr; CEG/EXC/PEG/SRE/FE/PPL staged levels, SO add only ≤$85, traps PCG/EIX and priced-in load. Desk ratings/gates unchanged.",
+   "summary": "Utilities sector intelligence companion: selective build 6/10, scenarios 30/45/25; NERC +224GW peak, $1.36tn capex, 16.8x forward and 2.9% yield vs ~5.2% 10yr; CEG/EXC/PEG/SRE/FE/PPL staged levels, SO add only \u2264$85, traps PCG/EIX and priced-in load. Desk ratings/gates unchanged.",
    "category": "Market Research"
   },
   {
@@ -73,12 +82,12 @@
    "category": "Daily/Weekly Reporting"
   },
   {
-   "title": "The 2037 Portfolio — Episode 2: The Businesses We Want to Own",
+   "title": "The 2037 Portfolio \u2014 Episode 2: The Businesses We Want to Own",
    "date": "2026-12-31",
    "duration": "45:01",
    "hosts": "Alex & Morgan",
    "file": "podcasts/portfolio-intelligence-2037-portfolio-e02-2026-12-31.mp3",
-   "summary": "Supplied transcript rendered as written: episode 2 of 6 on the businesses worth owning through a decade to retirement — ownership framework, moats and capital allocation. Dashboard-only.",
+   "summary": "Supplied transcript rendered as written: episode 2 of 6 on the businesses worth owning through a decade to retirement \u2014 ownership framework, moats and capital allocation. Dashboard-only.",
    "category": "Retirement & Personal"
   },
   {
@@ -87,7 +96,7 @@
    "duration": "12:52",
    "hosts": "Muse & Alex",
    "file": "podcasts/portfolio-intelligence-ant-2026-12-31.mp3",
-   "summary": "ANT initiation companion: Hold 4/10, $145 target; diluted share-count trap, $900.9B compute commitments, Jan/Feb lockups, scenarios $92/$141/$204, accumulate ≤$110/add ≤$95 rec only.",
+   "summary": "ANT initiation companion: Hold 4/10, $145 target; diluted share-count trap, $900.9B compute commitments, Jan/Feb lockups, scenarios $92/$141/$204, accumulate \u2264$110/add \u2264$95 rec only.",
    "category": "Equity/ETF Research"
   },
   {
@@ -105,7 +114,7 @@
    "duration": "09:46",
    "hosts": "Muse & Alex",
    "file": "podcasts/portfolio-intelligence-hood-2026-12-31.mp3",
-   "summary": "HOOD re-underwrite companion: Hold 5/10, $87 maintained as price fell to $70.28; prediction-market binary caps conviction; accumulate ≤$65/add ≤$55 rec only.",
+   "summary": "HOOD re-underwrite companion: Hold 5/10, $87 maintained as price fell to $70.28; prediction-market binary caps conviction; accumulate \u2264$65/add \u2264$55 rec only.",
    "category": "Equity/ETF Research"
   },
   {
@@ -132,7 +141,7 @@
    "duration": "1:17:34",
    "hosts": "Alex & Morgan",
    "file": "podcasts/portfolio-intelligence-financial-tollbooths-2026-12-30.mp3",
-   "summary": "Portfolio Conversations — The Big Investment Themes: Visa, Mastercard, American Express, S&P Global, Moody’s, MSCI, ICE and CME. Quality ranking MA 92, V 91, SPGI 83; top-3 foundation MA + SPGI + CME; valuation discipline and thesis-breaks for each tollbooth. Prices Dec 29, 2026 closes.",
+   "summary": "Portfolio Conversations \u2014 The Big Investment Themes: Visa, Mastercard, American Express, S&P Global, Moody\u2019s, MSCI, ICE and CME. Quality ranking MA 92, V 91, SPGI 83; top-3 foundation MA + SPGI + CME; valuation discipline and thesis-breaks for each tollbooth. Prices Dec 29, 2026 closes.",
    "category": "Market Research"
   },
   {
@@ -159,7 +168,7 @@
    "duration": "22:05",
    "hosts": "Muse & Alex",
    "file": "podcasts/portfolio-intelligence-dividend-growth-2026-12-30.mp3",
-   "summary": "Companion podcast to Dividend Growth entry 207: selective build 6/10, dedicated pillar sleeve staged to 12–15% of book, SCHD stage ≤$32, 5.07% Treasury hurdle, ranked entries and traps.",
+   "summary": "Companion podcast to Dividend Growth entry 207: selective build 6/10, dedicated pillar sleeve staged to 12\u201315% of book, SCHD stage \u2264$32, 5.07% Treasury hurdle, ranked entries and traps.",
    "category": "Market Research"
   },
   {
@@ -172,16 +181,16 @@
    "category": "Daily/Weekly Reporting"
   },
   {
-   "title": "Eaton (ETN) Initiation — Buy the Distribution Bottleneck, Respect the Cash Yield",
+   "title": "Eaton (ETN) Initiation \u2014 Buy the Distribution Bottleneck, Respect the Cash Yield",
    "date": "2026-12-29",
    "duration": "17:16",
    "hosts": "Muse & Alex",
    "file": "podcasts/portfolio-intelligence-etn-2026-12-29.mp3",
-   "summary": "Companion podcast to ETN initiation entry 206: Buy 6/10, $400 target, accumulate gate rec. ≤$310.",
+   "summary": "Companion podcast to ETN initiation entry 206: Buy 6/10, $400 target, accumulate gate rec. \u2264$310.",
    "category": "Equity/ETF Research"
   },
   {
-   "title": "Portfolio Conversations: The State of the Market — Where the Best Investment Opportunities Are Today",
+   "title": "Portfolio Conversations: The State of the Market \u2014 Where the Best Investment Opportunities Are Today",
    "date": "2026-12-29",
    "duration": "2:00:06",
    "hosts": "Alex & Morgan",
@@ -199,7 +208,7 @@
    "category": "Daily/Weekly Reporting"
   },
   {
-   "title": "The Great AI Buildout — The Companies, Technology, Infrastructure, and Capital Behind the Intelligence Revolution",
+   "title": "The Great AI Buildout \u2014 The Companies, Technology, Infrastructure, and Capital Behind the Intelligence Revolution",
    "date": "2026-12-29",
    "duration": "1:44:16",
    "hosts": "Alex & Morgan",
@@ -253,7 +262,7 @@
    "category": "Equity/ETF Research"
   },
   {
-   "title": "Caterpillar — Buy the Backlog, Respect the Margin Question",
+   "title": "Caterpillar \u2014 Buy the Backlog, Respect the Margin Question",
    "date": "2026-12-29",
    "duration": "10:43",
    "hosts": "Muse & Alex",
@@ -316,7 +325,7 @@
    "category": "Retirement & Personal"
   },
   {
-   "title": "The Floor Is Funded — A Retirement Planning Discussion",
+   "title": "The Floor Is Funded \u2014 A Retirement Planning Discussion",
    "date": "2026-12-27",
    "duration": "17:51",
    "hosts": "Muse & Alex",
@@ -325,7 +334,7 @@
    "category": "Retirement & Personal"
   },
   {
-   "title": "The Week Ahead: December 28, 2026–January 1, 2027",
+   "title": "The Week Ahead: December 28, 2026\u2013January 1, 2027",
    "date": "2026-12-27",
    "duration": "22:57",
    "hosts": "Muse & Alex",
@@ -469,7 +478,7 @@
    "category": "Daily/Weekly Reporting"
   },
   {
-   "title": "The Week Ahead: December 21–25, 2026",
+   "title": "The Week Ahead: December 21\u201325, 2026",
    "date": "2026-12-20",
    "duration": "22:17",
    "hosts": "Muse & Alex",
@@ -487,7 +496,7 @@
    "category": "Daily/Weekly Reporting"
   },
   {
-   "title": "Alphabet, Two Ways: GOOG and GOOGN — December 2026",
+   "title": "Alphabet, Two Ways: GOOG and GOOGN \u2014 December 2026",
    "date": "2026-12-18",
    "duration": "11:34",
    "hosts": "Muse & Alex",
@@ -496,7 +505,7 @@
    "category": "Equity/ETF Research"
   },
   {
-   "title": "Caterpillar: Great Business, Fair Price — December 2026",
+   "title": "Caterpillar: Great Business, Fair Price \u2014 December 2026",
    "date": "2026-12-18",
    "duration": "13:53",
    "hosts": "Muse & Alex",
@@ -568,7 +577,7 @@
    "category": "Daily/Weekly Reporting"
   },
   {
-   "title": "The Week Ahead: December 14–18, 2026 — Higher for Longer",
+   "title": "The Week Ahead: December 14\u201318, 2026 \u2014 Higher for Longer",
    "date": "2026-12-13",
    "duration": "29:20",
    "hosts": "Muse & Alex",
@@ -577,21 +586,21 @@
    "category": "Daily/Weekly Reporting"
   },
   {
-   "title": "Portfolio Conversations — TSMC: The Economics Behind the AI Revolution",
+   "title": "Portfolio Conversations \u2014 TSMC: The Economics Behind the AI Revolution",
    "date": "2026-12-12",
    "duration": "50:23",
    "hosts": "Maya & Ben",
    "file": "podcasts/portfolio-conversations-tsmc-2026-12-12.mp3",
-   "summary": "Manufacturing dominance, the capex super cycle and cash conversion: what TSMC must earn to justify $330.97, and why the next dollar can wait for $285–305.",
+   "summary": "Manufacturing dominance, the capex super cycle and cash conversion: what TSMC must earn to justify $330.97, and why the next dollar can wait for $285\u2013305.",
    "category": "Equity/ETF Research"
   },
   {
-   "title": "The AI Investment Cycle: Funding the Buildout — December 2026",
+   "title": "The AI Investment Cycle: Funding the Buildout \u2014 December 2026",
    "date": "2026-12-12",
    "duration": "21:07",
    "hosts": "Muse & Alex",
    "file": "podcasts/portfolio-intelligence-ai-cycle-2026-12-12.mp3",
-   "summary": "A hawkish Fed week through the whole AI stack — chips, infrastructure, cloud and software — and what the 4.6% dot means for the investment cycle.",
+   "summary": "A hawkish Fed week through the whole AI stack \u2014 chips, infrastructure, cloud and software \u2014 and what the 4.6% dot means for the investment cycle.",
    "category": "Equity/ETF Research"
   },
   {
@@ -626,7 +635,7 @@
    "duration": "11:21",
    "file": "podcasts/portfolio-intelligence-daily-2026-12-08.mp3",
    "hosts": "Muse & Alex",
-   "summary": "A narrow software-led bounce ahead of the Fed — Microsoft up 4% while Nvidia fell a fifth straight session and Uber was downgraded — with the Fed, Broadcom, Adobe, and Nvidia's 10-Q all landing Wednesday.",
+   "summary": "A narrow software-led bounce ahead of the Fed \u2014 Microsoft up 4% while Nvidia fell a fifth straight session and Uber was downgraded \u2014 with the Fed, Broadcom, Adobe, and Nvidia's 10-Q all landing Wednesday.",
    "title": "The Daily Close: Tuesday, December 8, 2026",
    "category": "Daily/Weekly Reporting"
   },
@@ -635,7 +644,7 @@
    "duration": "9:09",
    "file": "podcasts/portfolio-intelligence-daily-2026-12-07.mp3",
    "hosts": "Muse & Alex",
-   "summary": "The AI complex led a second straight down day; the portfolio fell just 0.16% while Meta jumped nearly 4% — and Wednesday brings the Fed, Broadcom, Adobe, and Nvidia’s 10-Q.",
+   "summary": "The AI complex led a second straight down day; the portfolio fell just 0.16% while Meta jumped nearly 4% \u2014 and Wednesday brings the Fed, Broadcom, Adobe, and Nvidia\u2019s 10-Q.",
    "title": "The Daily Close: Monday, December 7, 2026",
    "category": "Daily/Weekly Reporting"
   },
@@ -645,7 +654,7 @@
    "file": "podcasts/portfolio-intelligence-2026-12-07.mp3",
    "hosts": "Muse & Alex",
    "summary": "The Fed meets, Broadcom reports, TSMC publishes November sales, CPI lands, and Nvidia's late 10-Q.",
-   "title": "The Week Ahead: December 7–11, 2026",
+   "title": "The Week Ahead: December 7\u201311, 2026",
    "category": "Daily/Weekly Reporting"
   }
  ]
