@@ -1,6 +1,15 @@
 {
  "episodes": [
   {
+   "title": "Stocks to Watch: January 4\u20138, 2027",
+   "date": "2027-01-01",
+   "duration": "17:24",
+   "hosts": "Alex & Morgan",
+   "file": "podcasts/portfolio-conversations-stocks-to-watch-jan4-2027.mp3",
+   "summary": "Cam-supplied Stocks to Watch report for the week of Jan 4-8, 2027 (prepared Jan 1), published to dashboard at his instruction with its Alex & Morgan companion podcast. Ranked by catalyst information value: TSM December sales Jan 8, NVDA/AMD (CES Jan 5), ASML/AVGO, GOOG/MSFT, financials, GEV/CAT, tollbooths, AMZN/SCHD/XOM. Script conviction records (TSM/GOOG/MSFT Hold 6) diverge from desk Buys and are not adopted; desk ratings/gates unchanged.",
+   "category": "Daily/Weekly Reporting"
+  },
+  {
    "date": "2027-01-01",
    "duration": "25:01",
    "file": "podcasts/portfolio-intelligence-year-end-review-2027-01-01.mp3",
